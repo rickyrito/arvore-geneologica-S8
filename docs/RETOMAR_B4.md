@@ -1,25 +1,34 @@
-# Retomar os casos difíceis do B4 a partir de m0027-d-03
+# Retomar os casos difíceis do B4 a partir de m0040-e-01
 
-Resumo de 27/11/2026. Comunicar em português e poupar contexto. **Leitura inicial e revisão dirigida concluídas até m0373, fim da pasta.** A nova passagem dos casos difíceis percorreu 19 pendentes de m0002-e-01 a m0023-e-02. Não procurar m0374. B4 ainda tem 632 pendentes; não declarar o livro integralmente resolvido.
+Resumo de 28/11/2026. Comunicar em português e poupar contexto. **Leitura inicial e revisão dirigida concluídas até m0373, fim da pasta.** A nova passagem dos casos difíceis chegou a m0037-e-01: neste lote foram reexaminados 17 pendentes, sem promoções. Não procurar m0374. B4 ainda tem 632 pendentes; não declarar o livro integralmente resolvido.
 
 ## Estado
 
-Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`, origin `https://github.com/rickyrito/arvore-geneologica-S8.git`. Base deste lote: `cceb052c`; localizar o novo commit pela mensagem «Revê 19 casos difíceis iniciais do B4».
+Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`, origin `https://github.com/rickyrito/arvore-geneologica-S8.git`. Base deste lote: `882a5484`; revisão atual «Revê 17 casos difíceis do B4 até m0037».
 
-B4: 373 imagens examinadas, 1850 entradas, 1218 confirmadas e 632 pendentes. Os 19 alvos já tinham revisão anterior; uma promoção e 18 mantidos pendentes. Os 1217 confirmados anteriores e as 1831 entradas fora do lote ficaram intactos. Dados da aplicação: versão 62.
+B4: 373 imagens examinadas, 1850 entradas, 1218 confirmadas e 632 pendentes. Os 17 alvos já tinham revisão anterior; todos mantidos pendentes. Os 1218 confirmados e as 1833 entradas fora do lote ficaram intactos. Dados da aplicação: versão 62, sem mudança dos assentos integrados neste lote.
 
 B1+B2+B3+B4: 4198 entradas, 2473 confirmadas e 1725 pendentes; suplemento com 7255 pessoas e 2412 núcleos. Base: 22 207 pessoas e 9253 famílias; aplicação: 29 462 pessoas e 11 665 famílias. Histórico e primeiras hipóteses nos objetos e em `revisoes` de `fontes/S8/transcricoes/B4-1803-1854.json`.
 
 ## Próxima passagem
 
-- Continuar os casos difíceis em **m0027-d-03**, Maria exposta e batismo sob condição, já revista: consultar também o alto de m0028 esquerda. Manuel Jorge/Luísa Martins são o casal da porta onde foi encontrada, não os pais. Não preencher filiação fictícia. Prosseguir depois pelos pendentes seguintes, sem repetir confirmados.
+- Continuar os casos difíceis em **m0040-e-01**, Maria, apelido materno por resolver; prosseguir pelos pendentes seguintes, sem repetir confirmados.
+- Os 17 casos entre m0027-d-03 e m0037-e-01 foram reexaminados em 28/11/2026 e continuam pendentes. Nova ampliação favorece junho em m0030-e-02, antes agosto, e admite Lourença em m0034-d-01, antes Dias; são hipóteses, não dados confirmados. m0027-d-03 continua sem pais declarados: Manuel Jorge/Luísa Martins são o casal da porta.
 - Os 18 casos que ficaram pendentes entre m0002 e m0023 não estão resolvidos. A nova revisão identifica o campo e a evidência em falta; não voltar a tratá-los como leitura inédita. Fragmentos materialmente perdidos não se completam com termos vizinhos.
 - Todos os pendentes têm `nota_revisao`; essa presença regista análise, não resolução. Não usar só `ids_revistos` para medir cobertura: revisões antigas têm outros formatos de histórico.
 - Manter certidões anteriores ao intervalo catalogado pendentes, distinguindo evento, mandado e redação. O gerador atual exige data de batismo dentro do catálogo; não alterar datas ou catálogo para forçar integração. Pais incógnitos, termos conjuntos e batismos domésticos sem dia não se resolvem com dados fictícios.
 
 ## Validação deste lote
 
-Gerador e `--check` concluídos: 2473 integrados, 1725 pendentes, 7255 pessoas e 2412 núcleos. Passaram os 11 testes, o validador de design e `git diff --check`. Verificadas a integridade dos alvos, base e outros livros, os índices recíprocos da aplicação, a proteção de carregamento duplo e a ficha de Luísa com nascimento vazio e batismo distinto.
+Gerador e `--check`, testes, validador de design e `git diff --check`: verificados na entrega de 28/11/2026. Totais mantidos: 2473 integrados, 1725 pendentes, 7255 pessoas e 2412 núcleos. Conferida a integridade dos 17 alvos, do histórico e das 1833 entradas fora do lote. Sem mudanças nos dados integrados da aplicação, GEDCOM, base ou outros livros; a versão 62 da aplicação mantém-se.
+
+## Nova passagem m0027-d-03–m0037-e-01
+
+- 17 alvos exatos, sem promoções; histórico integral em `revisoes[-1].assentos_anteriores`. Leitura visual sem OCR, com páginas e recortes ampliados, contraste e consulta das continuações m0028-e, m0030-d, m0031-d e m0032-d.
+- m0030-e-02: o mês da abertura favorece junho na nova ampliação, antes agosto; conservar ambas as hipóteses, sem data confirmada. m0030-e-01 mantém junho/julho sob o selo, sem decidir pelo termo seguinte.
+- m0034-d-01: o segmento materno depois de Maria parece mais longo do que Dias e admite Lourença, ainda sem segurança. m0028-e-02 favorece Pires, mas abreviatura/mancha não fecha a alternativa Dias. Não promover pela preferência de leitura.
+- m0031-e-02 continua com nome infantil emendado; m0035-e-02 favorece Alexandra, mas permanece inseguro sob tinta sobreposta. Não escolher por margem ou semelhança com o nome do pai. m0035-e-01 exige separar extensão paterna de naturalidade.
+- m0027-d-03 sem filiação declarada, m0033-d-01 com mãe solteira e referente de exposta por esclarecer, m0037-e-01 interrompido sem fecho próprio: nenhum pai fictício ou fusão com termos vizinhos. Restantes dúvidas por campo no JSON.
 
 ## Nova passagem m0002-e-01–m0023-e-02
 
