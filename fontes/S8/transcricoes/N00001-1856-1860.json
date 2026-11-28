@@ -1,0 +1,903 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00001/registo.json",
+  "metodo": "Leitura visual parcial sem OCR. Campos essenciais confirmados após leitura da página e reconferência em recortes ampliados com contraste. Hipóteses iniciais e dúvidas preservadas. Páginas únicas registadas convencionalmente no lado esquerda; número original distinto da ordem dos inícios na imagem. Continuações não duplicadas. Termos conjuntos inventariados uma vez. Não inferidos nascimentos, apelidos das crianças, pais ou identidades entre fontes; santos óleos não substituem a data do batismo particular.",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Página única de abertura e rubrica, Soito, batizados; referência escrita a março de 1856. Sem assento autónomo. Intervalo do catálogo preservado."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Página única em branco; sem assentos."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Página única: 1–3. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 3 e termos 4–5. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 5 e termos 6–7. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Página única: 8–10. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 10 e termos 11–13. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 13 e termos 14–15. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 15 e termos 16–18. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 18 e termos 19–20. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Página única: continuação do n.º 20 e termos 21–22. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Página única: 23–24. Lado esquerda usado por convenção técnica para página única. Numeração original anotada nos objetos; ordem conta apenas inícios nesta imagem. Continuações não duplicadas."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-N00001-m0003-e-01",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 1,
+      "duvidas": [],
+      "leitura_anterior": "Maria, 02/01/1856, filha de Paulino Robalo e Luísa Marques. Parto simples, primeiro matrimónio. Sem dia de nascimento explícito.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Paulino Robalo",
+      "mae": "Luísa Marques",
+      "data_batismo": "02/01/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Paulino Robalo; mãe Luísa Marques; batismo 02/01/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0003-e-02",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 2,
+      "duvidas": [],
+      "leitura_anterior": "Manuel, 20/01/1856, António Bar[...] e Maria Nunes. Apelido paterno repartido entre linhas, a conferir.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "António Barbosa",
+      "mae": "Maria Nunes",
+      "data_batismo": "20/01/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai António Barbosa; mãe Maria Nunes; batismo 20/01/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. A ampliação permite ler Barboza repartido entre linhas; normalizado Barbosa. Sem completar pelo avô.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0003-e-03",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 3,
+      "duvidas": [],
+      "leitura_anterior": "José, no mesmo dia vinte de janeiro de 1856; continua em m0004, Francisco dos Santos e Maria Antónia.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Francisco dos Santos",
+      "mae": "Maria Antónia",
+      "data_batismo": "20/01/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: José; pai Francisco dos Santos; mãe Maria Antónia; batismo 20/01/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Filiação reconferida na continuação no alto de m0004; não duplicar.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada.",
+      "data_por_remissao": "S8-N00001-m0003-e-02"
+    },
+    {
+      "id": "S8-N00001-m0004-e-01",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 4,
+      "duvidas": [],
+      "leitura_anterior": "Maria, no mesmo dia vinte de janeiro de 1856; Manuel João Martins [?] e Maria Nunes.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Manuel Martins",
+      "mae": "Maria Nunes",
+      "data_batismo": "20/01/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Martins; mãe Maria Nunes; batismo 20/01/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Recorte ampliado da linha parental lê Manuel Martins; João da primeira hipótese não se sustenta no corpo.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada.",
+      "data_por_remissao": "S8-N00001-m0003-e-03"
+    },
+    {
+      "id": "S8-N00001-m0004-e-02",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 5,
+      "leitura_parcial": "Catarina e Luísa, termo conjunto de gémeas, santos óleos em 20/01/1856; batizadas em casa por perigo de vida; Hermenegildo Nunes e Maria Luís, provisório. Continua em m0005. Termo conjunto de gémeas; conservar uma entrada. A continuação no alto de m0005 contém ascendência e fecho; redação com digo e perda na margem inferior de m0004.",
+      "duvidas": [
+        "Não consta dia próprio seguro do batismo doméstico; filiação e alcance da emenda ainda por reconferir. Não usar a data dos óleos, desdobrar automaticamente ou preencher o rasgo."
+      ],
+      "leitura_anterior": "Catarina e Luísa, termo conjunto de gémeas, santos óleos em 20/01/1856; batizadas em casa por perigo de vida; Hermenegildo Nunes e Maria Luís, provisório. Continua em m0005.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Não consta dia próprio seguro do batismo doméstico; filiação e alcance da emenda ainda por reconferir. Não usar a data dos óleos, desdobrar automaticamente ou preencher o rasgo."
+    },
+    {
+      "id": "S8-N00001-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 6,
+      "duvidas": [],
+      "leitura_anterior": "Manuel António, 31/01/1856, José da Fonseca e Maria Gonçalves; batizado por Manuel Gonçalves Pereira com licença. Manuel aparece entrelinhado sobre António.",
+      "crianca": {
+        "nome": "Manuel António",
+        "sexo": "M"
+      },
+      "pai": "José da Fonseca",
+      "mae": "Maria Gonçalves",
+      "data_batismo": "31/01/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Manuel António; pai José da Fonseca; mãe Maria Gonçalves; batismo 31/01/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Nome composto reconferido no corpo: Manuel entrelinhado antes de António. O Reverendo Manuel Gonçalves Pereira é celebrante, não pai.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 7,
+      "duvidas": [],
+      "leitura_anterior": "Maria José, 03/02/1856, José Vaz Lavrador e Maria Fernandes. Primeiro matrimónio.",
+      "crianca": {
+        "nome": "Maria José",
+        "sexo": "F"
+      },
+      "pai": "José Vaz Lavrador",
+      "mae": "Maria Fernandes",
+      "data_batismo": "03/02/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Maria José; pai José Vaz Lavrador; mãe Maria Fernandes; batismo 03/02/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 8,
+      "duvidas": [],
+      "leitura_anterior": "Ana, no mesmo dia três de fevereiro de 1856, João Nunes Grancho e Maria Vaz.",
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "João Nunes Grancho",
+      "mae": "Maria Vaz",
+      "data_batismo": "03/02/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai João Nunes Grancho; mãe Maria Vaz; batismo 03/02/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Complemento Grancho reconferido no nome paterno, sem o completar pela ascendência.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada.",
+      "data_por_remissao": "S8-N00001-m0005-e-02"
+    },
+    {
+      "id": "S8-N00001-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 9,
+      "duvidas": [],
+      "leitura_anterior": "José, 18/02/1856, Manuel Luís e Maria João; mês sobrescrito/escrito de forma densa.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Luís",
+      "mae": "Maria João",
+      "data_batismo": "18/02/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Luís; mãe Maria João; batismo 18/02/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Abertura reconferida em ampliação: dezoito de fevereiro, mil oitocentos cinquenta e seis.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0006-e-03",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 10,
+      "leitura_parcial": "Maria, no mesmo dia dezoito de fevereiro de 1856, santos óleos após batismo em casa por perigo de vida. José Robalo e Maria Garcia. Continua em m0007. Continuação no alto de m0007 consultada; ascendência e fecho do mesmo termo.",
+      "duvidas": [
+        "Não há dia próprio seguro do batismo em casa. Não integrar 18/02/1856 como data do batismo."
+      ],
+      "leitura_anterior": "Maria, no mesmo dia dezoito de fevereiro de 1856, santos óleos após batismo em casa por perigo de vida. José Robalo e Maria Garcia. Continua em m0007.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Não há dia próprio seguro do batismo em casa. Não integrar 18/02/1856 como data do batismo."
+    },
+    {
+      "id": "S8-N00001-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 11,
+      "leitura_parcial": "Maria da Conceição, 21/03/1856; Manuel Pires e Maria do Ferro [?]. Ascendência materna acrescentada após a assinatura com digo. Ampliação confirma Maria da Conceição e Manuel Pires; o complemento da mãe, repartido entre Maria do e a linha seguinte, admite Ferro/Torres, sem escolha. O acrescento de ascendência após a assinatura não fornece leitura independente da mãe.",
+      "duvidas": [
+        "Nome materno completo por fixar; não completar o complemento pelo acrescento de ascendência."
+      ],
+      "leitura_anterior": "Maria da Conceição, 21/03/1856; Manuel Pires e Maria do Ferro [?]. Ascendência materna acrescentada após a assinatura com digo.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Nome materno completo por fixar; não completar o complemento pelo acrescento de ascendência."
+    },
+    {
+      "id": "S8-N00001-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 12,
+      "duvidas": [],
+      "leitura_anterior": "Isabel, no mesmo dia vinte e um de março de 1856, Manuel Nunes e Maria Antunes. Segundo matrimónio da parte do pai.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Nunes",
+      "mae": "Maria Antunes",
+      "data_batismo": "21/03/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Manuel Nunes; mãe Maria Antunes; batismo 21/03/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. O próprio termo repete dia, mês e ano por extenso; a incerteza do nome materno no termo anterior não afeta esta data explícita.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0007-e-03",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 13,
+      "leitura_parcial": "Maria, 24/03/1856; batizei digo pus os santos óleos, batizada em casa por perigo de vida; Lourenço Gomes [?] e Ana Nunes, filiação na continuação m0008. Continuação no alto de m0008 lê Lourenço Soares e Ana Nunes; Gomes da primeira hipótese corrigido para Soares. O digo distingue a administração de óleos do batismo anterior.",
+      "duvidas": [
+        "Data do batismo doméstico não declarada com segurança. Não usar 24/03/1856, data dos óleos, para integrar."
+      ],
+      "leitura_anterior": "Maria, 24/03/1856; batizei digo pus os santos óleos, batizada em casa por perigo de vida; Lourenço Gomes [?] e Ana Nunes, filiação na continuação m0008.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Data do batismo doméstico não declarada com segurança. Não usar 24/03/1856, data dos óleos, para integrar."
+    },
+    {
+      "id": "S8-N00001-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 14,
+      "duvidas": [],
+      "leitura_anterior": "Rosa, 31/03/1856; António Fernandes Monteiro e Rosária Soares. Primeiro matrimónio.",
+      "crianca": {
+        "nome": "Rosa",
+        "sexo": "F"
+      },
+      "pai": "António Fernandes Monteiro",
+      "mae": "Rosária Soares",
+      "data_batismo": "31/03/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Rosa; pai António Fernandes Monteiro; mãe Rosária Soares; batismo 31/03/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 15,
+      "duvidas": [],
+      "leitura_anterior": "José, no mesmo dia trinta e um de março de 1856; Manuel Dias e Leonor Martins. Continua em m0009.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Dias",
+      "mae": "Leonor Martins",
+      "data_batismo": "31/03/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Dias; mãe Leonor Martins; batismo 31/03/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Grafia Lianor normalizada Leonor; continuação no alto de m0009 consultada, sem nova entrada.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada.",
+      "data_por_remissao": "S8-N00001-m0008-e-01"
+    },
+    {
+      "id": "S8-N00001-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 16,
+      "leitura_parcial": "Maria, no mesmo dia trinta e um de março; abertura escreve mil oitocentos e cinquenta e quatro. Manuel Lopes Conchato e Maria Lourença Legrada [?]. Ano quatro reconferido no corpo em ampliação, entre assentos de 1856. Não harmonizado para seis. Complementos Conchato e Legrada/Lograda ainda exigem confirmação independente.",
+      "duvidas": [
+        "Ano escrito de 1854 anterior ao catálogo e divergente do enquadramento; complementos parentais ainda inseguros. Manter a data histórica como hipótese, sem alterar catálogo ou ano para forçar integração."
+      ],
+      "leitura_anterior": "Maria, no mesmo dia trinta e um de março; abertura escreve mil oitocentos e cinquenta e quatro. Manuel Lopes Conchato e Maria Lourença Legrada [?].",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Ano escrito de 1854 anterior ao catálogo e divergente do enquadramento; complementos parentais ainda inseguros. Manter a data histórica como hipótese, sem alterar catálogo ou ano para forçar integração."
+    },
+    {
+      "id": "S8-N00001-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 17,
+      "leitura_parcial": "Efigénia, no mesmo dia trinta e um de março de 1856, santos óleos; filha de Maria Moreira solteira e pai incógnito. Mãe filha de Manuel Moreira e Maria Vaz, provisório. Nome da criança lido Efigénia/Efigenia no corpo; termo distingue pai incógnito. Sem parentesco fictício.",
+      "duvidas": [
+        "Não consta data própria segura do batismo particular e não há pai nomeado. Não criar progenitor ou casal fictício, nem integrar a data dos óleos como batismo."
+      ],
+      "leitura_anterior": "Efigénia, no mesmo dia trinta e um de março de 1856, santos óleos; filha de Maria Moreira solteira e pai incógnito. Mãe filha de Manuel Moreira e Maria Vaz, provisório.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Não consta data própria segura do batismo particular e não há pai nomeado. Não criar progenitor ou casal fictício, nem integrar a data dos óleos como batismo."
+    },
+    {
+      "id": "S8-N00001-m0009-e-03",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 18,
+      "duvidas": [],
+      "leitura_anterior": "João, 16/04/1856; Manuel Lourenço e Maria Gonçalves. Continua em m0010.",
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Manuel Lourenço",
+      "mae": "Maria Gonçalves",
+      "data_batismo": "16/04/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: João; pai Manuel Lourenço; mãe Maria Gonçalves; batismo 16/04/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Continuação no alto de m0010 consultada. A data não foi mudada pela posição de termos seguintes de março.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 19,
+      "leitura_parcial": "Maria, 24/03/1856; Manuel dos Santos e Isabel Gonçalves da Bárbara, com emenda no nome paterno. Recortes ampliados mantêm Isabel Gonçalves da Bárbara como hipótese, mas a linha paterna tem palavra riscada/sobrescrita antes de Santos; não se conseguiu resolver o alcance da alteração. Data de março conservada apesar da posição após termo de abril.",
+      "duvidas": [
+        "Composição final do nome paterno após a emenda ainda por resolver; não truncar o nome para confirmar."
+      ],
+      "leitura_anterior": "Maria, 24/03/1856; Manuel dos Santos e Isabel Gonçalves da Bárbara, com emenda no nome paterno.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Composição final do nome paterno após a emenda ainda por resolver; não truncar o nome para confirmar."
+    },
+    {
+      "id": "S8-N00001-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 20,
+      "duvidas": [],
+      "leitura_anterior": "Manuel, 03/04/1856; Lourenço Gomes e Maria Nunes. Continua em m0011.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Lourenço Gomes",
+      "mae": "Maria Nunes",
+      "data_batismo": "03/04/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Lourenço Gomes; mãe Maria Nunes; batismo 03/04/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Continuação no alto de m0011 consultada; sem nova entrada.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 21,
+      "duvidas": [],
+      "leitura_anterior": "Luísa [?], 06/04/1856; José Manso Rito e Maria Nunes; batizada por Joaquim Fernandes com licença.",
+      "crianca": {
+        "nome": "Maria Luísa",
+        "sexo": "F"
+      },
+      "pai": "José Manso Rito",
+      "mae": "Maria Nunes",
+      "data_batismo": "06/04/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Maria Luísa; pai José Manso Rito; mãe Maria Nunes; batismo 06/04/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. Ampliação revela nome composto Maria Luísa no corpo, antes Luísa. José Manso Rito/Maria Nunes são os pais; Joaquim Fernandes é o celebrante. Sem ligação inferida a outras famílias Rito.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    },
+    {
+      "id": "S8-N00001-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 22,
+      "leitura_parcial": "Nome infantil Maria [...] da Ascenção [?], 01/05/1856; José Gomes e Felícia Luís. Palavra rasurada após Maria. Abertura do nome conserva Maria e sequência Ascenção/Ascensão após palavra rasurada; a margem abrevia o nome. Não escolher só pela margem.",
+      "duvidas": [
+        "Nome completo da criança e alcance da rasura não suficientemente seguros; manter pendente."
+      ],
+      "leitura_anterior": "Nome infantil Maria [...] da Ascenção [?], 01/05/1856; José Gomes e Felícia Luís. Palavra rasurada após Maria.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Nome completo da criança e alcance da rasura não suficientemente seguros; manter pendente."
+    },
+    {
+      "id": "S8-N00001-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 23,
+      "leitura_parcial": "Manuel, no mesmo dia primeiro de maio de 1856; Domingos Nunes Mercinda [?] e Isabel Gonçalves Ambrósia. Complemento paterno continua de leitura insegura, Mercinda/Merinda como hipóteses; recorte ampliado não permite fixá-lo. Isabel Gonçalves Ambrósia permanece como leitura materna.",
+      "duvidas": [
+        "Nome paterno completo por fixar; não omitir o complemento nem copiá-lo do avô para confirmar."
+      ],
+      "leitura_anterior": "Manuel, no mesmo dia primeiro de maio de 1856; Domingos Nunes Mercinda [?] e Isabel Gonçalves Ambrósia.",
+      "nota_revisao": "28/11/2026: reconferência visual ampliada; Nome paterno completo por fixar; não omitir o complemento nem copiá-lo do avô para confirmar."
+    },
+    {
+      "id": "S8-N00001-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 24,
+      "duvidas": [],
+      "leitura_anterior": "Ana, 10/05/1856; Modesto Nunes Dias e Maria Antónia. Batizada por João Carvalho com licença.",
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "Modesto Nunes Dias",
+      "mae": "Maria Antónia",
+      "data_batismo": "10/05/1856",
+      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Modesto Nunes Dias; mãe Maria Antónia; batismo 10/05/1856.",
+      "nota": "Leitura parcial, sem transcrição diplomática integral. Não inferidos nascimentos, apelidos da criança ou identidades entre assentos. João Carvalho é o celebrante. Os nomes parentais foram reconferidos no corpo.",
+      "nota_revisao": "28/11/2026: campos essenciais reconferidos visualmente em recortes ampliados dos originais; leitura inicial preservada."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-11-28",
+      "limite": "Leitura inicial de m0001 a m0012, termos originais 1 a 24.",
+      "metodo": "Páginas originais e recortes ampliados; sem OCR. Continuações consultadas entre m0003–m0011; m0013 apenas antevista, fora deste inventário.",
+      "ids_revistos": [
+        "S8-N00001-m0003-e-01",
+        "S8-N00001-m0003-e-02",
+        "S8-N00001-m0003-e-03",
+        "S8-N00001-m0004-e-01",
+        "S8-N00001-m0004-e-02",
+        "S8-N00001-m0005-e-01",
+        "S8-N00001-m0005-e-02",
+        "S8-N00001-m0006-e-01",
+        "S8-N00001-m0006-e-02",
+        "S8-N00001-m0006-e-03",
+        "S8-N00001-m0007-e-01",
+        "S8-N00001-m0007-e-02",
+        "S8-N00001-m0007-e-03",
+        "S8-N00001-m0008-e-01",
+        "S8-N00001-m0008-e-02",
+        "S8-N00001-m0009-e-01",
+        "S8-N00001-m0009-e-02",
+        "S8-N00001-m0009-e-03",
+        "S8-N00001-m0010-e-01",
+        "S8-N00001-m0010-e-02",
+        "S8-N00001-m0011-e-01",
+        "S8-N00001-m0011-e-02",
+        "S8-N00001-m0012-e-01",
+        "S8-N00001-m0012-e-02"
+      ],
+      "promovidos": [
+        "S8-N00001-m0003-e-01",
+        "S8-N00001-m0003-e-02",
+        "S8-N00001-m0003-e-03",
+        "S8-N00001-m0004-e-01",
+        "S8-N00001-m0005-e-01",
+        "S8-N00001-m0005-e-02",
+        "S8-N00001-m0006-e-01",
+        "S8-N00001-m0006-e-02",
+        "S8-N00001-m0007-e-02",
+        "S8-N00001-m0008-e-01",
+        "S8-N00001-m0008-e-02",
+        "S8-N00001-m0009-e-03",
+        "S8-N00001-m0010-e-02",
+        "S8-N00001-m0011-e-01",
+        "S8-N00001-m0012-e-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00001-m0003-e-01",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Maria, 02/01/1856, filha de Paulino Robalo e Luísa Marques. Parto simples, primeiro matrimónio. Sem dia de nascimento explícito.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0003-e-02",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Manuel, 20/01/1856, António Bar[...] e Maria Nunes. Apelido paterno repartido entre linhas, a conferir.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0003-e-03",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "José, no mesmo dia vinte de janeiro de 1856; continua em m0004, Francisco dos Santos e Maria Antónia.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0004-e-01",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "Maria, no mesmo dia vinte de janeiro de 1856; Manuel João Martins [?] e Maria Nunes.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0004-e-02",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "Catarina e Luísa, termo conjunto de gémeas, santos óleos em 20/01/1856; batizadas em casa por perigo de vida; Hermenegildo Nunes e Maria Luís, provisório. Continua em m0005.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0005-e-01",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "Manuel António, 31/01/1856, José da Fonseca e Maria Gonçalves; batizado por Manuel Gonçalves Pereira com licença. Manuel aparece entrelinhado sobre António.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0005-e-02",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 7,
+          "leitura_parcial": "Maria José, 03/02/1856, José Vaz Lavrador e Maria Fernandes. Primeiro matrimónio.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0006-e-01",
+          "imagem": "m0006",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 8,
+          "leitura_parcial": "Ana, no mesmo dia três de fevereiro de 1856, João Nunes Grancho e Maria Vaz.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0006-e-02",
+          "imagem": "m0006",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "José, 18/02/1856, Manuel Luís e Maria João; mês sobrescrito/escrito de forma densa.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0006-e-03",
+          "imagem": "m0006",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "Maria, no mesmo dia dezoito de fevereiro de 1856, santos óleos após batismo em casa por perigo de vida. José Robalo e Maria Garcia. Continua em m0007.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0007-e-01",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 11,
+          "leitura_parcial": "Maria da Conceição, 21/03/1856; Manuel Pires e Maria do Ferro [?]. Ascendência materna acrescentada após a assinatura com digo.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0007-e-02",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Isabel, no mesmo dia vinte e um de março de 1856, Manuel Nunes e Maria Antunes. Segundo matrimónio da parte do pai.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0007-e-03",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 13,
+          "leitura_parcial": "Maria, 24/03/1856; batizei digo pus os santos óleos, batizada em casa por perigo de vida; Lourenço Gomes [?] e Ana Nunes, filiação na continuação m0008.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0008-e-01",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 14,
+          "leitura_parcial": "Rosa, 31/03/1856; António Fernandes Monteiro e Rosária Soares. Primeiro matrimónio.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0008-e-02",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 15,
+          "leitura_parcial": "José, no mesmo dia trinta e um de março de 1856; Manuel Dias e Leonor Martins. Continua em m0009.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 16,
+          "leitura_parcial": "Maria, no mesmo dia trinta e um de março; abertura escreve mil oitocentos e cinquenta e quatro. Manuel Lopes Conchato e Maria Lourença Legrada [?].",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0009-e-02",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 17,
+          "leitura_parcial": "Efigénia, no mesmo dia trinta e um de março de 1856, santos óleos; filha de Maria Moreira solteira e pai incógnito. Mãe filha de Manuel Moreira e Maria Vaz, provisório.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0009-e-03",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 18,
+          "leitura_parcial": "João, 16/04/1856; Manuel Lourenço e Maria Gonçalves. Continua em m0010.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0010-e-01",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "Maria, 24/03/1856; Manuel dos Santos e Isabel Gonçalves da Bárbara, com emenda no nome paterno.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0010-e-02",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 20,
+          "leitura_parcial": "Manuel, 03/04/1856; Lourenço Gomes e Maria Nunes. Continua em m0011.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0011-e-01",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 21,
+          "leitura_parcial": "Luísa [?], 06/04/1856; José Manso Rito e Maria Nunes; batizada por Joaquim Fernandes com licença.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0011-e-02",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 22,
+          "leitura_parcial": "Nome infantil Maria [...] da Ascenção [?], 01/05/1856; José Gomes e Felícia Luís. Palavra rasurada após Maria.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0012-e-01",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 23,
+          "leitura_parcial": "Manuel, no mesmo dia primeiro de maio de 1856; Domingos Nunes Mercinda [?] e Isabel Gonçalves Ambrósia.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        },
+        {
+          "id": "S8-N00001-m0012-e-02",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 24,
+          "leitura_parcial": "Ana, 10/05/1856; Modesto Nunes Dias e Maria Antónia. Batizada por João Carvalho com licença.",
+          "duvidas": [
+            "Campos essenciais sujeitos a reconferência ampliada."
+          ]
+        }
+      ],
+      "observacoes": "24 entradas inventariadas: 15 confirmadas e 9 pendentes. Termo conjunto de gémeas n.º 5 conservado como uma entrada pendente. Sem datas de nascimento ou identidades inferidas. Próxima imagem para inventariar: m0013 (n.º 25)."
+    }
+  ],
+  "revisto_em": "2026-11-28"
+}
