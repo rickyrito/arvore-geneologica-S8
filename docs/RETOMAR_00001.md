@@ -1,25 +1,34 @@
-# Retomar o livro 00001 em m0013 (n.º 25)
+# Livro 00001: cobertura completa, revisão pendente
 
-Resumo de 28/11/2026. Comunicar em português. Livro `PT-ADGRD-PRQ-PSBG33-001-00001`, catálogo de 02/01/1856 a 01/01/1860, com 98 imagens. **Leitura inicial concluída apenas de m0001 a m0012.** As restantes 86 imagens ainda não estão inventariadas; m0013 foi apenas antevista, sem transcrição neste lote. Não declarar o livro fechado.
+Atualizado em 29/11/2026. Comunicar em português. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`; base deste lote `179ea118`. Livro `PT-ADGRD-PRQ-PSBG33-001-00001`, catálogo 02/01/1856–01/01/1860, 98 imagens. **Leitura inicial das 98 imagens concluída; o livro não está fechado quanto às pendências.** A continuação corrente passou para o 00002: ver `docs/RETOMAR_00002.md`.
 
 ## Estado
 
-Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`. Base deste lote: `470d2913`; localizar a entrega pela mensagem «Inicia livro 00001 de batismos até m0012».
+- Transcrição `fontes/S8/transcricoes/N00001-1856-1860.json`, IDs `S8-N00001-…`.
+- 215 entradas documentais: 23 confirmadas e 192 pendentes. O lote m0013–m0098 acrescenta 191 entradas; oito reconferidas em ampliação e confirmadas. Os primeiros 24 objetos e 15 confirmados do lote anterior permanecem intactos.
+- Cobertura m0001–m0098. m0095 contém o último novo termo (Maria Teresa, 01/01/1860); m0096–m0098 são folhas finais/guarda sem novos assentos.
+- Páginas únicas, lado esquerda por convenção técnica; `ordem` conta novos inícios. Número original anual, por vezes repetido ou emendado, não serve como ID único. Continuações consultadas sem novas entradas.
+- O histórico conserva as hipóteses iniciais e um inventário anterior às oito promoções. Nenhuma data de nascimento nova neste livro e nenhuma fusão de identidades.
+- Conjunto B1–B4 + 00001 + início do 00002: 4418 entradas, 2499 confirmadas, 1919 pendentes; suplemento 7333 pessoas/2438 núcleos. Aplicação 29 540 pessoas/11 691 famílias, cache S8 versão 64.
 
-Transcrição: `fontes/S8/transcricoes/N00001-1856-1860.json`. O prefixo técnico N00001 distingue os IDs; o nome do livro continua a ser a referência arquivística 00001. O nome do ficheiro ordena este lote depois de B1–B4, preservando os índices anteriores do suplemento.
+## Próxima revisão deste livro
 
-- 12 imagens percorridas; m0001 é a abertura, m0002 é verso em branco.
-- 24 entradas inventariadas (n.os originais 1–24), 15 confirmadas e 9 pendentes.
-- Páginas únicas: lado esquerda usado por convenção técnica. `ordem` conta apenas novos inícios na imagem; `numero_original` conserva a numeração do livro. Continuações não criam outra entrada.
-- B1–B4 mantêm as 4198 entradas, 2473 confirmadas e 1725 pendentes. No conjunto com 00001: 4222 entradas, 2488 confirmadas e 1734 pendentes; suplemento com 7300 pessoas e 2427 núcleos.
-- Base: 22 207 pessoas e 9253 famílias. Aplicação: 29 507 pessoas e 11 680 famílias, dados S8 versão 63.
+Se regressar ao 00001, começar pelas nove pendências de m0001–m0012 e depois pela reconferência sistemática a partir de **m0013-e-01 (Isabel, n.º 25)**. O inventário posterior é uma primeira leitura: a maior parte ainda não recebeu a segunda leitura ampliada. Não declarar a revisão dirigida concluída.
 
-## Próxima leitura
+Oito confirmados novos: m0049-e-01; m0054-e-01/e-02; m0064-e-01/e-02; m0081-e-01/e-02; m0082-e-01. Evitar repetir esses confirmados.
 
-Começar por **m0013, n.º 25, Isabel**. Inventariar os novos inícios e consultar as continuações. A antevisão de m0013 mostrou ainda os n.os 26 e 27, este último continuando para a imagem seguinte; não os tratar como já transcritos. Não retomar B4 por engano: o ponto de regresso aos casos difíceis desse livro continua em m0040-e-01.
+Casos específicos:
 
-Imagens originais, só de consulta:
-`/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00001/PT-ADGRD-PRQ-PSBG33-001-00001_m0013.jpg`.
+- m0035-e-03: suprimento de Maria, filha de Bernardo Gonçalves/Maria Martins, referente apenas a agosto de 1835; redação de 25/08/1857. Não preencher dia histórico pela data de redação.
+- m0070-e-03, continuação m0071: suprimento de José, Hilário Nunes/Lúcia Carrilho, hipótese 25/03/1837; data de redação emendada em fevereiro de 1859. Evento anterior ao catálogo, pendente.
+- m0083-e-01: suprimento de Luís, Domingos Nunes Mirinho/Maria do Amaral, hipótese 08/08/1834; redação 30/07/1859. Fórmula nasceu digo foi batizado: rever a natureza da data.
+- m0049-e-02 Maria José: a ampliação favorece ano escrito 1854, divergente da hipótese inicial 1858. Mantido pendente; não harmonizar pela sequência. Outras divergências anotadas em m0050-e-02 e m0053-e-02.
+- m0069-e-01: José, termo n.º 9 riscado por engano, repetindo n.º 7; não integrar. m0075-e-01 riscado e reescrito em m0075-e-02 com filiação corrigida; conservar as duas evidências sem duas pessoas.
+- Óleos após batismo particular sem dia conhecido continuam pendentes. A expressão batizei solenemente e pus óleos por si só exige ler o contexto; não inventar batismo doméstico.
+- m0089-e-03 Isabel Maria e m0091-e-02 Vicenta têm pai incógnito; não criar pai fictício. Idades em dias não foram convertidas em datas de nascimento.
+- Hipóteses parentais completadas nas continuações de m0040, m0046, m0058 e m0090 ficam registadas no texto, preservando a primeira hipótese.
+
+Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00001/`.
 
 ## Cuidados do primeiro lote
 
@@ -35,6 +44,6 @@ Imagens originais, só de consulta:
 
 ## Validação e entrega
 
-Executar gerador, `--check`, os testes existentes, validador de design e `git diff --check`. Verificar que B1–B4 e a base estão intactos e que pessoas, famílias e IDs anteriores mantêm os seus índices; novos dados apenas acrescentados. Confirmar datas de batismo separadas de nascimento, índices recíprocos e proteção de carregamento duplo. Atualizar totais, fazer commit e push e conferir publicação.
+Executar gerador e `--check`, os testes existentes, validador de design e `git diff --check`. Verificar B1–B4, base, catálogo, primeiros 24 objetos de 00001 e prefixo anterior da aplicação intactos. Conferir nascimentos explícitos de 00002, índices recíprocos do suplemento e proteção contra carregamento duplo. Atualizar totais, commit, push e publicação. Não confundir cobertura integral com resolução das 192 pendências.
 
-Entrega de 28/11/2026: gerador e `--check` concluídos (2488 integrados, 1734 pendentes, 7300 pessoas e 2427 núcleos). Passaram os 11 testes existentes, validador de design e `git diff --check`. Verificados inventário n.os 1–24, ausência de nascimentos inferidos, base/catálogo/B1–B4 intactos, preservação integral do prefixo anterior da aplicação e do relatório, índices recíprocos do suplemento, proteção contra carregamento duplo e fichas Maria/Maria Luísa com nascimento vazio e batismo próprio.
+Validação deste lote em 29/11/2026: gerador e `--check` passaram; 11 testes existentes OK; validador de design sem violações/avisos; `git diff --check` limpo. Verificados primeiros 24 objetos do 00001 intactos, B1–B4/base/catálogo sem alterações, prefixo anterior da aplicação preservado, famílias do suplemento com índices recíprocos e carregamento duplo idempotente. Três nascimentos do 00002 têm evidência explícita; nenhum nascimento inferido no 00001.

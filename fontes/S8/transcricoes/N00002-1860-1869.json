@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/registo.json",
+  "metodo": "Leitura visual sem OCR. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Campos confirmados só após reconferência ampliada; nascimentos apenas quando expressos; sem inferência de identidades.",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa e guardas, sem assentos."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Capa e guardas, sem assentos."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Capa e guardas, sem assentos."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Capa e guardas, sem assentos."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Abertura do livro de duplicados de batismos, 1860."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Verso em branco."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Página única examinada; continuações ligadas ao início, sem duplicação."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-N00002-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 1,
+      "leitura_parcial": "Maria Teresa; hipótese de batismo 08/01/1860; nascimento 29/12/1859; pai Bernardo Gomes; mãe Felicidade de Jesus?. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008.",
+      "leitura_anterior": "Maria Teresa; hipótese de batismo 08/01/1860; nascimento 29/12/1859; pai Bernardo Gomes; mãe Felicidade de Jesus?. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008.",
+      "duvidas": [
+        "Reconferir campos essenciais em recorte ampliado. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008."
+      ]
+    },
+    {
+      "id": "S8-N00002-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 2,
+      "leitura_parcial": "Manuel; hipótese de batismo 19/02/1860; nascimento 09/02/1860; pai José Antunes Gigo Ferrador?; mãe Isabel Gonçalves. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009.",
+      "leitura_anterior": "Manuel; hipótese de batismo 19/02/1860; nascimento 09/02/1860; pai José Antunes Gigo Ferrador?; mãe Isabel Gonçalves. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009.",
+      "duvidas": [
+        "Reconferir campos essenciais em recorte ampliado. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009."
+      ]
+    },
+    {
+      "id": "S8-N00002-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 3,
+      "leitura_anterior": "Manuel; hipótese de batismo 19/02/1860; nascimento 12/02/1860; pai Manuel Martins; mãe Maria Antónia Vaz. Óleos e batismo na mesma fórmula; idade e nascimento expressos. Continua m0010.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins",
+      "mae": "Maria Antónia Vaz",
+      "data_batismo": "19/02/1860",
+      "data_nascimento": "12/02/1860",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 12/02/1860; batismo 19/02/1860; pai Manuel Martins; mãe Maria Antónia Vaz.",
+      "nota": "Fórmula batizei solenemente e pus os santos óleos, sem batismo anterior declarado; nascimento expresso no corpo, separado do batismo. Sem inferir apelido infantil ou identidade com outros livros.",
+      "nota_revisao": "29/11/2026: página e continuações reconferidas em recortes ampliados, sem OCR; hipótese inicial preservada.",
+      "evidencia_nascimento": "nasceu às onze horas da noite do dia doze do mês de fevereiro do dito ano"
+    },
+    {
+      "id": "S8-N00002-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 4,
+      "leitura_anterior": "Maria; hipótese de batismo 19/02/1860; nascimento 13/02/1860; pai José Lourenço de Inês Ferrador; mãe Maria Clara. Continua m0011. Nascimento expresso às quatro da tarde de 13/02/1860.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Lourenço de Inês Ferrador",
+      "mae": "Maria Clara",
+      "data_batismo": "19/02/1860",
+      "data_nascimento": "13/02/1860",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 13/02/1860; batismo 19/02/1860; pai José Lourenço de Inês Ferrador; mãe Maria Clara.",
+      "nota": "Fórmula batizei solenemente e pus os santos óleos, sem batismo anterior declarado; nascimento expresso no corpo, separado do batismo. Sem inferir apelido infantil ou identidade com outros livros.",
+      "nota_revisao": "29/11/2026: página e continuações reconferidas em recortes ampliados, sem OCR; hipótese inicial preservada.",
+      "evidencia_nascimento": "nasceu às quatro horas da tarde do dia treze do mesmo mês de fevereiro do dito ano de mil oitocentos e sessenta"
+    },
+    {
+      "id": "S8-N00002-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 5,
+      "leitura_anterior": "João; hipótese de batismo 05/03/1860; nascimento 25/02/1860; pai José Fernandes Farinha Sapateiro; mãe Luísa Antunes. Continua m0012. Nascimento expresso às cinco da tarde de 25/02/1860.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "José Fernandes Farinha Sapateiro",
+      "mae": "Luísa Antunes",
+      "data_batismo": "05/03/1860",
+      "data_nascimento": "25/02/1860",
+      "excerto": "Leitura normalizada: João; nascimento expresso 25/02/1860; batismo 05/03/1860; pai José Fernandes Farinha Sapateiro; mãe Luísa Antunes.",
+      "nota": "Fórmula batizei solenemente e pus os santos óleos, sem batismo anterior declarado; nascimento expresso no corpo, separado do batismo. Sem inferir apelido infantil ou identidade com outros livros.",
+      "nota_revisao": "29/11/2026: página e continuações reconferidas em recortes ampliados, sem OCR; hipótese inicial preservada.",
+      "evidencia_nascimento": "nasceu às cinco horas da tarde do dia vinte e cinco do mês de fevereiro do ano de mil oitocentos e sessenta"
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-11-29",
+      "metodo": "Página e recortes ampliados de m0009–m0012, sem OCR.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00002-m0007-e-01",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Maria Teresa; hipótese de batismo 08/01/1860; nascimento 29/12/1859; pai Bernardo Gomes; mãe Felicidade de Jesus?. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008.",
+          "leitura_anterior": "Maria Teresa; hipótese de batismo 08/01/1860; nascimento 29/12/1859; pai Bernardo Gomes; mãe Felicidade de Jesus?. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008.",
+          "duvidas": [
+            "Reconferir campos essenciais em recorte ampliado. Rever nome materno e número da morada. Nascimento expresso às nove da noite, 29/12/1859; continuação m0008."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0008-e-01",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Manuel; hipótese de batismo 19/02/1860; nascimento 09/02/1860; pai José Antunes Gigo Ferrador?; mãe Isabel Gonçalves. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009.",
+          "leitura_anterior": "Manuel; hipótese de batismo 19/02/1860; nascimento 09/02/1860; pai José Antunes Gigo Ferrador?; mãe Isabel Gonçalves. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009.",
+          "duvidas": [
+            "Reconferir campos essenciais em recorte ampliado. Rever complemento paterno. Nascimento expresso às dez da noite do dia nove; continua m0009."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Manuel; hipótese de batismo 19/02/1860; nascimento 12/02/1860; pai Manuel Martins; mãe Maria Antónia Vaz. Óleos e batismo na mesma fórmula; idade e nascimento expressos. Continua m0010.",
+          "leitura_anterior": "Manuel; hipótese de batismo 19/02/1860; nascimento 12/02/1860; pai Manuel Martins; mãe Maria Antónia Vaz. Óleos e batismo na mesma fórmula; idade e nascimento expressos. Continua m0010.",
+          "duvidas": [
+            "Reconferir campos essenciais em recorte ampliado. Óleos e batismo na mesma fórmula; idade e nascimento expressos. Continua m0010."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0010-e-01",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "Maria; hipótese de batismo 19/02/1860; nascimento 13/02/1860; pai José Lourenço de Inês Ferrador; mãe Maria Clara. Continua m0011. Nascimento expresso às quatro da tarde de 13/02/1860.",
+          "leitura_anterior": "Maria; hipótese de batismo 19/02/1860; nascimento 13/02/1860; pai José Lourenço de Inês Ferrador; mãe Maria Clara. Continua m0011. Nascimento expresso às quatro da tarde de 13/02/1860.",
+          "duvidas": [
+            "Reconferir campos essenciais em recorte ampliado. Continua m0011. Nascimento expresso às quatro da tarde de 13/02/1860."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0011-e-01",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "João; hipótese de batismo 05/03/1860; nascimento 25/02/1860; pai José Fernandes Farinha Sapateiro; mãe Luísa Antunes. Continua m0012. Nascimento expresso às cinco da tarde de 25/02/1860.",
+          "leitura_anterior": "João; hipótese de batismo 05/03/1860; nascimento 25/02/1860; pai José Fernandes Farinha Sapateiro; mãe Luísa Antunes. Continua m0012. Nascimento expresso às cinco da tarde de 25/02/1860.",
+          "duvidas": [
+            "Reconferir campos essenciais em recorte ampliado. Continua m0012. Nascimento expresso às cinco da tarde de 25/02/1860."
+          ]
+        }
+      ],
+      "observacoes": "Primeiras 12 imagens, cinco entradas: três confirmadas com nascimento explícito e duas pendentes. Retomar em m0013, n.º 6."
+    }
+  ],
+  "revisto_em": "2026-11-29"
+}
