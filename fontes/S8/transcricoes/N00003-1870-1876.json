@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/registo.json",
+  "metodo": "Leitura visual sem OCR. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Campos confirmados só após reconferência ampliada; nascimentos apenas quando expressos; sem inferência de identidades.",
+  "revisto_em": "2026-11-29",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa; sem assentos."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Guarda ou verso em branco; sem assentos."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Guarda ou verso em branco; sem assentos."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Guarda ou verso em branco; sem assentos."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Abertura do livro de batizados de 1870; Vila Boa, 01/01/1870."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Guarda ou verso em branco; sem assentos."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Página única examinada visualmente, sem OCR; novos inícios inventariados, continuações não duplicadas."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-N00003-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 1,
+      "leitura_anterior": "António José Jorge. Batismo em 11/01/1870; nascimento em 04/01/1870. Pais José Jorge, lavrador, e Ana Carrilha, fiadeira.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "José Jorge",
+      "mae": "Ana Carrilha",
+      "data_batismo": "11/01/1870",
+      "data_nascimento": "04/01/1870",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia quatro do mês de janeiro de mil oitocentos e setenta",
+      "excerto": "Leitura normalizada: em 11 de janeiro de 1870, na igreja paroquial do Soito, foi batizado António José, filho legítimo de José Jorge e Ana Carrilha. Nascimento expresso em 04/01/1870.",
+      "nota": "Filiação e datas expressas no assento. Sem inferir apelidos da criança nem identidade com outros registos.",
+      "nota_revisao": "29/11/2026: página e recortes ampliados reconferidos visualmente, sem OCR; hipótese inicial preservada."
+    },
+    {
+      "id": "S8-N00003-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 2,
+      "leitura_parcial": "Maria Amália. Batismo em 11/01/1870; nascimento em 02/01/1870. Pais Joaquim Garcia das Tábuas, jornaleiro, e Isabel Gonçalves Gaviola (apelido a reconferir), fiadeira. Continua em m0008.",
+      "leitura_anterior": "Maria Amália. Batismo em 11/01/1870; nascimento em 02/01/1870. Pais Joaquim Garcia das Tábuas, jornaleiro, e Isabel Gonçalves Gaviola (apelido a reconferir), fiadeira. Continua em m0008.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 3,
+      "leitura_anterior": "Manuel Garcia Pereira. Batismo em 11/01/1870; nascimento em 06/01/1870. Pais Manuel Garcia Pereira, jornaleiro, e Maria Martins, fiadeira. Continua em m0009.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Garcia Pereira",
+      "mae": "Maria Martins",
+      "data_batismo": "11/01/1870",
+      "data_nascimento": "06/01/1870",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia seis de janeiro de mil oitocentos e setenta",
+      "excerto": "Leitura normalizada: em 11 de janeiro de 1870, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de Manuel Garcia Pereira e Maria Martins. Nascimento expresso em 06/01/1870.",
+      "nota": "Filiação e datas expressas no assento. Sem inferir apelidos da criança nem identidade com outros registos.",
+      "nota_revisao": "29/11/2026: página e recortes ampliados reconferidos visualmente, sem OCR; hipótese inicial preservada."
+    },
+    {
+      "id": "S8-N00003-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 4,
+      "leitura_parcial": "Ana Carrilho. Batismo em 11/01/1870; nascimento em 30/12/1869. Pais António Dias Carrilho, maneta, e Isabel Correia, mendiga, natural de Romaninho, bispado de Castelo Branco (local a reconferir). Emendas no nome materno, a reconferir. Continua em m0010.",
+      "leitura_anterior": "Ana Carrilho. Batismo em 11/01/1870; nascimento em 30/12/1869. Pais António Dias Carrilho, maneta, e Isabel Correia, mendiga, natural de Romaninho, bispado de Castelo Branco (local a reconferir). Emendas no nome materno, a reconferir. Continua em m0010.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 5,
+      "leitura_parcial": "José Nunes. Óleos em 11/01/1870; nascimento em 28/11/1869. Batizado em casa pela parteira por perigo de vida. Pais João Nunes, jornaleiro, e Rita Gomes, tecedeira. Continua em m0012.",
+      "leitura_anterior": "José Nunes. Óleos em 11/01/1870; nascimento em 28/11/1869. Batizado em casa pela parteira por perigo de vida. Pais João Nunes, jornaleiro, e Rita Gomes, tecedeira. Continua em m0012.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 6,
+      "leitura_parcial": "João Garcia das Tábuas. Batismo em 11/01/1870; nascimento em 27/12/1869. Pais Bernardo Garcia das Tábuas, lavrador, e Maria de Carvalho, fiadeira. Continua em m0013. Continuação m0013 declara expressamente ser gémeo de Manuel, primeiro nomeado João; reconferir a declaração final e o n.º 7 antes de estruturar esta relação.",
+      "leitura_anterior": "João Garcia das Tábuas. Batismo em 11/01/1870; nascimento em 27/12/1869. Pais Bernardo Garcia das Tábuas, lavrador, e Maria de Carvalho, fiadeira. Continua em m0013.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 7,
+      "leitura_parcial": "Manuel José Garcia das Tábuas, segundo deste nome, primeiro nomeado João segundo. Óleos em 11/01/1870; nascimento em 27/12/1869. Batizado em casa pela parteira por perigo de vida. Pais Bernardo Garcia das Tábuas, lavrador, e Maria de Carvalho, fiadeira. Relação de gémeos declarada no fecho do n.º 6, nesta imagem; reconferir em ampliação. Continua em m0014.",
+      "leitura_anterior": "Manuel José Garcia das Tábuas, segundo deste nome, primeiro nomeado João segundo. Óleos em 11/01/1870; nascimento em 27/12/1869. Batizado em casa pela parteira por perigo de vida. Pais Bernardo Garcia das Tábuas, lavrador, e Maria de Carvalho, fiadeira. Relação de gémeos declarada no fecho do n.º 6, nesta imagem; reconferir em ampliação. Continua em m0014.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 8,
+      "leitura_parcial": "Maria Isabel Garcia. Batismo em 19/01/1870; nascimento em 06/01/1870. Pais Bernardo Garcia da Moreira, jornaleiro, e Eugénia Gonçalves Garcia, fiadeira. Continua em m0015.",
+      "leitura_anterior": "Maria Isabel Garcia. Batismo em 19/01/1870; nascimento em 06/01/1870. Pais Bernardo Garcia da Moreira, jornaleiro, e Eugénia Gonçalves Garcia, fiadeira. Continua em m0015.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 9,
+      "leitura_parcial": "José Luís Fernandes Ruço. Batismo em 23/01/1870; nascimento em 20/01/1870. Pais José Fernandes Ruço, lavrador, e Maria Martins, fiadeira.",
+      "leitura_anterior": "José Luís Fernandes Ruço. Batismo em 23/01/1870; nascimento em 20/01/1870. Pais José Fernandes Ruço, lavrador, e Maria Martins, fiadeira.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 10,
+      "leitura_parcial": "Ana Augusta Nunes. Batismo em 02/02/1870; nascimento em 27/01/1870. Pais Domingos Nunes Ambrósio, pastor, e Maria Nunes de Marcos, fiadeira.",
+      "leitura_anterior": "Ana Augusta Nunes. Batismo em 02/02/1870; nascimento em 27/01/1870. Pais Domingos Nunes Ambrósio, pastor, e Maria Nunes de Marcos, fiadeira.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 11,
+      "leitura_parcial": "José Nunes. Batismo em 06/02/1870; nascimento em 02/02/1870. Pais Manuel Nunes, lavrador, e Antónia Pires, fiadeira.",
+      "leitura_anterior": "José Nunes. Batismo em 06/02/1870; nascimento em 02/02/1870. Pais Manuel Nunes, lavrador, e Antónia Pires, fiadeira.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 12,
+      "leitura_parcial": "Manuel Fernandes Ruço. Batismo em 13/02/1870; nascimento em 07/02/1870. Pais José Fernandes Ruço, jornaleiro, e Maria Gomes, fiadeira. Continua em m0019.",
+      "leitura_anterior": "Manuel Fernandes Ruço. Batismo em 13/02/1870; nascimento em 07/02/1870. Pais José Fernandes Ruço, jornaleiro, e Maria Gomes, fiadeira. Continua em m0019.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 13,
+      "leitura_parcial": "Isabel Maria Nunes. Batismo em 13/02/1870; nascimento em 06/02/1870. Pais Joaquim Nunes Faísca, jornaleiro, e Maria Antónia, fiadeira. Continua em m0020.",
+      "leitura_anterior": "Isabel Maria Nunes. Batismo em 13/02/1870; nascimento em 06/02/1870. Pais Joaquim Nunes Faísca, jornaleiro, e Maria Antónia, fiadeira. Continua em m0020.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    },
+    {
+      "id": "S8-N00003-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 14,
+      "leitura_parcial": "Manuel João. Batismo em 11/03/1870; nascimento em 03/03/1870. Pais José João Ventura, lavrador, e Isabel Nabais, fiadeira. Continua em m0021.",
+      "leitura_anterior": "Manuel João. Batismo em 11/03/1870; nascimento em 03/03/1870. Pais José João Ventura, lavrador, e Isabel Nabais, fiadeira. Continua em m0021.",
+      "duvidas": [
+        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+      ]
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-11-29",
+      "metodo": "Páginas m0007–m0009 e recortes ampliados, sem OCR. Confirmados os n.os 1 e 3.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00003-m0007-e-01",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "António José Jorge. Batismo em 11/01/1870; nascimento em 04/01/1870. Pais José Jorge, lavrador, e Ana Carrilha, fiadeira.",
+          "leitura_anterior": "António José Jorge. Batismo em 11/01/1870; nascimento em 04/01/1870. Pais José Jorge, lavrador, e Ana Carrilha, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0008-e-01",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Manuel Garcia Pereira. Batismo em 11/01/1870; nascimento em 06/01/1870. Pais Manuel Garcia Pereira, jornaleiro, e Maria Martins, fiadeira. Continua em m0009.",
+          "leitura_anterior": "Manuel Garcia Pereira. Batismo em 11/01/1870; nascimento em 06/01/1870. Pais Manuel Garcia Pereira, jornaleiro, e Maria Martins, fiadeira. Continua em m0009.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ]
+    }
+  ]
+}

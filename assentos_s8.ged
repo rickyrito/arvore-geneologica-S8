@@ -56318,6 +56318,58 @@
 1 SOUR @S2499@
 2 NOTE Papel: mãe
 1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7334@ INDI
+1 NAME António /José/
+1 SEX M
+1 BIRT
+2 DATE 4 JAN 1870
+2 SOUR @S2500@
+1 BAPM
+2 DATE 11 JAN 1870
+1 FAMC @F2439@
+1 SOUR @S2500@
+2 NOTE Papel: criança
+1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7335@ INDI
+1 NAME José /Jorge/
+1 SEX M
+1 FAMS @F2439@
+1 SOUR @S2500@
+2 NOTE Papel: pai
+1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7336@ INDI
+1 NAME Ana /Carrilha/
+1 SEX F
+1 FAMS @F2439@
+1 SOUR @S2500@
+2 NOTE Papel: mãe
+1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7337@ INDI
+1 NAME Manuel
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1870
+2 SOUR @S2501@
+1 BAPM
+2 DATE 11 JAN 1870
+1 FAMC @F2440@
+1 SOUR @S2501@
+2 NOTE Papel: criança
+1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7338@ INDI
+1 NAME Manuel Garcia /Pereira/
+1 SEX M
+1 FAMS @F2440@
+1 SOUR @S2501@
+2 NOTE Papel: pai
+1 NOTE Identidade com as genealogias do blogue por confirmar.
+0 @I7339@ INDI
+1 NAME Maria /Martins/
+1 SEX F
+1 FAMS @F2440@
+1 SOUR @S2501@
+2 NOTE Papel: mãe
+1 NOTE Identidade com as genealogias do blogue por confirmar.
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -68591,6 +68643,16 @@
 1 HUSB @I7332@
 1 WIFE @I7333@
 1 CHIL @I7331@
+1 NOTE Casal identificado no batismo; data de casamento não indicada. Ligação às famílias da base por confirmar.
+0 @F2439@ FAM
+1 HUSB @I7335@
+1 WIFE @I7336@
+1 CHIL @I7334@
+1 NOTE Casal identificado no batismo; data de casamento não indicada. Ligação às famílias da base por confirmar.
+0 @F2440@ FAM
+1 HUSB @I7338@
+1 WIFE @I7339@
+1 CHIL @I7337@
 1 NOTE Casal identificado no batismo; data de casamento não indicada. Ligação às famílias da base por confirmar.
 0 @S1@ SOUR
 1 TITL PT/TT/PRQ/PSBG34/001/B1 — S8-B1-m0004-e-03
@@ -89808,4 +89870,22 @@
 1 NOTE Leitura normalizada: João; nascimento expresso 25/02/1860; batismo 05/03/1860; pai José Fernandes Farinha Sapateiro; mãe Luísa Antunes.
 1 NOTE nasceu às cinco horas da tarde do dia vinte e cinco do mês de fevereiro do ano de mil oitocentos e sessenta
 1 NOTE Fórmula batizei solenemente e pus os santos óleos, sem batismo anterior declarado; nascimento expresso no corpo, separado do batismo. Sem inferir apelido infantil ou identidade com outros livros.
+0 @S2500@ SOUR
+1 TITL PT/ADGRD/PRQ/PSBG33/001/00003 — S8-N00003-m0007-e-01
+1 PUBL https://digitarq.arquivos.pt/documentDetails/75d8b545b827426faeff728d29087a32
+1 NOTE Imagem: fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/PT-ADGRD-PRQ-PSBG33-001-00003_m0007.jpg
+2 CONT esquerda, assento 1; nascimento explícito 04/01/1870; batismo 11/01/1870.
+2 CONT Leitura dos campos essenciais, sem datas de outros eventos inferidas.
+1 NOTE Leitura normalizada: em 11 de janeiro de 1870, na igreja paroquial do Soito, foi batizado António José, filho legítimo de José Jorge e Ana Carrilha. Nascimento expresso em 04/01/1870.
+1 NOTE nasceu nesta freguesia às oito horas da noite do dia quatro do mês de janeiro de mil oitocentos e setenta
+1 NOTE Filiação e datas expressas no assento. Sem inferir apelidos da criança nem identidade com outros registos.
+0 @S2501@ SOUR
+1 TITL PT/ADGRD/PRQ/PSBG33/001/00003 — S8-N00003-m0008-e-01
+1 PUBL https://digitarq.arquivos.pt/documentDetails/75d8b545b827426faeff728d29087a32
+1 NOTE Imagem: fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/PT-ADGRD-PRQ-PSBG33-001-00003_m0008.jpg
+2 CONT esquerda, assento 1; nascimento explícito 06/01/1870; batismo 11/01/1870.
+2 CONT Leitura dos campos essenciais, sem datas de outros eventos inferidas.
+1 NOTE Leitura normalizada: em 11 de janeiro de 1870, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de Manuel Garcia Pereira e Maria Martins. Nascimento expresso em 06/01/1870.
+1 NOTE nasceu nesta freguesia às oito horas da noite do dia seis de janeiro de mil oitocentos e setenta
+1 NOTE Filiação e datas expressas no assento. Sem inferir apelidos da criança nem identidade com outros registos.
 0 TRLR

@@ -1,0 +1,30 @@
+# Retomar o livro 00003 em m0021
+
+Atualizado em 29/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
+
+## Estado e próxima imagem
+
+Examinadas m0001–m0020: **14 entradas, duas confirmadas e doze pendentes**. Faltam 434 imagens. **Continuar em m0021**, fecho do n.º 14, Manuel João: batismo provisório 11/03/1870, nascimento 03/03/1870, José João Ventura/Isabel Nabais. Não duplicar a continuação.
+
+m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870; m0006 verso em branco. m0007 inicia o n.º 1. Páginas únicas: lado esquerda por convenção técnica; ordem conta novos inícios, não continuações.
+
+- Confirmados em páginas e recortes ampliados, sem OCR: m0007-e-01, António José, José Jorge/Ana Carrilha, batismo 11/01/1870 e nascimento expresso 04/01/1870; m0008-e-01, Manuel, Manuel Garcia Pereira/Maria Martins, batismo 11/01/1870 e nascimento expresso 06/01/1870. Hipóteses anteriores preservadas em `revisoes`.
+- m0007-e-02: Maria Amália, nome materno Isabel Gonçalves Gaviola a reconferir.
+- m0009-e-01: Ana, emendas no nome materno e naturalidade; manter pendente.
+- m0011-e-01: José Nunes, óleos após batismo doméstico; não equiparar as duas datas.
+- m0012-e-01/m0013-e-01: João e Manuel José, filhos de Bernardo Garcia das Tábuas/Maria de Carvalho. m0013 declara expressamente gémeos e menciona os nomes João primeiro/João segundo. Reconferir nomes e cerimónias em ampliação antes de estruturar relações; não fundir os dois.
+- Restantes leituras provisórias estão no JSON; não inferir nascimentos, apelidos nem identidades entre assentos.
+
+## Poupança de espaço e contexto
+
+Originais apenas de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
+
+Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–20) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
+
+## Integração e verificações
+
+Conjunto dos sete livros: 4929 entradas, 2501 confirmadas/2428 pendentes; suplemento 7339 pessoas/2440 núcleos. Aplicação: 29 546 pessoas/11 693 famílias, cache 65. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
+
+Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar os prefixos da aplicação, a base e outros livros; verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
+
+Validação deste lote em 29/11/2026: gerador e `--check` passaram; 11 testes existentes OK; design sem violações/avisos; `git diff --check` limpo. Verificados prefixos anteriores da aplicação e dos cinco assentos iniciais do 00002, reciprocidade das famílias do suplemento e carregamento duplo idempotente. Nenhuma alteração a B1–B4, 00001, catálogo ou dados base. Dois nascimentos novos com evidência explícita; nenhuma fusão entre assentos ou com o blogue.
