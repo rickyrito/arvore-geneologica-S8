@@ -1,10 +1,10 @@
-# Livro 00003 — inventário completo; retomar revisão em m0087-e-01
+# Livro 00003 — inventário completo; retomar revisão em m0105-e-01
 
 Atualizado em 29/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
 
 ## Estado e próxima revisão
 
-Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, 42 confirmadas e 435 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: continuar a revisão ampliada em m0087-e-01, n.º 7 de 1871, Luísa, com continuação em m0088**. Não repetir confirmados nem os 29 casos já revistos e ainda pendentes sem nova evidência. Não abrir um livro seguinte sem orientação.
+Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, 52 confirmadas e 425 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: continuar a revisão ampliada em m0105-e-01, n.º 21 de 1871, Maria da Encarnação, com continuação em m0106**. Não repetir confirmados nem os 33 casos já revistos e ainda pendentes sem nova evidência. Não abrir um livro seguinte sem orientação.
 
 Em 29/11/2026 revistos 20 pendentes, m0007-e-02 ao n.º 22 de m0027, incluindo continuações até m0028: **12 promovidos e oito ainda pendentes**. Doze nascimentos expressos estruturados; sem identidades inferidas. Os dois confirmados anteriores e 457 entradas fora do lote ficaram intactos. Histórico integral em `revisoes`.
 
@@ -12,6 +12,8 @@ Segundo lote de revisão em 29/11/2026: n.os 23–42, m0028-e-01 a m0047-e-01, c
 Terceiro lote de revisão em 29/11/2026: n.os 43–65, m0048-e-01 a m0069-e-01, continuações até m0070; **23 revistos, 12 promovidos e 11 pendentes**. Preservados os 26 confirmados anteriores e 454 entradas fora do lote. Concluída a passagem dirigida por 1870: 38 confirmados e 27 pendentes nesse ano; 63 revisões dirigidas, 36 promoções e 27 pendentes revistos, além dos dois confirmados iniciais. Mais 12 nascimentos expressos estruturados.
 
 Primeiro lote dirigido de 1871: n.os 1–6, m0081–m0086, continuações até m0087; **seis revistos, quatro promovidos e dois pendentes**. N.º 1, João Firmo, mãe Maria Teresa Martins Viegas (antes Rigas), nascimento 28/12/1870. N.º 3 Bernardo: nascimento 30/12/1870. N.os 5 José Bernardo e 6 José também confirmados; apelidos marginais não acrescentados. N.º 2 pendente por Justiniano/Justino; n.º 4 por complemento paterno da Furriela/Furnela, sem deduzir o apelido. Data expressa de nascimento de Maria 01/01/1871; abertura contém antecipação da fórmula seguida de digo. Averbamentos de m0087 ainda por ampliar/transcrever; não estruturados. Preservados 38 confirmados e 471 entradas fora do lote. Total de 69 revisões dirigidas: 40 promoções e 29 pendentes revistos.
+
+Segundo lote dirigido de 1871, n.os 7–20, m0087–m0104, continuações até m0105: **14 revistos, dez promovidos e quatro pendentes**. Confirmados n.os 7, 9–14 e 16–18; mãe de Maria n.º 10, Maria Martins Viegas, antes Rigas; mãe de João n.º 18, Ana Luís, tecedeira, antes Luísa Luís, fiadeira. Pendentes n.os 8 (apelido materno), 15 (óleos em 08/03/1871, batismo doméstico sem data; nascimento expresso 07/02/1871, antes janeiro), 19 (nome paterno composto com Bernardo Lopes Pereira; mãe Joaquina Pereira, antes Garcia) e 20 (apelido materno). Dez nascimentos expressos estruturados. Preservados 42 confirmados anteriores e 463 entradas fora do lote, sem fusões. Total de 1871 revisto: n.os 1–20, 14 confirmados e seis pendentes. Total do livro com revisão dirigida: 83 revisões, 50 promoções e 33 pendentes revistos, além dos dois confirmados iniciais.
 
 m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870; m0006 verso em branco. m0007 inicia o n.º 1. Páginas únicas: lado esquerda por convenção técnica; ordem conta novos inícios, não continuações.
 
@@ -38,20 +40,16 @@ m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870;
 
 Originais apenas de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
 
-Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Recortes da revisão atual: `/tmp/n3-N-revS.jpg` (N 8, 10–70 e 81–87, S 0/1). Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
+Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Recortes da revisão atual: `/tmp/n3-N-revS.jpg` (N 8, 10–70 e 81–105, S 0/1). Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
 
 ## Integração e verificações
 
-Conjunto dos sete livros: 5392 entradas, 2541 confirmadas/2851 pendentes; suplemento 7459 pessoas/2480 núcleos. Aplicação: 29 666 pessoas/11 733 famílias, cache 69. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
+Conjunto dos sete livros: 5392 entradas, 2551 confirmadas/2841 pendentes; suplemento 7489 pessoas/2490 núcleos. Aplicação: 29 696 pessoas/11 743 famílias, cache 70. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
 
 Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar a base, o prefixo dos seis livros anteriores e os confirmados existentes por ID (a ordem documental pode deslocar índices do 00003); verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
 
-Validação do segundo lote concluída: gerador e `--check` passaram; 11 testes existentes OK; design sem violações ou avisos; 20 snapshots e 457 entradas fora do lote íntegros; os 14 confirmados anteriores e o prefixo anterior completo da aplicação preservados; reciprocidade e carregamento duplo OK; `git diff --check` limpo. Cada lote de 20 acrescentou 36 pessoas e 12 núcleos, sem fusões.
+Histórico integral e snapshots por lote em `revisoes` no JSON. Lotes anteriores validados e enviados: `656d9e93`, `3ced3fa8`, `77dd4030`, `3ce3ceb6`. Pages de `3ce3ceb6` concluído com sucesso (execução 46265743546); execuções intermédias canceladas pela continuação.
 
-Publicação autorizada explicitamente pelo utilizador em 29/11/2026 para `rickyrito/arvore-geneologica-S8`, seguida da instrução de continuar. Lote anterior `656d9e93` enviado com sucesso para `origin/main`; acompanhar Pages e publicar a continuação após validação, sem repetir pedido de autorização.
+Publicação autorizada explicitamente pelo utilizador em 29/11/2026 para `rickyrito/arvore-geneologica-S8`, seguida da instrução de continuar. Após validar cada continuação, commit e push sem repetir pedido de autorização.
 
-Terceiro lote: snapshots e integridade das 454 entradas fora do lote OK; prefixo completo anterior da aplicação, reciprocidade e carregamento duplo OK. Gerador acrescentou 36 pessoas e 12 núcleos. Lote segundo `3ced3fa8` já enviado a origin/main; Pages ainda em execução na última consulta.
-Validação do terceiro lote concluída: gerador e `--check` OK; 11 testes OK; design sem violações ou avisos; `git diff --check` limpo.
-
-Fim de 1870 enviado em `77dd4030`; a publicação Pages anterior foi cancelada pela execução mais recente. Primeiro lote de 1871: seis snapshots e 471 entradas fora do lote íntegros; acrescentadas 12 pessoas e quatro núcleos; prefixo anterior e relações preservados.
-Validação do primeiro lote de 1871 concluída: gerador e `--check` OK; 11 testes OK; design sem violações/avisos; prefixo anterior completo, reciprocidade e carregamento duplo OK; `git diff --check` limpo.
+Último lote, n.os 7–20 de 1871: 14 snapshots e 463 entradas fora do lote íntegros, incluindo 42 confirmados anteriores; acrescentadas 30 pessoas e dez núcleos. Gerador e `--check` OK; 11 testes existentes OK; design sem violações/avisos; dados anteriores completos, relações familiares recíprocas e carregamento duplo OK; `git diff --check` limpo.
