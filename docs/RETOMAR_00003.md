@@ -1,10 +1,10 @@
-# Retomar o livro 00003 em m0169
+# Retomar o livro 00003 em m0265
 
 Atualizado em 29/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
 
 ## Estado e próxima imagem
 
-Examinadas m0001–m0020: **14 entradas, duas confirmadas e doze pendentes**. Faltam 434 imagens. **Continuar em m0169**, fecho do n.º 14, Manuel João: batismo provisório 11/03/1870, nascimento 03/03/1870, José João Ventura/Isabel Nabais. Não duplicar a continuação.
+Examinadas m0001–m0020: **14 entradas, duas confirmadas e doze pendentes**. Faltam 434 imagens. **Continuar em m0265**, fecho do n.º 14, Manuel João: batismo provisório 11/03/1870, nascimento 03/03/1870, José João Ventura/Isabel Nabais. Não duplicar a continuação.
 
 m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870; m0006 verso em branco. m0007 inicia o n.º 1. Páginas únicas: lado esquerda por convenção técnica; ordem conta novos inícios, não continuações.
 
@@ -17,17 +17,19 @@ m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870;
 - m0110, n.º 25 de 1871: suprimento de Domingos Gonçalves Ambrósio, batismo nos primeiros dias de janeiro de 1832, ano a reconferir; m0138, n.º 47: suprimento de Isabel Soares, nascimento provisório 01/03/1849. Não usar 1871 como nascimento.
 - m0124, n.º 35 de 1871: óleos com nascimento provisório em 19/06/1865; reconferir intervalo e datas. m0150, n.º 57: assento de novembro intercalado em dezembro.
 - m0128, n.º 38: averbamentos marginais de casamento/óbito a ampliar. As filiações naturais e datas de óleos estão assinaladas no JSON.
+- 1872: m0196, n.º 35, início riscado/incompleto com remissão para 1885, n.º 41; numeração subsequente emendada, reconferir números sem alterar IDs. m0186 e m0204: suprimentos antigos, datas provisórias no JSON.
+- 1873: suprimentos em m0226 (José António Soares), m0249 (Maria Alves) e m0256 (Domingos Martinho); datas anteriores a 1873 por ampliar. m0261 fim do n.º 58 e visto de 1874; m0263 termo de 23 meias folhas, 04/01/1874.
 - Restantes leituras provisórias estão no JSON; não inferir nascimentos, apelidos nem identidades entre assentos.
 
 ## Poupança de espaço e contexto
 
 Originais apenas de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
 
-Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–168) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
+Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–272) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
 
 ## Integração e verificações
 
-Conjunto dos sete livros: 5041 entradas, 2501 confirmadas/2540 pendentes; suplemento 7339 pessoas/2440 núcleos. Aplicação: 29 546 pessoas/11 693 famílias, cache 65. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
+Conjunto dos sete livros: 5160 entradas, 2501 confirmadas/2659 pendentes; suplemento 7339 pessoas/2440 núcleos. Aplicação: 29 546 pessoas/11 693 famílias, cache 65. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
 
 Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar os prefixos da aplicação, a base e outros livros; verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
 
