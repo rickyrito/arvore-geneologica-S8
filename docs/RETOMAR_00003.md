@@ -1,18 +1,19 @@
-# Livro 00003 — inventário completo; retomar revisão em m0007-e-02
+# Livro 00003 — inventário completo; retomar revisão em m0028-e-01
 
 Atualizado em 29/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
 
 ## Estado e próxima revisão
 
-Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, duas confirmadas e 475 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: revisão ampliada dos pendentes, começando por m0007-e-02**, Maria Amália, e depois m0009-e-01, Ana; não repetir confirmados. Não abrir um livro seguinte sem orientação.
+Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, 14 confirmadas e 463 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: continuar a revisão ampliada em m0028-e-01, n.º 23, Isabel, com continuação em m0029**. Não repetir confirmados nem os oito casos já revistos neste lote sem nova evidência. Não abrir um livro seguinte sem orientação.
 
+Em 29/11/2026 revistos 20 pendentes, m0007-e-02 ao n.º 22 de m0027, incluindo continuações até m0028: **12 promovidos e oito ainda pendentes**. Doze nascimentos expressos estruturados; sem identidades inferidas. Os dois confirmados anteriores e 457 entradas fora do lote ficaram intactos. Histórico integral em `revisoes`.
 m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870; m0006 verso em branco. m0007 inicia o n.º 1. Páginas únicas: lado esquerda por convenção técnica; ordem conta novos inícios, não continuações.
 
 - Confirmados em páginas e recortes ampliados, sem OCR: m0007-e-01, António José, José Jorge/Ana Carrilha, batismo 11/01/1870 e nascimento expresso 04/01/1870; m0008-e-01, Manuel, Manuel Garcia Pereira/Maria Martins, batismo 11/01/1870 e nascimento expresso 06/01/1870. Hipóteses anteriores preservadas em `revisoes`.
-- m0007-e-02: Maria Amália, nome materno Isabel Gonçalves Gaviola a reconferir.
-- m0009-e-01: Ana, emendas no nome materno e naturalidade; manter pendente.
-- m0011-e-01: José Nunes, óleos após batismo doméstico; não equiparar as duas datas.
-- m0012-e-01/m0013-e-01: João e Manuel José, filhos de Bernardo Garcia das Tábuas/Maria de Carvalho. m0013 declara expressamente gémeos e menciona os nomes João primeiro/João segundo. Reconferir nomes e cerimónias em ampliação antes de estruturar relações; não fundir os dois.
+- Novos confirmados: n.os 2, 4, 6, 8–12, 15, 17, 20 e 22. Nome materno de Maria Amália lido Isabel Gonçalves Garrido; mãe de Ana validada pela emenda final como Isabel Correia, sem naturalidade estruturada. João n.º 6: batismo condicional **12/01/1870**, nascimento 27/12/1869; a hipótese de dia 11 foi corrigida. Ana Augusta n.º 10: nascimento **26/01/1870**, não 27. Manuel n.º 12: mãe **Mariana Gomes**, não Maria. Isabel n.º 15: mãe **Teresa Nunes**, não Francisca. José n.º 22: pai **João Manso**, não Nunes. Nomes da criança conforme o corpo, sem acrescentar os apelidos marginais.
+- m0011-e-01 (José), m0013-e-01 (Manuel José), m0024-e-01 (Fortunato) e m0026-e-02 (Manuel): óleos após batismo doméstico sem data; continuam pendentes. Fortunato: leitura revista de nascimento 11/03/1870, pais Joaquim Martins Monteiro/Leonor da Fonseca e batizante João Batalhas; dia do nascimento ainda por reconferir antes de estruturar.
+- m0012-e-01/m0013-e-01: João e Manuel José, filhos de Bernardo Garcia das Tábuas/Maria de Carvalho. m0013 declara expressamente gémeos; no n.º 7, «segundo no nascimento» indica ordem, não o nome João segundo. João confirmado, Manuel José pendente por faltar data do batismo doméstico; sem fusão dos dois ou união automática de pais entre assentos.
+- m0019-e-01: apelido paterno de Isabel Maria, hipótese Fogueiro, antes Faísca, por esclarecer. m0020-e-01: apelido paterno de Manuel, hipótese Atrevência, antes Ventura, por esclarecer. m0022-e-01: apelido materno de Manuel, hipótese Machata, antes Rabata, por esclarecer; pai José Vas, não Vasques. m0025-e-01: apelido paterno de Isabel Augusta, hipótese Rabelho/Rabelo, antes Nabais, por esclarecer.
 - m0107/m0108, n.os 23–24 de 1871: Anselmo José e Maria, gémeos, Manuel José Taberna/Isabel Moreira; não fundir.
 - m0110, n.º 25 de 1871: suprimento de Domingos Gonçalves Ambrósio, batismo nos primeiros dias de janeiro de 1832, ano a reconferir; m0138, n.º 47: suprimento de Isabel Soares, nascimento provisório 01/03/1849. Não usar 1871 como nascimento.
 - m0124, n.º 35 de 1871: óleos com nascimento provisório em 19/06/1865; reconferir intervalo e datas. m0150, n.º 57: assento de novembro intercalado em dezembro.
@@ -28,12 +29,14 @@ m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870;
 
 Originais apenas de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
 
-Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
+Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Recortes da revisão atual: `/tmp/n3-N-revS.jpg` (N 8, 10–29, S 0/1; alguns apenas preparados). Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
 
 ## Integração e verificações
 
-Conjunto dos sete livros: 5392 entradas, 2501 confirmadas/2891 pendentes; suplemento 7339 pessoas/2440 núcleos. Aplicação: 29 546 pessoas/11 693 famílias, cache 65. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
+Conjunto dos sete livros: 5392 entradas, 2513 confirmadas/2879 pendentes; suplemento 7375 pessoas/2452 núcleos. Aplicação: 29 582 pessoas/11 705 famílias, cache 66. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
 
-Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar os prefixos da aplicação, a base e outros livros; verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
+Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar a base, o prefixo dos seis livros anteriores e os confirmados existentes por ID (a ordem documental pode deslocar índices do 00003); verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
 
-Validação do inventário completo em 29/11/2026: gerador e `--check` passaram; 11 testes existentes OK; design sem violações ou avisos; imagens contíguas e IDs únicos; prefixos anteriores da aplicação, reciprocidade das famílias e carregamento duplo verificados; `git diff --check` limpo. Os 333 assentos do checkpoint anterior ficaram intactos. Apenas novas leituras pendentes neste lote; sem novas pessoas, famílias, nascimentos estruturados ou fusões.
+Validação deste lote concluída: gerador e `--check` passaram; 11 testes existentes OK; design sem violações ou avisos; reciprocidade das famílias e carregamento duplo da aplicação OK. Verificados os 20 snapshots, as 457 entradas fora do lote, o prefixo dos seis livros anteriores e todas as pessoas anteriores por fonte, incluindo os dois confirmados do 00003; `git diff --check` limpo. O lote acrescenta 36 pessoas e 12 núcleos, sem fusões.
+
+Publicação deste lote pendente: a revisão automática de permissões rejeitou o push para `origin/main` por faltar autorização explícita para esse envio externo. Lote guardado em commit local; pedir autorização para publicar em `rickyrito/arvore-geneologica-S8` antes de novo push. A análise local pode continuar.
