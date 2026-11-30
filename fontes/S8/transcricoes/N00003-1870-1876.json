@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/registo.json",
   "metodo": "Leitura visual sem OCR. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Campos confirmados só após reconferência ampliada; nascimentos apenas quando expressos; sem inferência de identidades.",
-  "revisto_em": "2026-11-29",
+  "revisto_em": "2026-11-30",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -5290,13 +5290,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 1,
-      "leitura_parcial": "Maria da Piedade; batismo em 28/01/1872; nascimento em 21/01/1872; José Ras, jornaleiro, e Isabel Rabata, fiadeira.",
       "leitura_anterior": "Maria da Piedade; batismo em 28/01/1872; nascimento em 21/01/1872; José Ras, jornaleiro, e Isabel Rabata, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria da Piedade",
+        "sexo": "F"
+      },
+      "pai": "José Vas",
+      "mae": "Isabel Rabata",
+      "data_batismo": "28/01/1872",
+      "data_nascimento": "21/01/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia vinte e um do mês de janeiro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 28/01/1872, na igreja paroquial do Soito, foi batizada Maria da Piedade, filha legítima de José Vas e Isabel Rabata. Nascimento expresso em 21/01/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai José Vas, jornaleiro, corrigindo Ras; mãe fiadeira. Assento completo em m0169."
     },
     {
       "id": "S8-N00003-m0170-e-01",
@@ -5304,13 +5313,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 2,
-      "leitura_parcial": "Maria dos Anjos Gonçalves Montes; batismo em 28/01/1872; nascimento em 20/01/1872; Sebastião Gonçalves Martelo, jornaleiro, e Clara Gonçalves Ambrósia, tecedeira. Apelidos marginais e paternos a reconferir.",
       "leitura_anterior": "Maria dos Anjos Gonçalves Montes; batismo em 28/01/1872; nascimento em 20/01/1872; Sebastião Gonçalves Martelo, jornaleiro, e Clara Gonçalves Ambrósia, tecedeira. Apelidos marginais e paternos a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "Sebastião Gonçalves Martelo",
+      "mae": "Clara Gonçalves Ambrósia",
+      "data_batismo": "28/01/1872",
+      "data_nascimento": "20/01/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da manhã do dia vinte do mês de janeiro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 28/01/1872, na igreja paroquial do Soito, foi batizada Maria dos Anjos, filha legítima de Sebastião Gonçalves Martelo e Clara Gonçalves Ambrósia. Nascimento expresso em 20/01/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe tecedeira. Não acrescentar Gonçalves Montes da primeira leitura/margem. Assento completo em m0170."
     },
     {
       "id": "S8-N00003-m0171-e-01",
@@ -5320,11 +5338,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 3,
-      "leitura_parcial": "Isabel da Piedade de Carvalho; óleos em 28/01/1872; batismo doméstico por perigo de vida; nascimento em 21/01/1872; Manuel de Carvalho Bordador e Isabel Pires, fiadeira. Nome paterno a reconferir.",
+      "leitura_parcial": "Isabel da Piedade. Santos óleos em 28/01/1872; já batizada em casa pela parteira Ana João por perigo de vida, sem data expressa desse batismo. Nascimento no dia vinte de janeiro de 1872, às nove horas da manhã, corrigindo 21/01 da primeira leitura. Pais Manuel Carvalho Bordador e Isabel Pires, fiadeira. Assento completo em m0171.",
       "leitura_anterior": "Isabel da Piedade de Carvalho; óleos em 28/01/1872; batismo doméstico por perigo de vida; nascimento em 21/01/1872; Manuel de Carvalho Bordador e Isabel Pires, fiadeira. Nome paterno a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; 28/01/1872 corresponde aos santos óleos."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0171-e-02",
@@ -5334,11 +5353,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 4,
-      "leitura_parcial": "João Carrilho; óleos em 11/02/1872; batismo doméstico por perigo de vida; nascimento em 08/02/1872; João Carrilho, lavrador, e Rosa Gomes, fiadeira. Continua na imagem 172.",
+      "leitura_parcial": "João. Santos óleos em 11/02/1872; batizado em casa pela parteira por perigo de vida, sem data expressa desse batismo. Nascimento em 08/02/1872, às oito horas da manhã. Pais João Carrilho, lavrador, e Rosa Gomes, fiadeira. Início em m0171, continuação e fecho em m0172.",
       "leitura_anterior": "João Carrilho; óleos em 11/02/1872; batismo doméstico por perigo de vida; nascimento em 08/02/1872; João Carrilho, lavrador, e Rosa Gomes, fiadeira. Continua na imagem 172.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; 11/02/1872 corresponde aos santos óleos."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0172-e-01",
@@ -5346,13 +5366,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 5,
-      "leitura_parcial": "Maria Nunes Ambrósia; batismo em 14/02/1872; nascimento em 31/01/1872; Domingos Nunes Ambrósio, pastor, e Maria Nunes, fiadeira. Continua na imagem 173.",
       "leitura_anterior": "Maria Nunes Ambrósia; batismo em 14/02/1872; nascimento em 31/01/1872; Domingos Nunes Ambrósio, pastor, e Maria Nunes, fiadeira. Continua na imagem 173.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Domingos Nunes Ambrósio",
+      "mae": "Maria Nunes",
+      "data_batismo": "14/02/1872",
+      "data_nascimento": "30/01/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da manhã do dia trinta do mês de janeiro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 14/02/1872, na igreja paroquial do Soito, foi batizada Maria, filha legítima de Domingos Nunes Ambrósio e Maria Nunes. Nascimento expresso em 30/01/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Dia trinta expresso, corrigindo 31/01 da primeira leitura. Pai pastor e mãe fiadeira. Não acrescentar apelidos ao nome próprio. Início em m0172 e fecho em m0173."
     },
     {
       "id": "S8-N00003-m0173-e-01",
@@ -5362,11 +5391,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 6,
-      "leitura_parcial": "Lourenço Soares; óleos em 14/02/1872; batismo doméstico por perigo de vida; nascimento em 12/01/1872; Lourenço Soares, almocreve, e Ana Nunes Dias, fiadeira. Continua na imagem 174; nota marginal de certidão a reconferir.",
+      "leitura_parcial": "Lourenço. Santos óleos em 14/02/1872; já batizado em casa pela parteira por perigo de vida, sem data expressa desse batismo. Nascimento em 12/01/1872, às oito horas da manhã. Pais Lourenço Soares, almocreve, e Ana Nunes Dias, fiadeira. Início em m0173 e fecho em m0174. Nota marginal de certidão ainda sem transcrição ampliada.",
       "leitura_anterior": "Lourenço Soares; óleos em 14/02/1872; batismo doméstico por perigo de vida; nascimento em 12/01/1872; Lourenço Soares, almocreve, e Ana Nunes Dias, fiadeira. Continua na imagem 174; nota marginal de certidão a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; 14/02/1872 corresponde aos santos óleos.",
+        "Nota marginal de certidão ainda por transcrever; não estruturada."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0174-e-01",
@@ -5374,13 +5405,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 7,
-      "leitura_parcial": "Ana Joaquina; batismo em 18/02/1872; nascimento em 13/02/1872; António Faustino, lavrador, natural de Vila Boa, e Maria Fernandes Ruço, fiadeira. Continua na imagem 175.",
       "leitura_anterior": "Ana Joaquina; batismo em 18/02/1872; nascimento em 13/02/1872; António Faustino, lavrador, natural de Vila Boa, e Maria Fernandes Ruço, fiadeira. Continua na imagem 175.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "António Faustino",
+      "mae": "Maria Fernandes Ruça",
+      "data_batismo": "18/02/1872",
+      "data_nascimento": "13/02/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da manhã do dia treze do mês de fevereiro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 18/02/1872, na igreja paroquial do Soito, foi batizada Ana, filha legítima de António Faustino e Maria Fernandes Ruça. Nascimento expresso em 13/02/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Ana no corpo, sem acrescentar Joaquina da primeira leitura. Mãe Maria Fernandes Ruça, fiadeira. Pai lavrador, natural de Vila Boa, sem localidade estruturada. Início em m0174 e fecho em m0175."
     },
     {
       "id": "S8-N00003-m0175-e-01",
@@ -5390,11 +5430,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 8,
-      "leitura_parcial": "Maria dos Anjos Garcia; batismo em 03/03/1872; nascimento em 25/02/1872; filha natural de José Garcia Pereiro, tecelão, e Maria Garcia das Tábuas, fiadeira. Continua na imagem 176; reconferir nomes e declaração de filiação.",
+      "leitura_parcial": "Maria dos Anjos, filha natural de José Garcia Pereira, tecelão, e Maria Garcia das Tábuas, fiadeira; ambos identificados, sem casamento declarado. Corrigir Pereiro para Pereira no nome paterno. Batismo em 03/03, abertura com ano aparentemente 1876, em lugar de 1872 da primeira leitura. Nascimento expresso em 25/02/1872, às cinco horas da manhã. Início em m0175 e fecho em m0176. Não harmonizar o ano pela sequência do livro.",
       "leitura_anterior": "Maria dos Anjos Garcia; batismo em 03/03/1872; nascimento em 25/02/1872; filha natural de José Garcia Pereiro, tecelão, e Maria Garcia das Tábuas, fiadeira. Continua na imagem 176; reconferir nomes e declaração de filiação.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Reconferir ano da abertura, aparentemente 1876, divergente de 1872 na primeira leitura e no nascimento; manter pendente sem correção por sequência."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0176-e-01",
@@ -5402,13 +5443,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 9,
-      "leitura_parcial": "Bárbara Rabata; batismo em 10/03/1872; nascimento em 03/03/1872; José Rabato, jornaleiro, e Maria José Fernandes, fiadeira. Continua na imagem 177.",
       "leitura_anterior": "Bárbara Rabata; batismo em 10/03/1872; nascimento em 03/03/1872; José Rabato, jornaleiro, e Maria José Fernandes, fiadeira. Continua na imagem 177.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Bárbara",
+        "sexo": "F"
+      },
+      "pai": "José Rabato",
+      "mae": "Maria José Fernandes",
+      "data_batismo": "10/03/1872",
+      "data_nascimento": "03/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia três do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 10/03/1872, na igreja paroquial do Soito, foi batizada Bárbara, filha legítima de José Rabato e Maria José Fernandes. Nascimento expresso em 03/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe fiadeira; Rabato legível no corpo ampliado. Não acrescentar Rabata ao nome próprio. Início em m0176 e fecho em m0177."
     },
     {
       "id": "S8-N00003-m0177-e-01",
@@ -5418,11 +5468,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 10,
-      "leitura_parcial": "José Garcia Torzeiro; batismo em 17/03/1872; nascimento em 08/03/1872; José Garcia Torzeiro, almocreve, e Maria Martins, fiadeira.",
+      "leitura_parcial": "José. Batismo em 17/03/1872; nascimento expresso em 08/03/1872, às onze horas da noite. Pai José Garcia, almocreve, último apelido possivelmente Teizeiro, antes Torzeiro; mãe Maria Martins, fiadeira. Assento completo em m0177.",
       "leitura_anterior": "José Garcia Torzeiro; batismo em 17/03/1872; nascimento em 08/03/1872; José Garcia Torzeiro, almocreve, e Maria Martins, fiadeira.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Último apelido paterno por esclarecer: possível Teizeiro, antes Torzeiro."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0178-e-01",
@@ -5432,11 +5483,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 11,
-      "leitura_parcial": "Luísa Gonçalves Antão; batismo em 17/03/1872; nascimento em 11/03/1872; Manuel Gonçalves Antão, lavrador, e Maria Marcos, fiadeira.",
+      "leitura_parcial": "Luísa. Batismo em 17/03/1872; nascimento às onze horas da noite de um dia de março, antes 11/03, ainda por reconferir na palavra do dia. Pai Manuel Gonçalves Antão, lavrador; mãe Maria Nunes, fiadeira, corrigindo Maria Marcos da primeira leitura. Assento completo em m0178.",
       "leitura_anterior": "Luísa Gonçalves Antão; batismo em 17/03/1872; nascimento em 11/03/1872; Manuel Gonçalves Antão, lavrador, e Maria Marcos, fiadeira.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Dia do nascimento de difícil leitura, antes 11/03; reconferir sem ajustar à data do batismo."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0178-e-02",
@@ -5444,13 +5496,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 12,
-      "leitura_parcial": "Elvira Lourença; batismo em 24/03/1872; nascimento em 18/03/1872; Manuel Lourenço, jornaleiro, e Luísa Luís, fiadeira. Continua na imagem 179; último apelido paterno a reconferir; padrinho representado por procurador.",
       "leitura_anterior": "Elvira Lourença; batismo em 24/03/1872; nascimento em 18/03/1872; Manuel Lourenço, jornaleiro, e Luísa Luís, fiadeira. Continua na imagem 179; último apelido paterno a reconferir; padrinho representado por procurador.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Elvira",
+        "sexo": "F"
+      },
+      "pai": "Manuel Lourenço Ruço",
+      "mae": "Leonor Nunes",
+      "data_batismo": "24/03/1872",
+      "data_nascimento": "18/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da manhã do dia dezoito do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 24/03/1872, na igreja paroquial do Soito, foi batizada Elvira, filha legítima de Manuel Lourenço Ruço e Leonor Nunes. Nascimento expresso em 18/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro, apelido Ruço reconferido; mãe Leonor Nunes, corrigindo Luísa Luís. Padrinho representado por procurador, sem nova identidade estruturada. Início em m0178 e fecho em m0179."
     },
     {
       "id": "S8-N00003-m0179-e-01",
@@ -5458,13 +5519,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 13,
-      "leitura_parcial": "Isabel Maria Gonçalves Ambrósia; batismo em 24/03/1872; nascimento em 18/03/1872; Domingos Gonçalves Ambrósio, jornaleiro, e Luísa Lourença, fiadeira. Continua na imagem 180.",
       "leitura_anterior": "Isabel Maria Gonçalves Ambrósia; batismo em 24/03/1872; nascimento em 18/03/1872; Domingos Gonçalves Ambrósio, jornaleiro, e Luísa Lourença, fiadeira. Continua na imagem 180.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai": "Domingos Gonçalves Ambrósio",
+      "mae": "Luísa Lourença",
+      "data_batismo": "24/03/1872",
+      "data_nascimento": "18/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às três horas da manhã do dia dezoito do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 24/03/1872, na igreja paroquial do Soito, foi batizada Isabel Maria, filha legítima de Domingos Gonçalves Ambrósio e Luísa Lourença. Nascimento expresso em 18/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe fiadeira. Não acrescentar Gonçalves Ambrósia ao nome próprio. Início em m0179 e fecho em m0180."
     },
     {
       "id": "S8-N00003-m0180-e-01",
@@ -5474,11 +5544,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 14,
-      "leitura_parcial": "Isabel Garcia da Lavrina; batismo em 01/04/1872; nascimento em 19/03/1872; Manuel Garcia da Lavrina, jornaleiro, e Eufémia Gonçalves Garrida, tecedeira. Continua na imagem 181.",
+      "leitura_parcial": "Isabel, com complemento devocional no corpo possivelmente da Purificação, em lugar de Garcia da Lavrina da primeira leitura. Batismo em 01/04/1872; nascimento em 19/03/1872, às nove horas da noite. Pai Bernardo Garcia, jornaleiro, com complemento da Maria/Marinha por esclarecer, em lugar de Manuel Garcia da Lavrina. Mãe Eufémia Gonçalves Garrida, fiadeira, antes tecedeira. Início em m0180 e fecho em m0181, incluindo declaração do batizante.",
       "leitura_anterior": "Isabel Garcia da Lavrina; batismo em 01/04/1872; nascimento em 19/03/1872; Manuel Garcia da Lavrina, jornaleiro, e Eufémia Gonçalves Garrida, tecedeira. Continua na imagem 181.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Complemento devocional do nome da criança por esclarecer: possível da Purificação.",
+        "Complemento paterno por esclarecer: hipótese da Maria/Marinha, antes da Lavrina; primeiro nome Bernardo reconferido."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0181-e-01",
@@ -5486,13 +5558,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 15,
-      "leitura_parcial": "Isabel Nunes Mateus; batismo em 01/04/1872; nascimento em 17/03/1872; Manuel Nunes Mateus, almocreve, e Ana Gonçalves Ambrósia, fiadeira.",
       "leitura_anterior": "Isabel Nunes Mateus; batismo em 01/04/1872; nascimento em 17/03/1872; Manuel Nunes Mateus, almocreve, e Ana Gonçalves Ambrósia, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Pinto",
+      "mae": "Ana Gonçalves Ambrósia",
+      "data_batismo": "01/04/1872",
+      "data_nascimento": "15/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às onze horas da noite do dia quinze do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 01/04/1872, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de Manuel Pinto e Ana Gonçalves Ambrósia. Nascimento expresso em 15/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai Manuel Pinto, almocreve, corrigindo Manuel Nunes Mateus; nascimento dia quinze, antes 17. Mãe fiadeira. Assento completo em m0181."
     },
     {
       "id": "S8-N00003-m0181-e-02",
@@ -5500,13 +5581,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 16,
-      "leitura_parcial": "Fernando Nunes do Gabriel; batismo em 07/04/1872; nascimento em 06/03/1872; José Nunes do Gabriel, lavrador, e Catarina Carrilha, fiadeira. Continua na imagem 182.",
       "leitura_anterior": "Fernando Nunes do Gabriel; batismo em 07/04/1872; nascimento em 06/03/1872; José Nunes do Gabriel, lavrador, e Catarina Carrilha, fiadeira. Continua na imagem 182.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Fernando",
+        "sexo": "M"
+      },
+      "pai": "José Nunes do Gabriel",
+      "mae": "Catarina Carrilha",
+      "data_batismo": "01/04/1872",
+      "data_nascimento": "18/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às três da manhã do dia dezoito do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 01/04/1872, na igreja paroquial do Soito, foi batizado Fernando, filho legítimo de José Nunes do Gabriel e Catarina Carrilha. Nascimento expresso em 18/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Batismo ao primeiro dia de abril, antes 07/04; nascimento 18/03, antes 06/03. Pai lavrador e mãe fiadeira. Não acrescentar apelidos marginais. Início em m0181 e fecho em m0182."
     },
     {
       "id": "S8-N00003-m0182-e-01",
@@ -5514,13 +5604,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 17,
-      "leitura_parcial": "Manuel Rodrigues; batismo em 07/04/1872; nascimento em 30/03/1872; João Rodrigues, almocreve, e Maria Pereira, fiadeira. Continua na imagem 183.",
       "leitura_anterior": "Manuel Rodrigues; batismo em 07/04/1872; nascimento em 30/03/1872; João Rodrigues, almocreve, e Maria Pereira, fiadeira. Continua na imagem 183.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "João Rodrigues",
+      "mae": "Maria Pereira",
+      "data_batismo": "07/04/1872",
+      "data_nascimento": "30/03/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia trinta do mês de março de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 07/04/1872, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de João Rodrigues e Maria Pereira. Nascimento expresso em 30/03/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai almocreve e mãe fiadeira. Não acrescentar Rodrigues ao nome próprio. Início em m0182 e fecho em m0183."
     },
     {
       "id": "S8-N00003-m0183-e-01",
@@ -5528,13 +5627,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 18,
-      "leitura_parcial": "Manuel Dias; batismo em 18/04/1872; nascimento em 14/04/1872; José Dias, jornaleiro, e Isabel Garcia, fiadeira.",
       "leitura_anterior": "Manuel Dias; batismo em 18/04/1872; nascimento em 14/04/1872; José Dias, jornaleiro, e Isabel Garcia, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Dias",
+      "mae": "Luísa Garcia Pires",
+      "data_batismo": "18/04/1872",
+      "data_nascimento": "13/04/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da manhã do dia treze do mês de abril de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 18/04/1872, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de José Dias e Luísa Garcia Pires. Nascimento expresso em 13/04/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Mãe Luísa Garcia Pires, fiadeira, corrigindo Isabel Garcia; nascimento dia treze, antes 14. Pai jornaleiro. Assento completo em m0183."
     },
     {
       "id": "S8-N00003-m0184-e-01",
@@ -5542,13 +5650,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 19,
-      "leitura_parcial": "Isabel da Piedade Marcos; batismo em 30/04/1872; nascimento em 25/04/1872; José Marcos, jornaleiro, e Sofia Isabel Manso, fiadeira. Nomes a reconferir em ampliação.",
       "leitura_anterior": "Isabel da Piedade Marcos; batismo em 30/04/1872; nascimento em 25/04/1872; José Marcos, jornaleiro, e Sofia Isabel Manso, fiadeira. Nomes a reconferir em ampliação.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel da Piedade",
+        "sexo": "F"
+      },
+      "pai": "José Marcos",
+      "mae": "Isabel Manso",
+      "data_batismo": "30/04/1872",
+      "data_nascimento": "23/04/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às três horas da tarde do dia vinte e três do mês de abril de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 30/04/1872, na igreja paroquial do Soito, foi batizada Isabel da Piedade, filha legítima de José Marcos e Isabel Manso. Nascimento expresso em 23/04/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Mãe Isabel Manso, fiadeira, sem acrescentar Sofia da primeira leitura; nascimento 23/04, antes 25. Pai jornaleiro. Assento completo em m0184."
     },
     {
       "id": "S8-N00003-m0184-e-02",
@@ -5558,11 +5675,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 20,
-      "leitura_parcial": "José Nunes Torzeiro; batismo em 30/04/1872; continua na imagem 185. Nascimento em 22/04/1872; Joaquim Nunes Torzeiro, jornaleiro, e Maria Antónia Nunes, fiadeira. Continua na imagem 185.",
+      "leitura_parcial": "José. Batismo em 30/04/1872; nascimento expresso em 22/04/1872, às oito horas da manhã. Pai Joaquim Nunes, jornaleiro, com último apelido possivelmente Teizeiro, antes Torzeiro, por esclarecer; mãe Maria Antónia Nunes, fiadeira. Início em m0184 e fecho em m0185.",
       "leitura_anterior": "José Nunes Torzeiro; batismo em 30/04/1872; continua na imagem 185.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Último apelido paterno por esclarecer: possível Teizeiro, antes Torzeiro."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0185-e-01",
@@ -5570,13 +5688,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 21,
-      "leitura_parcial": "Isabel Maria Garcia; batismo em 12/05/1872; nascimento em 04/05/1872; José Garcia Pereira, almocreve, e Isabel Martins, fiadeira. Continua na imagem 186.",
       "leitura_anterior": "Isabel Maria Garcia; batismo em 12/05/1872; nascimento em 04/05/1872; José Garcia Pereira, almocreve, e Isabel Martins, fiadeira. Continua na imagem 186.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai": "José Garcia Pereira",
+      "mae": "Isabel Martins",
+      "data_batismo": "12/05/1872",
+      "data_nascimento": "04/05/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da manhã do dia quatro do mês de maio de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 12/05/1872, na igreja paroquial do Soito, foi batizada Isabel Maria, filha legítima de José Garcia Pereira e Isabel Martins. Nascimento expresso em 04/05/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai almocreve e mãe fiadeira. Início em m0185 e fecho em m0186."
     },
     {
       "id": "S8-N00003-m0186-e-01",
@@ -5586,11 +5713,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 22,
-      "leitura_parcial": "Manuel Monteiro; suprimento em 15/05/1872 por sentença do juízo de direito; batismo anterior por todo o mês de abril de 1810, ano a reconferir em ampliação; Patrício Monteiro, carpinteiro, e Rita Rodrigues, fiadeira. Continua na imagem 187; não atribuir nascimento em 1872.",
+      "leitura_parcial": "Manuel, suprimento lavrado em 15/05/1872 por sentença do juízo de direito. Batismo histórico por todo o mês de abril de 1852, corrigindo a hipótese 1810, sem dia exato. Pais Patrício Martinho, carpinteiro, e Rita Rodrigues, fiadeira; Martinho no corpo, em lugar de Monteiro da primeira leitura. Início em m0186 e fecho em m0187. Não usar 1872 como nascimento ou batismo histórico.",
       "leitura_anterior": "Manuel Monteiro; suprimento em 15/05/1872 por sentença do juízo de direito; batismo anterior por todo o mês de abril de 1810, ano a reconferir em ampliação; Patrício Monteiro, carpinteiro, e Rita Rodrigues, fiadeira. Continua na imagem 187; não atribuir nascimento em 1872.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta o dia exato do batismo histórico em abril de 1852.",
+        "Batismo anterior ao catálogo; distinguir do suprimento em 15/05/1872."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0187-e-01",
@@ -5600,11 +5729,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 23,
-      "leitura_parcial": "Isabel Maria Gonçalves Rabata, terceira; batismo em 23/05/1872; nascimento em 20/05/1872; Sebastião Gonçalves Rabato, jornaleiro, e Maria Gomes, fiadeira. Apelidos a reconferir.",
+      "leitura_parcial": "Isabel Maria, terceira deste nome, sem acrescentar terceira ao nome próprio. Batismo em 23/05/1872; nascimento expresso em 20/05/1872, às quatro horas da tarde. Pai Sebastião Gonçalves, jornaleiro, último apelido possivelmente Lúcio, em lugar de Rabato da primeira leitura, por esclarecer; mãe Maria Gomes, fiadeira. Assento completo em m0187.",
       "leitura_anterior": "Isabel Maria Gonçalves Rabata, terceira; batismo em 23/05/1872; nascimento em 20/05/1872; Sebastião Gonçalves Rabato, jornaleiro, e Maria Gomes, fiadeira. Apelidos a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Último apelido paterno por esclarecer: possível Lúcio, antes Rabato."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0188-e-01",
@@ -5612,13 +5742,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 24,
-      "leitura_parcial": "Maria dos Anjos; batismo em 30/05/1872; nascimento em 22/05/1872; Manuel Gonçalves Viegas, almocreve, e Ana Nunes Rabata, fiadeira.",
       "leitura_anterior": "Maria dos Anjos; batismo em 30/05/1872; nascimento em 22/05/1872; Manuel Gonçalves Viegas, almocreve, e Ana Nunes Rabata, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Viegas",
+      "mae": "Ana da Trindade",
+      "data_batismo": "30/05/1872",
+      "data_nascimento": "23/05/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às seis horas da tarde do dia vinte e três do mês de maio de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 30/05/1872, na igreja paroquial do Soito, foi batizada Maria dos Anjos, filha legítima de Manuel Gonçalves Viegas e Ana da Trindade. Nascimento expresso em 23/05/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Mãe Ana da Trindade, fiadeira, corrigindo Ana Nunes Rabata; nascimento 23/05, antes 22. Pai almocreve. Assento completo em m0188."
     },
     {
       "id": "S8-N00003-m0188-e-02",
@@ -5626,13 +5765,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 25,
-      "leitura_parcial": "António José Lavareda; batismo em 02/06/1872; nascimento em 31/05/1872; José Lavareda Pereira, lavrador, e Ana Fernandes, fiadeira. Continua na imagem 189; averbamentos extensos de casamento/óbito a ampliar.",
       "leitura_anterior": "António José Lavareda; batismo em 02/06/1872; nascimento em 31/05/1872; José Lavareda Pereira, lavrador, e Ana Fernandes, fiadeira. Continua na imagem 189; averbamentos extensos de casamento/óbito a ampliar.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Lourenço Logrado",
+      "mae": "Ana Fernandes Gancha",
+      "data_batismo": "02/06/1872",
+      "data_nascimento": "31/05/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às nove horas da manhã do dia trinta e um do mês de maio de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 02/06/1872, na igreja paroquial do Soito, foi batizado António José, filho legítimo de Manuel Lourenço Logrado e Ana Fernandes Gancha. Nascimento expresso em 31/05/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Filiação corrigida: pai Manuel Lourenço Logrado, pastor, em lugar de José Lavareda Pereira; mãe Ana Fernandes Gancha, fiadeira. Início em m0188 e fecho em m0189. Averbamentos marginais extensos ainda sem transcrição ampliada, não estruturados."
     },
     {
       "id": "S8-N00003-m0189-e-01",
@@ -5640,13 +5788,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 26,
-      "leitura_parcial": "José Luís Carrilho; batismo em 13/06/1872; nascimento em 12/06/1872; Manuel Carrilho Quintino, lavrador, e Maria Luísa, fiadeira. Continua na imagem 190.",
       "leitura_anterior": "José Luís Carrilho; batismo em 13/06/1872; nascimento em 12/06/1872; Manuel Carrilho Quintino, lavrador, e Maria Luísa, fiadeira. Continua na imagem 190.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "José Luís",
+        "sexo": "M"
+      },
+      "pai": "Manuel Carrilho Quintino",
+      "mae": "Maria Luísa",
+      "data_batismo": "13/06/1872",
+      "data_nascimento": "02/06/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia dois do mês de junho de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 13/06/1872, na igreja paroquial do Soito, foi batizado José Luís, filho legítimo de Manuel Carrilho Quintino e Maria Luísa. Nascimento expresso em 02/06/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Nascimento dia dois, corrigindo 12/06 da primeira leitura. Pai lavrador e mãe fiadeira. Início em m0189 e fecho em m0190."
     },
     {
       "id": "S8-N00003-m0190-e-01",
@@ -5656,11 +5813,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 27,
-      "leitura_parcial": "José Mansotelo; batismo em 16/06/1872; nascimento em 07/06/1872; Lourenço Mansotelo, almocreve, e Maria Martins André, fiadeira. Continua na imagem 191; apelido paterno a reconferir.",
+      "leitura_parcial": "José. Batismo em 16/06/1872; nascimento expresso em 07/06/1872, às duas horas da tarde. Pai Lourenço, almocreve, com apelido inicialmente Mansotelo, ainda por esclarecer; mãe Maria Martins André, fiadeira. Início em m0190 e fecho em m0191.",
       "leitura_anterior": "José Mansotelo; batismo em 16/06/1872; nascimento em 07/06/1872; Lourenço Mansotelo, almocreve, e Maria Martins André, fiadeira. Continua na imagem 191; apelido paterno a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Apelido paterno por esclarecer: hipótese Mansotelo da primeira leitura."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0191-e-01",
@@ -5668,13 +5826,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 28,
-      "leitura_parcial": "Maria Isabel Viegas; batismo em 24/06/1872; nascimento em 19/06/1872; Manuel Martins Viegas, carpinteiro, e Luísa Rodrigues, tecedeira.",
       "leitura_anterior": "Maria Isabel Viegas; batismo em 24/06/1872; nascimento em 19/06/1872; Manuel Martins Viegas, carpinteiro, e Luísa Rodrigues, tecedeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Martins Viegas",
+      "mae": "Luísa Rodrigues",
+      "data_batismo": "24/06/1872",
+      "data_nascimento": "19/06/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às três horas da tarde do dia dezanove do mês de junho de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 24/06/1872, na igreja paroquial do Soito, foi batizada Maria Isabel, filha legítima de Manuel Martins Viegas e Luísa Rodrigues. Nascimento expresso em 19/06/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai carpinteiro e mãe tecedeira. Não acrescentar Viegas ao nome próprio. Assento completo em m0191."
     },
     {
       "id": "S8-N00003-m0192-e-01",
@@ -5684,11 +5851,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 29,
-      "leitura_parcial": "Amélia Garcia de Matos; batismo em 30/06/1872; nascimento em 13/06/1872; Joaquim Garcia de Matos, jornaleiro, e Isabel Gonçalves Garrida, fiadeira.",
+      "leitura_parcial": "Amélia. Batismo em 30/06, abertura com ano aparentemente 1876, em lugar de 1872 da primeira leitura. Nascimento expresso em 13/06/1872, às oito horas da manhã. Pais Joaquim Garcia de Matos, jornaleiro, e Isabel Gonçalves Garrida, fiadeira. Assento completo em m0192. Não harmonizar ano da abertura pela sequência.",
       "leitura_anterior": "Amélia Garcia de Matos; batismo em 30/06/1872; nascimento em 13/06/1872; Joaquim Garcia de Matos, jornaleiro, e Isabel Gonçalves Garrida, fiadeira.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Reconferir ano da abertura, aparentemente 1876, divergente de 1872 no nascimento e na leitura inicial."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0192-e-02",
@@ -5696,13 +5864,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 30,
-      "leitura_parcial": "Manuel Lourenço Logrado; óleos em 14/07/1872; continua na imagem 193. Nascimento em 08/07/1872; Manuel Lourenço Logrado, jornaleiro, e Maria Garcia Pereira, fiadeira. Continua na imagem 193.",
       "leitura_anterior": "Manuel Lourenço Logrado; óleos em 14/07/1872; continua na imagem 193.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Lourenço Logrado",
+      "mae": "Maria Garcia Pereira",
+      "data_batismo": "14/07/1872",
+      "data_nascimento": "08/07/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da manhã do dia oito do mês de julho de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 14/07/1872, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de Manuel Lourenço Logrado e Maria Garcia Pereira. Nascimento expresso em 08/07/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. A abertura diz batizou solenemente, sem declaração de óleos ou batismo doméstico anterior no corpo; corrigir classificação inicial como óleos. Pai jornaleiro e mãe fiadeira. Início em m0192 e fecho em m0193."
     },
     {
       "id": "S8-N00003-m0193-e-01",
@@ -5712,11 +5889,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 31,
-      "leitura_parcial": "José Carrilho; óleos em 14/07/1872; batismo doméstico por perigo de vida; nascimento em 06/07/1872; Bernardo Carrilho, jornaleiro, e Ana Pires Jantinha, fiadeira. Continua na imagem 194; apelido materno a reconferir.",
+      "leitura_parcial": "José. Santos óleos em 14/07, ano de abertura aparentemente 1862, em lugar de 1872 da leitura inicial, por reconferir. Nascimento expresso em 06/07/1872, às sete horas da manhã. Já batizado pela parteira Maria Lourença por perigo de vida, sem data expressa desse batismo. Pais Bernardo Carrilho, jornaleiro, e Ana Pires, fiadeira, sem acrescentar Jantinha da primeira leitura. Início em m0193 e fecho em m0194.",
       "leitura_anterior": "José Carrilho; óleos em 14/07/1872; batismo doméstico por perigo de vida; nascimento em 06/07/1872; Bernardo Carrilho, jornaleiro, e Ana Pires Jantinha, fiadeira. Continua na imagem 194; apelido materno a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; abertura corresponde aos santos óleos.",
+        "Ano de abertura aparentemente 1862, divergente de 1872 no nascimento; reconferir sem ajustar à sequência."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0194-e-01",
@@ -5724,13 +5903,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 32,
-      "leitura_parcial": "Maria Isabel Nunes Dias; batismo em 14/07/1872; nascimento em 09/07/1872; Domingos Nunes Dias, lavrador, e Ana Gomes, fiadeira.",
       "leitura_anterior": "Maria Isabel Nunes Dias; batismo em 14/07/1872; nascimento em 09/07/1872; Domingos Nunes Dias, lavrador, e Ana Gomes, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria Isabel",
+        "sexo": "F"
+      },
+      "pai": "Domingos Nunes Dias",
+      "mae": "Ana Gomes",
+      "data_batismo": "14/07/1872",
+      "data_nascimento": "09/07/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da tarde do dia nove do mês de julho de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 14/07/1872, na igreja paroquial do Soito, foi batizada Maria Isabel, filha legítima de Domingos Nunes Dias e Ana Gomes. Nascimento expresso em 09/07/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai lavrador e mãe fiadeira. Não acrescentar Nunes Dias ao nome próprio. Assento completo em m0194."
     },
     {
       "id": "S8-N00003-m0195-e-01",
@@ -5740,11 +5928,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 33,
-      "leitura_parcial": "Isabel Lourença Egas; batismo em 21/07/1872; nascimento em 09/07/1872; José Lourenço Egas, jornaleiro, e Isabel Martins Viegas, tecedeira.",
+      "leitura_parcial": "João, sexo masculino expresso no corpo, corrigindo Isabel da primeira leitura. Batismo em 21/07/1872; nascimento expresso em 09/07/1872, às sete horas da manhã. Pai José Lourenço, jornaleiro, com complemento possivelmente de Viegas, em lugar de Egas, por esclarecer; mãe Isabel Martins Viegas, tecedeira. Assento completo em m0195.",
       "leitura_anterior": "Isabel Lourença Egas; batismo em 21/07/1872; nascimento em 09/07/1872; José Lourenço Egas, jornaleiro, e Isabel Martins Viegas, tecedeira.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Complemento do nome paterno por esclarecer: possível de Viegas, antes Egas."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0195-e-02",
@@ -5752,13 +5941,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 34,
-      "leitura_parcial": "João Martins; batismo em 04/08/1872; nascimento em 26/07/1872; Manuel Martins, jornaleiro, e Maria Leontina Escalha, fiadeira. Continua na imagem 196; apelido materno a reconferir.",
       "leitura_anterior": "João Martins; batismo em 04/08/1872; nascimento em 26/07/1872; Manuel Martins, jornaleiro, e Maria Leontina Escalha, fiadeira. Continua na imagem 196; apelido materno a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins",
+      "mae": "Maria Martins Escolástica",
+      "data_batismo": "04/08/1872",
+      "data_nascimento": "26/07/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às seis horas da tarde do dia vinte e seis do mês de julho de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 04/08/1872, na igreja paroquial do Soito, foi batizado João, filho legítimo de Manuel Martins e Maria Martins Escolástica. Nascimento expresso em 26/07/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Mãe Maria Martins Escolástica, fiadeira, corrigindo Maria Leontina Escalha; Escolástica reconfirmado nas menções maternas de m0196. Pai jornaleiro. Início em m0195 e fecho em m0196."
     },
     {
       "id": "S8-N00003-m0196-e-01",
@@ -5768,11 +5966,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 35,
-      "leitura_parcial": "Joaquim Manuel Antunes; início de assento de óleos de 08/08/1872, riscado/incompleto. Remissão marginal para assento de 1885, n.º 41, a reconferir. Preservar como entrada pendente e não integrar o texto cancelado.",
+      "leitura_parcial": "Início de santos óleos de 04/08/1872, em lugar de 08/08 da primeira leitura; texto riscado e abandonado antes de nome, nascimento e filiação completos. Identificação marginal antes Joaquim Manuel Antunes e remissão para 1885, n.º 41, ainda por conferir no conjunto da margem. Entrada conservada, sem integração do termo cancelado. m0196.",
       "leitura_anterior": "Joaquim Manuel Antunes; início de assento de óleos de 08/08/1872, riscado/incompleto. Remissão marginal para assento de 1885, n.º 41, a reconferir. Preservar como entrada pendente e não integrar o texto cancelado.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Termo riscado e incompleto: não integrar como batismo confirmado.",
+        "Identificação e remissão marginal ainda por conferir; não inferir o conteúdo em falta."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0197-e-01",
@@ -5780,13 +5980,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 36,
-      "leitura_parcial": "Maria dos Anjos Gonçalves Garrida; batismo em 18/08/1872; nascimento em 09/08/1872; Manuel Gonçalves Garrido, jornaleiro, e Ana Pires, fiadeira.",
       "leitura_anterior": "Maria dos Anjos Gonçalves Garrida; batismo em 18/08/1872; nascimento em 09/08/1872; Manuel Gonçalves Garrido, jornaleiro, e Ana Pires, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Garrido",
+      "mae": "Ana Pires",
+      "data_batismo": "18/08/1872",
+      "data_nascimento": "09/08/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia nove do mês de agosto de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 18/08/1872, na igreja paroquial do Soito, foi batizada Maria dos Anjos, filha legítima de Manuel Gonçalves Garrido e Ana Pires. Nascimento expresso em 09/08/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe fiadeira. Assento completo em m0197."
     },
     {
       "id": "S8-N00003-m0197-e-02",
@@ -5794,13 +6003,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 37,
-      "leitura_parcial": "Bernardo Antunes, segundo deste nome; batismo em 15/09/1872; nascimento em 08/09/1872; João Antunes, lavrador, e Maria Gomes, fiadeira. Continua na imagem 198; número marginal emendado a reconferir.",
       "leitura_anterior": "Bernardo Antunes, segundo deste nome; batismo em 15/09/1872; nascimento em 08/09/1872; João Antunes, lavrador, e Maria Gomes, fiadeira. Continua na imagem 198; número marginal emendado a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Bernardo",
+        "sexo": "M"
+      },
+      "pai": "João Antunes",
+      "mae": "Maria Gomes",
+      "data_batismo": "15/09/1872",
+      "data_nascimento": "08/09/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da manhã do dia oito do mês de setembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 15/09/1872, na igreja paroquial do Soito, foi batizado Bernardo, filho legítimo de João Antunes e Maria Gomes. Nascimento expresso em 08/09/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. O corpo diz Bernardo segundo deste nome, sem acrescentar segundo ao nome próprio nem inferir identidade com outra criança. Pai lavrador e mãe fiadeira. Início em m0197 e fecho em m0198. Numeração marginal emendada; numero_original da leitura inicial e ID preservados, sem renumerar por inferência."
     },
     {
       "id": "S8-N00003-m0198-e-01",
@@ -5810,11 +6028,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 38,
-      "leitura_parcial": "Manuel Garcia; óleos em 15/09/1872; batismo doméstico por perigo de vida; nascimento em 10/09/1872; Manuel Garcia, jornaleiro, e Maria Marcos Afeita, fiadeira. Continua na imagem 199; apelido materno e numeração a reconferir.",
+      "leitura_parcial": "Manuel. Santos óleos em 15/09/1872; nascimento expresso em 10/09/1872, às três horas da tarde. Batizado pela parteira em casa por perigo de vida, sem data expressa desse batismo. Pais Manuel Garcia, jornaleiro, e Maria Nunes Afeita, fiadeira, corrigindo Maria Marcos Afeita; último apelido ainda por esclarecer. Início em m0198 e fecho em m0199. Numeração marginal emendada; ID preservado.",
       "leitura_anterior": "Manuel Garcia; óleos em 15/09/1872; batismo doméstico por perigo de vida; nascimento em 10/09/1872; Manuel Garcia, jornaleiro, e Maria Marcos Afeita, fiadeira. Continua na imagem 199; apelido materno e numeração a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; 15/09/1872 corresponde aos santos óleos.",
+        "Último apelido materno por reconferir: hipótese Afeita."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0199-e-01",
@@ -5824,11 +6044,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 39,
-      "leitura_parcial": "Maria dos Anjos Nunes; batismo em 04/10/1872; nascimento em 07/09/1872; José Nunes, almocreve, e Isabel Moreira, fiadeira. Continua na imagem 200; numeração marginal emendada e sequência cronológica a reconferir.",
+      "leitura_parcial": "Maria dos Anjos. Abertura lida 04/09/1872, em lugar de 04/10; nascimento expresso em 07/09/1872, às cinco horas da manhã, posterior à abertura aparente. Pais José Nunes, almocreve, e Isabel Soares, fiadeira, corrigindo Isabel Moreira. Início em m0199 e fecho em m0200. Numeração marginal emendada; não harmonizar mês da abertura nem nascimento pela sequência.",
       "leitura_anterior": "Maria dos Anjos Nunes; batismo em 04/10/1872; nascimento em 07/09/1872; José Nunes, almocreve, e Isabel Moreira, fiadeira. Continua na imagem 200; numeração marginal emendada e sequência cronológica a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Reconferir mês da abertura, aparentemente setembro e antes outubro; divergência cronológica com nascimento em 07/09.",
+        "Numeração marginal emendada: conservar ID sem renumerar por inferência."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0200-e-01",
@@ -5838,11 +6060,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 39,
-      "leitura_parcial": "José Luís Nunes Torzeiro; batismo em 22/09/1872; nascimento em 15/09/1872; Manuel Nunes Torzeiro, lavrador, e Teresa Martins, tecedeira. Continua na imagem 201; número marginal parece 39 emendado, não renumerar por inferência.",
+      "leitura_parcial": "José Luís. Batismo em 22/09/1872; nascimento expresso em 15/09/1872, às quatro horas da tarde. Pai Manuel Nunes, lavrador, último apelido lido possivelmente Teizeiro, antes Torzeiro, por esclarecer; mãe Ana Martins, fiadeira, corrigindo Teresa Martins da primeira leitura. Início em m0200, fecho reconferido em m0201. Número original 39 emendado, ID preservado.",
       "leitura_anterior": "José Luís Nunes Torzeiro; batismo em 22/09/1872; nascimento em 15/09/1872; Manuel Nunes Torzeiro, lavrador, e Teresa Martins, tecedeira. Continua na imagem 201; número marginal parece 39 emendado, não renumerar por inferência.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Último apelido paterno por esclarecer: possível Teizeiro, antes Torzeiro."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0201-e-01",
@@ -5852,11 +6075,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 40,
-      "leitura_parcial": "Maria dos Anjos; óleos em 22/09/1872; nascimento em 04/09/1872; batismo doméstico anterior por perigo de vida; filha natural de Luísa Dias Antão Nunes, fiadeira, e pai incógnito. Nome materno e número marginal a reconferir.",
+      "leitura_parcial": "Maria dos Anjos. Santos óleos em 22/09/1872; nascimento expresso em 11/09/1872, às oito horas da manhã, corrigindo 04/09 da leitura inicial. Batismo doméstico pela parteira Maria Lourença por perigo de vida, sem data expressa. Filha natural de Luísa Martinho Ruiça/Ruça, fiadeira, com complemento materno ainda por esclarecer, e pai expressamente incógnito. Corrigir a hipótese Luísa Dias Antão Nunes. Assento completo em m0201. ID e numeração inicial preservados.",
       "leitura_anterior": "Maria dos Anjos; óleos em 22/09/1872; nascimento em 04/09/1872; batismo doméstico anterior por perigo de vida; filha natural de Luísa Dias Antão Nunes, fiadeira, e pai incógnito. Nome materno e número marginal a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Falta a data do batismo doméstico; 22/09/1872 corresponde aos santos óleos.",
+        "Nome materno por esclarecer, hipótese Luísa Martinho Ruiça/Ruça; pai incógnito, sem criação de identidade paterna."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0201-e-02",
@@ -5866,11 +6091,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 41,
-      "leitura_parcial": "Isabel Corceira; batismo em 02/10/1872; nascimento em 30/09/1872; Manuel Corceiro, lavrador, e Maria Antónia Lúcia, fiadeira. Continua na imagem 202; apelido paterno e número emendado a reconferir.",
+      "leitura_parcial": "Isabel. Batismo em 02/10/1872; nascimento em 30/09/1872, às cinco horas da manhã. Pai Manuel, lavrador, apelido possivelmente Coreiro/Corceiro por esclarecer; mãe Maria Antónia Lúcia, fiadeira. Início em m0201 e fecho em m0202. Numeração marginal emendada, sem alterar o ID.",
       "leitura_anterior": "Isabel Corceira; batismo em 02/10/1872; nascimento em 30/09/1872; Manuel Corceiro, lavrador, e Maria Antónia Lúcia, fiadeira. Continua na imagem 202; apelido paterno e número emendado a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Apelido paterno por esclarecer: Coreiro/Corceiro."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0202-e-01",
@@ -5878,13 +6104,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 42,
-      "leitura_parcial": "Maria dos Anjos Soares; batismo em 20/10/1872; nascimento em 14/10/1872; João Soares, lavrador, e Maria Garcia de Oliveira, fiadeira. Continua na imagem 203.",
       "leitura_anterior": "Maria dos Anjos Soares; batismo em 20/10/1872; nascimento em 14/10/1872; João Soares, lavrador, e Maria Garcia de Oliveira, fiadeira. Continua na imagem 203.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "João Soares",
+      "mae": "Maria Garcia de Oliveira",
+      "data_batismo": "20/10/1872",
+      "data_nascimento": "14/10/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da manhã do dia catorze do mês de outubro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 20/10/1872, na igreja paroquial do Soito, foi batizada Maria dos Anjos, filha legítima de João Soares e Maria Garcia de Oliveira. Nascimento expresso em 14/10/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai lavrador e mãe fiadeira. Início em m0202 e fecho em m0203. Numeração marginal emendada; ID e número inicial preservados, sem renumeração inferida."
     },
     {
       "id": "S8-N00003-m0203-e-01",
@@ -5892,13 +6127,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 43,
-      "leitura_parcial": "João Manso; batismo em 20/10/1872; nascimento em 11/10/1872; João Manso, jornaleiro, e Ana Martins Amador, fiadeira. Continua na imagem 204; numeração emendada a reconferir.",
       "leitura_anterior": "João Manso; batismo em 20/10/1872; nascimento em 11/10/1872; João Manso, jornaleiro, e Ana Martins Amador, fiadeira. Continua na imagem 204; numeração emendada a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "João Manso",
+      "mae": "Ana Martins Amador",
+      "data_batismo": "20/10/1872",
+      "data_nascimento": "11/10/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da tarde do dia onze do mês de outubro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 20/10/1872, na igreja paroquial do Soito, foi batizado João, filho legítimo de João Manso e Ana Martins Amador. Nascimento expresso em 11/10/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe fiadeira. Início em m0203 e fecho em m0204. Numeração marginal emendada; ID e número inicial preservados."
     },
     {
       "id": "S8-N00003-m0204-e-01",
@@ -5906,13 +6150,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 44,
-      "leitura_parcial": "Alexandre dos Anjos Rabato; batismo em 20/10/1872; nascimento em 14/10/1872; Bonifácio Rabato, lavrador, e Maria de Carvalho, fiadeira. Número marginal a reconferir.",
       "leitura_anterior": "Alexandre dos Anjos Rabato; batismo em 20/10/1872; nascimento em 14/10/1872; Bonifácio Rabato, lavrador, e Maria de Carvalho, fiadeira. Número marginal a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Alexandre dos Anjos",
+        "sexo": "M"
+      },
+      "pai": "Bonifácio Rabelo",
+      "mae": "Maria Carrilha",
+      "data_batismo": "20/10/1872",
+      "data_nascimento": "14/10/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia catorze do mês de outubro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 20/10/1872, na igreja paroquial do Soito, foi batizado Alexandre dos Anjos, filho legítimo de Bonifácio Rabelo e Maria Carrilha. Nascimento expresso em 14/10/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai Bonifácio Rabelo, lavrador, corrigindo Rabato; mãe Maria Carrilha, fiadeira, corrigindo de Carvalho. Assento completo em m0204. Numeração marginal emendada; ID e número inicial preservados."
     },
     {
       "id": "S8-N00003-m0204-e-02",
@@ -5922,11 +6175,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 45,
-      "leitura_parcial": "Manuel Gomes; suprimento em 28/10/1872 por determinação do juízo de direito; nascimento em 12/12/1847 e batismo cerca de 20/12/1847, leitura provisória; José Gomes, jornaleiro, e Maria Luís, fiadeira. Continua na imagem 205; datas e número marginal a reconferir em ampliação.",
+      "leitura_parcial": "Manuel Gomes, suprimento em 28/10/1872 por sentença. Nascimento lido 21/03/1847 e batismo lido 24/04/1848, em lugar de 12/12/1847 e cerca de 20/12/1847 da primeira leitura; reconferir anos e intervalo no termo histórico. Pais José Gomes, jornaleiro, e Maria Luís, fiadeira. Início em m0204 e fecho em m0205. Não usar 1872 como nascimento ou batismo histórico.",
       "leitura_anterior": "Manuel Gomes; suprimento em 28/10/1872 por determinação do juízo de direito; nascimento em 12/12/1847 e batismo cerca de 20/12/1847, leitura provisória; José Gomes, jornaleiro, e Maria Luís, fiadeira. Continua na imagem 205; datas e número marginal a reconferir em ampliação.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Reconferir as datas históricas lidas 21/03/1847 e 24/04/1848 e o intervalo entre elas.",
+        "Datas anteriores ao catálogo; distinguir da redação do suprimento em 28/10/1872."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0205-e-01",
@@ -5934,13 +6189,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 46,
-      "leitura_parcial": "Isabel dos Fernandes; batismo em 28/10/1872; nascimento em 02/02/1872; Domingos Antunes Lopes, lavrador, e Maria Pires, fiadeira. Continua na imagem 206; apelidos e número marginal a reconferir.",
       "leitura_anterior": "Isabel dos Fernandes; batismo em 28/10/1872; nascimento em 02/02/1872; Domingos Antunes Lopes, lavrador, e Maria Pires, fiadeira. Continua na imagem 206; apelidos e número marginal a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Domingos Antunes Loureiro",
+      "mae": "Maria Pires",
+      "data_batismo": "28/11/1872",
+      "data_nascimento": "16/10/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às seis horas da tarde do dia dezasseis do mês de outubro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 28/11/1872, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de Domingos Antunes Loureiro e Maria Pires. Nascimento expresso em 16/10/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Abertura em novembro, corrigindo outubro; nascimento 16/10, corrigindo 02/02. Pai Domingos Antunes Loureiro, lavrador, corrigindo Lopes; mãe fiadeira. Início em m0205 e fecho em m0206. Data expressa fora da sequência conservada, sem harmonizar. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0206-e-01",
@@ -5948,13 +6212,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 47,
-      "leitura_parcial": "Maria de Carvalho; batismo em 28/10/1872; nascimento em 25/10/1872; João de Carvalho, lavrador, e Isabel Gomes, fiadeira. Número marginal a reconferir.",
       "leitura_anterior": "Maria de Carvalho; batismo em 28/10/1872; nascimento em 25/10/1872; João de Carvalho, lavrador, e Isabel Gomes, fiadeira. Número marginal a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Gonçalves",
+      "mae": "Isabel Gomes",
+      "data_batismo": "28/10/1872",
+      "data_nascimento": "25/10/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da noite do dia vinte e cinco do mês de outubro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 28/10/1872, na igreja paroquial do Soito, foi batizada Maria, filha legítima de José Gonçalves e Isabel Gomes. Nascimento expresso em 25/10/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai José Gonçalves, lavrador, corrigindo João de Carvalho; mãe fiadeira. Não acrescentar de Carvalho ao nome próprio. Assento completo em m0206. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0207-e-01",
@@ -5962,13 +6235,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 48,
-      "leitura_parcial": "Manuel Gonçalves de Matos; batismo em 10/11/1872; nascimento em 05/11/1872; Luís Gonçalves de Matos, lavrador, e Maria Martins, fiadeira. Número marginal emendado a reconferir.",
       "leitura_anterior": "Manuel Gonçalves de Matos; batismo em 10/11/1872; nascimento em 05/11/1872; Luís Gonçalves de Matos, lavrador, e Maria Martins, fiadeira. Número marginal emendado a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Gonçalves de Matos",
+      "mae": "Maria Martins",
+      "data_batismo": "10/11/1872",
+      "data_nascimento": "05/11/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às duas horas da tarde do dia cinco do mês de novembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 10/11/1872, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de José Gonçalves de Matos e Maria Martins. Nascimento expresso em 05/11/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai José Gonçalves de Matos, lavrador, corrigindo Luís; mãe fiadeira. Assento completo em m0207. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0207-e-02",
@@ -5978,11 +6260,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 49,
-      "leitura_parcial": "José Martins, júnior; batismo em 17/11/1872; nascimento em 13/11/1872; Manuel Martins Júnior, lavrador, e Maria Gonçalves, fiadeira. Continua na imagem 208; número marginal emendado a reconferir.",
+      "leitura_parcial": "José. Batismo em 17/11/1872; nascimento expresso em 09/11/1872, às sete horas da manhã, corrigindo 13/11. Pai Manuel Martins, lavrador, complemento possivelmente Juriel/Juniel, antes Júnior, por esclarecer; mãe Maria Gonçalves, fiadeira. Início em m0207 e fecho em m0208. Numeração emendada, ID preservado.",
       "leitura_anterior": "José Martins, júnior; batismo em 17/11/1872; nascimento em 13/11/1872; Manuel Martins Júnior, lavrador, e Maria Gonçalves, fiadeira. Continua na imagem 208; número marginal emendado a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Complemento paterno por esclarecer: possível Juriel/Juniel, antes Júnior."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0208-e-01",
@@ -5990,13 +6273,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 50,
-      "leitura_parcial": "Isabel Pereira; batismo em 17/11/1872; nascimento em 11/11/1872; João Pereiro, pedreiro, e Maria Martins Viegas, fiadeira. Número marginal emendado a reconferir.",
       "leitura_anterior": "Isabel Pereira; batismo em 17/11/1872; nascimento em 11/11/1872; João Pereiro, pedreiro, e Maria Martins Viegas, fiadeira. Número marginal emendado a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "João Pereiro",
+      "mae": "Maria Martins Viegas",
+      "data_batismo": "17/11/1872",
+      "data_nascimento": "11/09/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às onze horas do dia onze do mês de setembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 17/11/1872, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de João Pereiro e Maria Martins Viegas. Nascimento expresso em 11/09/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Nascimento expresso em setembro, corrigindo novembro; não ajustar à data do batismo. Pai pedreiro e mãe fiadeira. Assento completo em m0208. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0209-e-01",
@@ -6006,11 +6298,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 51,
-      "leitura_parcial": "Isabel Martins; batismo em 24/11/1872; nascimento em 17/11/1872; Manuel Martins Júnior, lavrador, e Maria Fernandes, fiadeira. Número marginal emendado a reconferir.",
+      "leitura_parcial": "Isabel. Batismo em 24/11/1872; nascimento expresso em 16/11/1872, às dez horas da noite, corrigindo 17/11. Pai Manuel Martins, lavrador, complemento possivelmente Juriel/Juniel, antes Júnior, por esclarecer; mãe Maria Nunes, fiadeira, corrigindo Maria Fernandes. Assento completo em m0209. Numeração emendada, ID preservado.",
       "leitura_anterior": "Isabel Martins; batismo em 24/11/1872; nascimento em 17/11/1872; Manuel Martins Júnior, lavrador, e Maria Fernandes, fiadeira. Número marginal emendado a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Complemento paterno por esclarecer: possível Juriel/Juniel, antes Júnior."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0209-e-02",
@@ -6018,13 +6311,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 52,
-      "leitura_parcial": "Maria Martins Viegas; batismo em 24/11/1872; nascimento em 12/11/1872; José Martins Viegas, jornaleiro, e Isabel Soares, fiadeira. Continua na imagem 210; sexo emendado no corpo e número marginal a reconferir.",
       "leitura_anterior": "Maria Martins Viegas; batismo em 24/11/1872; nascimento em 12/11/1872; José Martins Viegas, jornaleiro, e Isabel Soares, fiadeira. Continua na imagem 210; sexo emendado no corpo e número marginal a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Martins Viegas",
+      "mae": "Isabel Soares",
+      "data_batismo": "24/12/1872",
+      "data_nascimento": "12/11/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às onze horas do dia doze do mês de novembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 24/12/1872, na igreja paroquial do Soito, foi batizada Maria, filha legítima de José Martins Viegas e Isabel Soares. Nascimento expresso em 12/11/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Abertura em dezembro, corrigindo novembro. Sexo masculino riscado e feminino escrito na emenda; nome Maria e filha legítima no corpo, sem inferir outra criança. Pai jornaleiro e mãe fiadeira. Início em m0209 e fecho em m0210. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0210-e-01",
@@ -6032,13 +6334,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 53,
-      "leitura_parcial": "Maria Martins Nicolau; batismo em 17/12/1872; nascimento em 08/12/1872; Hilário Martins Nicolau, tecelão, e Maria Nunes Dias, tecedeira. Continua na imagem 211.",
       "leitura_anterior": "Maria Martins Nicolau; batismo em 17/12/1872; nascimento em 08/12/1872; Hilário Martins Nicolau, tecelão, e Maria Nunes Dias, tecedeira. Continua na imagem 211.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Hilário Martins Nicolau",
+      "mae": "Maria Nunes Dias",
+      "data_batismo": "16/12/1872",
+      "data_nascimento": "08/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da noite do dia oito do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 16/12/1872, na igreja paroquial do Soito, foi batizada Maria, filha legítima de Hilário Martins Nicolau e Maria Nunes Dias. Nascimento expresso em 08/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Abertura dia dezasseis, corrigindo 17/12. Pai jornaleiro, corrigindo tecelão; mãe tecedeira. Início em m0210 e fecho em m0211. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0211-e-01",
@@ -6046,13 +6357,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 54,
-      "leitura_parcial": "Ana Martins Lavrador; batismo em 17/12/1872; nascimento em 10/12/1872; Manuel Martins Lavrador, almocreve, e Ana Garcia, fiadeira.",
       "leitura_anterior": "Ana Martins Lavrador; batismo em 17/12/1872; nascimento em 10/12/1872; Manuel Martins Lavrador, almocreve, e Ana Garcia, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "Manuel Martins Fernandes",
+      "mae": "Ana Garcia",
+      "data_batismo": "16/12/1872",
+      "data_nascimento": "10/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da manhã do dia dez do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 16/12/1872, na igreja paroquial do Soito, foi batizada Ana, filha legítima de Manuel Martins Fernandes e Ana Garcia. Nascimento expresso em 10/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Abertura dia dezasseis, corrigindo 17/12. Pai Manuel Martins Fernandes, almocreve, corrigindo Manuel Martins Lavrador; mãe fiadeira. Assento completo em m0211. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0211-e-02",
@@ -6060,13 +6380,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 55,
-      "leitura_parcial": "Maria dos Anjos Martins Mateus; batismo em 20/12/1872; nascimento em 09/12/1872; José Martins Mateus, jornaleiro, e Rosa Rabata, fiadeira. Continua na imagem 212.",
       "leitura_anterior": "Maria dos Anjos Martins Mateus; batismo em 20/12/1872; nascimento em 09/12/1872; José Martins Mateus, jornaleiro, e Rosa Rabata, fiadeira. Continua na imagem 212.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "José Martins Nicolau",
+      "mae": "Rosa Rabata",
+      "data_batismo": "20/12/1872",
+      "data_nascimento": "09/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da manhã do dia nove do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 20/12/1872, na igreja paroquial do Soito, foi batizada Maria dos Anjos, filha legítima de José Martins Nicolau e Rosa Rabata. Nascimento expresso em 09/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai José Martins Nicolau, jornaleiro, corrigindo Mateus; mãe fiadeira. Início em m0211 e fecho em m0212. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0212-e-01",
@@ -6074,13 +6403,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 56,
-      "leitura_parcial": "Brazina Gonçalves Antónia; batismo em 22/12/1872; nascimento em 10/12/1872; José Gonçalves António, jornaleiro, e Maria Vas, fiadeira. Continua na imagem 213; nomes a reconferir.",
       "leitura_anterior": "Brazina Gonçalves Antónia; batismo em 22/12/1872; nascimento em 10/12/1872; José Gonçalves António, jornaleiro, e Maria Vas, fiadeira. Continua na imagem 213; nomes a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Brazina",
+        "sexo": "F"
+      },
+      "pai": "José Gonçalves Ambrósio",
+      "mae": "Maria Vas",
+      "data_batismo": "22/12/1872",
+      "data_nascimento": "10/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às onze horas do dia dez do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 22/12/1872, na igreja paroquial do Soito, foi batizada Brazina, filha legítima de José Gonçalves Ambrósio e Maria Vas. Nascimento expresso em 10/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Nome Brazina conforme o corpo. Pai José Gonçalves Ambrósio, jornaleiro, corrigindo António; Ambrósio repetido na ascendência paterna. Mãe fiadeira. Início em m0212 e fecho em m0213. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0213-e-01",
@@ -6090,11 +6428,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 57,
-      "leitura_parcial": "Luísa Nunes da Felicidade; batismo em 25/12/1872; nascimento em 17/12/1872; Manuel Francisco das Furnelhas, lavrador, e Ana Gomes, fiadeira. Continua na imagem 214.",
+      "leitura_parcial": "Luísa. Batismo em 25/12/1872; nascimento expresso em 17/12/1872, às sete horas da noite. O corpo declara um indivíduo do sexo masculino, mas dá o nome Luísa e diz filha legítima: divergência por esclarecer. Pai Manuel Vas, lavrador, complemento da Furriela por esclarecer, em lugar de Manuel Francisco das Furnelhas. Mãe Ana Jorge, fiadeira, corrigindo Ana Gomes. Início em m0213 e fecho em m0214. ID e numeração inicial preservados.",
       "leitura_anterior": "Luísa Nunes da Felicidade; batismo em 25/12/1872; nascimento em 17/12/1872; Manuel Francisco das Furnelhas, lavrador, e Ana Gomes, fiadeira. Continua na imagem 214.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Divergência entre sexo masculino na fórmula e nome Luísa/filha legítima; não corrigir por inferência.",
+        "Complemento paterno da Furriela por esclarecer."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0214-e-01",
@@ -6104,11 +6444,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 58,
-      "leitura_parcial": "Luísa Martins Vascolis; batismo em 25/12/1872; nascimento em 18/12/1872; João Gonçalves Vascolis, jornaleiro, e Isabel Martins, fiadeira. Apelidos marginais e paternos a reconferir.",
+      "leitura_parcial": "Luísa. Batismo em 25/12/1872; nascimento expresso em 18/12/1872, às onze horas da noite. Pai João Gonçalves, jornaleiro, apelido possivelmente Mantelo, em lugar de Vascolis, por esclarecer; mãe Isabel Martins, fiadeira. Assento completo em m0214. ID e numeração inicial preservados.",
       "leitura_anterior": "Luísa Martins Vascolis; batismo em 25/12/1872; nascimento em 18/12/1872; João Gonçalves Vascolis, jornaleiro, e Isabel Martins, fiadeira. Apelidos marginais e paternos a reconferir.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Último apelido paterno por esclarecer: possível Mantelo, antes Vascolis."
+      ],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico."
     },
     {
       "id": "S8-N00003-m0214-e-02",
@@ -6116,13 +6457,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 59,
-      "leitura_parcial": "Leonor Antunes; batismo em 25/12/1872; nascimento em 19/12/1872; José Antunes, jornaleiro, e Maria Martins Escaldina, tecedeira. Continua na imagem 215; apelido materno a reconferir.",
       "leitura_anterior": "Leonor Antunes; batismo em 25/12/1872; nascimento em 19/12/1872; José Antunes, jornaleiro, e Maria Martins Escaldina, tecedeira. Continua na imagem 215; apelido materno a reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Leonor",
+        "sexo": "F"
+      },
+      "pai": "José Antunes",
+      "mae": "Maria Martins Vas",
+      "data_batismo": "25/12/1872",
+      "data_nascimento": "19/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia dezanove do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 25/12/1872, na igreja paroquial do Soito, foi batizada Leonor, filha legítima de José Antunes e Maria Martins Vas. Nascimento expresso em 19/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Mãe Maria Martins Vas, fiadeira, corrigindo Maria Martins Escaldina/tecedeira; pai jornaleiro. Início em m0214 e fecho em m0215. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0215-e-01",
@@ -6130,13 +6480,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 60,
-      "leitura_parcial": "Isabel Garcia; batismo em 25/12/1872; nascimento em 18/12/1872; Domingos Garcia, jornaleiro, e Maria Antónia, fiadeira.",
       "leitura_anterior": "Isabel Garcia; batismo em 25/12/1872; nascimento em 18/12/1872; Domingos Garcia, jornaleiro, e Maria Antónia, fiadeira.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Domingos Garcia",
+      "mae": "Maria Antónia",
+      "data_batismo": "25/12/1872",
+      "data_nascimento": "18/12/1872",
+      "evidencia_nascimento": "nasceu nesta freguesia às nove horas da manhã do dia dezoito do mês de dezembro de mil oitocentos e setenta e dois",
+      "excerto": "Leitura normalizada: em 25/12/1872, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de Domingos Garcia e Maria Antónia. Nascimento expresso em 18/12/1872.",
+      "nota": "Filiação e datas expressas no assento. Nome da criança conforme o corpo, sem acrescentar apelidos marginais. Sem inferir identidades com outros registos; menções adicionais de avós, padrinhos e naturalidades conservadas na leitura inicial, sem confirmação estruturada. Pai jornaleiro e mãe fiadeira. Assento completo em m0215. ID e numeração inicial preservados."
     },
     {
       "id": "S8-N00003-m0219-e-01",
@@ -12006,6 +12365,878 @@
           "numero_original": 61,
           "leitura_parcial": "Maria Alexandrina Marcos; batismo em 24/12/1871; nascimento em 13/12/1871; José Nunes Marcos, jornaleiro, e Maria Rabata, tecedeira. Continua na imagem 157.",
           "leitura_anterior": "Maria Alexandrina Marcos; batismo em 24/12/1871; nascimento em 13/12/1871; José Nunes Marcos, jornaleiro, e Maria Rabata, tecedeira. Continua na imagem 157.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "metodo": "Revisão visual dirigida dos n.os 1–20 de 1872, m0169-e-01 a m0184-e-02, com continuações até m0185. Vinte pendentes revistos em recortes ampliados, sem OCR: 12 promovidos e oito mantidos pendentes com dúvidas específicas. Preservados 76 confirmados anteriores e 457 entradas fora do lote. Doze nascimentos expressos estruturados. Sem fusões de identidades, sem dedução de datas pela sequência e sem cópia de originais.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00003-m0169-e-01",
+          "imagem": "m0169",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Maria da Piedade; batismo em 28/01/1872; nascimento em 21/01/1872; José Ras, jornaleiro, e Isabel Rabata, fiadeira.",
+          "leitura_anterior": "Maria da Piedade; batismo em 28/01/1872; nascimento em 21/01/1872; José Ras, jornaleiro, e Isabel Rabata, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0170-e-01",
+          "imagem": "m0170",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Maria dos Anjos Gonçalves Montes; batismo em 28/01/1872; nascimento em 20/01/1872; Sebastião Gonçalves Martelo, jornaleiro, e Clara Gonçalves Ambrósia, tecedeira. Apelidos marginais e paternos a reconferir.",
+          "leitura_anterior": "Maria dos Anjos Gonçalves Montes; batismo em 28/01/1872; nascimento em 20/01/1872; Sebastião Gonçalves Martelo, jornaleiro, e Clara Gonçalves Ambrósia, tecedeira. Apelidos marginais e paternos a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0171-e-01",
+          "imagem": "m0171",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Isabel da Piedade de Carvalho; óleos em 28/01/1872; batismo doméstico por perigo de vida; nascimento em 21/01/1872; Manuel de Carvalho Bordador e Isabel Pires, fiadeira. Nome paterno a reconferir.",
+          "leitura_anterior": "Isabel da Piedade de Carvalho; óleos em 28/01/1872; batismo doméstico por perigo de vida; nascimento em 21/01/1872; Manuel de Carvalho Bordador e Isabel Pires, fiadeira. Nome paterno a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0171-e-02",
+          "imagem": "m0171",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "João Carrilho; óleos em 11/02/1872; batismo doméstico por perigo de vida; nascimento em 08/02/1872; João Carrilho, lavrador, e Rosa Gomes, fiadeira. Continua na imagem 172.",
+          "leitura_anterior": "João Carrilho; óleos em 11/02/1872; batismo doméstico por perigo de vida; nascimento em 08/02/1872; João Carrilho, lavrador, e Rosa Gomes, fiadeira. Continua na imagem 172.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0172-e-01",
+          "imagem": "m0172",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "Maria Nunes Ambrósia; batismo em 14/02/1872; nascimento em 31/01/1872; Domingos Nunes Ambrósio, pastor, e Maria Nunes, fiadeira. Continua na imagem 173.",
+          "leitura_anterior": "Maria Nunes Ambrósia; batismo em 14/02/1872; nascimento em 31/01/1872; Domingos Nunes Ambrósio, pastor, e Maria Nunes, fiadeira. Continua na imagem 173.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0173-e-01",
+          "imagem": "m0173",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "Lourenço Soares; óleos em 14/02/1872; batismo doméstico por perigo de vida; nascimento em 12/01/1872; Lourenço Soares, almocreve, e Ana Nunes Dias, fiadeira. Continua na imagem 174; nota marginal de certidão a reconferir.",
+          "leitura_anterior": "Lourenço Soares; óleos em 14/02/1872; batismo doméstico por perigo de vida; nascimento em 12/01/1872; Lourenço Soares, almocreve, e Ana Nunes Dias, fiadeira. Continua na imagem 174; nota marginal de certidão a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0174-e-01",
+          "imagem": "m0174",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 7,
+          "leitura_parcial": "Ana Joaquina; batismo em 18/02/1872; nascimento em 13/02/1872; António Faustino, lavrador, natural de Vila Boa, e Maria Fernandes Ruço, fiadeira. Continua na imagem 175.",
+          "leitura_anterior": "Ana Joaquina; batismo em 18/02/1872; nascimento em 13/02/1872; António Faustino, lavrador, natural de Vila Boa, e Maria Fernandes Ruço, fiadeira. Continua na imagem 175.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0175-e-01",
+          "imagem": "m0175",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 8,
+          "leitura_parcial": "Maria dos Anjos Garcia; batismo em 03/03/1872; nascimento em 25/02/1872; filha natural de José Garcia Pereiro, tecelão, e Maria Garcia das Tábuas, fiadeira. Continua na imagem 176; reconferir nomes e declaração de filiação.",
+          "leitura_anterior": "Maria dos Anjos Garcia; batismo em 03/03/1872; nascimento em 25/02/1872; filha natural de José Garcia Pereiro, tecelão, e Maria Garcia das Tábuas, fiadeira. Continua na imagem 176; reconferir nomes e declaração de filiação.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0176-e-01",
+          "imagem": "m0176",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "Bárbara Rabata; batismo em 10/03/1872; nascimento em 03/03/1872; José Rabato, jornaleiro, e Maria José Fernandes, fiadeira. Continua na imagem 177.",
+          "leitura_anterior": "Bárbara Rabata; batismo em 10/03/1872; nascimento em 03/03/1872; José Rabato, jornaleiro, e Maria José Fernandes, fiadeira. Continua na imagem 177.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0177-e-01",
+          "imagem": "m0177",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "José Garcia Torzeiro; batismo em 17/03/1872; nascimento em 08/03/1872; José Garcia Torzeiro, almocreve, e Maria Martins, fiadeira.",
+          "leitura_anterior": "José Garcia Torzeiro; batismo em 17/03/1872; nascimento em 08/03/1872; José Garcia Torzeiro, almocreve, e Maria Martins, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0178-e-01",
+          "imagem": "m0178",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 11,
+          "leitura_parcial": "Luísa Gonçalves Antão; batismo em 17/03/1872; nascimento em 11/03/1872; Manuel Gonçalves Antão, lavrador, e Maria Marcos, fiadeira.",
+          "leitura_anterior": "Luísa Gonçalves Antão; batismo em 17/03/1872; nascimento em 11/03/1872; Manuel Gonçalves Antão, lavrador, e Maria Marcos, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0178-e-02",
+          "imagem": "m0178",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Elvira Lourença; batismo em 24/03/1872; nascimento em 18/03/1872; Manuel Lourenço, jornaleiro, e Luísa Luís, fiadeira. Continua na imagem 179; último apelido paterno a reconferir; padrinho representado por procurador.",
+          "leitura_anterior": "Elvira Lourença; batismo em 24/03/1872; nascimento em 18/03/1872; Manuel Lourenço, jornaleiro, e Luísa Luís, fiadeira. Continua na imagem 179; último apelido paterno a reconferir; padrinho representado por procurador.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0179-e-01",
+          "imagem": "m0179",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 13,
+          "leitura_parcial": "Isabel Maria Gonçalves Ambrósia; batismo em 24/03/1872; nascimento em 18/03/1872; Domingos Gonçalves Ambrósio, jornaleiro, e Luísa Lourença, fiadeira. Continua na imagem 180.",
+          "leitura_anterior": "Isabel Maria Gonçalves Ambrósia; batismo em 24/03/1872; nascimento em 18/03/1872; Domingos Gonçalves Ambrósio, jornaleiro, e Luísa Lourença, fiadeira. Continua na imagem 180.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0180-e-01",
+          "imagem": "m0180",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 14,
+          "leitura_parcial": "Isabel Garcia da Lavrina; batismo em 01/04/1872; nascimento em 19/03/1872; Manuel Garcia da Lavrina, jornaleiro, e Eufémia Gonçalves Garrida, tecedeira. Continua na imagem 181.",
+          "leitura_anterior": "Isabel Garcia da Lavrina; batismo em 01/04/1872; nascimento em 19/03/1872; Manuel Garcia da Lavrina, jornaleiro, e Eufémia Gonçalves Garrida, tecedeira. Continua na imagem 181.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0181-e-01",
+          "imagem": "m0181",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 15,
+          "leitura_parcial": "Isabel Nunes Mateus; batismo em 01/04/1872; nascimento em 17/03/1872; Manuel Nunes Mateus, almocreve, e Ana Gonçalves Ambrósia, fiadeira.",
+          "leitura_anterior": "Isabel Nunes Mateus; batismo em 01/04/1872; nascimento em 17/03/1872; Manuel Nunes Mateus, almocreve, e Ana Gonçalves Ambrósia, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0181-e-02",
+          "imagem": "m0181",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 16,
+          "leitura_parcial": "Fernando Nunes do Gabriel; batismo em 07/04/1872; nascimento em 06/03/1872; José Nunes do Gabriel, lavrador, e Catarina Carrilha, fiadeira. Continua na imagem 182.",
+          "leitura_anterior": "Fernando Nunes do Gabriel; batismo em 07/04/1872; nascimento em 06/03/1872; José Nunes do Gabriel, lavrador, e Catarina Carrilha, fiadeira. Continua na imagem 182.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0182-e-01",
+          "imagem": "m0182",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 17,
+          "leitura_parcial": "Manuel Rodrigues; batismo em 07/04/1872; nascimento em 30/03/1872; João Rodrigues, almocreve, e Maria Pereira, fiadeira. Continua na imagem 183.",
+          "leitura_anterior": "Manuel Rodrigues; batismo em 07/04/1872; nascimento em 30/03/1872; João Rodrigues, almocreve, e Maria Pereira, fiadeira. Continua na imagem 183.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0183-e-01",
+          "imagem": "m0183",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 18,
+          "leitura_parcial": "Manuel Dias; batismo em 18/04/1872; nascimento em 14/04/1872; José Dias, jornaleiro, e Isabel Garcia, fiadeira.",
+          "leitura_anterior": "Manuel Dias; batismo em 18/04/1872; nascimento em 14/04/1872; José Dias, jornaleiro, e Isabel Garcia, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0184-e-01",
+          "imagem": "m0184",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "Isabel da Piedade Marcos; batismo em 30/04/1872; nascimento em 25/04/1872; José Marcos, jornaleiro, e Sofia Isabel Manso, fiadeira. Nomes a reconferir em ampliação.",
+          "leitura_anterior": "Isabel da Piedade Marcos; batismo em 30/04/1872; nascimento em 25/04/1872; José Marcos, jornaleiro, e Sofia Isabel Manso, fiadeira. Nomes a reconferir em ampliação.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0184-e-02",
+          "imagem": "m0184",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 20,
+          "leitura_parcial": "José Nunes Torzeiro; batismo em 30/04/1872; continua na imagem 185. Nascimento em 22/04/1872; Joaquim Nunes Torzeiro, jornaleiro, e Maria Antónia Nunes, fiadeira. Continua na imagem 185.",
+          "leitura_anterior": "José Nunes Torzeiro; batismo em 30/04/1872; continua na imagem 185.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "metodo": "Revisão visual dirigida de vinte documentos de 1872, m0185-e-01 a m0200-e-01, com continuações e fecho do último reconferidos até m0201. Dez promovidos e dez mantidos pendentes. Preservados 88 confirmados e 457 entradas fora do lote. Dez nascimentos expressos estruturados; batismo do n.º 30 distinguido de óleos, texto cancelado de m0196 não integrado. Numeração original emendada e IDs preservados, incluindo dois documentos inicialmente numerados 39. Sem fusões de identidades ou cópia de originais.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00003-m0185-e-01",
+          "imagem": "m0185",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 21,
+          "leitura_parcial": "Isabel Maria Garcia; batismo em 12/05/1872; nascimento em 04/05/1872; José Garcia Pereira, almocreve, e Isabel Martins, fiadeira. Continua na imagem 186.",
+          "leitura_anterior": "Isabel Maria Garcia; batismo em 12/05/1872; nascimento em 04/05/1872; José Garcia Pereira, almocreve, e Isabel Martins, fiadeira. Continua na imagem 186.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0186-e-01",
+          "imagem": "m0186",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 22,
+          "leitura_parcial": "Manuel Monteiro; suprimento em 15/05/1872 por sentença do juízo de direito; batismo anterior por todo o mês de abril de 1810, ano a reconferir em ampliação; Patrício Monteiro, carpinteiro, e Rita Rodrigues, fiadeira. Continua na imagem 187; não atribuir nascimento em 1872.",
+          "leitura_anterior": "Manuel Monteiro; suprimento em 15/05/1872 por sentença do juízo de direito; batismo anterior por todo o mês de abril de 1810, ano a reconferir em ampliação; Patrício Monteiro, carpinteiro, e Rita Rodrigues, fiadeira. Continua na imagem 187; não atribuir nascimento em 1872.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0187-e-01",
+          "imagem": "m0187",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 23,
+          "leitura_parcial": "Isabel Maria Gonçalves Rabata, terceira; batismo em 23/05/1872; nascimento em 20/05/1872; Sebastião Gonçalves Rabato, jornaleiro, e Maria Gomes, fiadeira. Apelidos a reconferir.",
+          "leitura_anterior": "Isabel Maria Gonçalves Rabata, terceira; batismo em 23/05/1872; nascimento em 20/05/1872; Sebastião Gonçalves Rabato, jornaleiro, e Maria Gomes, fiadeira. Apelidos a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0188-e-01",
+          "imagem": "m0188",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 24,
+          "leitura_parcial": "Maria dos Anjos; batismo em 30/05/1872; nascimento em 22/05/1872; Manuel Gonçalves Viegas, almocreve, e Ana Nunes Rabata, fiadeira.",
+          "leitura_anterior": "Maria dos Anjos; batismo em 30/05/1872; nascimento em 22/05/1872; Manuel Gonçalves Viegas, almocreve, e Ana Nunes Rabata, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0188-e-02",
+          "imagem": "m0188",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 25,
+          "leitura_parcial": "António José Lavareda; batismo em 02/06/1872; nascimento em 31/05/1872; José Lavareda Pereira, lavrador, e Ana Fernandes, fiadeira. Continua na imagem 189; averbamentos extensos de casamento/óbito a ampliar.",
+          "leitura_anterior": "António José Lavareda; batismo em 02/06/1872; nascimento em 31/05/1872; José Lavareda Pereira, lavrador, e Ana Fernandes, fiadeira. Continua na imagem 189; averbamentos extensos de casamento/óbito a ampliar.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0189-e-01",
+          "imagem": "m0189",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 26,
+          "leitura_parcial": "José Luís Carrilho; batismo em 13/06/1872; nascimento em 12/06/1872; Manuel Carrilho Quintino, lavrador, e Maria Luísa, fiadeira. Continua na imagem 190.",
+          "leitura_anterior": "José Luís Carrilho; batismo em 13/06/1872; nascimento em 12/06/1872; Manuel Carrilho Quintino, lavrador, e Maria Luísa, fiadeira. Continua na imagem 190.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0190-e-01",
+          "imagem": "m0190",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 27,
+          "leitura_parcial": "José Mansotelo; batismo em 16/06/1872; nascimento em 07/06/1872; Lourenço Mansotelo, almocreve, e Maria Martins André, fiadeira. Continua na imagem 191; apelido paterno a reconferir.",
+          "leitura_anterior": "José Mansotelo; batismo em 16/06/1872; nascimento em 07/06/1872; Lourenço Mansotelo, almocreve, e Maria Martins André, fiadeira. Continua na imagem 191; apelido paterno a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0191-e-01",
+          "imagem": "m0191",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 28,
+          "leitura_parcial": "Maria Isabel Viegas; batismo em 24/06/1872; nascimento em 19/06/1872; Manuel Martins Viegas, carpinteiro, e Luísa Rodrigues, tecedeira.",
+          "leitura_anterior": "Maria Isabel Viegas; batismo em 24/06/1872; nascimento em 19/06/1872; Manuel Martins Viegas, carpinteiro, e Luísa Rodrigues, tecedeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0192-e-01",
+          "imagem": "m0192",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 29,
+          "leitura_parcial": "Amélia Garcia de Matos; batismo em 30/06/1872; nascimento em 13/06/1872; Joaquim Garcia de Matos, jornaleiro, e Isabel Gonçalves Garrida, fiadeira.",
+          "leitura_anterior": "Amélia Garcia de Matos; batismo em 30/06/1872; nascimento em 13/06/1872; Joaquim Garcia de Matos, jornaleiro, e Isabel Gonçalves Garrida, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0192-e-02",
+          "imagem": "m0192",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 30,
+          "leitura_parcial": "Manuel Lourenço Logrado; óleos em 14/07/1872; continua na imagem 193. Nascimento em 08/07/1872; Manuel Lourenço Logrado, jornaleiro, e Maria Garcia Pereira, fiadeira. Continua na imagem 193.",
+          "leitura_anterior": "Manuel Lourenço Logrado; óleos em 14/07/1872; continua na imagem 193.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0193-e-01",
+          "imagem": "m0193",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 31,
+          "leitura_parcial": "José Carrilho; óleos em 14/07/1872; batismo doméstico por perigo de vida; nascimento em 06/07/1872; Bernardo Carrilho, jornaleiro, e Ana Pires Jantinha, fiadeira. Continua na imagem 194; apelido materno a reconferir.",
+          "leitura_anterior": "José Carrilho; óleos em 14/07/1872; batismo doméstico por perigo de vida; nascimento em 06/07/1872; Bernardo Carrilho, jornaleiro, e Ana Pires Jantinha, fiadeira. Continua na imagem 194; apelido materno a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0194-e-01",
+          "imagem": "m0194",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 32,
+          "leitura_parcial": "Maria Isabel Nunes Dias; batismo em 14/07/1872; nascimento em 09/07/1872; Domingos Nunes Dias, lavrador, e Ana Gomes, fiadeira.",
+          "leitura_anterior": "Maria Isabel Nunes Dias; batismo em 14/07/1872; nascimento em 09/07/1872; Domingos Nunes Dias, lavrador, e Ana Gomes, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0195-e-01",
+          "imagem": "m0195",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 33,
+          "leitura_parcial": "Isabel Lourença Egas; batismo em 21/07/1872; nascimento em 09/07/1872; José Lourenço Egas, jornaleiro, e Isabel Martins Viegas, tecedeira.",
+          "leitura_anterior": "Isabel Lourença Egas; batismo em 21/07/1872; nascimento em 09/07/1872; José Lourenço Egas, jornaleiro, e Isabel Martins Viegas, tecedeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0195-e-02",
+          "imagem": "m0195",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 34,
+          "leitura_parcial": "João Martins; batismo em 04/08/1872; nascimento em 26/07/1872; Manuel Martins, jornaleiro, e Maria Leontina Escalha, fiadeira. Continua na imagem 196; apelido materno a reconferir.",
+          "leitura_anterior": "João Martins; batismo em 04/08/1872; nascimento em 26/07/1872; Manuel Martins, jornaleiro, e Maria Leontina Escalha, fiadeira. Continua na imagem 196; apelido materno a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0196-e-01",
+          "imagem": "m0196",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 35,
+          "leitura_parcial": "Joaquim Manuel Antunes; início de assento de óleos de 08/08/1872, riscado/incompleto. Remissão marginal para assento de 1885, n.º 41, a reconferir. Preservar como entrada pendente e não integrar o texto cancelado.",
+          "leitura_anterior": "Joaquim Manuel Antunes; início de assento de óleos de 08/08/1872, riscado/incompleto. Remissão marginal para assento de 1885, n.º 41, a reconferir. Preservar como entrada pendente e não integrar o texto cancelado.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0197-e-01",
+          "imagem": "m0197",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 36,
+          "leitura_parcial": "Maria dos Anjos Gonçalves Garrida; batismo em 18/08/1872; nascimento em 09/08/1872; Manuel Gonçalves Garrido, jornaleiro, e Ana Pires, fiadeira.",
+          "leitura_anterior": "Maria dos Anjos Gonçalves Garrida; batismo em 18/08/1872; nascimento em 09/08/1872; Manuel Gonçalves Garrido, jornaleiro, e Ana Pires, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0197-e-02",
+          "imagem": "m0197",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 37,
+          "leitura_parcial": "Bernardo Antunes, segundo deste nome; batismo em 15/09/1872; nascimento em 08/09/1872; João Antunes, lavrador, e Maria Gomes, fiadeira. Continua na imagem 198; número marginal emendado a reconferir.",
+          "leitura_anterior": "Bernardo Antunes, segundo deste nome; batismo em 15/09/1872; nascimento em 08/09/1872; João Antunes, lavrador, e Maria Gomes, fiadeira. Continua na imagem 198; número marginal emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0198-e-01",
+          "imagem": "m0198",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 38,
+          "leitura_parcial": "Manuel Garcia; óleos em 15/09/1872; batismo doméstico por perigo de vida; nascimento em 10/09/1872; Manuel Garcia, jornaleiro, e Maria Marcos Afeita, fiadeira. Continua na imagem 199; apelido materno e numeração a reconferir.",
+          "leitura_anterior": "Manuel Garcia; óleos em 15/09/1872; batismo doméstico por perigo de vida; nascimento em 10/09/1872; Manuel Garcia, jornaleiro, e Maria Marcos Afeita, fiadeira. Continua na imagem 199; apelido materno e numeração a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0199-e-01",
+          "imagem": "m0199",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 39,
+          "leitura_parcial": "Maria dos Anjos Nunes; batismo em 04/10/1872; nascimento em 07/09/1872; José Nunes, almocreve, e Isabel Moreira, fiadeira. Continua na imagem 200; numeração marginal emendada e sequência cronológica a reconferir.",
+          "leitura_anterior": "Maria dos Anjos Nunes; batismo em 04/10/1872; nascimento em 07/09/1872; José Nunes, almocreve, e Isabel Moreira, fiadeira. Continua na imagem 200; numeração marginal emendada e sequência cronológica a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0200-e-01",
+          "imagem": "m0200",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 39,
+          "leitura_parcial": "José Luís Nunes Torzeiro; batismo em 22/09/1872; nascimento em 15/09/1872; Manuel Nunes Torzeiro, lavrador, e Teresa Martins, tecedeira. Continua na imagem 201; número marginal parece 39 emendado, não renumerar por inferência.",
+          "leitura_anterior": "José Luís Nunes Torzeiro; batismo em 22/09/1872; nascimento em 15/09/1872; Manuel Nunes Torzeiro, lavrador, e Teresa Martins, tecedeira. Continua na imagem 201; número marginal parece 39 emendado, não renumerar por inferência.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "metodo": "Revisão visual dirigida dos 21 documentos finais de 1872, n.os iniciais 40–60, m0201-e-01 a m0215-e-01, incluindo continuações. Catorze promovidos e sete mantidos pendentes, com 14 nascimentos expressos estruturados. Preservados 98 confirmados anteriores e 456 entradas fora do lote. Fecho em m0201 do pendente imediatamente anterior reconferido sem promoção; snapshot original desse documento no lote anterior. Concluída a passagem pelos 61 documentos de 1872: 36 confirmados e 25 pendentes. Numeração emendada e IDs preservados; sem fusões de identidades, sem ajustar datas à sequência, sem cópia de originais.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00003-m0201-e-01",
+          "imagem": "m0201",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 40,
+          "leitura_parcial": "Maria dos Anjos; óleos em 22/09/1872; nascimento em 04/09/1872; batismo doméstico anterior por perigo de vida; filha natural de Luísa Dias Antão Nunes, fiadeira, e pai incógnito. Nome materno e número marginal a reconferir.",
+          "leitura_anterior": "Maria dos Anjos; óleos em 22/09/1872; nascimento em 04/09/1872; batismo doméstico anterior por perigo de vida; filha natural de Luísa Dias Antão Nunes, fiadeira, e pai incógnito. Nome materno e número marginal a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0201-e-02",
+          "imagem": "m0201",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 41,
+          "leitura_parcial": "Isabel Corceira; batismo em 02/10/1872; nascimento em 30/09/1872; Manuel Corceiro, lavrador, e Maria Antónia Lúcia, fiadeira. Continua na imagem 202; apelido paterno e número emendado a reconferir.",
+          "leitura_anterior": "Isabel Corceira; batismo em 02/10/1872; nascimento em 30/09/1872; Manuel Corceiro, lavrador, e Maria Antónia Lúcia, fiadeira. Continua na imagem 202; apelido paterno e número emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0202-e-01",
+          "imagem": "m0202",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 42,
+          "leitura_parcial": "Maria dos Anjos Soares; batismo em 20/10/1872; nascimento em 14/10/1872; João Soares, lavrador, e Maria Garcia de Oliveira, fiadeira. Continua na imagem 203.",
+          "leitura_anterior": "Maria dos Anjos Soares; batismo em 20/10/1872; nascimento em 14/10/1872; João Soares, lavrador, e Maria Garcia de Oliveira, fiadeira. Continua na imagem 203.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0203-e-01",
+          "imagem": "m0203",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 43,
+          "leitura_parcial": "João Manso; batismo em 20/10/1872; nascimento em 11/10/1872; João Manso, jornaleiro, e Ana Martins Amador, fiadeira. Continua na imagem 204; numeração emendada a reconferir.",
+          "leitura_anterior": "João Manso; batismo em 20/10/1872; nascimento em 11/10/1872; João Manso, jornaleiro, e Ana Martins Amador, fiadeira. Continua na imagem 204; numeração emendada a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0204-e-01",
+          "imagem": "m0204",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 44,
+          "leitura_parcial": "Alexandre dos Anjos Rabato; batismo em 20/10/1872; nascimento em 14/10/1872; Bonifácio Rabato, lavrador, e Maria de Carvalho, fiadeira. Número marginal a reconferir.",
+          "leitura_anterior": "Alexandre dos Anjos Rabato; batismo em 20/10/1872; nascimento em 14/10/1872; Bonifácio Rabato, lavrador, e Maria de Carvalho, fiadeira. Número marginal a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0204-e-02",
+          "imagem": "m0204",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 45,
+          "leitura_parcial": "Manuel Gomes; suprimento em 28/10/1872 por determinação do juízo de direito; nascimento em 12/12/1847 e batismo cerca de 20/12/1847, leitura provisória; José Gomes, jornaleiro, e Maria Luís, fiadeira. Continua na imagem 205; datas e número marginal a reconferir em ampliação.",
+          "leitura_anterior": "Manuel Gomes; suprimento em 28/10/1872 por determinação do juízo de direito; nascimento em 12/12/1847 e batismo cerca de 20/12/1847, leitura provisória; José Gomes, jornaleiro, e Maria Luís, fiadeira. Continua na imagem 205; datas e número marginal a reconferir em ampliação.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0205-e-01",
+          "imagem": "m0205",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 46,
+          "leitura_parcial": "Isabel dos Fernandes; batismo em 28/10/1872; nascimento em 02/02/1872; Domingos Antunes Lopes, lavrador, e Maria Pires, fiadeira. Continua na imagem 206; apelidos e número marginal a reconferir.",
+          "leitura_anterior": "Isabel dos Fernandes; batismo em 28/10/1872; nascimento em 02/02/1872; Domingos Antunes Lopes, lavrador, e Maria Pires, fiadeira. Continua na imagem 206; apelidos e número marginal a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0206-e-01",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 47,
+          "leitura_parcial": "Maria de Carvalho; batismo em 28/10/1872; nascimento em 25/10/1872; João de Carvalho, lavrador, e Isabel Gomes, fiadeira. Número marginal a reconferir.",
+          "leitura_anterior": "Maria de Carvalho; batismo em 28/10/1872; nascimento em 25/10/1872; João de Carvalho, lavrador, e Isabel Gomes, fiadeira. Número marginal a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0207-e-01",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 48,
+          "leitura_parcial": "Manuel Gonçalves de Matos; batismo em 10/11/1872; nascimento em 05/11/1872; Luís Gonçalves de Matos, lavrador, e Maria Martins, fiadeira. Número marginal emendado a reconferir.",
+          "leitura_anterior": "Manuel Gonçalves de Matos; batismo em 10/11/1872; nascimento em 05/11/1872; Luís Gonçalves de Matos, lavrador, e Maria Martins, fiadeira. Número marginal emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0207-e-02",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 49,
+          "leitura_parcial": "José Martins, júnior; batismo em 17/11/1872; nascimento em 13/11/1872; Manuel Martins Júnior, lavrador, e Maria Gonçalves, fiadeira. Continua na imagem 208; número marginal emendado a reconferir.",
+          "leitura_anterior": "José Martins, júnior; batismo em 17/11/1872; nascimento em 13/11/1872; Manuel Martins Júnior, lavrador, e Maria Gonçalves, fiadeira. Continua na imagem 208; número marginal emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0208-e-01",
+          "imagem": "m0208",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 50,
+          "leitura_parcial": "Isabel Pereira; batismo em 17/11/1872; nascimento em 11/11/1872; João Pereiro, pedreiro, e Maria Martins Viegas, fiadeira. Número marginal emendado a reconferir.",
+          "leitura_anterior": "Isabel Pereira; batismo em 17/11/1872; nascimento em 11/11/1872; João Pereiro, pedreiro, e Maria Martins Viegas, fiadeira. Número marginal emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0209-e-01",
+          "imagem": "m0209",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 51,
+          "leitura_parcial": "Isabel Martins; batismo em 24/11/1872; nascimento em 17/11/1872; Manuel Martins Júnior, lavrador, e Maria Fernandes, fiadeira. Número marginal emendado a reconferir.",
+          "leitura_anterior": "Isabel Martins; batismo em 24/11/1872; nascimento em 17/11/1872; Manuel Martins Júnior, lavrador, e Maria Fernandes, fiadeira. Número marginal emendado a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0209-e-02",
+          "imagem": "m0209",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 52,
+          "leitura_parcial": "Maria Martins Viegas; batismo em 24/11/1872; nascimento em 12/11/1872; José Martins Viegas, jornaleiro, e Isabel Soares, fiadeira. Continua na imagem 210; sexo emendado no corpo e número marginal a reconferir.",
+          "leitura_anterior": "Maria Martins Viegas; batismo em 24/11/1872; nascimento em 12/11/1872; José Martins Viegas, jornaleiro, e Isabel Soares, fiadeira. Continua na imagem 210; sexo emendado no corpo e número marginal a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0210-e-01",
+          "imagem": "m0210",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 53,
+          "leitura_parcial": "Maria Martins Nicolau; batismo em 17/12/1872; nascimento em 08/12/1872; Hilário Martins Nicolau, tecelão, e Maria Nunes Dias, tecedeira. Continua na imagem 211.",
+          "leitura_anterior": "Maria Martins Nicolau; batismo em 17/12/1872; nascimento em 08/12/1872; Hilário Martins Nicolau, tecelão, e Maria Nunes Dias, tecedeira. Continua na imagem 211.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0211-e-01",
+          "imagem": "m0211",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 54,
+          "leitura_parcial": "Ana Martins Lavrador; batismo em 17/12/1872; nascimento em 10/12/1872; Manuel Martins Lavrador, almocreve, e Ana Garcia, fiadeira.",
+          "leitura_anterior": "Ana Martins Lavrador; batismo em 17/12/1872; nascimento em 10/12/1872; Manuel Martins Lavrador, almocreve, e Ana Garcia, fiadeira.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0211-e-02",
+          "imagem": "m0211",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 55,
+          "leitura_parcial": "Maria dos Anjos Martins Mateus; batismo em 20/12/1872; nascimento em 09/12/1872; José Martins Mateus, jornaleiro, e Rosa Rabata, fiadeira. Continua na imagem 212.",
+          "leitura_anterior": "Maria dos Anjos Martins Mateus; batismo em 20/12/1872; nascimento em 09/12/1872; José Martins Mateus, jornaleiro, e Rosa Rabata, fiadeira. Continua na imagem 212.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0212-e-01",
+          "imagem": "m0212",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 56,
+          "leitura_parcial": "Brazina Gonçalves Antónia; batismo em 22/12/1872; nascimento em 10/12/1872; José Gonçalves António, jornaleiro, e Maria Vas, fiadeira. Continua na imagem 213; nomes a reconferir.",
+          "leitura_anterior": "Brazina Gonçalves Antónia; batismo em 22/12/1872; nascimento em 10/12/1872; José Gonçalves António, jornaleiro, e Maria Vas, fiadeira. Continua na imagem 213; nomes a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0213-e-01",
+          "imagem": "m0213",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 57,
+          "leitura_parcial": "Luísa Nunes da Felicidade; batismo em 25/12/1872; nascimento em 17/12/1872; Manuel Francisco das Furnelhas, lavrador, e Ana Gomes, fiadeira. Continua na imagem 214.",
+          "leitura_anterior": "Luísa Nunes da Felicidade; batismo em 25/12/1872; nascimento em 17/12/1872; Manuel Francisco das Furnelhas, lavrador, e Ana Gomes, fiadeira. Continua na imagem 214.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0214-e-01",
+          "imagem": "m0214",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 58,
+          "leitura_parcial": "Luísa Martins Vascolis; batismo em 25/12/1872; nascimento em 18/12/1872; João Gonçalves Vascolis, jornaleiro, e Isabel Martins, fiadeira. Apelidos marginais e paternos a reconferir.",
+          "leitura_anterior": "Luísa Martins Vascolis; batismo em 25/12/1872; nascimento em 18/12/1872; João Gonçalves Vascolis, jornaleiro, e Isabel Martins, fiadeira. Apelidos marginais e paternos a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0214-e-02",
+          "imagem": "m0214",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 59,
+          "leitura_parcial": "Leonor Antunes; batismo em 25/12/1872; nascimento em 19/12/1872; José Antunes, jornaleiro, e Maria Martins Escaldina, tecedeira. Continua na imagem 215; apelido materno a reconferir.",
+          "leitura_anterior": "Leonor Antunes; batismo em 25/12/1872; nascimento em 19/12/1872; José Antunes, jornaleiro, e Maria Martins Escaldina, tecedeira. Continua na imagem 215; apelido materno a reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00003-m0215-e-01",
+          "imagem": "m0215",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 60,
+          "leitura_parcial": "Isabel Garcia; batismo em 25/12/1872; nascimento em 18/12/1872; Domingos Garcia, jornaleiro, e Maria Antónia, fiadeira.",
+          "leitura_anterior": "Isabel Garcia; batismo em 25/12/1872; nascimento em 18/12/1872; Domingos Garcia, jornaleiro, e Maria Antónia, fiadeira.",
           "duvidas": [
             "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
           ]

@@ -1,10 +1,10 @@
-# Livro 00003 — inventário completo; retomar revisão em m0169-e-01
+# Livro 00003 — inventário completo; retomar revisão em m0219-e-01
 
-Atualizado em 29/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
+Atualizado em 30/11/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Transcrição: `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`.
 
 ## Estado e próxima revisão
 
-Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, 76 confirmadas e 401 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: continuar a revisão ampliada em m0169-e-01, n.º 1 de 1872, Maria da Piedade**. Não repetir confirmados nem os 50 casos já revistos e ainda pendentes sem nova evidência. Não abrir um livro seguinte sem orientação.
+Examinadas **todas as 454 imagens**, m0001–m0454: **477 entradas, 112 confirmadas e 365 pendentes**. Inventário inicial completo de 1870–1876: 65, 61, 61, 58, 84, 67 e 81 entradas respetivamente. As entradas contam documentos: o n.º 16 de 1875 contém duas crianças. **Próximo trabalho: continuar a revisão ampliada em m0219-e-01, n.º 1 de 1873, José Augusto**. Não repetir confirmados nem os 75 casos já revistos e ainda pendentes sem nova evidência. Não abrir um livro seguinte sem orientação.
 
 Em 29/11/2026 revistos 20 pendentes, m0007-e-02 ao n.º 22 de m0027, incluindo continuações até m0028: **12 promovidos e oito ainda pendentes**. Doze nascimentos expressos estruturados; sem identidades inferidas. Os dois confirmados anteriores e 457 entradas fora do lote ficaram intactos. Histórico integral em `revisoes`.
 
@@ -40,11 +40,11 @@ m0001 capa; m0002–m0004 guardas; m0005 abertura de 1870, datada de 01/01/1870;
 
 Originais apenas de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
 
-Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Recortes da revisão atual: `/tmp/n3-N-revS.jpg` (N 8, 10–70 e 81–157, S 0/1). Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
+Reutilizar `/tmp/n3-N.jpg` (N inteiro, 1–454) e `/tmp/n3-N-cropS.jpg` (N 7–9, S 0/1), se ainda existirem. Recortes da revisão atual: `/tmp/n3-N-revS.jpg` (N 8, 10–70, 81–157 e 169–215, S 0/1). Criar apenas os recortes necessários. Não copiar originais nem pré-visualizações para o repositório. Ler este ponto de retoma e o trecho necessário do JSON, sem recarregar todos os livros.
 
 ## Integração e verificações
 
-Conjunto dos sete livros: 5392 entradas, 2575 confirmadas/2817 pendentes; suplemento 7561 pessoas/2514 núcleos. Aplicação: 29 768 pessoas/11 767 famílias; cache 71. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
+Conjunto dos sete livros: 5392 entradas, 2611 confirmadas/2781 pendentes; suplemento 7669 pessoas/2550 núcleos. Aplicação: 29 876 pessoas/11 803 famílias; cache 72. 00002 tem inventário completo, 502 entradas, três confirmadas/499 pendentes; ver `docs/RETOMAR_00002.md`. B1–B4 e 00001 preservados.
 
 Após cada lote, gerar dados/GEDCOM/relatório; conferir `scripts/gerar_assentos_s8.py --check`, os testes existentes, `scripts/validar_design.py` e `git diff --check`. Preservar a base, o prefixo dos seis livros anteriores e os confirmados existentes por ID (a ordem documental pode deslocar índices do 00003); verificar reciprocidade das famílias do suplemento e carregamento duplo. Atualizar este ponto, commit e push, acompanhar Pages.
 
@@ -59,3 +59,12 @@ N.os 21–40 de 1871: 20 revistos, 11 promovidos e nove pendentes. Preservados 5
 N.os 41–61 de 1871: 21 revistos, 13 promovidos e oito pendentes; preservados 63 confirmados e 456 entradas fora do lote. Corrigidos pai José Vas no n.º 48 e mãe Maria Ana no n.º 52. Pendentes n.os 45 e 50 por batismo doméstico sem data; 47 por data histórica aproximada; 55 por rasura no dia do nascimento; 57 por dia do batismo; 58–60 por complementos de nomes. N.º 59: nascimento revisto 01/12, antes 15/12, pai José Martins Viegas, antes Egas. Histórico integral no JSON. Passagem dirigida de 1871 concluída: 38 confirmados/23 pendentes. Livro: 124 documentos com campos essenciais revistos, 74 promoções e 50 pendentes revistos, além dos dois confirmados iniciais.
 
 Continuação completa n.os 21–61: 41 snapshots preservados, 436 entradas fora do lote e 52 confirmados anteriores intactos; acrescentadas 72 pessoas e 24 núcleos. Gerador e `--check` OK; 11 testes existentes OK; design sem violações/avisos; dados anteriores completos, relações familiares recíprocas e carregamento duplo OK; `git diff --check` limpo. Pages do commit anterior `26897b10` concluído com sucesso (execução 46288913939). Publicação desta continuação segue após estes controlos.
+
+
+Revisão de 1872 concluída em 30/11/2026: 61 documentos, n.os 1–60 com repetição do n.º 39, m0169–m0215, incluindo continuações. Três lotes de 20, 20 e 21 documentos; 36 promoções e 25 pendentes. Preservados todos os 61 snapshots originais, os 76 confirmados anteriores e as 416 entradas fora de 1872. Acrescentadas 108 pessoas, 36 núcleos e 36 nascimentos expressos. Livro: 185 revisões dirigidas, 110 promoções e 75 pendentes revistos, além dos dois confirmados iniciais.
+
+Correções de 1872: n.º 7 apenas Ana no corpo; n.º 12 mãe Leonor Nunes; n.º 15 pai Manuel Pinto e nascimento 15/03; n.º 16 batismo 01/04 e nascimento 18/03; n.º 25 pais Manuel Lourenço Logrado/Ana Fernandes Gancha; n.º 30 é batismo solene, não óleos; n.º 34 mãe Maria Martins Escolástica; n.º 44 pais Bonifácio Rabelo/Maria Carrilha; n.º 46 batismo 28/11 e nascimento 16/10; n.º 50 nascimento 11/09; n.º 52 batismo 24/12; n.º 56 Brazina, pai José Gonçalves Ambrósio; n.º 59 mãe Maria Martins Vas. Sem corrigir datas pela ordem da sequência, acrescentar apelidos marginais ou fundir pessoas.
+
+Pendentes de 1872: n.os 3, 4, 6, 31, 38 e 40 por óleos sem data segura do batismo doméstico (40 também pai incógnito); 8 e 29 por anos divergentes; 22 e 45 por suprimentos antigos; 35 riscado/incompleto; 39 de m0199 por cronologia contraditória; 57 por sexo contraditório e nome paterno; restantes 10, 11, 14, 20, 23, 27, 33, segundo 39 (m0200), 41, 49, 51 e 58 por nomes/datas a esclarecer. Dúvidas específicas e leituras anteriores no JSON; não repetir sem nova evidência.
+
+Validação desta continuação: gerador e --check, 11 testes existentes, design, integridade dos snapshots e entradas anteriores, reciprocidade familiar, carregamento duplo e git diff --check. Pages do commit anterior 10670063 concluído com sucesso (execução 46324180953). Publicação desta continuação após os controlos; próximo documento m0219-e-01, n.º 1 de 1873.
