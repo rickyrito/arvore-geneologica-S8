@@ -1,35 +1,33 @@
-# Livro 00003 — retomar revisão em m0335-e-01, n.º 1 de 1875
+# Livro 00003 — retomar revisão em m0373-e-01, n.º 1 de 1876
 
 Atualizado em 30/11/2026. Comunicar em português. Livro `PT-ADGRD-PRQ-PSBG33-001-00003`, catálogo 11/01/1870–31/12/1876, 454 imagens. Repositório `/Users/ricardorito/dev/arvore-geneologica-leve`, branch `main`. Transcrição `fontes/S8/transcricoes/N00003-1870-1876.json`; IDs `S8-N00003-…`.
 
 ## Estado e continuação
 
-Inventário inicial completo de todas as imagens m0001–m0454: **477 entradas, 205 confirmadas e 272 pendentes**. Entradas por ano 1870–1876: 65, 61, 61, 58, 84, 67, 81. São documentos; o n.º 16 de 1875 contém duas crianças.
+Inventário inicial completo de todas as imagens m0001–m0454: **477 entradas, 244 confirmadas e 233 pendentes**. Entradas por ano 1870–1876: 65, 61, 61, 58, 84, 67, 81. São documentos; o n.º 16 de 1875 contém duas crianças.
 
-**Retomar em m0335-e-01, n.º 1 de 1875, Manuel** (primeira leitura: Manuel Afonso, Paulo Afonso/Isabel Martins da Fraga, batismo 10/01/1875 e nascimento 22/12/1874; tudo ainda por reconferir). Não repetir confirmados nem os **124 casos já revistos e ainda pendentes**, salvo nova evidência. Não abrir outro livro sem orientação.
+**Retomar em m0373-e-01, n.º 1 de 1876, Maria da Graça** (primeira leitura: José Dias/Luísa Gonçalves, batismo 16/01/1876 e nascimento 08/01/1876; tudo por reconferir). Não repetir confirmados nem os **152 casos já revistos e ainda pendentes**, salvo nova evidência. Não abrir outro livro sem orientação.
 
 Passagens dirigidas concluídas:
 
 - 1870, até n.º 65, continuações até m0070: 63 pendentes revistos, 36 promoções e 27 pendentes; mais dois confirmados iniciais preservados.
 - 1871, n.os 1–61, m0081–m0157: 61 revistos, 38 promoções e 23 pendentes.
 - 1872, n.os 1–60 com repetição do n.º 39, m0169–m0215: 61 revistos, 36 promoções e 25 pendentes. Numeração emendada preservada, sem mudar IDs.
-- 1873, n.os 1–58, m0219–m0261: 58 revistos, **35 promoções e 23 pendentes**, em três lotes de 20, 20 e 18 documentos (11/9, 12/8 e 12/6 confirmados/pendentes). Preservados os 58 snapshots originais, 112 confirmados anteriores e 419 entradas fora do ano. Acrescentadas 105 pessoas, 35 núcleos e 35 nascimentos expressos.
+- 1873, n.os 1–58, m0219–m0261: 58 revistos, 35 promoções e 23 pendentes.
+- 1874, n.os 1–84, m0267–m0329: 84 revistos, 58 promoções e 26 pendentes.
+- 1875, n.os 1–67, m0335–m0367: 67 revistos, **39 promoções e 28 pendentes**, em lotes de 20, 20 e 27 documentos (11/9, 13/7 e 15/12 confirmados/pendentes). Acrescentadas 117 pessoas, 39 núcleos e 39 nascimentos expressos. Preservados 67 snapshots, 205 confirmados anteriores e 410 entradas fora do ano.
 
-- 1874, n.os 1–84, m0267–m0329: 84 revistos, **58 promoções e 26 pendentes**, em lotes de 20, 20, 20 e 24 documentos (14/6, 13/7, 15/5 e 16/8 confirmados/pendentes). Acrescentadas 174 pessoas, 58 núcleos e 58 nascimentos expressos; preservados os 84 snapshots, os 147 confirmados anteriores e as 393 entradas fora de 1874.
+Total: **394 documentos com revisão dirigida, 242 promoções e 152 pendentes revistos**, além dos dois confirmados iniciais. Histórico integral em `revisoes` no JSON; não repetir aqui os detalhes anteriores.
 
-Total do livro: **327 documentos com revisão dirigida, 203 promoções e 124 pendentes revistos**, além dos dois confirmados iniciais. Histórico integral de leituras e estados anteriores em `revisoes` no JSON; detalhes dos lotes anteriores aí preservados, sem os repetir aqui.
+## Resultados e dúvidas de 1875
 
-## Resultados e dúvidas de 1874
+Nomes conforme o corpo, sem acrescentar apelidos marginais. Exemplos: n.º 2 nascimento 28/12/1874, batismo 05/01/1875; n.º 3 nascimento 09/01; n.º 6 batismo 28/01 e nascimento 20/01; n.º 13 mãe Ana Martins; n.º 18 pai Sebastião Gonçalves Martello; n.º 24 nascimento 29/04; n.º 27 batismo 06/06 e nascimento 31/05; n.º 30 nascimento 20/05, mês de maio expresso; n.º 44 pais Manuel Nunes de Marcos/Angélica Nunes; n.º 57 nome Maria dos Nunes no corpo; n.º 66 Piedade, segunda deste nome, sem fundir com outra pessoa.
 
-58 confirmados e 26 pendentes. Nomes e filiações corrigidos conforme o corpo, sem acrescentar apelidos marginais. Exemplos: n.º 1 batismo 11/01 e nascimento 31/12/1873; n.º 2 mãe Antónia Soares; n.º 17 mãe Leonor Louro e nascimento 12/03; n.º 28 mãe Maria Luís e nascimento 26/06; n.º 30 batismo 28/06; n.º 37 José Augusto, pais José Martins Nicolau/Maria Rabelha; n.º 39 pais Manuel Nunes Feijó/Ana Martins; n.º 41 Maria dos Anjos; n.º 42 Manuel; n.º 47 mãe Luísa Louro; n.º 56 pais José Nunes/Isabel Luís e batismo 10/09; n.º 58 nascimento 02/09; n.º 61 pai Domingos Martinho; n.º 62 pais António Faustino/Maria Fernandes Ruça; n.º 76 mãe Maria Nunes de Marcos; n.º 78 nascimento 12/12; n.º 84 Luísa, pais João Rodrigues/Maria Pereira. Detalhes e leituras iniciais no JSON.
+Pendentes, com dúvidas por campo no JSON:
 
-Pendentes, com dúvidas específicas no JSON:
-
-- N.os 3, 5, 8, 13, 16, 29, 31, 33, 43, 52, 54, 55, 57, 74 e 75: nomes ou complementos por esclarecer; n.º 52 também redação da data de nascimento.
-- N.º 25: dia do batismo emendado; n.º 65: ano da abertura emendado.
-- N.os 26, 36, 38 e 73: óleos/batismo doméstico ou nascimento não datados com segurança; n.º 26 também contradição cronológica. Não harmonizar datas.
-- N.os 9, 82 e 83: pai incógnito; n.º 83 também complemento do nome por reconferir.
-- N.os 70–71: extratos de 1855 redigidos em 18/11/1874. N.º 70 Isabel, batismo revisto 11/10/1855, não 05/08; n.º 71 Maria, batismo 28/08/1855. Nascimentos da primeira leitura não confirmados no corpo; não integrados.
+- N.os 1, 7, 8, 11, 15, 17, 21, 31, 36, 37, 39, 46, 52, 58, 59 e 62: grafias ou complementos dos nomes por esclarecer.
+- N.os 16, 25, 32, 42, 50, 55, 56, 60, 65 e 67: batismo doméstico sem data exata; n.º 32 também nascimento não expresso. N.º 16 contém João e António José, mantido como um documento. N.º 60 pai expressamente incógnito.
+- N.os 9–10: suprimentos antigos de 1850/1852, lavrados em fevereiro de 1875. N.º 9 mãe Filomena Nunes, antes Alexandrina; n.º 10 mãe Maria Rosa Nunes, antes Joana, e batismo declarado em alternativa como dia 12 ou 15 de setembro de 1852. Sem integração.
 
 ## Regras e marcos para evitar repetição
 
@@ -43,12 +41,12 @@ Páginas únicas, lado esquerda por convenção técnica. Ordem conta novos iní
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00003/`.
 
-Reutilizar `/tmp/n3-N.jpg` (N 1–454) e `/tmp/n3-N-revS.jpg` (N 8, 10–70, 81–157, 169–215 e **219–261, 267–329**, S 0/1), se existirem. Recortes específicos de 1873: `/tmp/n3-219-trecho.jpg`, `/tmp/n3-250-trecho.jpg`, `/tmp/n3-260-trecho.jpg`. Criar apenas os recortes necessários; não copiar imagens para o repositório. Helpers temporários: `/tmp/rever_n3_1874.py` e variantes `_b.py`, `_c.py`, `_d.py` (já executados; não repetir). Ler só este ponto e o trecho necessário do JSON.
+Reutilizar `/tmp/n3-N.jpg` (N 1–454) e `/tmp/n3-N-revS.jpg` (N 8, 10–70, 81–157, 169–215 e **219–261, 267–329, 335–367**, S 0/1), se existirem. Recortes específicos de 1873: `/tmp/n3-219-trecho.jpg`, `/tmp/n3-250-trecho.jpg`, `/tmp/n3-260-trecho.jpg`. Criar apenas os recortes necessários; não copiar imagens para o repositório. Helpers temporários de 1875: `/tmp/rever_n3_1875_a.py`, `_b.py`, `/tmp/corpo1875c.txt` (já executados; não repetir). Ler só este ponto e o trecho necessário do JSON.
 
 ## Integração, validação e publicação
 
-Sete livros: **5392 entradas, 2704 confirmadas e 2688 pendentes**. Suplemento: **7948 pessoas/2643 núcleos**. Aplicação: **30 155 pessoas/11 896 famílias**; cache **74**. Base 22 207/9253; B1–B4, 00001 e 00002 preservados.
+Sete livros: **5392 entradas, 2743 confirmadas e 2649 pendentes**. Suplemento: **8065 pessoas/2682 núcleos**. Aplicação: **30 272 pessoas/11 935 famílias**; cache **75**. Base 22 207/9253; B1–B4, 00001 e 00002 preservados.
 
 Gerar uma vez por continuação e verificar `scripts/gerar_assentos_s8.py --check`, 11 testes existentes, `scripts/validar_design.py`, `git diff --check`, snapshots e integridade dos dados anteriores, reciprocidade das famílias e carregamento duplo. Helper `/tmp/verificar_revisao_n3.js` compara com HEAD; adaptar contagens por lote. Gerador beneficia de `functools.lru_cache(maxsize=None)` aplicado a `normalizar` num lançador temporário, sem alterar código do projeto.
 
-Publicação autorizada explicitamente em 29/11/2026 para `rickyrito/arvore-geneologica-S8`, seguida das instruções de continuar: após validar, commit/push sem repetir autorização. Acompanhar Pages. Commit anterior **f455e201**, revisão de 1873, Pages concluído com sucesso (execução **46334734974**). Revisão de 1874 validada: gerador e --check OK; 11 testes OK; design sem violações/avisos; 84 snapshots exatos, 393 entradas externas e 147 confirmados preservados; dados anteriores íntegros, famílias recíprocas e carregamento duplo OK; git diff --check limpo. Segue para commit/push e verificação de Pages.
+Publicação autorizada explicitamente em 29/11/2026 para `rickyrito/arvore-geneologica-S8`, seguida das instruções de continuar: após validar, commit/push sem repetir autorização. Acompanhar Pages. Commit anterior **ab3ecb44**, revisão de 1874; Pages concluído com sucesso (execução **46392930149**). Revisão de 1875 validada: gerador e --check OK; 11 testes OK; design sem violações/avisos; 67 snapshots exatos, 410 entradas externas e 205 confirmados preservados; dados anteriores íntegros, famílias recíprocas e carregamento duplo OK; git diff --check limpo. Segue commit/push e acompanhamento de Pages.
