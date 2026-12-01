@@ -1,14 +1,14 @@
-# Livro 00004 — inventário preliminar até ao n.º 60
+# Livro 00004 — inventário preliminar completo
 
 Atualizado em 01/12/2026. Batismos do Soito, referência `PT/ADGRD/PRQ/PSBG33/001/00004`. O catálogo cobre 04/01/1877 a 29/12/1877 e reúne 38 imagens. [Catálogo e originais no Digitarq](https://digitarq.arquivos.pt/documentDetails/60b7925108d0417395f17dac5d4b1d7e) · [Originais no repositório](../fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004)
 
 ## Estado e retoma
 
-A leitura visual preliminar chegou a `m0033`, até ao fim do assento n.º 60. As imagens `m0001`–`m0006` contêm a capa, o termo de abertura e páginas sem assentos. O primeiro assento começa em `m0007`. Os termos repartidos entre imagens contam uma única vez.
+A leitura visual preliminar percorreu as 38 imagens. As imagens `m0001`–`m0006` contêm a capa, o termo de abertura e páginas sem assentos. O primeiro assento começa em `m0007`. O último, n.º 62, começa em `m0033` e termina em `m0034`, onde se lê também um visto posterior. `m0035` contém o termo de encerramento e `m0036`–`m0038` não contêm assentos. Os termos repartidos entre imagens contam uma única vez.
 
-Há **60 assentos inventariados**, dos quais 57 referem batismos de 1877. Em 58 leem-se datas de nascimento completas, uma data requer esclarecimento (n.º 46) e num caso a data de nascimento não está indicada (Maria dos Anjos, entre os n.os 4 e 6). Nos termos relativos a batismos de anos anteriores, a data do batismo fica distinta da data dos santos óleos ou da redação.
+Há **62 assentos inventariados**, dos quais 59 referem batismos de 1877. Em 60 leem-se datas de nascimento completas, uma data requer esclarecimento (n.º 46) e num caso a data de nascimento não está indicada (Maria dos Anjos, entre os n.os 4 e 6). Nos termos relativos a batismos de anos anteriores, a data do batismo fica distinta da data dos santos óleos ou da redação.
 
-Esta leitura fica na documentação de trabalho. A filiação e os averbamentos requerem reconferência antes de preparar a transcrição para o gerador S8. A próxima retoma começa no **n.º 61, Manuel António**, na mesma imagem. [Imagem m0033](../fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004/PT-ADGRD-PRQ-PSBG33-001-00004_m0033.jpg)
+Esta leitura fica na documentação de trabalho. A filiação e os averbamentos requerem reconferência antes de preparar a transcrição para o gerador S8. A próxima passagem é a reconferência dos campos essenciais a partir do n.º 1. O n.º 46 exige atenção à remissão do mês do nascimento, e a grafia do nome no n.º 19 continua provisória.
 
 ## Assentos
 
@@ -74,3 +74,5 @@ Esta leitura fica na documentação de trabalho. A filiação e os averbamentos 
 | 58 | Bernardo | 25/11/1877 | 16/12/1877 | m0032 | «Segundo deste nome». |
 | 59 | Júlio | 02/12/1877 | 25/12/1877 | m0032–m0033 |  |
 | 60 | Luísa | 07/12/1877 | 25/12/1877 | m0033 |  |
+| 61 | Manuel António | 17/12/1877 | 26/12/1877 | m0033 | |
+| 62 | Isabel Maria | 19/12/1877 | 29/12/1877 | m0033–m0034 | Último assento do livro. |
