@@ -5540,13 +5540,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 1,
-      "leitura_parcial": "Ana; batismo 05/01/1862, nascimento 28/12/1861; Baltasar Nunes, moleiro, e Luisa Lourenca; fecho m0136.",
       "leitura_anterior": "Ana; batismo 05/01/1862, nascimento 28/12/1861; Baltasar Nunes, moleiro, e Luisa Lourenca; fecho m0136.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "Baltasar Nunes",
+      "mae": "Luísa Lourença",
+      "data_batismo": "05/01/1862",
+      "data_nascimento": "25/12/1861",
+      "evidencia_nascimento": "nasceu às quatro horas da tarde do digo vinte cinco do mês de Dezembro do ano de mil oitocentos e sessenta e um",
+      "excerto": "Leitura normalizada: Ana; nascimento expresso 25/12/1861; batismo 05/01/1862; pai Baltasar Nunes; mãe Luísa Lourença.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 1, m0135–m0136. Nascimento escrito com correção explícita «digo vinte cinco» (25), corrigindo 28 da leitura inicial. Pai moleiro; mãe recebida; moradores na rua Terceira. Avós paternos José Nunes e Maria Pires; maternos José Lourenço e Maria das Neves. Os ofícios não integram os nomes.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0136-e-01",
@@ -5554,13 +5563,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 2,
-      "leitura_parcial": "Maria; batismo 08/01/1862, nascimento 29/12/1861; Jose Fernandes Canhoto, sapateiro, e Luisa Antunes; fecho m0137.",
       "leitura_anterior": "Maria; batismo 08/01/1862, nascimento 29/12/1861; Jose Fernandes Canhoto, sapateiro, e Luisa Antunes; fecho m0137.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Fernandes Canhoto",
+      "mae": "Luísa Antunes",
+      "data_batismo": "08/01/1862",
+      "data_nascimento": "29/12/1861",
+      "evidencia_nascimento": "nasceu às nove horas da noite do dia vinte e nove do mês de Dezembro do ano de mil oitocentos e sessenta e um",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 29/12/1861; batismo 08/01/1862; pai José Fernandes Canhoto; mãe Luísa Antunes.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 2, m0136–m0137. Pai sapateiro; pais moradores na rua Primeira. Avós paternos Paulo Fernandes Jacinto e Maria Vaz; maternos António Antunes e Jacinta Fernandes. Fecho e assinaturas em m0137.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0137-e-01",
@@ -5570,11 +5588,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 3,
-      "leitura_parcial": "Manuel; batismo 17/01/1862, nascimento 03/01/1862; Manuel Martins da Inve... (complemento por conferir) e Maria Nunes Enjeitada.",
+      "leitura_parcial": "Manuel, sexo masculino; batismo 17/01/1862, nascimento expresso 03/01/1862; Manuel Martins da Inve… (complemento inseguro), lavrador, e Maria Nunes Enjeitada. Avós paternos Manuel Martins Pereira e Maria Lourença. Averbamento marginal posterior de casamento, sem evento criado.",
       "leitura_anterior": "Manuel; batismo 17/01/1862, nascimento 03/01/1862; Manuel Martins da Inve... (complemento por conferir) e Maria Nunes Enjeitada.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Complemento do nome paterno após Manuel Martins («da Inve…») continua inseguro em ampliação; não fixar o apelido nem integrar enquanto faltar a leitura."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0138-e-01",
@@ -5582,13 +5601,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "Isabel; batismo 19/01/1862, nascimento 05/01/1862; Manuel Goncalves Garrido, jornaleiro, e Maria Dias.",
       "leitura_anterior": "Isabel; batismo 19/01/1862, nascimento 05/01/1862; Manuel Goncalves Garrido, jornaleiro, e Maria Dias.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Garrido",
+      "mae": "Maria Dias",
+      "data_batismo": "19/01/1862",
+      "data_nascimento": "05/01/1862",
+      "evidencia_nascimento": "nasceu às onze horas da noite do dia cinco do mês de Janeiro do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Isabel; nascimento expresso 05/01/1862; batismo 19/01/1862; pai Manuel Gonçalves Garrido; mãe Maria Dias.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 4, m0138. Pai jornaleiro; pais moradores na rua Terceira. Avós paternos Gabriel Gonçalves Garrido e Maria Martins; maternos Manuel Dias e Luísa do Guarda. Batismo e nascimento expressos no corpo.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0138-e-02",
@@ -5598,11 +5626,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 5,
-      "leitura_parcial": "Maria de Matos; batismo 19/01/1862, nascimento 08/01/1862; Ines Martins da Telisa, fiadeira, pai incognito explicito; continuacao m0139.",
+      "leitura_parcial": "Maria de Matos, sexo feminino; batismo 19/01/1862, nascimento expresso 08/01/1862; filha de Inês Martins da Thelisa? (complemento ainda inseguro), fiadeira, e pai incógnito, explicitamente. m0138–m0139; avós paternos incógnitos; maternos Domingos Martins e Maria Pires.",
       "leitura_anterior": "Maria de Matos; batismo 19/01/1862, nascimento 08/01/1862; Ines Martins da Telisa, fiadeira, pai incognito explicito; continuacao m0139.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Pai explicitamente incógnito: não criar pai ou casal fictício; o contrato atual de confirmação exige ambos os pais.",
+        "Complemento materno «da Thelisa?» precisa de esclarecimento; conservar a hipótese inicial «da Telisa»."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0139-e-01",
@@ -5610,13 +5640,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 6,
-      "leitura_parcial": "Maria Ana; batismo 22/01/1862, nascimento 17/01/1862; Domingos Nunes Dito Amorense e Isabel Antunes; continuacao m0140.",
       "leitura_anterior": "Maria Ana; batismo 22/01/1862, nascimento 17/01/1862; Domingos Nunes Dito Amorense e Isabel Antunes; continuacao m0140.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria Ana",
+        "sexo": "F"
+      },
+      "pai": "Domingos Nunes Dito Amorense",
+      "mae": "Isabel Antunes",
+      "data_batismo": "22/01/1862",
+      "data_nascimento": "17/01/1862",
+      "evidencia_nascimento": "nasceu às quatro horas da manhã do dia dezassete do mês de Janeiro do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Maria Ana; nascimento expresso 17/01/1862; batismo 22/01/1862; pai Domingos Nunes Dito Amorense; mãe Isabel Antunes.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 6, m0139–m0140. Pai almocreve; moradores na rua Terceira. O complemento Dito reaparece no avô paterno Manuel Nunes Dito; avó paterna Luísa Dias. Avós maternos Manuel Nunes Ambrósio e Maria Antunes. Não se estabelecem identidades com outros assentos.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0140-e-01",
@@ -5624,13 +5663,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 7,
-      "leitura_parcial": "Inicio de batismo 29/01/1862, nome e filiacao em m0141. Joao; nascimento 25/01/1862; Manuel Garcia Enjeitado e Maria Pires Amorense; continua m0141.",
       "leitura_anterior": "Inicio de batismo 29/01/1862, nome e filiacao em m0141.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Manuel Garcia Enjeitado",
+      "mae": "Maria Pires Amorense",
+      "data_batismo": "29/01/1862",
+      "data_nascimento": "25/01/1862",
+      "evidencia_nascimento": "nasceu às seis horas do dia vinte e cinco do mês de Janeiro do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: João; nascimento expresso 25/01/1862; batismo 29/01/1862; pai Manuel Garcia Enjeitado; mãe Maria Pires Amorense.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 7, m0140–m0141. Pai lavrador; pais moradores na rua Terceira. Avós paternos António Garcia da Natária e Maria Nunes; maternos Domingos Pereira e Maria José Manso. O início e o ano do batismo estão em m0140, o restante corpo em m0141.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0141-e-01",
@@ -5638,13 +5686,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 8,
-      "leitura_parcial": "Jose; batismo 09/02/1862, nascimento 03/02/1862; Domingos Goncalves Antao, lavrador, e Maria Martins Antao; m0142.",
       "leitura_anterior": "Jose; batismo 09/02/1862, nascimento 03/02/1862; Domingos Goncalves Antao, lavrador, e Maria Martins Antao; m0142.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Domingos Gonçalves Antão",
+      "mae": "Maria Martins Antão",
+      "data_batismo": "09/02/1862",
+      "data_nascimento": "03/02/1862",
+      "evidencia_nascimento": "nasceu às quatro horas da tarde do dia três do mês de Fevereiro do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: José; nascimento expresso 03/02/1862; batismo 09/02/1862; pai Domingos Gonçalves Antão; mãe Maria Martins Antão.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 8, m0141–m0142. Pai lavrador; moradores na rua Terceira. Avós paternos José Gonçalves Antão e Isabel Esteves; maternos Manuel Martins Garcia e Maria Gonçalves Antão. Sem ligação de identidade entre parentes mencionados e a base.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0142-e-01",
@@ -5654,11 +5711,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 9,
-      "leitura_parcial": "Maria Ana; oleos 09/02/1862 apos batismo domestico pelo paro co; nascimento 25/01/1862; Lourenco Dias Amorense e Ana Nunes; m0143. Data domestica por apurar.",
+      "leitura_parcial": "Maria Ana, sexo feminino; santos óleos em 09/02/1862 após batismo pelo mesmo pároco, em perigo de vida; filha de Lourenço Dias Amorense, almocreve, e Ana Nunes. Nascimento no mês de janeiro de 1862, dia antes lido 25, ainda a esclarecer na expressão «… cinco». m0142–m0143.",
       "leitura_anterior": "Maria Ana; oleos 09/02/1862 apos batismo domestico pelo paro co; nascimento 25/01/1862; Lourenco Dias Amorense e Ana Nunes; m0143. Data domestica por apurar.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "O corpo declara batismo anterior por perigo de vida, mas não dá a sua data; 09/02/1862 é a cerimónia dos santos óleos.",
+        "Dia do nascimento por esclarecer: a expressão antes lida 25 não fica fixada nesta revisão."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0143-e-01",
@@ -5666,13 +5725,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
-      "leitura_parcial": "Maria Rosa; batismo 16/02/1862, nascimento 05/02/1862; Manuel dos Santos, jornaleiro, e Isabel Goncalves da Barca; m0144; pai do progenitor incognito explicito.",
       "leitura_anterior": "Maria Rosa; batismo 16/02/1862, nascimento 05/02/1862; Manuel dos Santos, jornaleiro, e Isabel Goncalves da Barca; m0144; pai do progenitor incognito explicito.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria Rosa",
+        "sexo": "F"
+      },
+      "pai": "Manuel dos Santos",
+      "mae": "Isabel Gonçalves da Barca",
+      "data_batismo": "16/02/1862",
+      "data_nascimento": "05/02/1862",
+      "evidencia_nascimento": "nasceu às cinco horas da tarde do dia cinco do mês de Fevereiro do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Maria Rosa; nascimento expresso 05/02/1862; batismo 16/02/1862; pai Manuel dos Santos; mãe Isabel Gonçalves da Barca.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 10, m0143–m0144. Pai jornaleiro; pais moradores na rua Primeira. O pai do progenitor é declarado incógnito, mas ambos os pais da criança estão expressos e legíveis; não se cria avô paterno. Batismo e nascimento confirmados no corpo.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0144-e-01",
@@ -5680,13 +5748,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 11,
-      "leitura_parcial": "Maria Jose; batismo 03/03/1862, nascimento 22/02/1862; Francisco Vaz Andreio e Catarina Luis; m0145.",
       "leitura_anterior": "Maria Jose; batismo 03/03/1862, nascimento 22/02/1862; Francisco Vaz Andreio e Catarina Luis; m0145.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria José",
+        "sexo": "F"
+      },
+      "pai": "Francisco Vaz",
+      "mae": "Catarina Luís",
+      "data_batismo": "03/03/1862",
+      "data_nascimento": "22/02/1862",
+      "evidencia_nascimento": "nasceu no dia vinte e dois do mês de Fevereiro do dito ano às quatro horas da tarde",
+      "excerto": "Leitura normalizada: Maria José; nascimento expresso 22/02/1862; batismo 03/03/1862; pai Francisco Vaz; mãe Catarina Luís.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 11, m0144–m0146. Pai Francisco Vaz, almocreve; o termo seguinte ao nome é o ofício, não o complemento «Andreio» da leitura inicial. Pais moradores na rua Segunda. Continuação do corpo em m0145 e assinatura de fecho no início de m0146. Avós paternos João Vaz e Isabel Gonçalves Garrido; maternos José Luís e Maria da Florência. Sem ligações novas a estes parentes.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0146-e-01",
@@ -5696,11 +5773,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 12,
-      "leitura_parcial": "Suprimento escrito 04/03/1862: Maria Garcia de Carvalho; nascimento e batismo 01/06/1835; Simao Garcia de Carvalho, lavrador, e Margarida Goncalves; m0147; evento anterior ao catalogo.",
+      "leitura_parcial": "Suprimento lavrado em 04/03/1862, por despacho para extrair assento em falta: Maria Garcia de Carvalho, solteira; nascimento e batismo no primeiro dia de junho de 1835; Simão Garcia de Carvalho, lavrador, e Margarida Gonçalves. m0146–m0147; o batismo histórico é atribuído ao reverendo José Gonçalves Simão.",
       "leitura_anterior": "Suprimento escrito 04/03/1862: Maria Garcia de Carvalho; nascimento e batismo 01/06/1835; Simao Garcia de Carvalho, lavrador, e Margarida Goncalves; m0147; evento anterior ao catalogo.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Batismo em 01/06/1835, anterior ao intervalo do catálogo: não usar 04/03/1862 (data da redação) como data de batismo; mantém-se fora da integração atual."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0147-e-01",
@@ -5710,11 +5788,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 13,
-      "leitura_parcial": "Luisa Antonia; batismo 16/03/1862, nascimento 04/03/1862; Augusto de Oliveira (ocupacao por conferir) e Maria Martins; m0148.",
+      "leitura_parcial": "Luísa Antónia, sexo feminino; batismo 16/03/1862, nascimento expresso 04/03/1862; Augusto de Oliveira, lavrador, e Maria Mar… (apelido materno com retoque escuro, antes lido Martins). m0147–m0148. Avós paternos José de Oliveira e Antónia Maria de Araújo; fecho em m0148.",
       "leitura_anterior": "Luisa Antonia; batismo 16/03/1862, nascimento 04/03/1862; Augusto de Oliveira (ocupacao por conferir) e Maria Martins; m0148.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "O apelido da mãe, antes lido Martins, está parcialmente coberto por tinta escura; esclarecer os traços sob o retoque antes de confirmar."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0148-e-01",
@@ -5724,11 +5803,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 14,
-      "leitura_parcial": "Maria Ana; batismo 16/03/1862, nascimento 06/03/1862; Manuel Jose de Vas (apelido por conferir), lavrador, e Isabel Robalo; m0149.",
+      "leitura_parcial": "Maria Ana, sexo feminino; batismo 16/03/1862, nascimento expresso 06/03/1862; pai com leitura provisória Manuel Gonçalves Martilho? (antes Manuel José de Vas), lavrador, e Isabel Robalo. m0148–m0149. A primeira parte de Gonçalves parece continuar na linha seguinte («ves»); avô paterno Paulo Gonçalves. Esta comparação não resolve por si o nome paterno completo.",
       "leitura_anterior": "Maria Ana; batismo 16/03/1862, nascimento 06/03/1862; Manuel Jose de Vas (apelido por conferir), lavrador, e Isabel Robalo; m0149.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Nome paterno ainda inseguro: reconferir «Manuel Gonçalves Martilho?» e distinguir de «Manuel José de Vas», preservado na primeira leitura; não fixar o complemento por inferência."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0149-e-01",
@@ -5736,13 +5816,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 15,
-      "leitura_parcial": "Manuel; batismo 16/03/1862, nascimento 08/03/1862; Bernardo Carrilho, lavrador, e Maria (apelido por conferir); m0150.",
       "leitura_anterior": "Manuel; batismo 16/03/1862, nascimento 08/03/1862; Bernardo Carrilho, lavrador, e Maria (apelido por conferir); m0150.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Bernardo Carrilho",
+      "mae": "Maria Nunes",
+      "data_batismo": "16/03/1862",
+      "data_nascimento": "08/03/1862",
+      "evidencia_nascimento": "nasceu às seis horas da tarde do dia oito do mesmo mês de Março do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 08/03/1862; batismo 16/03/1862; pai Bernardo Carrilho; mãe Maria Nunes.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 15, m0149–m0150. Pai lavrador; pais moradores na rua Terceira. Apelido materno conferido no corpo como Nunes. Avós paternos José Carrilho e Ana Mansa; maternos Domingos João da Florência e Luísa Nunes. Sem inferir identidades entre assentos.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0150-e-01",
@@ -5752,11 +5841,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 16,
-      "leitura_parcial": "Suprimento escrito 19/03/1862: Maria Rodrigues Pinha, solteira; nascimento 01/01/1846; Manuel Rodrigues Pinha e Isabel Martins; continuacao m0151; data do batismo a reconferir; evento anterior ao catalogo.",
+      "leitura_parcial": "Suprimento lavrado em 19/03/1862: Maria Rodrigues Pinha, solteira, assento em falta; Manuel Rodrigues Pinha e Isabel Martins, recebidos, moradores na rua Terceira. m0150–m0151. A redação histórica menciona o mês de janeiro de 1846 e batismo pelo pároco António Gomes. A revisão não fixa o dia histórico, antes lido como 01/01/1846.",
       "leitura_anterior": "Suprimento escrito 19/03/1862: Maria Rodrigues Pinha, solteira; nascimento 01/01/1846; Manuel Rodrigues Pinha e Isabel Martins; continuacao m0151; data do batismo a reconferir; evento anterior ao catalogo.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Evento histórico de 1846, anterior ao intervalo do catálogo; não confundir a redação de 19/03/1862 com o batismo.",
+        "Reconferir a expressão da data histórica na passagem m0150–m0151: não se fixa o dia do nascimento ou batismo nesta revisão."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0151-e-01",
@@ -5764,13 +5855,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 17,
-      "leitura_parcial": "Maria; batismo 06/04/1862, nascimento 25/03/1862; Manuel Pires dos Santos, jornaleiro, e Maria Teresa; m0152.",
       "leitura_anterior": "Maria; batismo 06/04/1862, nascimento 25/03/1862; Manuel Pires dos Santos, jornaleiro, e Maria Teresa; m0152.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Rosária",
+        "sexo": "F"
+      },
+      "pai": "Manuel Pires dos Santos",
+      "mae": "Maria Teresa",
+      "data_batismo": "06/04/1862",
+      "data_nascimento": "22/03/1862",
+      "evidencia_nascimento": "nasceu às quatro horas da tarde do dia vinte e dois do mês de Março do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Rosária; nascimento expresso 22/03/1862; batismo 06/04/1862; pai Manuel Pires dos Santos; mãe Maria Teresa.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 17, m0151–m0152. Nome escrito Rosaria, normalizado Rosária, corrigindo Maria da primeira leitura. Nascimento a 22/03, corrigindo 25/03 da primeira leitura. Pai jornaleiro; pais moradores na rua Primeira. Ambos os valores corrigidos foram conferidos no corpo ampliado; sem inferir apelido da criança.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0152-e-01",
@@ -5780,11 +5880,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 18,
-      "leitura_parcial": "Luisa; batismo 23/04/1862, nascimento 07/04/1862; Domingos Nunes Andreio, almocreve, e Ana Soares; m0153.",
+      "leitura_parcial": "Luísa, sexo feminino; batismo antes lido 23/04/1862, com dia retocado a tinta escura no início do corpo; nascimento expresso 07/04/1862. Pais Domingos Nunes Ambrósio, almocreve, e Ana Soares; avô paterno Manuel Nunes Ambrósio. m0152–m0153. Corrige-se a hipótese paterna Andreio para Ambrósio; não se fixa o dia do batismo enquanto a emenda não estiver esclarecida.",
       "leitura_anterior": "Luisa; batismo 23/04/1862, nascimento 07/04/1862; Domingos Nunes Andreio, almocreve, e Ana Soares; m0153.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "O dia do batismo no corpo está fortemente retocado; a margem indica 23, mas não basta para resolver os traços sob a tinta escura. Mantém-se pendente até esclarecer o dia."
+      ],
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; mantém-se pendente pelos motivos específicos indicados. Primeira leitura preservada em leitura_anterior e no snapshot integral da revisão."
     },
     {
       "id": "S8-N00002-m0153-e-01",
@@ -5792,13 +5893,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 19,
-      "leitura_parcial": "Maria; batismo 27/04/1862, nascimento 15/04/1862; Jose Nunes, jornaleiro, e Isabel Luis; m0154.",
       "leitura_anterior": "Maria; batismo 27/04/1862, nascimento 15/04/1862; Jose Nunes, jornaleiro, e Isabel Luis; m0154.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Nunes",
+      "mae": "Isabel Luís",
+      "data_batismo": "27/04/1862",
+      "data_nascimento": "15/04/1862",
+      "evidencia_nascimento": "nasceu às quatro horas da manhã do dia quinze do mês de Abril do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 15/04/1862; batismo 27/04/1862; pai José Nunes; mãe Isabel Luís.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 19, m0153–m0154. Nome Maria e sexo feminino expressos; pai jornaleiro; pais moradores na rua Segunda. Campos essenciais conferidos na continuação m0154; sem identidades inferidas.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0155-e-01",
@@ -5806,13 +5916,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 20,
-      "leitura_parcial": "Manuel; batismo 03/05/1862, nascimento 21/04/1862; Jose Nunes Alvo Amorense (complemento a reconferir) e Maria Nunes; m0156.",
       "leitura_anterior": "Manuel; batismo 03/05/1862, nascimento 21/04/1862; Jose Nunes Alvo Amorense (complemento a reconferir) e Maria Nunes; m0156.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Manso Dito",
+      "mae": "Maria Nunes",
+      "data_batismo": "03/05/1862",
+      "data_nascimento": "23/04/1862",
+      "evidencia_nascimento": "nasceu às oito horas da manhã do dia vinte e três do mês de Abril do ano de mil oitocentos e sessenta e dois",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 23/04/1862; batismo 03/05/1862; pai José Manso Dito; mãe Maria Nunes.",
+      "nota": "Leitura dos campos essenciais; nascimento apenas quando expresso no corpo, separado do batismo; sem inferir apelidos da criança ou identidades entre assentos. N.º 20, m0155–m0156. Pai José Manso Dito, almocreve, corrigindo José Nunes Alvo Amorense da primeira leitura. O nome Manso Dito reaparece no avô paterno Manuel Manso Dito. Nascimento a 23/04, corrigindo 21/04; a grafia «três/trez» foi conferida em ampliação. Mãe Maria Nunes; a rua foi emendada, sem afetar os campos essenciais. Assinaturas de fecho no início de m0156; o n.º 21 que começa nessa página fica para o lote seguinte.",
+      "nota_revisao": "03/12/2026: página e recorte ampliado com contraste reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota. Evidência de nascimento em grafia normalizada."
     },
     {
       "id": "S8-N00002-m0156-e-01",
@@ -12570,6 +12689,293 @@
         }
       ],
       "observacoes": "1861 concluído até ao n.º 40 (m0106–m0107); visto de correição de 22/02/1862 em m0107 (redação dos avós do n.º 15 e falta de assinatura da madrinha no n.º 39). Os suprimentos n.os 25, 31 e 32 (m0090, m0097, m0098) ficam pendentes sem nova leitura. Este livro é o duplicado e 1861 termina no n.º 40: o n.º 62 de 1861 citado à margem do n.º 35 de 1860 não está aqui. Retomar em 1862."
+    },
+    {
+      "data": "2026-12-03",
+      "metodo": "Revisão dirigida dos primeiros 20 documentos de 1862 (n.os 1–20, m0135–m0156): leitura visual de cada página e reconferência em recortes ampliados com contraste, sem OCR. Doze promoções com nascimento expresso e oito pendentes com dúvidas específicas. Nomes, datas e emendas conferidos no corpo; sem fusões de identidade.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00002-m0135-e-01",
+          "imagem": "m0135",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Ana; batismo 05/01/1862, nascimento 28/12/1861; Baltasar Nunes, moleiro, e Luisa Lourenca; fecho m0136.",
+          "leitura_anterior": "Ana; batismo 05/01/1862, nascimento 28/12/1861; Baltasar Nunes, moleiro, e Luisa Lourenca; fecho m0136.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0136-e-01",
+          "imagem": "m0136",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Maria; batismo 08/01/1862, nascimento 29/12/1861; Jose Fernandes Canhoto, sapateiro, e Luisa Antunes; fecho m0137.",
+          "leitura_anterior": "Maria; batismo 08/01/1862, nascimento 29/12/1861; Jose Fernandes Canhoto, sapateiro, e Luisa Antunes; fecho m0137.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0137-e-01",
+          "imagem": "m0137",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Manuel; batismo 17/01/1862, nascimento 03/01/1862; Manuel Martins da Inve... (complemento por conferir) e Maria Nunes Enjeitada.",
+          "leitura_anterior": "Manuel; batismo 17/01/1862, nascimento 03/01/1862; Manuel Martins da Inve... (complemento por conferir) e Maria Nunes Enjeitada.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0138-e-01",
+          "imagem": "m0138",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "Isabel; batismo 19/01/1862, nascimento 05/01/1862; Manuel Goncalves Garrido, jornaleiro, e Maria Dias.",
+          "leitura_anterior": "Isabel; batismo 19/01/1862, nascimento 05/01/1862; Manuel Goncalves Garrido, jornaleiro, e Maria Dias.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0138-e-02",
+          "imagem": "m0138",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "Maria de Matos; batismo 19/01/1862, nascimento 08/01/1862; Ines Martins da Telisa, fiadeira, pai incognito explicito; continuacao m0139.",
+          "leitura_anterior": "Maria de Matos; batismo 19/01/1862, nascimento 08/01/1862; Ines Martins da Telisa, fiadeira, pai incognito explicito; continuacao m0139.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0139-e-01",
+          "imagem": "m0139",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "Maria Ana; batismo 22/01/1862, nascimento 17/01/1862; Domingos Nunes Dito Amorense e Isabel Antunes; continuacao m0140.",
+          "leitura_anterior": "Maria Ana; batismo 22/01/1862, nascimento 17/01/1862; Domingos Nunes Dito Amorense e Isabel Antunes; continuacao m0140.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0140-e-01",
+          "imagem": "m0140",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 7,
+          "leitura_parcial": "Inicio de batismo 29/01/1862, nome e filiacao em m0141. Joao; nascimento 25/01/1862; Manuel Garcia Enjeitado e Maria Pires Amorense; continua m0141.",
+          "leitura_anterior": "Inicio de batismo 29/01/1862, nome e filiacao em m0141.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0141-e-01",
+          "imagem": "m0141",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 8,
+          "leitura_parcial": "Jose; batismo 09/02/1862, nascimento 03/02/1862; Domingos Goncalves Antao, lavrador, e Maria Martins Antao; m0142.",
+          "leitura_anterior": "Jose; batismo 09/02/1862, nascimento 03/02/1862; Domingos Goncalves Antao, lavrador, e Maria Martins Antao; m0142.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0142-e-01",
+          "imagem": "m0142",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "Maria Ana; oleos 09/02/1862 apos batismo domestico pelo paro co; nascimento 25/01/1862; Lourenco Dias Amorense e Ana Nunes; m0143. Data domestica por apurar.",
+          "leitura_anterior": "Maria Ana; oleos 09/02/1862 apos batismo domestico pelo paro co; nascimento 25/01/1862; Lourenco Dias Amorense e Ana Nunes; m0143. Data domestica por apurar.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0143-e-01",
+          "imagem": "m0143",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "Maria Rosa; batismo 16/02/1862, nascimento 05/02/1862; Manuel dos Santos, jornaleiro, e Isabel Goncalves da Barca; m0144; pai do progenitor incognito explicito.",
+          "leitura_anterior": "Maria Rosa; batismo 16/02/1862, nascimento 05/02/1862; Manuel dos Santos, jornaleiro, e Isabel Goncalves da Barca; m0144; pai do progenitor incognito explicito.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0144-e-01",
+          "imagem": "m0144",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 11,
+          "leitura_parcial": "Maria Jose; batismo 03/03/1862, nascimento 22/02/1862; Francisco Vaz Andreio e Catarina Luis; m0145.",
+          "leitura_anterior": "Maria Jose; batismo 03/03/1862, nascimento 22/02/1862; Francisco Vaz Andreio e Catarina Luis; m0145.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0146-e-01",
+          "imagem": "m0146",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Suprimento escrito 04/03/1862: Maria Garcia de Carvalho; nascimento e batismo 01/06/1835; Simao Garcia de Carvalho, lavrador, e Margarida Goncalves; m0147; evento anterior ao catalogo.",
+          "leitura_anterior": "Suprimento escrito 04/03/1862: Maria Garcia de Carvalho; nascimento e batismo 01/06/1835; Simao Garcia de Carvalho, lavrador, e Margarida Goncalves; m0147; evento anterior ao catalogo.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0147-e-01",
+          "imagem": "m0147",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 13,
+          "leitura_parcial": "Luisa Antonia; batismo 16/03/1862, nascimento 04/03/1862; Augusto de Oliveira (ocupacao por conferir) e Maria Martins; m0148.",
+          "leitura_anterior": "Luisa Antonia; batismo 16/03/1862, nascimento 04/03/1862; Augusto de Oliveira (ocupacao por conferir) e Maria Martins; m0148.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0148-e-01",
+          "imagem": "m0148",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 14,
+          "leitura_parcial": "Maria Ana; batismo 16/03/1862, nascimento 06/03/1862; Manuel Jose de Vas (apelido por conferir), lavrador, e Isabel Robalo; m0149.",
+          "leitura_anterior": "Maria Ana; batismo 16/03/1862, nascimento 06/03/1862; Manuel Jose de Vas (apelido por conferir), lavrador, e Isabel Robalo; m0149.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0149-e-01",
+          "imagem": "m0149",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 15,
+          "leitura_parcial": "Manuel; batismo 16/03/1862, nascimento 08/03/1862; Bernardo Carrilho, lavrador, e Maria (apelido por conferir); m0150.",
+          "leitura_anterior": "Manuel; batismo 16/03/1862, nascimento 08/03/1862; Bernardo Carrilho, lavrador, e Maria (apelido por conferir); m0150.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0150-e-01",
+          "imagem": "m0150",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 16,
+          "leitura_parcial": "Suprimento escrito 19/03/1862: Maria Rodrigues Pinha, solteira; nascimento 01/01/1846; Manuel Rodrigues Pinha e Isabel Martins; continuacao m0151; data do batismo a reconferir; evento anterior ao catalogo.",
+          "leitura_anterior": "Suprimento escrito 19/03/1862: Maria Rodrigues Pinha, solteira; nascimento 01/01/1846; Manuel Rodrigues Pinha e Isabel Martins; continuacao m0151; data do batismo a reconferir; evento anterior ao catalogo.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0151-e-01",
+          "imagem": "m0151",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 17,
+          "leitura_parcial": "Maria; batismo 06/04/1862, nascimento 25/03/1862; Manuel Pires dos Santos, jornaleiro, e Maria Teresa; m0152.",
+          "leitura_anterior": "Maria; batismo 06/04/1862, nascimento 25/03/1862; Manuel Pires dos Santos, jornaleiro, e Maria Teresa; m0152.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0152-e-01",
+          "imagem": "m0152",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 18,
+          "leitura_parcial": "Luisa; batismo 23/04/1862, nascimento 07/04/1862; Domingos Nunes Andreio, almocreve, e Ana Soares; m0153.",
+          "leitura_anterior": "Luisa; batismo 23/04/1862, nascimento 07/04/1862; Domingos Nunes Andreio, almocreve, e Ana Soares; m0153.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0153-e-01",
+          "imagem": "m0153",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "Maria; batismo 27/04/1862, nascimento 15/04/1862; Jose Nunes, jornaleiro, e Isabel Luis; m0154.",
+          "leitura_anterior": "Maria; batismo 27/04/1862, nascimento 15/04/1862; Jose Nunes, jornaleiro, e Isabel Luis; m0154.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0155-e-01",
+          "imagem": "m0155",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 20,
+          "leitura_parcial": "Manuel; batismo 03/05/1862, nascimento 21/04/1862; Jose Nunes Alvo Amorense (complemento a reconferir) e Maria Nunes; m0156.",
+          "leitura_anterior": "Manuel; batismo 03/05/1862, nascimento 21/04/1862; Jose Nunes Alvo Amorense (complemento a reconferir) e Maria Nunes; m0156.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ],
+      "observacoes": "1862 parcialmente revisto, até ao n.º 20, cujo fecho está no início de m0156. Não se repete a revisão de 1860–1861. Permanecem pendentes os n.os 3, 5, 9, 12, 13, 14, 16 e 18; retomar no n.º 21, m0156, incluindo continuação m0157. As 482 entradas fora do lote ficaram intactas."
     }
   ],
   "revisto_em": "2026-12-03"
