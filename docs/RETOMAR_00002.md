@@ -1,10 +1,10 @@
-# Livro 00002 — revisão de 1860 a 1862 concluída
+# Livro 00002 — revisão de 1860 a 1862 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
 
 Atualizado em 04/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 97 confirmadas e 405 pendentes**.
+Inventário m0001–m0652 completo: **502 entradas, 98 confirmadas e 404 pendentes**.
 
 - **1860** (n.os 1–39, m0007–m0057): 30 confirmados e 9 pendentes. Snapshots em `revisoes[1]`.
 - **1861** (n.os 1–40, m0063–m0107): 24 promoções e 16 pendentes. Dos 24 confirmados, 23 têm nascimento expresso; no n.º 14 (m0077) o dia do nascimento está sobrescrito e não foi registado. Os 37 objetos alterados têm snapshots integrais em `revisoes[2]`.
@@ -13,11 +13,11 @@ Inventário m0001–m0652 completo: **502 entradas, 97 confirmadas e 405 pendent
 
 **Retomar no n.º 1 de 1863, em m0203.** A abertura do caderno está em m0201. Consultar também o termo de visita em m0239 para as emendas relativas a 1863.
 
-Em 1862 foram revistos os 61 documentos, dos quais **43 batismos confirmados e 18 pendentes**. Dos 43 confirmados, 42 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]` e os dos n.os 21 a 61 em `revisoes[4]`.
+Em 1862 foram revistos os 61 documentos, dos quais **44 batismos confirmados e 17 pendentes**. Dos 44 confirmados, 43 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]`, os dos n.os 21 a 61 em `revisoes[4]` e os nove assentos corrigidos em 04/12/2026 em `revisoes[5]`.
 
 | Ano | 1860 | 1861 | 1862 | 1863 | 1864 | 1865 | 1866 | 1867 | 1868 | 1869 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Pendentes | 9 | 16 | 18 | 41 | 66 | 46 | 56 | 39 | 63 | 51 |
+| Pendentes | 9 | 16 | 17 | 41 | 66 | 46 | 56 | 39 | 63 | 51 |
 
 ## Pendentes de 1860 (9), com dúvidas específicas no JSON
 
@@ -42,14 +42,14 @@ Em 1862 foram revistos os 61 documentos, dos quais **43 batismos confirmados e 1
 
 ## Lote de 1862, n.os 1–20 (03/12/2026)
 
-Leitura visual das páginas m0135–m0156 e recortes ampliados com contraste, sem OCR. Doze promoções: n.os **1, 2, 4, 6, 7, 8, 10, 11, 15, 17, 19 e 20**, todos com nascimento expresso. Oito pendentes:
+Leitura visual das páginas m0135–m0156 e recortes ampliados com contraste, sem OCR. Doze promoções: n.os **1, 2, 4, 6, 7, 8, 10, 11, 15, 17, 19 e 20**, todos com nascimento expresso. Oito pendentes. **Este lote foi corrigido em 04/12/2026 (secção seguinte):** os n.os 3 e 14 foram promovidos e o n.º 17 voltou a pendente.
 
-- **N.º 3, m0137:** complemento do pai Manuel Martins «da Inve…» inseguro.
+- ~~N.º 3, m0137~~ (promovido em 04/12/2026): complemento do pai Manuel Martins «da Inve…» inseguro.
 - **N.º 5, m0138–m0139:** pai explicitamente incógnito e complemento materno «da Thelisa?» ainda inseguro; não criar casal fictício.
 - **N.º 9, m0142–m0143:** óleos em 09/02 após batismo em perigo de vida sem data; o dia do nascimento em janeiro também precisa de esclarecimento.
 - **N.º 12, m0146–m0147:** suprimento lavrado em 04/03/1862; nascimento e batismo de Maria Garcia de Carvalho em 01/06/1835, fora do catálogo.
 - **N.º 13, m0147–m0148:** retoque escuro no apelido materno, antes lido Martins.
-- **N.º 14, m0148–m0149:** nome paterno continua inseguro; hipótese «Manuel Gonçalves Martilho?» registada ao lado da leitura inicial «Manuel José de Vas», sem a converter em facto.
+- ~~N.º 14, m0148–m0149~~ (promovido em 04/12/2026): nome paterno continua inseguro; hipótese «Manuel Gonçalves Martilho?» registada ao lado da leitura inicial «Manuel José de Vas», sem a converter em facto.
 - **N.º 16, m0150–m0151:** suprimento lavrado em 19/03/1862, relativo a janeiro de 1846; dia histórico por apurar. Pais Manuel Rodrigues Pinha e Isabel Martins.
 - **N.º 18, m0152–m0153:** dia do batismo fortemente retocado; 23/04 na margem não resolve os traços do corpo. Pai lido Domingos Nunes Ambrósio, corrigindo a hipótese Andreio, sem promoção.
 
@@ -57,11 +57,29 @@ Correções nos confirmados:
 
 - **N.º 1:** Ana nasceu em **25/12/1861**, por correção explícita «digo vinte cinco», em vez de 28/12.
 - **N.º 11:** pai **Francisco Vaz**, almocreve; o termo seguinte é o ofício, não o complemento Andreio da primeira leitura.
-- **N.º 15:** apelido materno conferido: **Maria Nunes**.
-- **N.º 17:** **Rosária**, em vez de Maria; nascimento **22/03/1862**, em vez de 25/03.
-- **N.º 20:** pai **José Manso Dito**, almocreve, em vez de José Nunes Alvo Amorense; nascimento **23/04/1862**, em vez de 21/04.
+- **N.º 15:** apelido materno conferido: **Maria Nunes** (corrigido em 04/12/2026 para Maria Nunes do João).
+- **N.º 17:** **Rosária**, em vez de Maria; nascimento **22/03/1862**, em vez de 25/03 (retirado em 04/12/2026: o corpo dá 26/03 e o dia do batismo diverge da margem).
+- **N.º 20:** pai **José Manso Dito** (corrigido em 04/12/2026 para José Manso Rito), almocreve, em vez de José Nunes Alvo Amorense; nascimento **23/04/1862**, em vez de 21/04.
 
-As 482 entradas fora do lote e todos os confirmados anteriores ficaram intactos. Sem novas entradas no inventário nem fusões de identidade. Menções a avós ficam em notas, sem pessoas ou ligações adicionais criadas.
+As 482 entradas fora do lote e todos os confirmados anteriores ficaram intactos.
+
+## Correção de nove assentos de 1862, n.os 1–20 (04/12/2026)
+
+Nova leitura do corpo em recortes ampliados, sem OCR. Os nomes e datas publicados em 03/12/2026 não correspondiam ao corpo nestes casos. Snapshots integrais em `revisoes[5]`.
+
+| N.º | Imagem | Publicado em 03/12 | Corpo do assento | Decisão |
+|---|---|---|---|---|
+| 2 | m0136 | pai José Fernandes Canhoto | «José Fernandes Farinha, sapateiro»; avô «Paulo Fernandes Farinha» | pai **José Fernandes Farinha** |
+| 3 | m0137 | pendente («da Inve…», mãe «Enjeitada») | «Manoel Martins da Therera, almocreve, e Maria Nunes Foigeira»; avô paterno repete «Therera», avô materno José Nunes Foigeiro | **promovido**: Manuel Martins da Teresa e Maria Nunes Foiqueira |
+| 6 | m0139–m0140 | Domingos Nunes Dito Amorense; batismo 22/01 | «Aos vinte e seis dias», margem «Dia 26»; «Domingos Manso Rito, almocreve» | pai **Domingos Manso Rito**; batismo **26/01/1862** |
+| 7 | m0140–m0141 | Manuel Garcia Enjeitado e Maria Pires Amorense | «Manoel Garcia Foigeiro e Maria Pereira, almocreve» | **Manuel Garcia Foiqueiro** e **Maria Pereira** |
+| 10 | m0143–m0144 | mãe Isabel Gonçalves da Barca | «da Barba-/ra», com quebra de linha; avô «Manoel Gonçalves da Bárbara» | mãe **Isabel Gonçalves da Bárbara** |
+| 14 | m0148–m0149 | pendente («Manuel Gonçalves Martilho?», «Isabel Robalo») | «Modesto Gonçalves Martello, Lavrador, e Maria Robalo» | **promovido**: Modesto Gonçalves Martelo e Maria Robalo |
+| 15 | m0149–m0150 | mãe Maria Nunes | «Maria Nunes d[o] João»; borrão só no d | mãe **Maria Nunes do João** (o nome não se trunca) |
+| 17 | m0151–m0152 | confirmado: batismo 06/04, nascimento 22/03, mãe Maria Teresa | corpo «desesete» de Abril, margem «Dia 6»; nascimento «vinte e seis» de Março; mãe «Maria do Pe…/Te…» | **volta a pendente** |
+| 20 | m0155–m0156 | José Manso Dito | «José Manso Rito, almocreve»; avô Manuel Manso Rito | pai **José Manso Rito** |
+
+**R maiúsculo deste escrivão:** a inicial de «Rito» tem o mesmo traçado do R de «Robalo» (n.º 14) e distingue-se do D de «Dias», na mesma linha (n.os 6 e 20). Parece um B. Não ler «Dito» nem «Bito». Sem novas entradas no inventário nem fusões de identidade. Menções a avós ficam em notas, sem pessoas ou ligações adicionais criadas.
 
 ## Lote de 1862, n.os 21–61 (04/12/2026)
 
@@ -164,5 +182,11 @@ Totais dos sete livros no fecho deste lote do 00002: **5392 entradas, 3011 confi
 Os 41 objetos guardados em `revisoes[4]` correspondem ao estado anterior de cada assento. As restantes 461 entradas do livro conservaram a leitura anterior. Na árvore, o lote acrescentou 93 pessoas e 31 núcleos. As ligações familiares foram verificadas e os dez pendentes continuam apenas no inventário de revisão. O GEDCOM contém os 31 batismos e os 30 nascimentos documentados.
 
 No fecho de 1862, os sete livros somam **5392 entradas, 3053 confirmadas e 2339 pendentes**. O suplemento contém **8995 pessoas e 2992 núcleos**. A aplicação reúne **31 202 pessoas e 12 245 famílias**. Versão dos dados no navegador **82**.
+
+## Validação da correção dos n.os 1–20 de 1862 (04/12/2026)
+
+Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores à correção: base 22 207/9253 intacta; 8974 pessoas S8 iguais por fonte e só as 21 dos nove assentos alteradas; +m0137 e +m0148 integrados, m0151 retirado; amostras dos oito confirmados; famílias recíprocas; carregamento duplo idempotente.
+
+Totais atuais dos sete livros: **5392 entradas, 3054 confirmadas e 2338 pendentes**. Suplemento **8998 pessoas/2993 núcleos**. Aplicação **31 205 pessoas/12 246 famílias**. Cache **83**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
