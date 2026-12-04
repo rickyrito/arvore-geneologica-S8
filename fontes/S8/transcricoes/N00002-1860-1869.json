@@ -6811,11 +6811,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 1,
-      "leitura_parcial": "Jose Luis; batismo 11/01/1863, nascimento 29/12/1862; Antonio Luis, lavrador, e Maria Goncalves Andreia.",
+      "leitura_parcial": "José (margem «José Luís»); batismo solene a onze («onre») de um mês cuja palavra se lê mais próxima de «Fevereiro» (inicial com o traço do F deste escrivão, como no n.º 3) do que de «Janeiro», embora o n.º 2 seja de 15 de Janeiro e o n.º 3 de 2 de Fevereiro; nascimento às quatro horas da tarde do dia vinte e nove de Dezembro de 1862; filho legítimo, primeiro deste nome, de António Luís, lavrador, e Maria Gonçalves Ambrósia («Ambroria», não Andreia); avós paternos António Luís e Bárbara Mansa, maternos Manuel Gonçalves Ambrósio e Maria Gonçalves de Matos; padrinhos José Luís Gatteiro, pastor, e Ana Gonçalves Gatteira. N.º 1 de 1863, continuado na mesma página.",
       "leitura_anterior": "Jose Luis; batismo 11/01/1863, nascimento 29/12/1862; Antonio Luis, lavrador, e Maria Goncalves Andreia.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Mês do batismo por fixar: a palavra parece «Fevereiro», mas a sequência (n.º 2 a 15 de Janeiro) sugere Janeiro; não corrigir pela sequência."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0203-e-02",
@@ -6823,13 +6824,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 2,
-      "leitura_parcial": "Joao Pereira; batismo 15/01/1863, nascimento 13/01/1863; Luis Pereira, lavrador, e Maria Carrilho; m0204.",
       "leitura_anterior": "Joao Pereira; batismo 15/01/1863, nascimento 13/01/1863; Luis Pereira, lavrador, e Maria Carrilho; m0204.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Luís Pereira",
+      "mae": "Maria Carrilha",
+      "data_batismo": "15/01/1863",
+      "data_nascimento": "06/01/1863",
+      "excerto": "Leitura normalizada: João; nascimento expresso 06/01/1863; batismo 15/01/1863; pai Luís Pereira; mãe Maria Carrilha.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 2 de 1863, continuado em m0204. Margem «João Pereira»; no corpo a criança chama-se João. Batizei solenemente; «masculino» reforçado a tinta escura sobre a mesma palavra. Nascimento a 06/01, não 13/01 como na leitura anterior. Pai lavrador; primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Luís Pereira e Luísa Carrilha, maternos Manuel Carrilho e Luísa Martins; padrinhos Bonifácio Robalo, lavrador, e sua mulher Maria Carvalha.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da manhã do dia seis do mês de Janeiro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0204-e-01",
@@ -6837,13 +6847,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 3,
-      "leitura_parcial": "Jose Carvalho; batismo 02/02/1863, nascimento 29/01/1863; Manuel Carvalho, lavrador, e Maria Antonia Jorge; m0205.",
       "leitura_anterior": "Jose Carvalho; batismo 02/02/1863, nascimento 29/01/1863; Manuel Carvalho, lavrador, e Maria Antonia Jorge; m0205.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Carvalho",
+      "mae": "Maria Antónia Jorge",
+      "data_batismo": "02/02/1863",
+      "data_nascimento": "20/01/1863",
+      "excerto": "Leitura normalizada: José; nascimento expresso 20/01/1863; batismo 02/02/1863; pai Manuel Carvalho; mãe Maria Antónia Jorge.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 3 de 1863, continuado em m0205. Margem «José Carvalho». Batizei solenemente. Nascimento a 20/01, não 29/01 como na leitura anterior. Pai lavrador; primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Carvalho e Maria Gonçalves Lucas, maternos Manuel Jorge e Ana Garcia, este último nome em entrelinha («+ e Anna Garcia») — a entrelinha não ressalvada que o visto de 24/05/1864 (m0239) aponta no n.º 3, fora dos campos essenciais. Padrinho o Reverendo João António Monteiro, madrinha Belisanda(?) Carvalha Gatteira.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia no dia vinte do mês de Janeiro às três horas da manhã do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0205-e-01",
@@ -6851,13 +6870,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "Bernardo Pereira; batismo 02/02/1863, nascimento 25/01/1863; Jose Pereira, jornaleiro, e Luisa Goncalves Garrida; m0206.",
       "leitura_anterior": "Bernardo Pereira; batismo 02/02/1863, nascimento 25/01/1863; Jose Pereira, jornaleiro, e Luisa Goncalves Garrida; m0206.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Bernardo",
+        "sexo": "M"
+      },
+      "pai": "José Pereira",
+      "mae": "Luísa Gonçalves Garrida",
+      "data_batismo": "02/02/1863",
+      "data_nascimento": "26/01/1863",
+      "excerto": "Leitura normalizada: Bernardo; nascimento expresso 26/01/1863; batismo 02/02/1863; pai José Pereira; mãe Luísa Gonçalves Garrida.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 4 de 1863, continuado em m0206. Margem «Bernardo Pereira». Batizei solenemente. Nascimento a 26/01, não 25/01 como na leitura anterior. Pai jornaleiro; primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Domingos Pereira e Maria Nunes, maternos Luís Gonçalves Garrido e Maria Vaz; padrinhos «Lourenço» Gonçalves Garrido, «Pastor», e Bárbara Gonçalves, sua mulher: estas duas palavras estão emendadas a tinta escura (as emendas das linhas 23 e 24 apontadas pelo visto de 24/05/1864) e só tocam o padrinho.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia à uma hora depois do meio-dia do dia vinte e seis do mês de Janeiro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0206-e-01",
@@ -6865,13 +6893,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 5,
-      "leitura_parcial": "Maria Dias; batismo 03/02/1863, nascimento 28/01/1863; Jose Dias, sapateiro, e Maria Rodrigues; m0207.",
       "leitura_anterior": "Maria Dias; batismo 03/02/1863, nascimento 28/01/1863; Jose Dias, sapateiro, e Maria Rodrigues; m0207.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Dias",
+      "mae": "Maria Rodrigues",
+      "data_batismo": "03/02/1863",
+      "data_nascimento": "26/01/1863",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 26/01/1863; batismo 03/02/1863; pai José Dias; mãe Maria Rodrigues.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 5 de 1863, continuado em m0207. Margem «Maria Dias». Batizei solenemente. Nascimento a 26/01, não 28/01 como na leitura anterior. Pai sapateiro, natural da Bomba(?) dos Palheiros(?), concelho do Sabugal, bispado da Guarda; primeira deste nome. Avós paternos Joaquim Dias e Maria Camejo(?), maternos Manuel Rodrigues Penha e Isabel Martins; padrinhos José Lopes Pereira e sua mulher Maria Pereira; assinou o padrinho. O visto de 24/05/1864 nota apenas a falta da profissão do padrinho.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às três da tarde do dia vinte e seis do mês de Janeiro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0207-e-01",
@@ -6881,11 +6918,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 6,
-      "leitura_parcial": "José Martins de Paulo; óleos 03/02/1863, nascimento 24/01/1863; João Martins de Paulo, jornaleiro, e Maria Martins André; batismo anterior em casa, data por apurar; continua m0208.",
+      "leitura_parcial": "José (margem «José M.ª de Paulo»); santos óleos em 03/02/1863 a criança «que tinha sido baptizado em casa por se achar em perigo de vida», sem data do batismo doméstico nem nome de quem batizou; nascimento no dia vinte e quatro de Janeiro de 1863, sem hora; filho legítimo, segundo deste nome, de João Martins de Paulo, jornaleiro, e Maria Martins André; avós paternos Manuel Martins de Paulo e Ana Correia, maternos Manuel Martins André e Maria Antunes. «masculino» emendado a tinta escura. O visto de 24/05/1864 aponta a falta da hora do nascimento e do nome de quem batizou e uma emenda não ressalvada. N.º 6 de 1863, continuado em m0208.",
       "leitura_anterior": "José Martins de Paulo; óleos 03/02/1863, nascimento 24/01/1863; João Martins de Paulo, jornaleiro, e Maria Martins André; batismo anterior em casa, data por apurar; continua m0208.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Santos óleos após batismo doméstico, sem data expressa do batismo; a cerimónia de 03/02/1863 não substitui essa data."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0208-e-01",
@@ -6893,13 +6931,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 7,
-      "leitura_parcial": "Manuel Antunes Felto?; batismo 08/03/1863, nascimento 01/03/1863; José Antunes, apelidos por reconferir, lavrador, e Isabel Gonçalves, apelido por reconferir; continua m0209.",
       "leitura_anterior": "Manuel Antunes Felto?; batismo 08/03/1863, nascimento 01/03/1863; José Antunes, apelidos por reconferir, lavrador, e Isabel Gonçalves, apelido por reconferir; continua m0209.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Antunes Grifo",
+      "mae": "Isabel Gonçalves Martela",
+      "data_batismo": "08/03/1863",
+      "data_nascimento": "01/03/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 01/03/1863; batismo 08/03/1863; pai José Antunes Grifo; mãe Isabel Gonçalves Martela.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 7 de 1863, continuado em m0209. Margem «Manoel Antunes Grifo». Batizei solenemente. Pai «José Antunes Grifo», lavrador (o apelido lê-se igual no corpo e na margem; a leitura anterior dava «Felto?»); mãe «Isabel Gonçalves Martella», normalizada Martela. Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Gabriel Antunes e Domingas Martins, maternos Paulo Gonçalves Martelo e Luísa Dias; padrinhos António Nunes Dias Gatteiro, jornaleiro, e Ana Gonçalves Martela Gatteira. Averbamento marginal de óbito no Soito em 24/09/1939 (registo n.º 58?), só em nota.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às duas horas depois da meia-noite do dia primeiro do mês de Março do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0209-e-01",
@@ -6907,13 +6954,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 8,
-      "leitura_parcial": "António José de Oliveira; batismo 18/03/1863, nascimento 09/03/1863; Manuel Nunes, lavrador, e Emília de Oliveira; continua m0210.",
       "leitura_anterior": "António José de Oliveira; batismo 18/03/1863, nascimento 09/03/1863; Manuel Nunes, lavrador, e Emília de Oliveira; continua m0210.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Nunes Meirinho",
+      "mae": "Emília de Oliveira",
+      "data_batismo": "18/03/1863",
+      "data_nascimento": "09/03/1863",
+      "excerto": "Leitura normalizada: António José; nascimento expresso 09/03/1863; batismo 18/03/1863; pai Manuel Nunes Meirinho; mãe Emília de Oliveira.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 8 de 1863, continuado em m0210. Margem «António José de Oliveira»; no corpo a criança chama-se António José. Batismo «aos deroito» (dezoito) de Março. Batizei solenemente. Pai «Manoel Nunes Meirinho», lavrador (a leitura anterior omitia Meirinho); primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Domingos Nunes Meirinho e Maria de Amaral, maternos Sebastião de Oliveira e Joaquina Gonçalves Martela; padrinhos Manuel Vaz do Furriel(?), lavrador, e sua mulher Ana Jorge. Nascimento sem hora, falta que o visto de 24/05/1864 também aponta.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia no dia nove do mês de Março do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0210-e-01",
@@ -6921,13 +6977,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 9,
-      "leitura_parcial": "Maria Pires Antunes; batismo 12/04/1863, nascimento 01/04/1863; Manuel Antunes, lavrador, e Maria de Jesus; continua m0211.",
       "leitura_anterior": "Maria Pires Antunes; batismo 12/04/1863, nascimento 01/04/1863; Manuel Antunes, lavrador, e Maria de Jesus; continua m0211.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria de Jesus",
+        "sexo": "F"
+      },
+      "pai": "João Antunes",
+      "mae": "Maria Gomes",
+      "data_batismo": "12/04/1863",
+      "data_nascimento": "01/04/1863",
+      "excerto": "Leitura normalizada: Maria de Jesus; nascimento expresso 01/04/1863; batismo 12/04/1863; pai João Antunes; mãe Maria Gomes.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 9 de 1863, continuado em m0211. Margem «Maria de Jesus Antunes». Batismo «aos dore» (doze) de Abril. Batizei solenemente. Criança «Maria de Jerus» (Jesus), pai João Antunes, lavrador, e mãe Maria Gomes (a leitura anterior dava Maria Pires Antunes, filha de Manuel Antunes e Maria de Jesus, que é a avó materna). «às» reforçado a tinta escura. Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Bernardo Antunes e Bárbara Nunes, maternos Bernardo Gomes e Maria de Jesus; padrinhos José Garcia de Carvalho Gatteiro, lavrador, e Francisca Gomes Caravela(?).",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da tarde do dia primeiro do mês de Abril do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0211-e-01",
@@ -6935,13 +7000,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
-      "leitura_parcial": "Felismina Vaz da Tunicha; batismo 14/04/1863, nascimento 10/04/1863; Gabriel Vaz da Tunicha, jornaleiro, e Isabel Dias.",
       "leitura_anterior": "Felismina Vaz da Tunicha; batismo 14/04/1863, nascimento 10/04/1863; Gabriel Vaz da Tunicha, jornaleiro, e Isabel Dias.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Felismina",
+        "sexo": "F"
+      },
+      "pai": "Matias Vaz da Furriela",
+      "mae": "Isabel Dias",
+      "data_batismo": "12/04/1863",
+      "data_nascimento": "06/04/1863",
+      "excerto": "Leitura normalizada: Felismina; nascimento expresso 06/04/1863; batismo 12/04/1863; pai Matias Vaz da Furriela; mãe Isabel Dias.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 10 de 1863, continuado na mesma página. Margem «Felismina Vas da Furiella». Batismo «aos dore» (doze) de Abril, não 14/04. Batizei solenemente. Pai «Mathias Vas da Furiella», jornaleiro, normalizado Matias Vaz da Furriela (a leitura anterior dava Gabriel Vaz da Tunicha, que é o avô); mãe Isabel Dias. Nascimento «seis», com o s final carregado de tinta, sem outra leitura possível; a leitura anterior dava 10/04. Primeira deste nome. Avós paternos Gabriel Vaz da Furriela e Ana de Sousa(?), maternos Modesto Dias e Maria Robala; padrinho o próprio vigário João António Monteiro e madrinha Maria Robala Gatteira. A entrelinha não ressalvada que o visto de 24/05/1864 aponta no n.º 10 é «de Pinhel», a seguir a Diocese.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da tarde do dia seis do mês de Abril do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0211-e-02",
@@ -6951,11 +7025,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 11,
-      "leitura_parcial": "José Vaz Lavrador; óleos 14/04/1863, nascimento 04/04/1863; António Vaz Lavrador, moleiro, e Maria Fernandes; batismo anterior em casa pela parteira, data por apurar; continua m0212.",
+      "leitura_parcial": "José (margem «José Vaz Lavrador»); santos óleos em 12/04/1863 («aos dore», não 14/04) a criança «cujo tinha sido baptizado em casa pela parteira por se achar em perigo de vida», sem data do batismo doméstico nem nome da parteira; nascimento às oito horas da noite do dia quatro de Abril de 1863; filho legítimo, primeiro deste nome, de José Vaz Lavrador, moleiro, e Maria Fernandes (a leitura anterior dava António Vaz Lavrador); avós paternos Domingos Vaz Lavrador e Maria Nunes de Marcos(?), maternos Joaquim Fernandes da Clara e Maria Lourença. O visto de 24/05/1864 aponta a falta do nome de quem batizou. N.º 11 de 1863, continuado em m0212.",
       "leitura_anterior": "José Vaz Lavrador; óleos 14/04/1863, nascimento 04/04/1863; António Vaz Lavrador, moleiro, e Maria Fernandes; batismo anterior em casa pela parteira, data por apurar; continua m0212.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Santos óleos após batismo doméstico pela parteira, sem data expressa nem nome de quem batizou."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0212-e-01",
@@ -6963,13 +7038,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 12,
-      "leitura_parcial": "Manuel Lourenço; batismo 28/04/1863, nascimento 16/04/1863; Joaquim Lourenço, jornaleiro, e Maria Fernandes Neca; continua m0213.",
       "leitura_anterior": "Manuel Lourenço; batismo 28/04/1863, nascimento 16/04/1863; Joaquim Lourenço, jornaleiro, e Maria Fernandes Neca; continua m0213.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Joaquim Lourenço de Inês",
+      "mae": "Maria Fernandes Ruça",
+      "data_batismo": "28/04/1863",
+      "data_nascimento": "18/04/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 18/04/1863; batismo 28/04/1863; pai Joaquim Lourenço de Inês; mãe Maria Fernandes Ruça.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 12 de 1863, continuado em m0213. Margem «Manoel Lourenço». Batizei solenemente. Nascimento «deroito» (dezoito), não 16/04; «do mês de» sobrescrito no fim da linha, com o dia e o mês limpos. Pai «Joaquim Lourenço de Ignes», lavrador; mãe «Maria Fernandes Ruca», normalizada Ruça como o avô «José Fernandes Ruco» (a leitura anterior dava Neca). Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Lourenço de Inês e Maria Nunes de Maria(?), maternos José Fernandes Ruço e Maria Nunes; padrinho o vigário João António Monteiro e madrinha Maria Gonçalves Gatteira.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da noite do dia dezoito do mês de Abril do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0213-e-01",
@@ -6979,11 +7063,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 13,
-      "leitura_parcial": "Maria Ana dos Prazeres; batismo abril de 1863, dia por reconferir; nascimento 23/04/1863; José Garcia Garrido e Maria Rosa Nunes; continua m0214.",
+      "leitura_parcial": "Maria Ana dos Prazeres; batizada com autorização do vigário pelo presbítero Bernardo Garcia de Carvalho, pároco da Bendada(?), bispado da Guarda, natural desta freguesia, «aos vinte e nove dias» de Abril de 1863, com «nov» reescrito a tinta grossa sobre outras letras; nascimento às oito horas da noite do dia treze («trere») de Abril de 1863 (não 23/04); filha legítima, primeira deste nome, de José Garcia, lavrador, e Maria Rosa («Rora») Nunes (a leitura anterior dava José Garcia Garrido); avós paternos António Garcia e Isabel Martins, maternos Pedro Nunes e Maria Fernandes Bajiga(?); padrinhos o Reverendo João Garcia de Carvalho, natural desta freguesia e residente em Lisboa, e Ana Garcia Caravela. N.º 13 de 1863, continuado em m0214.",
       "leitura_anterior": "Maria Ana dos Prazeres; batismo abril de 1863, dia por reconferir; nascimento 23/04/1863; José Garcia Garrido e Maria Rosa Nunes; continua m0214.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Dia do batismo reescrito a tinta grossa («vinte e nove»); não se distingue se reforça a mesma palavra ou corrige outro número."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0214-e-01",
@@ -6991,13 +7076,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 14,
-      "leitura_parcial": "António José Correia; batismo 03/05/1863, nascimento 28/04/1863; filiação na continuação m0215.",
       "leitura_anterior": "António José Correia; batismo 03/05/1863, nascimento 28/04/1863; filiação na continuação m0215.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "Bernardo Correia",
+      "mae": "Teresa Martins",
+      "data_batismo": "03/05/1863",
+      "data_nascimento": "22/04/1863",
+      "excerto": "Leitura normalizada: António José; nascimento expresso 22/04/1863; batismo 03/05/1863; pai Bernardo Correia; mãe Teresa Martins.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 14 de 1863, continuado em m0215. Margem «António José Correia». Batizei solenemente. Nascimento a 22/04, não 28/04. Pai «Bernardo Correa», tecelão(?); mãe «Therera» (Teresa) Martins. Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos António Correia e Ana Afonso, maternos Hipólito Martins e Maria Antunes; padrinhos José Vaz Lavrador, moleiro, e sua mulher Maria Fernandes.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da tarde do dia vinte e dois do mês de Abril do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0215-e-01",
@@ -7005,13 +7099,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 15,
-      "leitura_parcial": "Bernardo Gomes; batismo 31/05/1863, nascimento 16/05/1863; José Gomes, jornaleiro, e Maria Luísa Dias; continua m0216.",
       "leitura_anterior": "Bernardo Gomes; batismo 31/05/1863, nascimento 16/05/1863; José Gomes, jornaleiro, e Maria Luísa Dias; continua m0216.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Bernardo",
+        "sexo": "M"
+      },
+      "pai": "José Gomes",
+      "mae": "Maria Nunes Dias",
+      "data_batismo": "18/05/1863",
+      "data_nascimento": "10/05/1863",
+      "excerto": "Leitura normalizada: Bernardo; nascimento expresso 10/05/1863; batismo 18/05/1863; pai José Gomes; mãe Maria Nunes Dias.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 15 de 1863, continuado em m0216. Margem «Bernardo Gomes». Batismo «aos desoito» (dezoito) de Maio, não 31/05; nascimento «des» (dez), não 16/05. Batizei solenemente. Pai José Gomes, lavrador; mãe Maria Nunes Dias (a leitura anterior dava Maria Luísa Dias). Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Bernardo Gomes e Maria Gonçalves de Jesus, maternos José Nunes Dias e Maria Garcia; padrinhos José Robalo, lavrador, e sua mulher Maria Garcia; assinou o padrinho.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da manhã do dia dez do mês de Maio do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0216-e-01",
@@ -7019,13 +7122,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 16,
-      "leitura_parcial": "José Gomes; batismo 18/05/1863?, mês por reconferir, nascimento 11/05/1863; João Gomes, jornaleiro, e Quitéria Leão; continua m0217.",
       "leitura_anterior": "José Gomes; batismo 18/05/1863?, mês por reconferir, nascimento 11/05/1863; João Gomes, jornaleiro, e Quitéria Leão; continua m0217.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "João Gomes",
+      "mae": "Quitéria João",
+      "data_batismo": "18/05/1863",
+      "data_nascimento": "12/05/1863",
+      "excerto": "Leitura normalizada: José; nascimento expresso 12/05/1863; batismo 18/05/1863; pai João Gomes; mãe Quitéria João.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 16 de 1863, continuado em m0217. Margem «José Gomes». Batismo «aos desoito» (dezoito) de Maio; nascimento «dore» (doze), não 11/05. Batizei solenemente. Pai João Gomes, jornaleiro; mãe «Quitéria João», com o mesmo traçado de «João» do pai na linha anterior (a leitura anterior dava Leão); o avô materno é Manuel João Caldeireiro. Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Gomes e Maria Lourença, maternos Manuel João Caldeireiro e Ana Dias.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da noite do dia doze do mês de Maio do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0217-e-01",
@@ -7033,13 +7145,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 17,
-      "leitura_parcial": "Adelaide Augusta Gomes; batismo 31/05/1863, nascimento 10/05/1863; Bernardo Gomes, lavrador, e Bárbara Gomes; continua m0218.",
       "leitura_anterior": "Adelaide Augusta Gomes; batismo 31/05/1863, nascimento 10/05/1863; Bernardo Gomes, lavrador, e Bárbara Gomes; continua m0218.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Adelaide Augusta",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Gomes",
+      "mae": "Felizarda Gomes",
+      "data_batismo": "31/05/1863",
+      "data_nascimento": "10/05/1863",
+      "excerto": "Leitura normalizada: Adelaide Augusta; nascimento expresso 10/05/1863; batismo 31/05/1863; pai Bernardo Gomes; mãe Felizarda Gomes.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 17 de 1863, continuado em m0218. Margem «Adelaide Augusta Gomes». Batizei solenemente. Pai Bernardo Gomes, lavrador; mãe «Felirarda» (Felizarda) Gomes, não Bárbara Gomes como na leitura anterior. Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Gomes e Isabel Carvalha, maternos Bernardo Gomes e Maria Gonçalves de Jesus (os mesmos nomes dos avós paternos do n.º 15; sem fundir pessoas). Padrinhos Afonso Lucas Gatteiro e Ana Lucas Gatteira, moradores na vila do Sabugal; o apelido da madrinha está emendado no corpo (a emenda não ressalvada que o visto de 24/05/1864 aponta no n.º 17), fora dos campos essenciais.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da manhã do dia dez do mês de Maio do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0218-e-01",
@@ -7047,13 +7168,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 18,
-      "leitura_parcial": "Isabel Maria Luís; batismo 02/06/1863, nascimento 30/05/1863; António Luís, sapateiro, e Maria Carrilho.",
       "leitura_anterior": "Isabel Maria Luís; batismo 02/06/1863, nascimento 30/05/1863; António Luís, sapateiro, e Maria Carrilho.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai": "Narciso Alves",
+      "mae": "Maria Loureira",
+      "data_batismo": "10/06/1863",
+      "data_nascimento": "04/06/1863",
+      "excerto": "Leitura normalizada: Isabel Maria; nascimento expresso 04/06/1863; batismo 10/06/1863; pai Narciso Alves; mãe Maria Loureira.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 18 de 1863, continuado na mesma página. Margem «Isabel Maria Alves». Batismo «aos des» (dez) de Junho. Batizei solenemente; «quem» reforçado a tinta escura. A leitura anterior (Isabel Maria Luís, batismo 02/06, nascimento 30/05, filha de António Luís, sapateiro, e Maria Carrilho) não corresponde ao corpo. Pai Narciso Alves, lavrador, e mãe Maria Loureira, como em 1861 n.º 1 (mesmos avós; sem fundir pessoas). Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Alves e Luísa Jorge, maternos Manuel Loureiro e Maria Dias; padrinhos Manuel Martins, lavrador, e sua mulher Maria Antónia Alves.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu às três horas da tarde do dia quatro do mês de Junho do ano de mil oitocentos sessenta e três, nesta freguesia"
     },
     {
       "id": "S8-N00002-m0219-e-01",
@@ -7063,11 +7193,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 19,
-      "leitura_parcial": "Manuel António Ambrósio; batismo junho de 1863, dia por reconferir, nascimento 08/06/1863; Domingos Ambrósio, lavrador, e Maria Correia Antunes; emenda na indicação do nascimento.",
+      "leitura_parcial": "Manuel (margem «Manoel António Ambrósio»); batismo solene aos vinte e dois de Junho de 1863; o nome da criança («a quem dei o nome de Manoel») está numa entrelinha com cruz, o dia do nascimento («dês»?) é outra entrelinha com cruz, «anno» está reescrito a tinta grossa e o apelido paterno «Ambrósio» também; filho legítimo, primeiro deste nome, de Domingos Ambrósio, almocreve, e Ana Soares; avós paternos Manuel Ambrósio e Maria Antunes, maternos António Soares e Ana Martins; padrinhos João Nunes Ambrósio, almocreve, e sua mulher Maria Martins. O visto de 24/05/1864 aponta emendas e uma entrelinha não ressalvadas no n.º 19. N.º 19 de 1863.",
       "leitura_anterior": "Manuel António Ambrósio; batismo junho de 1863, dia por reconferir, nascimento 08/06/1863; Domingos Ambrósio, lavrador, e Maria Correia Antunes; emenda na indicação do nascimento.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Nome da criança e dia do nascimento em entrelinhas não ressalvadas; apelido paterno reescrito."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0219-e-02",
@@ -7075,13 +7206,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 20,
-      "leitura_parcial": "Manuel António Ramos; batismo 22/06/1863, nascimento 13/06/1863; Manuel Luís, lavrador, e Maria Antónia Luís; continua m0220.",
       "leitura_anterior": "Manuel António Ramos; batismo 22/06/1863, nascimento 13/06/1863; Manuel Luís, lavrador, e Maria Antónia Luís; continua m0220.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel António",
+        "sexo": "M"
+      },
+      "pai": "Manuel Nunes",
+      "mae": "Maria Antónia Luís",
+      "data_batismo": "22/06/1863",
+      "data_nascimento": "13/06/1863",
+      "excerto": "Leitura normalizada: Manuel António; nascimento expresso 13/06/1863; batismo 22/06/1863; pai Manuel Nunes; mãe Maria Antónia Luís.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 20 de 1863, continuado em m0220. Margem «Manoel António Nunes». Batizei solenemente. Nascimento «trere» (treze); a hora não diz se da manhã ou da noite, como nota o visto de 24/05/1864. Pai Manuel Nunes, lavrador (a leitura anterior dava Manuel Luís e o apelido Ramos); mãe Maria Antónia Luís. Primeiro deste nome; naturais, batizados e moradores nesta freguesia. Avós paternos Remígio(?) Nunes e Luísa Fernandes, com «Luísa» reescrito a tinta grossa (a emenda que o visto aponta), maternos Luís Nunes e Luísa Antunes; padrinhos João Nunes, jornaleiro, Gatteiro, e Leonor («Lianor») Luís Gatteira.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas do dia treze do mês de Junho do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0220-e-01",
@@ -7089,13 +7229,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 21,
-      "leitura_parcial": "Isabel Maria Barata; batismo 05/07/1863, nascimento 28/06/1863; José Barata, jornaleiro, e Maria Barata; continua m0221.",
       "leitura_anterior": "Isabel Maria Barata; batismo 05/07/1863, nascimento 28/06/1863; José Barata, jornaleiro, e Maria Barata; continua m0221.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai": "José Robalo",
+      "mae": "Isabel Martinho",
+      "data_batismo": "05/07/1863",
+      "data_nascimento": "28/06/1863",
+      "excerto": "Leitura normalizada: Isabel Maria; nascimento expresso 28/06/1863; batismo 05/07/1863; pai José Robalo; mãe Isabel Martinho.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 21 de 1863, continuado em m0221. Margem «Isabel Maria Roballo». Batizei solenemente. A leitura anterior (Isabel Maria Barata, filha de José Barata e Maria Barata) leu o R de «Roballo» como B. Pai José Robalo, jornaleiro; mãe Isabel Martinho. Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Robalo e Maria Pires, maternos Manuel Martinho e Maria Lopes Caitana(?); padrinhos Gregório Fernandes Duco(?), jornaleiro, e Maria Robala Gatteira; assinou o padrinho.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às duas horas depois da meia-noite do dia vinte e oito do mês de Junho do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0221-e-01",
@@ -7103,13 +7252,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 22,
-      "leitura_parcial": "Maria Matos; batismo 05/07/1863, nascimento 27/06/1863; Manuel Matos Luís, lavrador, e Bárbara Josefina; continua m0222.",
       "leitura_anterior": "Maria Matos; batismo 05/07/1863, nascimento 27/06/1863; Manuel Matos Luís, lavrador, e Bárbara Josefina; continua m0222.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Manuel Nabais",
+      "mae": "Bárbara Gonçalves",
+      "data_batismo": "05/07/1863",
+      "data_nascimento": "28/06/1863",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 28/06/1863; batismo 05/07/1863; pai Manuel Nabais; mãe Bárbara Gonçalves.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 22 de 1863, continuado em m0222. Margem «Maria Nabais». Batizei solenemente. A leitura anterior (Maria Matos, filha de Manuel Matos Luís e Bárbara Josefina, nascida a 27/06) não corresponde ao corpo. Pai Manuel Nabais, lavrador; mãe Bárbara Gonçalves. Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Nabais e Rita Martins André (os mesmos nomes de 1861 n.os 7 e 40; sem fundir pessoas), maternos Paulino Gonçalves e Ana Dias; padrinhos José Luís de Aguinar(?), lavrador, e sua mulher Quitéria Gonçalves, tecedeira.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia à uma hora depois da meia-noite do dia vinte e oito do mês de Junho do ano corrente de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0222-e-01",
@@ -7119,11 +7277,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 23,
-      "leitura_parcial": "Maria Isabel; batismo 05/07/1863, nascimento 25/06/1863; Manuel dos Santos Andrade, de Parâmio, Bragança, e Rosa Joaquina; filiação e nota marginal posterior a reconferir, continua m0223.",
+      "leitura_parcial": "Maria Isabel; batismo solene em 05/07/1863; nascimento às duas horas da tarde do dia vinte e cinco de Junho de 1863; filha legítima, primeira deste nome, de Manuel dos Santos, tendeiro, natural de Quintela da Lapa, bispado de Lamego, e de Isabel Gonçalves, tendeira; avó paterna Ana Joaquina, de Quintela da Lapa, com avô paterno declarado incógnito; avós maternos Manuel Gonçalves da Bárbara e Matilde Lourença; padrinhos Bernardo Lourenço, jornaleiro, e sua mulher Ana Martins, moradores em Alfaiates. Os mesmos pais de 1862 n.º 10. Margem: «Declaro que este assento fica sem efeito, por estar retificado pelo assento lavrado por ordem do Ex.mo Prelado desta Diocese sob o número trinta e sete dos livros do ano de 1883 … registei sob o número 3. O Pároco P.e M.el Garcia». «que» e o nome do padrinho emendados (o visto de 24/05/1864 aponta emendas no n.º 23). N.º 23 de 1863, continuado em m0223.",
       "leitura_anterior": "Maria Isabel; batismo 05/07/1863, nascimento 25/06/1863; Manuel dos Santos Andrade, de Parâmio, Bragança, e Rosa Joaquina; filiação e nota marginal posterior a reconferir, continua m0223.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Assento declarado sem efeito à margem, retificado pelo n.º 37 de 1883, fora deste livro; não integrar sem o assento retificado."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0223-e-01",
@@ -7131,13 +7290,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 24,
-      "leitura_parcial": "José Alves; batismo 26/07/1863, nascimento 19/07/1863; José Alves, lavrador, e Maria Luísa Carrilho; continua m0224.",
       "leitura_anterior": "José Alves; batismo 26/07/1863, nascimento 19/07/1863; José Alves, lavrador, e Maria Luísa Carrilho; continua m0224.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Alves",
+      "mae": "Maria Luísa Carrilha",
+      "data_batismo": "26/07/1863",
+      "data_nascimento": "19/07/1863",
+      "excerto": "Leitura normalizada: José; nascimento expresso 19/07/1863; batismo 26/07/1863; pai José Alves; mãe Maria Luísa Carrilha.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 24 de 1863, continuado em m0224. Margem «José Alves». Batizei solenemente; borrão de tinta antes de «indivíduo». Nascimento «disenove» do mesmo mês (Julho) e ano. Pai José Alves, lavrador; mãe Maria Luísa Carrilha, fiadeira. Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Alves e Luísa Jorge (os mesmos de 1861 n.os 1 e 34 e de 1863 n.º 18; sem fundir pessoas), maternos Manuel Carrilho e Ana Jorge; padrinhos Manuel Martins, lavrador, e sua mulher Maria Antónia.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia dezanove do mesmo mês e ano"
     },
     {
       "id": "S8-N00002-m0224-e-01",
@@ -7145,13 +7313,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 25,
-      "leitura_parcial": "Manuel Jorge; batismo 09/08/1863, nascimento 31/07/1863; Domingos Jorge, lavrador, e Rosa Luísa; ascendência materna emendada no texto.",
       "leitura_anterior": "Manuel Jorge; batismo 09/08/1863, nascimento 31/07/1863; Domingos Jorge, lavrador, e Rosa Luísa; ascendência materna emendada no texto.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Domingos Jorge",
+      "mae": "Isabel Mansa",
+      "data_batismo": "09/08/1863",
+      "data_nascimento": "31/07/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 31/07/1863; batismo 09/08/1863; pai Domingos Jorge; mãe Isabel Mansa.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 25 de 1863, continuado na mesma página. Margem «Manoel Jorge». Batizei solenemente. Pai Domingos Jorge, lavrador; mãe Isabel Mansa, tecedeira (a leitura anterior dava Rosa Luísa). Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Jorge e Ana Garcia, maternos (Manuel?) Manso Leitão(?) e Sebastiana Jorge, com o nome do avô e o da avó reescritos a tinta grossa (as emendas que o visto de 24/05/1864 aponta no n.º 25), fora dos campos essenciais; padrinhos Manuel Vaz da Furriela, lavrador, e sua mulher Ana Jorge.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia à uma hora depois do meio-dia do dia trinta e um do mês de Julho do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0224-e-02",
@@ -7159,13 +7336,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 26,
-      "leitura_parcial": "João Cabalo; batismo 12/08/1863, nascimento 03/08/1863; José António Cabalo, ferrador, e Rita Joaquina; continua m0225.",
       "leitura_anterior": "João Cabalo; batismo 12/08/1863, nascimento 03/08/1863; José António Cabalo, ferrador, e Rita Joaquina; continua m0225.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "José António Calado",
+      "mae": "Rita João",
+      "data_batismo": "12/08/1863",
+      "data_nascimento": "03/08/1863",
+      "excerto": "Leitura normalizada: João; nascimento expresso 03/08/1863; batismo 12/08/1863; pai José António Calado; mãe Rita João.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 26 de 1863, continuado em m0225. Margem «João Calado». Batismo «aos dore» (doze) de Agosto. Batizei solenemente. Pai «José António Calado», ferreiro, com l alto (a leitura anterior dava Cabalo, ferrador); mãe «Rita João», seguida de «na-turais» (a leitura anterior dava Rita Joaquina). Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Calado e Teresa Fernandes, maternos Manuel João e Rita Pires; padrinhos Manuel Luís, jornaleiro, e sua mulher Maria Pires.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia três do mesmo mês de Agosto do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0225-e-01",
@@ -7175,11 +7361,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 27,
-      "leitura_parcial": "Bernardo Lourenço Logrado; suprimento registado 17/08/1863, alegando batismo 04/02/1837 por João Garcia Lemos; Albino Manuel Lourenço Logrado, cantor, e Balbina Antunes; continua m0226. Fora do intervalo do catálogo, manter pendente.",
+      "leitura_parcial": "Suprimento lavrado aos dezassete dias de Agosto de 1863, «em virtude dum despacho do Ilustríssimo Reverendíssimo Senhor Arcipreste deste distrito»: «por todo o mês de Fevereiro do ano de mil oitocentos trinta e sete» foi batizado solenemente Bernardo pelo Reverendo José Gonçalves Simão, pároco que era naquele tempo, filho legítimo de Manuel Lourenço Logrado, pastor, e Isabel Martins; avós paternos Manuel Lourenço Logrado e Ana Martins, maternos José Nunes e Ana Dias; padrinhos Manuel Gomes e Maria Lourença. A leitura anterior (batismo 04/02/1837 por João Garcia Lemos; pais Albino Manuel Lourenço Logrado, cantor, e Balbina Antunes) não corresponde ao corpo. O visto de 24/05/1864 nota que o pároco não seguiu o modelo mandado para estes assentos. N.º 27 de 1863, continuado em m0226.",
       "leitura_anterior": "Bernardo Lourenço Logrado; suprimento registado 17/08/1863, alegando batismo 04/02/1837 por João Garcia Lemos; Albino Manuel Lourenço Logrado, cantor, e Balbina Antunes; continua m0226. Fora do intervalo do catálogo, manter pendente.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Suprimento de batismo de Fevereiro de 1837, sem dia, fora do intervalo do catálogo; a data de redação (17/08/1863) não é data de batismo."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0226-e-01",
@@ -7189,11 +7376,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 28,
-      "leitura_parcial": "Manuel José; batismo 30/08/1863, nascimento 22/08/1863; Manuel Carvalho, lavrador, e Isabel Nunes, filha de Gabriel; continua m0227.",
+      "leitura_parcial": "Criança do sexo masculino (margem «Manoel José»); batismo solene aos trinta dias de Agosto de 1863; o nome está numa entrelinha com cruz («a quem dei o nome de Manoel»), com «Manoel» sobrescrito, e um borrão antes de «a um»; nascimento às onze («onre») horas da noite do dia vinte e dois de Agosto de 1863; filho legítimo, primeiro deste nome, de Manuel Carvalho, lavrador, e «Isabel» (nome reescrito a tinta grossa) Nunes do Gabriel; avós paternos Manuel José de Carvalho e Ana Gomes, maternos José Nunes do Gabriel e Joaquina Garcia; padrinhos Bernardo Garcia da Nabais, almocreve, e sua mulher Maria Gomes. O visto de 24/05/1864 aponta no n.º 28 uma emenda e uma entrelinha não ressalvadas. N.º 28 de 1863, continuado em m0227.",
       "leitura_anterior": "Manuel José; batismo 30/08/1863, nascimento 22/08/1863; Manuel Carvalho, lavrador, e Isabel Nunes, filha de Gabriel; continua m0227.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Nome da criança só em entrelinha não ressalvada, com emenda, e diferente da margem (Manuel/Manuel José); nome próprio da mãe reescrito."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0227-e-01",
@@ -7201,13 +7389,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 29,
-      "leitura_parcial": "Luísa Martins; batismo 02/09/1863, nascimento 23/08/1863; Manuel Martins dos Santos e Maria Antónia Alves; nota final corrige o nome da criança para Luísa, continua m0228.",
       "leitura_anterior": "Luísa Martins; batismo 02/09/1863, nascimento 23/08/1863; Manuel Martins dos Santos e Maria Antónia Alves; nota final corrige o nome da criança para Luísa, continua m0228.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "pai": "Manuel Martins",
+      "mae": "Maria Antónia Alves",
+      "data_batismo": "02/09/1863",
+      "data_nascimento": "23/08/1863",
+      "excerto": "Leitura normalizada: Luísa; nascimento expresso 23/08/1863; batismo 02/09/1863; pai Manuel Martins; mãe Maria Antónia Alves.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 29 de 1863, continuado em m0228. Margem «Luísa Martins». Batizei solenemente uma indivídua do sexo feminino; o corpo omite o nome, que o vigário declara depois das assinaturas: «N.B. Lhe pus o nome de Luísa. Monteiro» (irregularidade notada no visto de 24/05/1864, sem pôr em causa o nome). Pai Manuel Martins, lavrador; mãe Maria Antónia Alves. Primeira deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos José Martins e Isabel Carvalha, maternos José Alves e Luísa Jorge; padrinhos Narciso Alves, lavrador, que assinou, e sua mulher Maria Martins Loureira(?).",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da manhã do dia vinte e três do mês de Agosto do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0228-e-01",
@@ -7215,13 +7412,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 30,
-      "leitura_parcial": "Manuel de Oliveira; batismo 15/09/1863, nascimento 29/08/1863; António de Oliveira, pastor, e Rosa Antónia Luís, a Tutinha; continua m0229.",
       "leitura_anterior": "Manuel de Oliveira; batismo 15/09/1863, nascimento 29/08/1863; António de Oliveira, pastor, e Rosa Antónia Luís, a Tutinha; continua m0229.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "António de Oliveira",
+      "mae": "Diamantina Nunes Meirinha",
+      "data_batismo": "04/09/1863",
+      "data_nascimento": "21/08/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 21/08/1863; batismo 04/09/1863; pai António de Oliveira; mãe Diamantina Nunes Meirinha.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 30 de 1863, continuado na mesma página. Margem «Manoel de Oliveira». Batismo «aos quatro dias» de Setembro (não 15/09); nascimento a 21/08 (não 29/08). Batizei solenemente. Pai António de Oliveira, pastor; mãe Diamantina Nunes Meirinha (a leitura anterior dava Rosa Antónia Luís, a Tutinha). Primeiro deste nome; naturais, recebidos, paroquianos e moradores nesta freguesia. Padrinhos Manuel Nunes Meirinho, lavrador, e sua mulher Emília de Oliveira (os pais do n.º 8); avós paternos Sebastião de Oliveira e Joaquina Gonçalves, maternos Domingos Nunes Meirinho e Maria de Amaral.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia vinte e um do mês de Agosto do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0229-e-01",
@@ -7229,13 +7435,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 31,
-      "leitura_parcial": "Manuel Rabato; batismo 10/09/1863, nascimento 04/09/1863; Bonifácio Rabato dos Santos e Maria Carrilho; ordem cronológica por reconferir.",
       "leitura_anterior": "Manuel Rabato; batismo 10/09/1863, nascimento 04/09/1863; Bonifácio Rabato dos Santos e Maria Carrilho; ordem cronológica por reconferir.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Bonifácio Robalo",
+      "mae": "Maria Carvalha",
+      "data_batismo": "10/09/1863",
+      "data_nascimento": "04/09/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 04/09/1863; batismo 10/09/1863; pai Bonifácio Robalo; mãe Maria Carvalha.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 31 de 1863, na mesma página. Margem «Manoel Rabatto» (Robalo, com o R deste escrivão). Batismo «aos dez dias» de Setembro de 1863, entre o n.º 30 (04/09) e o n.º 32 (20/09). Batizei solenemente. Filho legítimo, primeiro deste nome, de Bonifácio Robalo, lavrador (aposto sem vírgula: «Bonifacio Robalo Lavrador»), e Maria Carvalha («Car/valha», com traço final), naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos Paulo Robalo e Maria Gonçalves de Matas, maternos Manuel Carvalho e Margarida Nabais; padrinhos Manuel Garcia, moleiro, e sua mulher Joaquina Carrilha; assento em duplicado. A primeira leitura (Bonifácio Rabato dos Santos e Maria Carrilho) não corresponde ao corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às cinco horas da tarde do dia quatro do mesmo mês de Setembro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0229-e-02",
@@ -7243,13 +7458,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 32,
-      "leitura_parcial": "Maria da Piedade; batismo 30/09/1863, nascimento 28/09/1863; José Rabato dos Santos e Maria Garcia; continua m0230.",
       "leitura_anterior": "Maria da Piedade; batismo 30/09/1863, nascimento 28/09/1863; José Rabato dos Santos e Maria Garcia; continua m0230.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria da Piedade",
+        "sexo": "F"
+      },
+      "pai": "José Robalo",
+      "mae": "Maria Garcia",
+      "data_batismo": "20/09/1863",
+      "data_nascimento": "10/09/1863",
+      "excerto": "Leitura normalizada: Maria da Piedade; nascimento expresso 10/09/1863; batismo 20/09/1863; pai José Robalo; mãe Maria Garcia.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 32 de 1863, continuado em m0230. Margem «Maria da Piedade». Batismo «aos vinte dias» de Setembro (não 30/09); nascimento no dia «der» (dez) do mesmo mês (não 28/09). Batizei solenemente. Filha legítima, primeira deste nome, de José Robalo, lavrador (aposto sem vírgula), e Maria Garcia, naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos «Valente» (prenome retocado a tinta mais escura) Robalo e Teresa Carvalha, maternos António Garcia e Isabel Martins; padrinhos o Reverendo João Garcia de Carvalho, natural desta freguesia e residente em Lisboa, e Maria Isabel, natural e residente em Lisboa, representados por procuradores António Garcia e Ana Garcia, casados desta freguesia; assento em duplicado. A primeira leitura «José Rabato dos Santos» não corresponde ao corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da tarde do dia dez do mesmo mês de Setembro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0231-e-01",
@@ -7257,13 +7481,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 33,
-      "leitura_parcial": "Maria Lograda; batismo outubro de 1863, dia por reconferir por aparente conflito com nascimento 04/10/1863; Domingos Logrado, pastor, e Luísa Soares.",
       "leitura_anterior": "Maria Lograda; batismo outubro de 1863, dia por reconferir por aparente conflito com nascimento 04/10/1863; Domingos Logrado, pastor, e Luísa Soares.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Domingos Logrado",
+      "mae": "Luísa Soares",
+      "data_batismo": "13/10/1863",
+      "data_nascimento": "04/10/1863",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 04/10/1863; batismo 13/10/1863; pai Domingos Logrado; mãe Luísa Soares.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 33 de 1863, na mesma página. Margem «Maria Lograda». Batismo «aos trere» (treze) dias de Outubro de 1863; nascimento a 04/10, sem conflito de datas. Batizei solenemente; «quem» de «a quem dei» retocado a tinta escura. Filha legítima, primeira deste nome, de Domingos Logrado, pastor (aposto sem vírgula; o g de «Domin/gos» reforçado a tinta escura, mesma letra), e Luísa Soares, naturais, recebidos e paroquianos moradores desta freguesia; avós paternos Manuel Lourenço Logrado e Isabel Martins, maternos António Soares e Ana Martins Capitoa; padrinhos José Lourenço Logrado, solteiro, lavrador, e Leonor Soares, solteira, também desta freguesia; assento em duplicado. Anotação breve no canto superior direito, fora do corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia quatro do mesmo mês de Outubro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0231-e-02",
@@ -7273,11 +7506,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 34,
-      "leitura_parcial": "Maria Nunes; óleos 13/10/1863, nascimento 24/09/1863; José Nunes, juiz, e Rosa Luís, tecedeira; batismo anterior em casa por perigo de vida; continua m0232.",
+      "leitura_parcial": "Óleos aos treze («trere») dias de Outubro de 1863 a uma indivídua do sexo feminino, a quem o vigário deu o nome de Maria (margem «Maria Nunes»), «que tinha sido baptisada por mim em casa por se achar em perigo de vida», sem data do batismo em casa; nascimento às três horas da manhã do dia vinte e quatro de Setembro de 1863; filha legítima, primeira deste nome, de José Nunes, jornaleiro, e Isabel Luís, tecedeira, naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos «Flaminio»(?) Nunes e Luísa Fernandes («Luiza» retocado a tinta escura), maternos João Luís e Isabel Soares; continua em m0232. A primeira leitura (José Nunes, juiz, e Rosa Luís) não corresponde ao corpo.",
       "leitura_anterior": "Maria Nunes; óleos 13/10/1863, nascimento 24/09/1863; José Nunes, juiz, e Rosa Luís, tecedeira; batismo anterior em casa por perigo de vida; continua m0232.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Óleos depois de batismo em casa sem data expressa: a data do batismo propriamente dito não está no assento.",
+        "Prenome do avô paterno por fixar."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0232-e-01",
@@ -7285,13 +7520,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 35,
-      "leitura_parcial": "Manuel Rodrigues; batismo 25/10/1863, nascimento 10/10/1863; Manuel Rodrigues, jornaleiro, e Bárbara Lourença Lograda; continua m0233.",
       "leitura_anterior": "Manuel Rodrigues; batismo 25/10/1863, nascimento 10/10/1863; Manuel Rodrigues, jornaleiro, e Bárbara Lourença Lograda; continua m0233.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Rodrigues",
+      "mae": "Bárbara Lourença Lograda",
+      "data_batismo": "25/10/1863",
+      "data_nascimento": "10/10/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 10/10/1863; batismo 25/10/1863; pai Manuel Rodrigues; mãe Bárbara Lourença Lograda.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 35 de 1863, continuado em m0233. Margem «Manoel Rodrigues». Batismo aos vinte e cinco dias de Outubro de 1863; nascimento «ás des horas da noite do dia der» (dez). Batizei solenemente; «dei» de «a quem dei» retocado. Filho legítimo, primeiro deste nome, de Manuel Rodrigues, jornaleiro, e Bárbara Lourença Lograda («Lou/rença»), naturais, recebidos e paroquianos moradores desta freguesia; avós paternos Diamantino Rodrigues e Maria Martins André, maternos José Lourenço Logrado e Maria das Neves; padrinhos Manuel Lourenço Logrado, solteiro, jornaleiro, e Rita Lourença Lograda, solteira, tecedeira, desta freguesia; assento em duplicado. Anotação breve no canto superior direito de m0233, fora do corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às dez horas da noite do dia dez do mesmo mês de Outubro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0233-e-01",
@@ -7299,13 +7543,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 36,
-      "leitura_parcial": "António José Garrido; batismo 25/10/1863, nascimento 18/10/1863; José Gonçalves Garrido, ferreiro, e Engrácia Gonçalves de Matos; continua m0234.",
       "leitura_anterior": "António José Garrido; batismo 25/10/1863, nascimento 18/10/1863; José Gonçalves Garrido, ferreiro, e Engrácia Gonçalves de Matos; continua m0234.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "José Gonçalves Garrido",
+      "mae": "Engrácia Gonçalves de Matos",
+      "data_batismo": "31/10/1863",
+      "data_nascimento": "22/10/1863",
+      "excerto": "Leitura normalizada: António José; nascimento expresso 22/10/1863; batismo 31/10/1863; pai José Gonçalves Garrido; mãe Engrácia Gonçalves de Matos.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 36 de 1863, continuado em m0234. Margem «Antonio José Glz Garrido». Batismo «aos trinta e um dias» de Outubro (não 25/10); nascimento a 22/10 (não 18/10). Batizei solenemente. Filho legítimo, primeiro deste nome, de José Gonçalves Garrido, forneiro (aposto sem vírgula: «Garrido Forneiro»), e Engrácia Gonçalves de Matos, naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos Gabriel Gonçalves Garrido e Maria Martins, maternos Manuel Gonçalves de Matos e Bernarda Nunes; padrinhos José Gonçalves de Matos, lavrador, e sua mulher Maria Martins, naturais e moradores desta freguesia; assento em duplicado.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às quatro horas da tarde do dia vinte e dois do mesmo mês de Outubro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0234-e-01",
@@ -7313,13 +7566,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 37,
-      "leitura_parcial": "Manuel Pereira; batismo 31/10/1863, nascimento 23/10/1863; Manuel Pereira, jornaleiro, e Maria Rabato; continua m0235.",
       "leitura_anterior": "Manuel Pereira; batismo 31/10/1863, nascimento 23/10/1863; Manuel Pereira, jornaleiro, e Maria Rabato; continua m0235.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Pereira",
+      "mae": "Maria Robalo",
+      "data_batismo": "31/10/1863",
+      "data_nascimento": "23/10/1863",
+      "excerto": "Leitura normalizada: Manuel; nascimento expresso 23/10/1863; batismo 31/10/1863; pai Manuel Pereira; mãe Maria Robalo.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 37 de 1863, continuado em m0235. Margem «Manoel Pereira». Batismo aos trinta e um dias de Outubro de 1863. Batizei solenemente; «quem» de «a quem dei» retocado a tinta escura. Filho legítimo, primeiro deste nome, de Manuel Pereira, jornaleiro, e Maria Robalo («Rabatto», com o R deste escrivão), naturais, recebidos e paroquianos moradores desta freguesia; avós paternos Domingos Pereira e Maria Nunes, maternos José Robalo e Sebastiana Vaz; padrinhos José Pereira, jornaleiro, e sua mulher Luísa Gonçalves, desta freguesia; assento em duplicado.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às sete horas da manhã do dia vinte e três do mesmo mês de Outubro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0235-e-01",
@@ -7329,11 +7591,13 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 38,
-      "leitura_parcial": "José Augusto Garcia de Matos; óleos 15/11/1863, nascimento 02/11/1863; Bernardo Garcia de Matos, almocreve, e Maria de Carvalho; batismo anterior em casa; continua m0236.",
+      "leitura_parcial": "Óleos aos quinze («quinre») dias de Novembro de 1863 a um indivíduo do sexo masculino, a quem o vigário deu o nome de José Augusto (margem «José Augusto Garcia de Nabais»), «que tinha sido baptisado por mim em casa por se achar em perigo de vida», sem data do batismo em casa; nascimento às dez horas da noite do dia seis de Novembro de 1863; filho legítimo, primeiro deste nome, de Bernardo Garcia Nabais, almocreve, e Maria de Carvalho, naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos António Garcia (complemento por fixar) e Maria Balona(?), maternos Manuel José de Carvalho e Ana Gomes; continua em m0236. A primeira leitura (Bernardo Garcia de Matos; nascimento 02/11) não corresponde ao corpo.",
       "leitura_anterior": "José Augusto Garcia de Matos; óleos 15/11/1863, nascimento 02/11/1863; Bernardo Garcia de Matos, almocreve, e Maria de Carvalho; batismo anterior em casa; continua m0236.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Óleos depois de batismo em casa sem data expressa: a data do batismo propriamente dito não está no assento.",
+        "Complementos dos avós paternos por fixar."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0236-e-01",
@@ -7341,13 +7605,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 39,
-      "leitura_parcial": "Maria Ana Rabato; batismo 22/11/1863, nascimento 14/11/1863; Manuel Rabato, jornaleiro, e Maria Rosa Luísa.",
       "leitura_anterior": "Maria Ana Rabato; batismo 22/11/1863, nascimento 14/11/1863; Manuel Rabato, jornaleiro, e Maria Rosa Luísa.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria Ana",
+        "sexo": "F"
+      },
+      "pai": "João Robalo",
+      "mae": "Maria José",
+      "data_batismo": "22/11/1863",
+      "data_nascimento": "14/11/1863",
+      "excerto": "Leitura normalizada: Maria Ana; nascimento expresso 14/11/1863; batismo 22/11/1863; pai João Robalo; mãe Maria José.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 39 de 1863, continuado na mesma página. Margem «Maria Anna Robalo». Batismo aos vinte e dois dias de Novembro de 1863; nascimento no dia «quatorre» (catorze). Batizei solenemente; «quem» de «a quem dei» retocado a tinta escura. Filha legítima, primeira deste nome, de João Robalo, jornaleiro, e Maria José, tecedeira, naturais, recebidos e paroquianos moradores desta freguesia; avós paternos António Robalo e Maria do Amaral, maternos António Gonçalves Ambrósio e Ana Gonçalves Garrida; padrinhos Manuel Gonçalves Filipe, solteiro, que assina, e Bárbara Gonçalves, casada, naturais desta freguesia; assento em duplicado. A primeira leitura (Manuel Rabato e Maria Rosa Luísa) não corresponde ao corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às oito horas da noite do dia catorze do mesmo mês de Novembro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0237-e-01",
@@ -7357,11 +7630,12 @@
       "tipo": "batismo",
       "estado": "pendente",
       "numero_original": 40,
-      "leitura_parcial": "Isabel Nunes; suprimento 26/11/1863 com despacho 15/12/1863; alega batismo 22/12/1831, ano por reconferir; Leonardo Nunes do Gabriel, rendeiro, e Ana de Carvalho; fora do intervalo do catálogo; continua m0238.",
+      "leitura_parcial": "Suprimento lavrado aos vinte e seis dias de Novembro de 1863, «em virtude dum despacho do Ilustríssimo Senhor Arcipreste deste distrito» (sem data do despacho no assento), por não se achar exarado no livro dos batizados do tempo do pároco Reverendo José Gonçalves da Fonseca Simão: «por todo o mês de Dezembro do ano de mil oitocentos trinta e cinco» foi batizada solenemente Isabel (margem «Izabel Nunes»), filha legítima de Leonardo Nunes do Gabriel, barbeiro, e Ana de Carvalho, naturais desta freguesia; avós paternos Gabriel Nunes do Gabriel e Isabel Martins, maternos Manuel José de Carvalho e Maria da Fonseca; padrinhos Manuel José de Carvalho e sua mulher Ana Gomes, desta freguesia; continua e termina em m0238. O visto de 24/05/1864 (m0239) aponta que os n.os 27 e 40 não seguem o modelo para estes assentos. A primeira leitura (batismo 22/12/1831, despacho 15/12/1863, pai rendeiro) não corresponde ao corpo.",
       "leitura_anterior": "Isabel Nunes; suprimento 26/11/1863 com despacho 15/12/1863; alega batismo 22/12/1831, ano por reconferir; Leonardo Nunes do Gabriel, rendeiro, e Ana de Carvalho; fora do intervalo do catálogo; continua m0238.",
       "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+        "Suprimento: batismo em Dezembro de 1835, sem dia, fora do intervalo do catálogo (1860–1869)."
+      ],
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-N00002-m0238-e-01",
@@ -7369,13 +7643,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 41,
-      "leitura_parcial": "Maria Garcia Manata; batismo 28/12/1863, nascimento 19/12/1863; Francisco Garcia e Maria Joaquina Manata; continua m0239.",
       "leitura_anterior": "Maria Garcia Manata; batismo 28/12/1863, nascimento 19/12/1863; Francisco Garcia e Maria Joaquina Manata; continua m0239.",
-      "duvidas": [
-        "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Francisco Martins André",
+      "mae": "Maria Garcia de Carvalho",
+      "data_batismo": "27/12/1863",
+      "data_nascimento": "19/12/1863",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 19/12/1863; batismo 27/12/1863; pai Francisco Martins André; mãe Maria Garcia de Carvalho.",
+      "nota": "Leitura dos campos essenciais; nascimento só quando expresso no corpo; sem inferir apelidos da criança ou identidades entre assentos. N.º 41 de 1863, continuado em m0239 antes do visto de 24/05/1864. Margem «Maria Garcia de Carvalho». Batismo «aos vinte e sete dias» de Dezembro (não 28/12); nascimento no dia «dere/nove» (dezanove). Batizei solenemente uma indivídua do sexo feminino («ni» de «femenino» reforçado a tinta escura, a mesma palavra). Filha legítima, primeira deste nome, de Francisco Martins André e Maria Garcia de Carvalho, naturais, recebidos e paroquianos moradores nesta freguesia; avós paternos José Martins André e Maurícia Jorge, maternos João Garcia de Carvalho e Margarida Gonçalves; padrinhos José Garcia de Carvalho, solteiro, lavrador, e Ana Garcia de Carvalho, solteira, naturais e moradores nesta freguesia; assento em duplicado. A primeira leitura (Francisco Garcia e Maria Joaquina Manata) não corresponde ao corpo.",
+      "nota_revisao": "04/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota.",
+      "evidencia_nascimento": "nasceu nesta freguesia às nove horas da noite do dia dezanove do mês de Dezembro do ano de mil oitocentos sessenta e três"
     },
     {
       "id": "S8-N00002-m0263-e-01",
@@ -14051,6 +14334,587 @@
         }
       ],
       "observacoes": "Corrigidos: n.º 2 pai Farinha (não Canhoto); n.º 6 pai Domingos Manso Rito e batismo 26/01 (não Nunes Dito Amorense, 22/01); n.º 7 pais Manuel Garcia Foiqueiro e Maria Pereira (não Enjeitado e Pires Amorense); n.º 10 mãe da Bárbara (não da Barca); n.º 15 mãe Maria Nunes do João; n.º 20 pai José Manso Rito (não Dito). Promovidos os n.os 3 (Manuel Martins da Teresa e Maria Nunes Foiqueira) e 14 (Modesto Gonçalves Martelo e Maria Robalo). O n.º 17 volta a pendente: corpo «desesete» de Abril e margem «Dia 6»; nascimento a 26/03 (não 22/03); complemento da mãe por fixar."
+    },
+    {
+      "data": "2026-12-04",
+      "metodo": "Revisão dirigida de 1863 (n.os 1–41, m0203–m0239) do livro 00002: leitura visual da página e de recortes ampliados com contraste, sem OCR, com comparação de letras do escrivão João António Monteiro (z e s escritos como r: «dore», «trere», «der»; R maiúsculo semelhante a B em Robalo). Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo; nascimento registado apenas quando expresso e sem emenda no dia, com a frase de evidência. Santos óleos após batismo doméstico sem data, suprimentos anteriores ao catálogo e emendas ou entrelinhas no nome da criança ou dos pais mantidos pendentes com dúvidas específicas; emendas em avós ou padrinhos apenas anotadas. Promoções 30, pendentes atualizados 11.",
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00002-m0203-e-01",
+          "imagem": "m0203",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Jose Luis; batismo 11/01/1863, nascimento 29/12/1862; Antonio Luis, lavrador, e Maria Goncalves Andreia.",
+          "leitura_anterior": "Jose Luis; batismo 11/01/1863, nascimento 29/12/1862; Antonio Luis, lavrador, e Maria Goncalves Andreia.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0203-e-02",
+          "imagem": "m0203",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Joao Pereira; batismo 15/01/1863, nascimento 13/01/1863; Luis Pereira, lavrador, e Maria Carrilho; m0204.",
+          "leitura_anterior": "Joao Pereira; batismo 15/01/1863, nascimento 13/01/1863; Luis Pereira, lavrador, e Maria Carrilho; m0204.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0204-e-01",
+          "imagem": "m0204",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Jose Carvalho; batismo 02/02/1863, nascimento 29/01/1863; Manuel Carvalho, lavrador, e Maria Antonia Jorge; m0205.",
+          "leitura_anterior": "Jose Carvalho; batismo 02/02/1863, nascimento 29/01/1863; Manuel Carvalho, lavrador, e Maria Antonia Jorge; m0205.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0205-e-01",
+          "imagem": "m0205",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "Bernardo Pereira; batismo 02/02/1863, nascimento 25/01/1863; Jose Pereira, jornaleiro, e Luisa Goncalves Garrida; m0206.",
+          "leitura_anterior": "Bernardo Pereira; batismo 02/02/1863, nascimento 25/01/1863; Jose Pereira, jornaleiro, e Luisa Goncalves Garrida; m0206.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0206-e-01",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "Maria Dias; batismo 03/02/1863, nascimento 28/01/1863; Jose Dias, sapateiro, e Maria Rodrigues; m0207.",
+          "leitura_anterior": "Maria Dias; batismo 03/02/1863, nascimento 28/01/1863; Jose Dias, sapateiro, e Maria Rodrigues; m0207.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0207-e-01",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "José Martins de Paulo; óleos 03/02/1863, nascimento 24/01/1863; João Martins de Paulo, jornaleiro, e Maria Martins André; batismo anterior em casa, data por apurar; continua m0208.",
+          "leitura_anterior": "José Martins de Paulo; óleos 03/02/1863, nascimento 24/01/1863; João Martins de Paulo, jornaleiro, e Maria Martins André; batismo anterior em casa, data por apurar; continua m0208.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0208-e-01",
+          "imagem": "m0208",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 7,
+          "leitura_parcial": "Manuel Antunes Felto?; batismo 08/03/1863, nascimento 01/03/1863; José Antunes, apelidos por reconferir, lavrador, e Isabel Gonçalves, apelido por reconferir; continua m0209.",
+          "leitura_anterior": "Manuel Antunes Felto?; batismo 08/03/1863, nascimento 01/03/1863; José Antunes, apelidos por reconferir, lavrador, e Isabel Gonçalves, apelido por reconferir; continua m0209.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0209-e-01",
+          "imagem": "m0209",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 8,
+          "leitura_parcial": "António José de Oliveira; batismo 18/03/1863, nascimento 09/03/1863; Manuel Nunes, lavrador, e Emília de Oliveira; continua m0210.",
+          "leitura_anterior": "António José de Oliveira; batismo 18/03/1863, nascimento 09/03/1863; Manuel Nunes, lavrador, e Emília de Oliveira; continua m0210.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0210-e-01",
+          "imagem": "m0210",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "Maria Pires Antunes; batismo 12/04/1863, nascimento 01/04/1863; Manuel Antunes, lavrador, e Maria de Jesus; continua m0211.",
+          "leitura_anterior": "Maria Pires Antunes; batismo 12/04/1863, nascimento 01/04/1863; Manuel Antunes, lavrador, e Maria de Jesus; continua m0211.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0211-e-01",
+          "imagem": "m0211",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "Felismina Vaz da Tunicha; batismo 14/04/1863, nascimento 10/04/1863; Gabriel Vaz da Tunicha, jornaleiro, e Isabel Dias.",
+          "leitura_anterior": "Felismina Vaz da Tunicha; batismo 14/04/1863, nascimento 10/04/1863; Gabriel Vaz da Tunicha, jornaleiro, e Isabel Dias.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0211-e-02",
+          "imagem": "m0211",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 11,
+          "leitura_parcial": "José Vaz Lavrador; óleos 14/04/1863, nascimento 04/04/1863; António Vaz Lavrador, moleiro, e Maria Fernandes; batismo anterior em casa pela parteira, data por apurar; continua m0212.",
+          "leitura_anterior": "José Vaz Lavrador; óleos 14/04/1863, nascimento 04/04/1863; António Vaz Lavrador, moleiro, e Maria Fernandes; batismo anterior em casa pela parteira, data por apurar; continua m0212.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0212-e-01",
+          "imagem": "m0212",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Manuel Lourenço; batismo 28/04/1863, nascimento 16/04/1863; Joaquim Lourenço, jornaleiro, e Maria Fernandes Neca; continua m0213.",
+          "leitura_anterior": "Manuel Lourenço; batismo 28/04/1863, nascimento 16/04/1863; Joaquim Lourenço, jornaleiro, e Maria Fernandes Neca; continua m0213.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0213-e-01",
+          "imagem": "m0213",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 13,
+          "leitura_parcial": "Maria Ana dos Prazeres; batismo abril de 1863, dia por reconferir; nascimento 23/04/1863; José Garcia Garrido e Maria Rosa Nunes; continua m0214.",
+          "leitura_anterior": "Maria Ana dos Prazeres; batismo abril de 1863, dia por reconferir; nascimento 23/04/1863; José Garcia Garrido e Maria Rosa Nunes; continua m0214.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0214-e-01",
+          "imagem": "m0214",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 14,
+          "leitura_parcial": "António José Correia; batismo 03/05/1863, nascimento 28/04/1863; filiação na continuação m0215.",
+          "leitura_anterior": "António José Correia; batismo 03/05/1863, nascimento 28/04/1863; filiação na continuação m0215.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0215-e-01",
+          "imagem": "m0215",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 15,
+          "leitura_parcial": "Bernardo Gomes; batismo 31/05/1863, nascimento 16/05/1863; José Gomes, jornaleiro, e Maria Luísa Dias; continua m0216.",
+          "leitura_anterior": "Bernardo Gomes; batismo 31/05/1863, nascimento 16/05/1863; José Gomes, jornaleiro, e Maria Luísa Dias; continua m0216.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0216-e-01",
+          "imagem": "m0216",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 16,
+          "leitura_parcial": "José Gomes; batismo 18/05/1863?, mês por reconferir, nascimento 11/05/1863; João Gomes, jornaleiro, e Quitéria Leão; continua m0217.",
+          "leitura_anterior": "José Gomes; batismo 18/05/1863?, mês por reconferir, nascimento 11/05/1863; João Gomes, jornaleiro, e Quitéria Leão; continua m0217.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0217-e-01",
+          "imagem": "m0217",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 17,
+          "leitura_parcial": "Adelaide Augusta Gomes; batismo 31/05/1863, nascimento 10/05/1863; Bernardo Gomes, lavrador, e Bárbara Gomes; continua m0218.",
+          "leitura_anterior": "Adelaide Augusta Gomes; batismo 31/05/1863, nascimento 10/05/1863; Bernardo Gomes, lavrador, e Bárbara Gomes; continua m0218.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0218-e-01",
+          "imagem": "m0218",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 18,
+          "leitura_parcial": "Isabel Maria Luís; batismo 02/06/1863, nascimento 30/05/1863; António Luís, sapateiro, e Maria Carrilho.",
+          "leitura_anterior": "Isabel Maria Luís; batismo 02/06/1863, nascimento 30/05/1863; António Luís, sapateiro, e Maria Carrilho.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0219-e-01",
+          "imagem": "m0219",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "Manuel António Ambrósio; batismo junho de 1863, dia por reconferir, nascimento 08/06/1863; Domingos Ambrósio, lavrador, e Maria Correia Antunes; emenda na indicação do nascimento.",
+          "leitura_anterior": "Manuel António Ambrósio; batismo junho de 1863, dia por reconferir, nascimento 08/06/1863; Domingos Ambrósio, lavrador, e Maria Correia Antunes; emenda na indicação do nascimento.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0219-e-02",
+          "imagem": "m0219",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 20,
+          "leitura_parcial": "Manuel António Ramos; batismo 22/06/1863, nascimento 13/06/1863; Manuel Luís, lavrador, e Maria Antónia Luís; continua m0220.",
+          "leitura_anterior": "Manuel António Ramos; batismo 22/06/1863, nascimento 13/06/1863; Manuel Luís, lavrador, e Maria Antónia Luís; continua m0220.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0220-e-01",
+          "imagem": "m0220",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 21,
+          "leitura_parcial": "Isabel Maria Barata; batismo 05/07/1863, nascimento 28/06/1863; José Barata, jornaleiro, e Maria Barata; continua m0221.",
+          "leitura_anterior": "Isabel Maria Barata; batismo 05/07/1863, nascimento 28/06/1863; José Barata, jornaleiro, e Maria Barata; continua m0221.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0221-e-01",
+          "imagem": "m0221",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 22,
+          "leitura_parcial": "Maria Matos; batismo 05/07/1863, nascimento 27/06/1863; Manuel Matos Luís, lavrador, e Bárbara Josefina; continua m0222.",
+          "leitura_anterior": "Maria Matos; batismo 05/07/1863, nascimento 27/06/1863; Manuel Matos Luís, lavrador, e Bárbara Josefina; continua m0222.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0222-e-01",
+          "imagem": "m0222",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 23,
+          "leitura_parcial": "Maria Isabel; batismo 05/07/1863, nascimento 25/06/1863; Manuel dos Santos Andrade, de Parâmio, Bragança, e Rosa Joaquina; filiação e nota marginal posterior a reconferir, continua m0223.",
+          "leitura_anterior": "Maria Isabel; batismo 05/07/1863, nascimento 25/06/1863; Manuel dos Santos Andrade, de Parâmio, Bragança, e Rosa Joaquina; filiação e nota marginal posterior a reconferir, continua m0223.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0223-e-01",
+          "imagem": "m0223",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 24,
+          "leitura_parcial": "José Alves; batismo 26/07/1863, nascimento 19/07/1863; José Alves, lavrador, e Maria Luísa Carrilho; continua m0224.",
+          "leitura_anterior": "José Alves; batismo 26/07/1863, nascimento 19/07/1863; José Alves, lavrador, e Maria Luísa Carrilho; continua m0224.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0224-e-01",
+          "imagem": "m0224",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 25,
+          "leitura_parcial": "Manuel Jorge; batismo 09/08/1863, nascimento 31/07/1863; Domingos Jorge, lavrador, e Rosa Luísa; ascendência materna emendada no texto.",
+          "leitura_anterior": "Manuel Jorge; batismo 09/08/1863, nascimento 31/07/1863; Domingos Jorge, lavrador, e Rosa Luísa; ascendência materna emendada no texto.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0224-e-02",
+          "imagem": "m0224",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 26,
+          "leitura_parcial": "João Cabalo; batismo 12/08/1863, nascimento 03/08/1863; José António Cabalo, ferrador, e Rita Joaquina; continua m0225.",
+          "leitura_anterior": "João Cabalo; batismo 12/08/1863, nascimento 03/08/1863; José António Cabalo, ferrador, e Rita Joaquina; continua m0225.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0225-e-01",
+          "imagem": "m0225",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 27,
+          "leitura_parcial": "Bernardo Lourenço Logrado; suprimento registado 17/08/1863, alegando batismo 04/02/1837 por João Garcia Lemos; Albino Manuel Lourenço Logrado, cantor, e Balbina Antunes; continua m0226. Fora do intervalo do catálogo, manter pendente.",
+          "leitura_anterior": "Bernardo Lourenço Logrado; suprimento registado 17/08/1863, alegando batismo 04/02/1837 por João Garcia Lemos; Albino Manuel Lourenço Logrado, cantor, e Balbina Antunes; continua m0226. Fora do intervalo do catálogo, manter pendente.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0226-e-01",
+          "imagem": "m0226",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 28,
+          "leitura_parcial": "Manuel José; batismo 30/08/1863, nascimento 22/08/1863; Manuel Carvalho, lavrador, e Isabel Nunes, filha de Gabriel; continua m0227.",
+          "leitura_anterior": "Manuel José; batismo 30/08/1863, nascimento 22/08/1863; Manuel Carvalho, lavrador, e Isabel Nunes, filha de Gabriel; continua m0227.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0227-e-01",
+          "imagem": "m0227",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 29,
+          "leitura_parcial": "Luísa Martins; batismo 02/09/1863, nascimento 23/08/1863; Manuel Martins dos Santos e Maria Antónia Alves; nota final corrige o nome da criança para Luísa, continua m0228.",
+          "leitura_anterior": "Luísa Martins; batismo 02/09/1863, nascimento 23/08/1863; Manuel Martins dos Santos e Maria Antónia Alves; nota final corrige o nome da criança para Luísa, continua m0228.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0228-e-01",
+          "imagem": "m0228",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 30,
+          "leitura_parcial": "Manuel de Oliveira; batismo 15/09/1863, nascimento 29/08/1863; António de Oliveira, pastor, e Rosa Antónia Luís, a Tutinha; continua m0229.",
+          "leitura_anterior": "Manuel de Oliveira; batismo 15/09/1863, nascimento 29/08/1863; António de Oliveira, pastor, e Rosa Antónia Luís, a Tutinha; continua m0229.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0229-e-01",
+          "imagem": "m0229",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 31,
+          "leitura_parcial": "Manuel Rabato; batismo 10/09/1863, nascimento 04/09/1863; Bonifácio Rabato dos Santos e Maria Carrilho; ordem cronológica por reconferir.",
+          "leitura_anterior": "Manuel Rabato; batismo 10/09/1863, nascimento 04/09/1863; Bonifácio Rabato dos Santos e Maria Carrilho; ordem cronológica por reconferir.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0229-e-02",
+          "imagem": "m0229",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 32,
+          "leitura_parcial": "Maria da Piedade; batismo 30/09/1863, nascimento 28/09/1863; José Rabato dos Santos e Maria Garcia; continua m0230.",
+          "leitura_anterior": "Maria da Piedade; batismo 30/09/1863, nascimento 28/09/1863; José Rabato dos Santos e Maria Garcia; continua m0230.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0231-e-01",
+          "imagem": "m0231",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 33,
+          "leitura_parcial": "Maria Lograda; batismo outubro de 1863, dia por reconferir por aparente conflito com nascimento 04/10/1863; Domingos Logrado, pastor, e Luísa Soares.",
+          "leitura_anterior": "Maria Lograda; batismo outubro de 1863, dia por reconferir por aparente conflito com nascimento 04/10/1863; Domingos Logrado, pastor, e Luísa Soares.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0231-e-02",
+          "imagem": "m0231",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 34,
+          "leitura_parcial": "Maria Nunes; óleos 13/10/1863, nascimento 24/09/1863; José Nunes, juiz, e Rosa Luís, tecedeira; batismo anterior em casa por perigo de vida; continua m0232.",
+          "leitura_anterior": "Maria Nunes; óleos 13/10/1863, nascimento 24/09/1863; José Nunes, juiz, e Rosa Luís, tecedeira; batismo anterior em casa por perigo de vida; continua m0232.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0232-e-01",
+          "imagem": "m0232",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 35,
+          "leitura_parcial": "Manuel Rodrigues; batismo 25/10/1863, nascimento 10/10/1863; Manuel Rodrigues, jornaleiro, e Bárbara Lourença Lograda; continua m0233.",
+          "leitura_anterior": "Manuel Rodrigues; batismo 25/10/1863, nascimento 10/10/1863; Manuel Rodrigues, jornaleiro, e Bárbara Lourença Lograda; continua m0233.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0233-e-01",
+          "imagem": "m0233",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 36,
+          "leitura_parcial": "António José Garrido; batismo 25/10/1863, nascimento 18/10/1863; José Gonçalves Garrido, ferreiro, e Engrácia Gonçalves de Matos; continua m0234.",
+          "leitura_anterior": "António José Garrido; batismo 25/10/1863, nascimento 18/10/1863; José Gonçalves Garrido, ferreiro, e Engrácia Gonçalves de Matos; continua m0234.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0234-e-01",
+          "imagem": "m0234",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 37,
+          "leitura_parcial": "Manuel Pereira; batismo 31/10/1863, nascimento 23/10/1863; Manuel Pereira, jornaleiro, e Maria Rabato; continua m0235.",
+          "leitura_anterior": "Manuel Pereira; batismo 31/10/1863, nascimento 23/10/1863; Manuel Pereira, jornaleiro, e Maria Rabato; continua m0235.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0235-e-01",
+          "imagem": "m0235",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 38,
+          "leitura_parcial": "José Augusto Garcia de Matos; óleos 15/11/1863, nascimento 02/11/1863; Bernardo Garcia de Matos, almocreve, e Maria de Carvalho; batismo anterior em casa; continua m0236.",
+          "leitura_anterior": "José Augusto Garcia de Matos; óleos 15/11/1863, nascimento 02/11/1863; Bernardo Garcia de Matos, almocreve, e Maria de Carvalho; batismo anterior em casa; continua m0236.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0236-e-01",
+          "imagem": "m0236",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 39,
+          "leitura_parcial": "Maria Ana Rabato; batismo 22/11/1863, nascimento 14/11/1863; Manuel Rabato, jornaleiro, e Maria Rosa Luísa.",
+          "leitura_anterior": "Maria Ana Rabato; batismo 22/11/1863, nascimento 14/11/1863; Manuel Rabato, jornaleiro, e Maria Rosa Luísa.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0237-e-01",
+          "imagem": "m0237",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 40,
+          "leitura_parcial": "Isabel Nunes; suprimento 26/11/1863 com despacho 15/12/1863; alega batismo 22/12/1831, ano por reconferir; Leonardo Nunes do Gabriel, rendeiro, e Ana de Carvalho; fora do intervalo do catálogo; continua m0238.",
+          "leitura_anterior": "Isabel Nunes; suprimento 26/11/1863 com despacho 15/12/1863; alega batismo 22/12/1831, ano por reconferir; Leonardo Nunes do Gabriel, rendeiro, e Ana de Carvalho; fora do intervalo do catálogo; continua m0238.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        },
+        {
+          "id": "S8-N00002-m0238-e-01",
+          "imagem": "m0238",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 41,
+          "leitura_parcial": "Maria Garcia Manata; batismo 28/12/1863, nascimento 19/12/1863; Francisco Garcia e Maria Joaquina Manata; continua m0239.",
+          "leitura_anterior": "Maria Garcia Manata; batismo 28/12/1863, nascimento 19/12/1863; Francisco Garcia e Maria Joaquina Manata; continua m0239.",
+          "duvidas": [
+            "Primeira leitura visual: reconferir campos essenciais e continuações em ampliação antes de integrar."
+          ]
+        }
+      ],
+      "observacoes": "1863 concluído até ao n.º 41 (m0238–m0239); visto de correição de 24/05/1864 em m0239 (entrelinhas e emendas não ressalvadas nos n.os 3, 4, 6, 10, 17, 19, 20, 23, 25 e 28; hora de nascimento omissa nos n.os 6 e 8 e sem manhã ou noite no n.º 20; nome de quem batizou em casa omisso nos n.os 6 e 11; profissão do padrinho omissa no n.º 5; nome da batizada declarado depois das assinaturas no n.º 29; n.os 27 e 40 fora do modelo mandado observar). Várias primeiras leituras tinham pais e datas errados (por exemplo n.os 31, 32, 34, 36, 38, 39 e 41); prevalece o corpo. Suprimentos n.os 27 (1837) e 40 (1835) pendentes. Retomar em 1864."
     }
   ],
   "revisto_em": "2026-12-04"

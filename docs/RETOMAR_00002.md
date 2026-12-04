@@ -1,23 +1,23 @@
-# Livro 00002 — revisão de 1860 a 1862 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
+# Livro 00002 — revisão de 1860 a 1863 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
 
 Atualizado em 04/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 98 confirmadas e 404 pendentes**.
+Inventário m0001–m0652 completo: **502 entradas, 128 confirmadas e 374 pendentes**.
 
 - **1860** (n.os 1–39, m0007–m0057): 30 confirmados e 9 pendentes. Snapshots em `revisoes[1]`.
 - **1861** (n.os 1–40, m0063–m0107): 24 promoções e 16 pendentes. Dos 24 confirmados, 23 têm nascimento expresso; no n.º 14 (m0077) o dia do nascimento está sobrescrito e não foi registado. Os 37 objetos alterados têm snapshots integrais em `revisoes[2]`.
 - m0058–m0062: fecho do visto de 1860, página em branco, encerramento de 1860, abertura do duplicado de 1861 e outra página em branco.
 - m0107: fecho do n.º 40 e **visto de correição de 22/02/1862** (Vila Boa). O visto considera ininteligível a redação dos avós do n.º 15 e nota a falta da assinatura da madrinha no n.º 39. A filiação das crianças não é posta em causa; os dois ficam confirmados com a observação na nota.
 
-**Retomar no n.º 1 de 1863, em m0203.** A abertura do caderno está em m0201. Consultar também o termo de visita em m0239 para as emendas relativas a 1863.
+**Retomar no n.º 1 de 1864, em m0263.** 1863 está concluído (n.os 1–41, m0203–m0239, com o visto de 24/05/1864 em m0239); ver a secção própria abaixo.
 
 Em 1862 foram revistos os 61 documentos, dos quais **44 batismos confirmados e 17 pendentes**. Dos 44 confirmados, 43 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]`, os dos n.os 21 a 61 em `revisoes[4]` e os nove assentos corrigidos em 04/12/2026 em `revisoes[5]`.
 
 | Ano | 1860 | 1861 | 1862 | 1863 | 1864 | 1865 | 1866 | 1867 | 1868 | 1869 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Pendentes | 9 | 16 | 17 | 41 | 66 | 46 | 56 | 39 | 63 | 51 |
+| Pendentes | 9 | 16 | 17 | 11 | 66 | 46 | 56 | 39 | 63 | 51 |
 
 ## Pendentes de 1860 (9), com dúvidas específicas no JSON
 
@@ -102,6 +102,37 @@ Correções que afetam a consulta do original e a identificação das famílias.
 - Os n.os 30 a 33 abrem com «aos seis dias» de julho. No n.º 50 distinguem-se o nascimento de João a **3 de setembro** e o batismo a **13 de setembro**.
 - O n.º 61, Manuel António, fecha o ano em m0191. Segue-se em m0192 o visto passado em Vila Boa a 4 de maio de 1863.
 
+## Revisão de 1863, n.os 1–41 (04/12/2026)
+
+Leitura visual das páginas m0203–m0239 e de recortes ampliados com contraste, sem OCR; todos os corpos reconferidos, sem aproveitar a primeira leitura. **30 batismos confirmados, todos com nascimento expresso, e 11 pendentes.** Snapshots integrais dos 41 objetos em `revisoes[6]`.
+
+| N.º | Imagem | Motivo do pendente |
+|---|---|---|
+| 1 | m0203 | Mês do batismo: a palavra parece «Fevereiro», a sequência sugere janeiro; não corrigir pela sequência. |
+| 6, 11, 34, 38 | m0207, m0211, m0231, m0235 | Santos óleos após batismo doméstico sem data (no n.º 11, pela parteira, sem nome). |
+| 13 | m0213 | Dia do batismo reescrito a tinta grossa. |
+| 19, 28 | m0219, m0226 | Nome da criança em entrelinha não ressalvada (no n.º 28 também emendado e diferente da margem). |
+| 23 | m0222 | Declarado sem efeito à margem, retificado por um n.º 37 de 1883, fora deste livro. |
+| 27, 40 | m0225, m0237 | Suprimentos de fevereiro de 1837 e dezembro de 1835, sem dia, fora do catálogo. |
+
+- **Política adotada:** entrelinhas ou emendas no nome da criança ou dos pais deixam o assento pendente; em avós ou padrinhos só ficam na nota (n.os 3, 4, 10, 17, 20, 25). No n.º 29 o nome só é declarado num «N.B.» assinado depois das assinaturas, concordante com a margem: confirmado com nota.
+- **Primeiras leituras erradas corrigidas** (o corpo prevalece):
+  - n.º 31: Bonifácio Robalo e Maria Carvalha, batismo 10/09 (não «Rabato dos Santos» e «Carrilho»);
+  - n.º 32: José Robalo e Maria Garcia, batismo 20/09 e nascimento 10/09 (não 30/09 e 28/09);
+  - n.º 33: batismo 13/10 («trere»), sem conflito com o nascimento a 04/10;
+  - n.º 34: José Nunes, jornaleiro, e Isabel Luís, tecedeira (não «juiz» e «Rosa Luís»);
+  - n.º 36: batismo 31/10 e nascimento 22/10 (não 25/10 e 18/10); pai forneiro;
+  - n.º 38: pai Bernardo Garcia Nabais, nascimento 06/11 (não «Garcia de Matos», 02/11);
+  - n.º 39: João Robalo e Maria José (não Manuel Rabato e Maria Rosa Luísa);
+  - n.º 40: suprimento relativo a dezembro de 1835 (não 22/12/1831); pai barbeiro;
+  - n.º 41: Francisco Martins André e Maria Garcia de Carvalho, batismo 27/12 (não Francisco Garcia e Maria Joaquina Manata, 28/12).
+- **Visto de correição de 24/05/1864 (m0239, Vila Boa):** entrelinhas e emendas não ressalvadas nos n.os 3, 4, 6, 10, 17, 19, 20, 23, 25 e 28; hora de nascimento omissa nos n.os 6 e 8 e sem manhã/noite no n.º 20; quem batizou em casa não declarado nos n.os 6 e 11; profissão do padrinho omissa no n.º 5; nome da batizada depois das assinaturas no n.º 29; n.os 27 e 40 fora do modelo.
+- Uma anotação breve no canto superior direito de m0231, m0233 e m0237 fica fora do corpo e não foi usada.
+
+## Validação de 1863 (04/12/2026)
+
+Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores: +30 assentos, +90 pessoas e +30 núcleos; base 22 207/9253 intacta; as 8998 pessoas S8 anteriores iguais por fonte; nomes, pais, nascimentos e batismos dos 30 novos confirmados conferidos; famílias recíprocas; carregamento duplo idempotente.
+
 ## Critérios e grafias deste escrivão
 
 - Leitura visual da página e de recortes ampliados, **sem OCR**. A margem não prevalece sobre o corpo; no n.º 34 de 1860, a margem diz novembro e o corpo dezembro, e prevalece o corpo.
@@ -141,7 +172,6 @@ Correções que afetam a consulta do original e a identificação das famílias.
 
 ## Casos que exigem atenção nos anos seguintes
 
-- m0239: termo de visita com emendas relativas a 1863; reconferir antes de confirmar esse ano.
 - m0272–m0273: Cândida e Francisco Manuel, mesmos pais aparentes; não fundir nem declarar gémeos sem prova.
 - m0284–m0285: Bernardo e Manuel Martins, declaração de gémeos; batismo doméstico e óleos separados, leitura ainda pendente.
 - m0347: Maria Filismina; nascimento em Aldeia da Ponte e batismo no Soito, naturalidades parentais a reconferir.
@@ -187,6 +217,8 @@ No fecho de 1862, os sete livros somam **5392 entradas, 3053 confirmadas e 2339 
 
 Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores à correção: base 22 207/9253 intacta; 8974 pessoas S8 iguais por fonte e só as 21 dos nove assentos alteradas; +m0137 e +m0148 integrados, m0151 retirado; amostras dos oito confirmados; famílias recíprocas; carregamento duplo idempotente.
 
-Totais atuais dos sete livros: **5392 entradas, 3054 confirmadas e 2338 pendentes**. Suplemento **8998 pessoas/2993 núcleos**. Aplicação **31 205 pessoas/12 246 famílias**. Cache **83**.
+No fecho da correção: **5392 entradas, 3054 confirmadas e 2338 pendentes**; suplemento **8998 pessoas/2993 núcleos**; aplicação **31 205 pessoas/12 246 famílias**; cache **83**.
+
+Totais atuais dos sete livros, após 1863: **5392 entradas, 3084 confirmadas e 2308 pendentes**. Suplemento **9088 pessoas/3023 núcleos**. Aplicação **31 295 pessoas/12 276 famílias**. Cache **84**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
