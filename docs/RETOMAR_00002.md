@@ -132,6 +132,6 @@ Geração concluída; verificação `--check` coerente (normalização de nomes 
 - nomes, pais, nascimentos e batismos dos 12 novos confirmados conferidos no carregamento dos dados;
 - carregamento duplo idempotente.
 
-Totais atuais dos sete livros: **5392 entradas, 3011 confirmadas e 2381 pendentes**. Suplemento **8869 pessoas/2950 núcleos**. Aplicação **31 076 pessoas/12 203 famílias**. Cache **80**.
+Totais dos sete livros no fecho deste lote do 00002: **5392 entradas, 3011 confirmadas e 2381 pendentes**. Suplemento **8869 pessoas/2950 núcleos**. Aplicação **31 076 pessoas/12 203 famílias**. Cache **80**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
