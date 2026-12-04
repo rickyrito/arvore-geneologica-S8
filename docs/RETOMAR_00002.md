@@ -1,19 +1,23 @@
-# Livro 00002: 1860–1861 revistos; 1862 até ao n.º 20
+# Livro 00002 — revisão de 1860 a 1862 concluída
 
-Atualizado em 03/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
+Atualizado em 04/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 66 confirmadas e 436 pendentes**.
+Inventário m0001–m0652 completo: **502 entradas, 97 confirmadas e 405 pendentes**.
 
 - **1860** (n.os 1–39, m0007–m0057): 30 confirmados e 9 pendentes. Snapshots em `revisoes[1]`.
 - **1861** (n.os 1–40, m0063–m0107): 24 promoções e 16 pendentes. Dos 24 confirmados, 23 têm nascimento expresso; no n.º 14 (m0077) o dia do nascimento está sobrescrito e não foi registado. Os 37 objetos alterados têm snapshots integrais em `revisoes[2]`.
 - m0058–m0062: fecho do visto de 1860, página em branco, encerramento de 1860, abertura do duplicado de 1861 e outra página em branco.
 - m0107: fecho do n.º 40 e **visto de correição de 22/02/1862** (Vila Boa). O visto considera ininteligível a redação dos avós do n.º 15 e nota a falta da assinatura da madrinha no n.º 39. A filiação das crianças não é posta em causa; os dois ficam confirmados com a observação na nota.
 
-**Retomar no n.º 21 de 1862, m0156, incluindo continuação em m0157.** Os primeiros 20 documentos de 1862 foram revistos (m0135–m0156): **12 confirmados, todos com nascimento expresso, e 8 pendentes**; snapshots integrais dos 20 em `revisoes[3]`. Restam **41 documentos de 1862 por rever nesta passagem**. A continuação do n.º 20 no início de m0156 foi conferida; o n.º 21 que começa nessa página fica para o próximo lote.
+**Retomar no n.º 1 de 1863, em m0203.** A abertura do caderno está em m0201. Consultar também o termo de visita em m0239 para as emendas relativas a 1863.
 
-Entradas pendentes por ano: 1862 49; 1863 41; 1864 66; 1865 46; 1866 56; 1867 39; 1868 63; 1869 51.
+Em 1862 foram revistos os 61 documentos, dos quais **43 batismos confirmados e 18 pendentes**. Dos 43 confirmados, 42 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]` e os dos n.os 21 a 61 em `revisoes[4]`.
+
+| Ano | 1860 | 1861 | 1862 | 1863 | 1864 | 1865 | 1866 | 1867 | 1868 | 1869 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pendentes | 9 | 16 | 18 | 41 | 66 | 46 | 56 | 39 | 63 | 51 |
 
 ## Pendentes de 1860 (9), com dúvidas específicas no JSON
 
@@ -58,6 +62,27 @@ Correções nos confirmados:
 - **N.º 20:** pai **José Manso Dito**, almocreve, em vez de José Nunes Alvo Amorense; nascimento **23/04/1862**, em vez de 21/04.
 
 As 482 entradas fora do lote e todos os confirmados anteriores ficaram intactos. Sem novas entradas no inventário nem fusões de identidade. Menções a avós ficam em notas, sem pessoas ou ligações adicionais criadas.
+
+## Lote de 1862, n.os 21–61 (04/12/2026)
+
+A leitura das imagens m0156–m0191 confirmou 31 batismos e 30 datas de nascimento. No n.º 33, Isabel, filha natural de Domingos Lourenço e Maria Gonçalves de Bárbara, foi batizada em 06/07/1862. A frase sobre o nascimento passa do dia vinte e cinco diretamente ao ano. O campo de nascimento ficou vazio.
+
+Enquadramento dos dez pendentes deste lote, com a leitura de cada um no JSON.
+
+| N.os | Motivo |
+|---|---|
+| 28, 37, 47, 49 e 60 | O pároco data a imposição dos santos óleos. O batismo ocorreu antes, em casa, em dia que o assento omite. |
+| 35 | O último apelido de José Martins admite a leitura «Corceiro». A inicial permanece duvidosa na filiação e na menção ao avô. |
+| 40 | O corpo e a margem dão António Barbosa como pai de Jacinto. Falta esclarecer se a palavra seguinte, dividida entre duas linhas, integra o nome paterno. |
+| 42 | Luísa, filha de Maria Martins. O pároco declara o pai incógnito. |
+| 44 e 45 | Suprimentos lavrados em 11/08/1862. O de Domingos remete para outubro de 1834 e o de Isabel para fevereiro de 1834. Ambos omitem o dia do batismo. |
+
+Correções que afetam a consulta do original e a identificação das famílias.
+
+- A m0162 contém a continuação do n.º 26. Os n.os 27 e 28 começam em m0163. O n.º 29 começa em m0164 e a filiação continua em m0165. O campo `imagem` dá a página correta. Os três identificadores conservam a numeração antiga para manter as referências existentes.
+- No n.º 21, a mãe de Maria Ana é **Francisca Gomes**. Maria Gomes figura como madrinha. No n.º 22, o corpo dá à criança o nome composto **Manuel António**.
+- Os n.os 30 a 33 abrem com «aos seis dias» de julho. No n.º 50 distinguem-se o nascimento de João a **3 de setembro** e o batismo a **13 de setembro**.
+- O n.º 61, Manuel António, fecha o ano em m0191. Segue-se em m0192 o visto passado em Vila Boa a 4 de maio de 1863.
 
 ## Critérios e grafias deste escrivão
 
@@ -121,7 +146,7 @@ Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; 
 - pendentes de 1860 e 1861 não integrados;
 - carregamento duplo idempotente.
 
-## Validação do lote atual (1862, n.os 1–20)
+## Validação do primeiro lote de 1862 (n.os 1–20)
 
 Geração concluída; verificação `--check` coerente (normalização de nomes memoizada apenas em memória nesta execução, sem alterar o gerador); 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Comparação contra HEAD:
 
@@ -133,5 +158,11 @@ Geração concluída; verificação `--check` coerente (normalização de nomes 
 - carregamento duplo idempotente.
 
 Totais dos sete livros no fecho deste lote do 00002: **5392 entradas, 3011 confirmadas e 2381 pendentes**. Suplemento **8869 pessoas/2950 núcleos**. Aplicação **31 076 pessoas/12 203 famílias**. Cache **80**.
+
+## Validação do último lote de 1862 (n.os 21–61)
+
+Os 41 objetos guardados em `revisoes[4]` correspondem ao estado anterior de cada assento. As restantes 461 entradas do livro conservaram a leitura anterior. Na árvore, o lote acrescentou 93 pessoas e 31 núcleos. As ligações familiares foram verificadas e os dez pendentes continuam apenas no inventário de revisão. O GEDCOM contém os 31 batismos e os 30 nascimentos documentados.
+
+No fecho de 1862, os sete livros somam **5392 entradas, 3053 confirmadas e 2339 pendentes**. O suplemento contém **8995 pessoas e 2992 núcleos**. A aplicação reúne **31 202 pessoas e 12 245 famílias**. Versão dos dados no navegador **82**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
