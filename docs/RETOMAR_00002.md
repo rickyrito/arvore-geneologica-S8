@@ -1,23 +1,23 @@
-# Livro 00002 — revisão de 1860 a 1868 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
+# Livro 00002 — revisão de 1860 a 1869 concluída, livro completo (n.os 1–20 de 1862 corrigidos em 04/12/2026)
 
 Atualizado em 05/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 352 confirmadas e 150 pendentes**.
+Inventário m0001–m0652 completo: **502 entradas, 392 confirmadas e 110 pendentes**.
 
 - **1860** (n.os 1–39, m0007–m0057): 30 confirmados e 9 pendentes. Snapshots em `revisoes[1]`.
 - **1861** (n.os 1–40, m0063–m0107): 24 promoções e 16 pendentes. Dos 24 confirmados, 23 têm nascimento expresso; no n.º 14 (m0077) o dia do nascimento está sobrescrito e não foi registado. Os 37 objetos alterados têm snapshots integrais em `revisoes[2]`.
 - m0058–m0062: fecho do visto de 1860, página em branco, encerramento de 1860, abertura do duplicado de 1861 e outra página em branco.
 - m0107: fecho do n.º 40 e **visto de correição de 22/02/1862** (Vila Boa). O visto considera ininteligível a redação dos avós do n.º 15 e nota a falta da assinatura da madrinha no n.º 39. A filiação das crianças não é posta em causa; os dois ficam confirmados com a observação na nota.
 
-**Retomar em 1869, a partir de m0599 (abertura dos batizados de 1869).** Estão concluídos 1863 (n.os 1–41, m0203–m0239, com o visto de 24/05/1864 em m0239), 1864 (n.os 1–66, m0263–m0323, com o visto de 25/05/1865 em m0323) 1865 (n.os 1–46, m0327–m0374, com o visto de 28/11/1866 em m0374) 1866 (n.os 1–56, m0379–m0434, com o visto de Maio de 1867 em m0434), 1867 (n.os 1–39, m0441–m0480, com o visto de 28/05/1868 em m0480) e 1868 (n.os 1–63, m0491–m0572, com o visto de 20/12/1869 em m0572); ver as secções próprias abaixo.
+**Revisão dirigida do livro concluída em 05/12/2026; não há anos por rever. Restam os 110 pendentes, cada um com dúvidas específicas no JSON.** Estão concluídos 1863 (n.os 1–41, m0203–m0239, com o visto de 24/05/1864 em m0239), 1864 (n.os 1–66, m0263–m0323, com o visto de 25/05/1865 em m0323) 1865 (n.os 1–46, m0327–m0374, com o visto de 28/11/1866 em m0374) 1866 (n.os 1–56, m0379–m0434, com o visto de Maio de 1867 em m0434), 1867 (n.os 1–39, m0441–m0480, com o visto de 28/05/1868 em m0480), 1868 (n.os 1–63, m0491–m0572, com o visto de 20/12/1869 em m0572) e 1869 (n.os 1–51, m0601–m0647, com o visto de 22/05/1870 em m0647); ver as secções próprias abaixo.
 
 Em 1862 foram revistos os 61 documentos, dos quais **44 batismos confirmados e 17 pendentes**. Dos 44 confirmados, 43 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]`, os dos n.os 21 a 61 em `revisoes[4]` e os nove assentos corrigidos em 04/12/2026 em `revisoes[5]`.
 
 | Ano | 1860 | 1861 | 1862 | 1863 | 1864 | 1865 | 1866 | 1867 | 1868 | 1869 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Pendentes | 9 | 16 | 17 | 11 | 16 | 7 | 9 | 6 | 8 | 51 |
+| Pendentes | 9 | 16 | 17 | 11 | 16 | 7 | 9 | 6 | 8 | 11 |
 
 ## Pendentes de 1860 (9), com dúvidas específicas no JSON
 
@@ -391,12 +391,56 @@ Leitura visual das páginas m0491–m0572 e de recortes ampliados com contraste,
 
 Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores: +55 assentos, +165 pessoas e +55 núcleos; base 22 207/9253 intacta; as 9595 pessoas S8 anteriores iguais por fonte; nomes, pais, nascimentos e batismos dos 55 novos confirmados conferidos (sem nascimento nos n.os 29, 54, 57 e 58); famílias recíprocas; carregamento duplo idempotente.
 
+## Revisão de 1869, n.os 1–51 (05/12/2026)
+
+Leitura visual das páginas m0599–m0648 e de recortes ampliados com contraste, sem OCR; todos os corpos reconferidos, sem aproveitar a primeira leitura. **40 batismos confirmados, todos com nascimento expresso, e 11 pendentes.** Snapshots integrais dos 51 objetos em `revisoes[12]`.
+
+| N.º | Imagem | Motivo do pendente |
+|---|---|---|
+| 7, 15, 24, 25, 26, 38, 42, 49, 51 | m0607, m0613, m0621, m0622, m0623, m0634, m0638, m0644, m0646 | Santos óleos após batismo em casa, em perigo de vida, sem data desse batismo. No n.º 42 batizou em casa o próprio vigário; no n.º 49 a criança é filha natural; no n.º 15 falta o nome próprio da mãe («e Martins, fiadeira»); no n.º 51 o ano do nascimento está incompleto («mil oitocentos sessenta»). |
+| 8 | m0607 | Nome do pai «Matthias» escrito sobre outras letras, sem ressalva. |
+| 45 | m0641 | Suprimento lavrado a 28/09/1869, por ordem do Arciprestado, de um batismo de Setembro de 1837, sem dia; fora do intervalo do catálogo. |
+
+- **«Roraria» é Rosária (n.º 32, m0628–m0629):** o R inicial tem o mesmo traçado do R de «Rodrigues» na mesma página, comparado em recorte ampliado. A madrinha do n.º 44 é a mesma «Roraria Martins», casada com Manuel Lopes Pereira, os pais do n.º 32. Pode esclarecer as pendentes «Horaria» de 1865 e 1867 (ver os casos a reconferir).
+- **«Loreiro» é Loureiro (n.os 22 e 27):** os avós paternos do n.º 22, Manuel Loureiro e Maria Dias, são os pais de Maria Loureira no batismo de 1861 (m0063).
+- **Correção com «digo» (n.º 30):** «e Luísa Gonçalves, digo, dos Santos, tendeiro, natural de Quintela da Lapa…, e Isabel Gonçalves da Bárbara». A mãe é Isabel Gonçalves da Bárbara, como no batismo de 1862 (m0143).
+- **Margem divergente (n.º 43):** a margem diz «Luísa Antunes» e o corpo escreve duas vezes «Armenio», no pai e no avô paterno; prevalece o corpo, José Arménio.
+- **Quem batiza:** quase sempre o vigário João António Monteiro, que é também padrinho nos n.os 18, 34 e 41. No n.º 46 batizou, com licença, o Reverendo Domingos Martins Vaz, capelão da Torre.
+- **Grafias normalizadas pela forma corrente**, com a escrita na nota:
+  - «Barbora» → Barbosa, com o ofício «Latueiro», latoeiro (n.º 16);
+  - «Larrilho» → Carrilho e «lostodia» → Custódia;
+  - «Rhora» → Rosa e «Rhuça» → Ruça;
+  - «Vas Farenda» → Vaz Fazenda;
+  - «Foigeiro» → Foiqueiro;
+  - «Ambroria» → Ambrósia;
+  - «Ferador» → Ferrador.
+- **Primeiras leituras erradas corrigidas** (o corpo prevalece), por exemplo:
+  - n.º 18: «João Carrilho das Malas» é João Carrilho, lavrador;
+  - n.º 20: pai José Pereira, ferrador (não João Pereira, tecelão), batismo 27/05;
+  - n.º 22: Manuel Loureiro e Maria Antónia Mansa (não Manuel Caeiro e Maria Antónia Maras);
+  - n.º 26: pai José Vaz Fazenda (não José dos Santos);
+  - n.º 30: Maria Custódia (não Maria Antolina), nascimento 10/07;
+  - n.º 31: mãe Bárbara Gonçalves (não Baltasara);
+  - n.º 37: Manuel Rodrigues Pinha (não Pinhan), batismo 22/08;
+  - n.º 44: pai natural da Lomba dos Palheiros (não de Lousado, Póvoa de Lanhoso), nascimento 13/09;
+  - n.º 47: nascimento 14/11 (não 14/09);
+  - n.º 48: pai Manuel Manso Rito (não Manuel Nunes Rita);
+  - n.º 50: Joaquim Lourenço de Inês (não Joaquim Lourenço dos Anjos);
+  - datas também corrigidas nos n.os 12, 13, 17, 19, 29, 33, 36 e 51.
+- **Homónimos anotados, sem fundir pessoas:** casais com os nomes de batismos anteriores (n.os 14, 21, 24, 29, 30, 31, 44, 46 e 50) e pais com o nome de outras pessoas do livro (n.os 17, 22, 27, 33 e 41).
+- **Abertura e fecho:** m0599 é o termo de abertura (Vila Boa, 1.º de Janeiro de 1869) e m0648 o de encerramento, com 25 meias folhas numeradas e rubricadas; as folhas vão de 2 (m0601) a 25 (m0647).
+- **Visto do arcipreste (m0647, Vila Boa, 22/05/1870):** assinatura «M.el Marques da Cunha Galhano». Julga os assentos conformes com o decreto de 2 de Abril de 1862 e com o duplicado.
+
+## Validação de 1869 (05/12/2026)
+
+Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores: +40 assentos, +120 pessoas e +40 núcleos; base 22 207/9253 intacta; as 9760 pessoas S8 anteriores iguais por fonte; nomes, pais, nascimentos e batismos dos 40 novos confirmados conferidos; famílias recíprocas; carregamento duplo idempotente.
+
 ## Critérios e grafias deste escrivão
 
 - Leitura visual da página e de recortes ampliados, **sem OCR**. A margem não prevalece sobre o corpo; no n.º 34 de 1860, a margem diz novembro e o corpo dezembro, e prevalece o corpo.
 - João António Monteiro escreve z e s como r:
   - números: «trer/trez» = três; «des» = dez; «onre» = onze; «dore» = doze; «trere» = treze; «quatorre» = catorze; «quinre» = quinze; «derasseis/deresseis» = dezasseis; «deresete/deserete» = dezassete; «deroito» = dezoito; «derenove» = dezanove; «der» = dez;
-  - nomes: «Var/Vas» = Vaz; «Farenda» = Fazenda; «Jerus» = Jesus; «Rora» = Rosa; «Rorario» = Rosário; «Therera» = Teresa; «Ambrario» = Ambrósio; «Dorembro» = Dezembro; «Lurio» = Luzio; «Luira» = Luiza (Luísa), distinto de «Luria»;
+  - nomes: «Var/Vas» = Vaz; «Farenda» = Fazenda; «Jerus» = Jesus; «Rora» = Rosa; «Rorario» = Rosário; «Roraria» = Rosária; «Barbora» = Barbosa; «Loreiro» = Loureiro; «Therera» = Teresa; «Ambrario» = Ambrósio; «Dorembro» = Dezembro; «Lurio» = Luzio; «Luira» = Luiza (Luísa), distinto de «Luria»;
   - «Pirerª» = Pereira (comparado com «Pire/ra» em 00001 m0086), distinto de «Piris» = Pires;
   - «Calado», com l alto, distingue-se de «carado» = casado; o C maiúsculo parece l («lalado» = Calado, «larmo» = Carmo, «lathari na» = Catarina), e também o c minúsculo («lasado» = casado, «lostureira» = costureira, «Tele-deira» = tecedeira, «lorleiro» = Corceiro);
   - o R maiúsculo parece B (Robalo, Rito, Ruço);
@@ -431,10 +475,10 @@ Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; 
 
 ## Casos que exigem atenção nos anos seguintes
 
-- m0641: suprimento de um batismo anterior ao intervalo do catálogo (1832, hipótese). Não usar a data de redação como data de batismo. Os de m0406–m0407 (1866 n.os 30 e 31), m0444 (1867 n.º 4) e m0555 (1868 n.º 51) foram revistos: batismos de Outubro de 1836, de 22/08/1837 e de 10/01/1834, pendentes.
-- «Horaria» (1865 n.º 16, m0343; 1867 n.º 17, m0457): em 1868 n.º 19 (m0514) o nome Rosária está escrito «Rorarias», com o s como r. Reconferir se «Horaria» é «Roraria», isto é Rosária, comparando o H com o R maiúsculo deste escrivão.
+- Suprimentos de batismos anteriores ao intervalo do catálogo, todos pendentes: m0406–m0407 (1866 n.os 30 e 31, Outubro de 1836), m0444 (1867 n.º 4, 22/08/1837), m0555 (1868 n.º 51, 10/01/1834) e m0641 (1869 n.º 45, Setembro de 1837, sem dia; a primeira leitura dava 1832). Não usar a data de redação como data de batismo.
+- «Horaria» (1865 n.º 16, m0343; 1867 n.º 17, m0457): em 1868 n.º 19 (m0514) o nome Rosária está escrito «Rorarias», com o s como r, e em 1869 n.º 32 (m0629) a mãe é «Roraria», com o R inicial igual ao de «Rodrigues» na mesma página. Reconferir se as duas «Horaria» são Rosária, comparando a inicial dessas páginas com este R. Os avós maternos do registo de 1867 (Gabriel Vaz e Ana da Fonseca) são os avós paternos de 1869 n.º 46.
 - m0540 (1868 n.º 40) e outras margens de 1868: averbamentos posteriores só anotados; não criar eventos sem leitura integral.
-- m0573–m0596: folhas em branco; m0597 encerramento de 1868, m0599 abertura de 1869. m0647 fecha o n.º 51 e contém visto de 22/05/1870; m0648 termo de folhas; m0649–m0652 guardas/contracapa.
+- m0573–m0596: folhas em branco; m0597 encerramento de 1868; m0599 abertura de 1869 e m0600 em branco; m0647 fecha o n.º 51 de 1869 e contém o visto de 22/05/1870; m0648 encerramento de 1869; m0649–m0652 guardas e contracapa.
 - Muitas primeiras leituras deste livro trocam padrinhos por pais ou erram o dia do nascimento: reconferir sempre o corpo em ampliação.
 
 ## Validação do lote anterior (1861)
@@ -484,6 +528,8 @@ No fecho de 1866: **5392 entradas, 3220 confirmadas e 2172 pendentes**; suplemen
 
 No fecho de 1867: **5392 entradas, 3253 confirmadas e 2139 pendentes**; suplemento **9595 pessoas/3192 núcleos**; aplicação **31 802 pessoas/12 445 famílias**; cache **88**.
 
-Totais atuais dos sete livros, após 1868: **5392 entradas, 3308 confirmadas e 2084 pendentes**. Suplemento **9760 pessoas/3247 núcleos**. Aplicação **31 967 pessoas/12 500 famílias**. Cache **89**.
+No fecho de 1868: **5392 entradas, 3308 confirmadas e 2084 pendentes**; suplemento **9760 pessoas/3247 núcleos**; aplicação **31 967 pessoas/12 500 famílias**; cache **89**.
+
+Totais atuais dos sete livros, após 1869 e com o livro 00002 concluído: **5392 entradas, 3348 confirmadas e 2044 pendentes**. Suplemento **9880 pessoas/3287 núcleos**. Aplicação **32 087 pessoas/12 540 famílias**. Cache **90**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
