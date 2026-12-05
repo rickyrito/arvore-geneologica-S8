@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1695, a partir de m0014 esquerda, 2.** O mês desse assento parece janeiro, mas a palavra está gasta: não o deduzir dos assentos seguintes.
+**Retomar nos batismos de 1696, a partir de m0017 direita, 4.**
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1694: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez e «quatro» com um traçado parecido com «quoado»; o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0014 têm tinta transpassada e manchas: ampliar cada nome antes de decidir.
+- Escrivão de 1692–1695: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez e «quatro» com um traçado parecido com «quoado»; o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0014 têm tinta transpassada e manchas: ampliar cada nome antes de decidir.
 
 ## Resultados por ano
 
@@ -34,6 +34,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1692 | m0003 d – m0006 e | 22 | 3 | 5 | 2 | 8/14 |
 | 1693 | m0006 e – m0009 d | 27 | 9 | 7 | 1 | 17/10 |
 | 1694 | m0010 e – m0014 e | 33 | 7 | 8 | 4 | 16/17 |
+| 1695 | m0014 e – m0017 d | 27 | 2 | 8 | 2 | 14/13 |
 
 ### 1692
 
@@ -125,3 +126,28 @@ As m0010–m0014 estão manchadas e com tinta transpassada. Dos 13 confirmados a
 - **Notas ajustadas noutros anos:** m0004 d-02, m0018 e-02, m0022 d-02, m0025 d-04 e m0026 d-02 citavam datas ou assentos alterados.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 036 pessoas S8 iguais por fonte, +7 −4 assentos, 15 amostras, reciprocidade e carregamento duplo OK.
+
+### 1695
+
+Dos 14 confirmados antes da revisão, 4 estavam certos (m0014 d-02, m0015 e-03, d-02, m0016 e-03).
+
+- **Promovidos:**
+  - m0014 e-02: Maria, 06/03/1695, filha de Manuel Nunes e Maria Antunes.
+  - m0017 e-02: Catarina, 31/10 por remissão, filha de António Marcos e Catarina Jorge.
+- **Corrigidos:**
+  - m0014 e-03: António, 13/03 e não 09/03; mãe Maria Martins, e não Maria Pires. A nota de S8-B1-m0020-e-01 (António Martins e Maria Pires, 1696) foi ajustada para reconferir esse apelido.
+  - m0014 e-04: pai Domingos Martins «dos Outeiros», designação que a publicação omitia.
+  - m0015 e-02: mãe Isabel Gonçalves, natural de Quadrazais, e não Isabel Rodrigues.
+  - m0015 d-01: Bernabé, 24/07 e não 25/07, filho de Domingos Carvalho, e não Domingos Gonçalves.
+  - m0015 d-03: pai Marcos Nunes, e não Manuel Nunes.
+  - m0016 d-01: Manuel, 13/09 e não 10/09; mãe Isabel «manca», e não Isabel Marques.
+  - m0017 e-01: mãe Ana Lourença, e não Ana Fernandes.
+  - m0017 d-01: mãe Maria Gonçalves («M.a Glz»), e não Maria Pires.
+- **Despromovidos:**
+  - m0014 d-04: é Domingos e não João; o apelido do pai («Francisco»?) tem traçado ambíguo.
+  - m0017 d-03: o pai é Luís Carrilho e não Luís Pinto; o numeral do dia está sob um traço de tinta.
+- **Pendentes com motivo concreto:**
+  - Nome sob traço, mancha ou tinta (m0014 d-01, m0015 e-01, m0016 e-02, d-02, d-03, d-04, m0017 e-03, d-02).
+  - Nome de leitura insegura ou abreviado (m0014 d-03, m0015 e-04, m0016 e-01: «Bernardo L…?», a mesma família de m0009 e-04).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 051 pessoas S8 iguais por fonte, +2 −2 assentos, 10 amostras, reciprocidade e carregamento duplo OK.
