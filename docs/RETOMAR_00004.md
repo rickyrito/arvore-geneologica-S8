@@ -1,16 +1,51 @@
-# Livro 00004 — inventário preliminar completo
+# Livro 00004 — revisão integral concluída
 
-Atualizado em 01/12/2026. Batismos do Soito, referência `PT/ADGRD/PRQ/PSBG33/001/00004`. O catálogo cobre 04/01/1877 a 29/12/1877 e reúne 38 imagens. [Catálogo e originais no Digitarq](https://digitarq.arquivos.pt/documentDetails/60b7925108d0417395f17dac5d4b1d7e) · [Originais no repositório](../fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004)
+Atualizado em 05/12/2026. Comunicar em português. Batismos do Soito de 1877, referência `PT/ADGRD/PRQ/PSBG33/001/00004`. O catálogo cobre 04/01/1877 a 29/12/1877 e reúne 38 imagens. Transcrição `fontes/S8/transcricoes/N00004-1877.json`; IDs `S8-N00004-…`. [Catálogo e originais no Digitarq](https://digitarq.arquivos.pt/documentDetails/60b7925108d0417395f17dac5d4b1d7e) · [Originais no repositório](../fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004)
 
 ## Estado e retoma
 
-A leitura visual preliminar percorreu as 38 imagens. As imagens `m0001`–`m0006` contêm a capa, o termo de abertura e páginas sem assentos. O primeiro assento começa em `m0007`. O último, n.º 62, começa em `m0033` e termina em `m0034`, onde se lê também um visto posterior. `m0035` contém o termo de encerramento e `m0036`–`m0038` não contêm assentos. Os termos repartidos entre imagens contam uma única vez.
+A revisão integral de 05/12/2026 releu no original os 62 assentos, com a página inteira e recortes ampliados, sem OCR. Resultado: **62 entradas, 55 batismos confirmados e 7 pendentes**. Dos confirmados, 54 têm nascimento expresso. A integração acrescentou **165 pessoas e 55 núcleos** ao suplemento S8.
 
-Há **62 assentos inventariados**, dos quais 59 referem batismos de 1877. Em 60 leem-se datas de nascimento completas, uma data requer esclarecimento (n.º 46) e num caso a data de nascimento não está indicada (Maria dos Anjos, entre os n.os 4 e 6). Nos termos relativos a batismos de anos anteriores, a data do batismo fica distinta da data dos santos óleos ou da redação.
+As imagens `m0001`–`m0006` contêm a capa, o termo de abertura e páginas pautadas em branco. O primeiro assento começa em `m0007`. O último, n.º 62, começa em `m0033` e termina em `m0034`, onde está também o visto do arcipreste, de 1878. `m0035` contém o termo de encerramento e `m0036`–`m0038` não contêm assentos. Os termos repartidos entre imagens contam uma única vez.
 
-Esta leitura fica na documentação de trabalho. A filiação e os averbamentos requerem reconferência antes de preparar a transcrição para o gerador S8. A próxima passagem é a reconferência dos campos essenciais a partir do n.º 1. O n.º 46 exige atenção à remissão do mês do nascimento, e a grafia do nome no n.º 19 continua provisória.
+Os 7 pendentes só avançam com nova evidência, por exemplo o duplicado do livro ou outra fonte. Não repetir os confirmados.
 
-## Assentos
+## Revisão de 05/12/2026
+
+O escrivão é o vigário Manuel Nunes Garcia. Escreve z como r («Ambrorio», «onre», «dore», «quinre», «dezacete», «dezaceis»). O N maiúsculo parece «et» ou «Ca» (Nunes, Nabeiro, Nicolau) e o F parece T. O corpo prevalece sobre a margem.
+
+### Pendentes
+
+| N.º | Imagem | Motivo |
+|---|---|---|
+| 4 | m0008 | Isabel da Piedade: santos óleos em 13/01/1877. O batismo, pelo reverendo João Antunes em 29/12/1876, é anterior ao catálogo. |
+| sem número (entre 4 e 6) | m0008–m0009 | Maria dos Anjos, exposta na roda do Sabugal: santos óleos em 20/01/1877, batismo no Sabugal em 03/09/1876, sem pais. |
+| 6 | m0009 | Maria do Carmo: apelido da mãe escrito «Jarus» na margem e no corpo, com a inicial do corpo emendada. Não se normaliza para Jesus. |
+| 9 | m0010–m0011 | Eufémia Gomes: batismo de 02/05/1850 lançado em 05/02/1877 por autorização do vigário-geral. |
+| 35 | m0022 | Manuel: «de Meirinho», no nome do pai, está escrito sobre outras letras, sem ressalva. |
+| 45 | m0026 | Isabel: um traço atravessa «Garcia da Nabais» no nome da mãe; a margem diz só «Maria Garcia». |
+| 56 | m0031 | Maria: o dia do batismo, «nove», está escrito sobre outra palavra, sem ressalva. |
+
+### Decisões a notar
+
+- N.º 46 (Manuel António, m0026–m0027): confirmado sem data de nascimento. O corpo diz «vinte e oito do dicto mez e anno», o que, com o batismo a 01/10/1877, poria o nascimento depois do batismo.
+- N.º 19: mantêm-se «Caciano» e «Himídio», escritos assim na margem e no corpo. Himídio Nunes é avô paterno neste assento e avô materno nos n.os 28 e 44.
+- N.º 18: o traço sobre «Loura» é a perna do f da linha de cima, não uma emenda.
+- N.º 60: «Fojeira» mantém-se, sem a igualar a Foiqueira.
+- Normalizações, com a forma escrita guardada na nota: Lianor → Leonor, Ambrozio → Ambrósio, Barbora → Bárbara, Forriel → Furriel, Piadade → Piedade, Affaiata → Alfaiata, Felipe → Filipe.
+- Averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos. Os homónimos não se fundem, por exemplo os pais Manuel Nunes de Marcos dos n.os 38 e 62 ou a Eufémia Gomes do n.º 9 e a mãe do n.º 55.
+
+### Validação e totais
+
+Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação Node contra o `dados_s8.js` anterior: base e S8 anterior intactos (9880 pessoas S8 iguais por fonte). Os 55 assentos novos têm nome, batismo, nascimento e pais conferidos, os 7 pendentes ficam fora da árvore, e a reciprocidade e o carregamento duplo estão OK.
+
+Totais dos oito livros: **5454 entradas, 3403 confirmadas e 2051 pendentes**. Suplemento **10 045 pessoas/3342 núcleos**. Aplicação **32 252 pessoas/12 595 famílias**.
+
+## Inventário preliminar (01/12/2026)
+
+A primeira leitura visual percorreu as 38 imagens e está guardada em `leitura_anterior` em cada assento da transcrição. Inventariou 62 assentos, dos quais 59 referem batismos de 1877. Em 60 leu datas de nascimento completas; uma requeria esclarecimento (n.º 46) e num caso não está indicada (Maria dos Anjos, entre os n.os 4 e 6). A revisão de 05/12/2026 prevalece sobre esta tabela.
+
+### Assentos do inventário
 
 | N.º no livro | Nome | Nascimento | Batismo | Imagem | Observação |
 |---:|---|---|---|---|---|
