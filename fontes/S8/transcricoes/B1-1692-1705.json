@@ -283,7 +283,7 @@
       "data_batismo": "23/09/1692",
       "data_por_remissao": "S8-B1-m0004-d-01",
       "excerto": "«No mesmo dia mes era ut supra baptizei e pus os santos oleos a Manoel filho de Domingos Lopes e de sua m[ulhe]r Guimar Nunes do segundo matrimonio da parte della». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
-      "nota": "Data por remissão ao assento anterior (m0004 direita, 1), agora 23/09/1692 e não 26/12/1692. Padrinhos Domingos Barbado? e sua mulher Maria Gomes. Possível mesmo casal de S8-B1-m0013-d-04 (Maria, 22/11/1694), sem fusão.",
+      "nota": "Data por remissão ao assento anterior (m0004 direita, 1), agora 23/09/1692 e não 26/12/1692. Padrinhos Domingos Barbado? e sua mulher Maria Gomes. Os mesmos nomes de pais aparecem em S8-B1-m0013-d-04 (Maria, novembro de 1694, pendente desde 05/12/2026 pelo numeral do dia), sem fusão.",
       "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
@@ -946,25 +946,32 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Luís, nome aparente no corpo; «No mesmo dia mes era ut supra pus os sanctos oleos»; filho aparentemente de Luís Jorge e Ana; «foi baptizado em caza de necessidade».",
+      "leitura_parcial": "Luís. «No mesmo dia mes era ut supra pus os Santos oleos a Luis filho de Luis Carrilho e de sua m[ulhe]r Anna G…z» (Gonçalves?); «foi baptizado em caza de necessidade o qual baptizei»; o pai é natural da vila de Alfaiates e a mãe deste lugar do Souto. A remissão é ao último assento da página anterior (m0009 direita, 4, de 21/12/1693).",
+      "leitura_anterior": "Luís, nome aparente no corpo; «No mesmo dia mes era ut supra pus os sanctos oleos»; filho aparentemente de Luís Jorge e Ana; «foi baptizado em caza de necessidade».",
       "duvidas": [
-        "Confirmar nome, sexo e filiação completa.",
-        "Conferir remissão ao assento de m0009 direita e data própria do batismo de urgência."
+        "Batismo de necessidade em casa sem data; a data do assento é a dos santos óleos.",
+        "Apelido da mãe abreviado (Gonçalves?)."
       ],
-      "nota_revisao": "12/11/2026: Leitura provisória Luís acrescentada; a aplicação dos santos óleos não fornece automaticamente a data do batismo."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0010-e-02",
       "imagem": "m0010",
       "lado": "esquerda",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Ana; aparente 20 de janeiro de 1694; mãe Madalena, apelido por confirmar. O texto refere que a criança foi batizada por um vigário e que «hoje [...] os sanctos oleos».",
-      "duvidas": [
-        "Confirmar filiação completa e a identidade do ministro do batismo.",
-        "A data do assento refere a aplicação dos santos óleos; conferir data própria do batismo anterior."
-      ],
-      "nota_revisao": "12/11/2026: Mantida a distinção entre o ministro do batismo e o pai; nenhum nome foi integrado a partir dessa confusão."
+      "estado": "confirmado",
+      "leitura_anterior": "Ana; aparente 20 de janeiro de 1694; mãe Madalena, apelido por confirmar. O texto refere que a criança foi batizada por um vigário e que «hoje [...] os sanctos oleos».",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "António Jorge",
+      "mae": "Madalena Ferreira",
+      "data_batismo": "11/01/1694",
+      "excerto": "«Aos onze dias do mes de Janeiro de mil e seis centos e noventa e quatro annos baptizou de minha licença o P[adr]e Man[oe]l Martins cura do lugar de Aldea do Bispo a Anna filha de Antonio Jorge natural e morador neste lugar do Souto e de sua mulher Magdalena Ferreira do lugar de Agoas bellas». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Mãe natural de Águas Belas, bispado da Guarda; do segundo matrimónio de ambos; padrinhos Domingos Jorge e sua mulher Maria Dias; recebeu também os santos óleos. A leitura anterior (dia 20, mãe sem apelido) não se confirma. Há outro António Jorge casado com Catarina Dias (m0006 direita, 2, de 1693); não se identificam.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0010-e-03",
@@ -972,15 +979,18 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Ana, batismo 18/02/1694, filho(a) de António Martins e Maria Martins.",
       "duvidas": [],
-      "data_batismo": "18/02/1694",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "António Martins",
       "mae": "Maria Martins",
-      "excerto": "«Aos dezoito dias do mes de fevereiro [...] noventa e quatro annos [...] a Ana filha de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "data_batismo": "18/01/1694",
+      "excerto": "«Aos dezoito dias do mes de Janeiro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Anna filha de Antonio Martins e de sua mulher Maria Martins». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Sebastião Martins e sua irmã Ana Martins, mulher de Pedro Domingues. Corrige a data publicada (18/02/1694): o mês escrito é Janeiro.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0010-e-04",
@@ -988,11 +998,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Domingos; abril de 1694; pai Pedro Martins; nome materno e numeral do dia ainda inseguros.",
+      "leitura_parcial": "Domingos. «Aos vinte e sinco? dias do mes de Jan[ei]ro» de 1694; filho de Ant[óni]o Antunes? e de sua mulher Ag…?, com o nome sob um borrão de tinta; do primeiro matrimónio de ambos; padrinhos Se… e sua mulher Maria Lopes. A leitura anterior (abril; pai Pedro Martins) não se confirma.",
+      "leitura_anterior": "Domingos; abril de 1694; pai Pedro Martins; nome materno e numeral do dia ainda inseguros.",
       "duvidas": [
-        "Confirmar numeral do dia e nome completo da mãe."
+        "Nome da mãe coberto por um borrão de tinta.",
+        "Numeral do dia de leitura insegura (vinte e cinco?)."
       ],
-      "nota_revisao": "12/11/2026: Releitura da página e conservação da pendência; não se escolheu o dia nas linhas manchadas."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0010-d-01",
@@ -1000,24 +1012,32 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Maria; aparente 6 de fevereiro de 1694; pai Domingos Dias; mãe aparentemente Maria, apelido por confirmar.",
+      "leitura_parcial": "Maria. «Aos sete? dias do mes de Fevereiro» de 1694; filha de Domingos Dias («Diz») e de sua mulher … M[artin]z, com o nome próprio sob tinta transpassada; do primeiro matrimónio de ambos; os padrinhos são irmãos solteiros, e o texto menciona assistentes num lugar do reino de Castela e uma naturalidade de Vale de Espinho.",
+      "leitura_anterior": "Maria; aparente 6 de fevereiro de 1694; pai Domingos Dias; mãe aparentemente Maria, apelido por confirmar.",
       "duvidas": [
-        "Confirmar filiação materna e data; distinguir os nomes dos padrinhos dos pais."
+        "Nome próprio da mãe sob tinta transpassada.",
+        "Numeral do dia incerto (sete?)."
       ],
-      "nota_revisao": "12/11/2026: Acrescentada hipótese do primeiro nome materno; restante filiação insegura."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0010-d-02",
       "imagem": "m0010",
       "lado": "direita",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "José; aparente 14 de maio de 1694; pai aparentemente José, com apelido por confirmar; mãe Domingas. O texto inclui naturalidades de ambos.",
-      "duvidas": [
-        "Confirmar nomes completos dos pais e data.",
-        "Não confundir naturalidades com apelidos."
-      ],
-      "nota_revisao": "12/11/2026: Primeiro nome paterno apenas como hipótese; conservadas as dúvidas sobre as cláusulas de naturalidade."
+      "estado": "confirmado",
+      "leitura_anterior": "José; aparente 14 de maio de 1694; pai aparentemente José, com apelido por confirmar; mãe Domingas. O texto inclui naturalidades de ambos.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José de Almeida",
+      "mae": "Isabel Domingues",
+      "data_batismo": "14/03/1694",
+      "excerto": "«Aos quatorze dias do mes de Março de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Joze filho de Joze de Almeijda natural da villa … Bispado de Coimbra e de sua m[ulhe]r Izabel Domingues natural do lugar de Valdas Egoas». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Mãe natural de Vale das Éguas, bispado de Lamego; agora assistentes no Souto; do segundo matrimónio da parte dela; padrinhos António Martins e sua mulher Maria …. A leitura anterior (14 de maio; mãe Domingas) não se confirma. «Almeijda» normalizado Almeida; um traço de tinta transpassada cruza a primeira sílaba sem a cobrir.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0010-d-03",
@@ -1025,29 +1045,26 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Domingos; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caza por necessidade»; pai aparentemente João Dias e mãe Isabel Nunes.",
+      "leitura_parcial": "Domingos. «No mesmo dia mes era ut supra» (14/03/1694) o vigário pôs os santos óleos a Domingos, filho de D[omingo]s Dias e de sua mulher M[ari]a Antunes, «o qual baptizei em caza por necessid[ad]e»; do segundo matrimónio da parte dele; naturais e moradores no Souto. A leitura anterior dava o pai João Dias.",
+      "leitura_anterior": "Domingos; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caza por necessidade»; pai aparentemente João Dias e mãe Isabel Nunes.",
       "duvidas": [
-        "Confirmar filiação e remissão ao assento anterior.",
-        "A data dos santos óleos não assegura a data do batismo em casa."
+        "Batismo de necessidade em casa sem data; a data do assento é a dos santos óleos."
       ],
-      "nota_revisao": "12/11/2026: Acrescentada hipótese de filiação e explicitada a distinção entre as duas cerimónias."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0010-d-04",
       "imagem": "m0010",
       "lado": "direita",
       "ordem": 4,
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "João",
-        "sexo": "M"
-      },
-      "pai": "Paulo Gonçalves",
-      "mae": "Maria Martins",
-      "data_batismo": "21/05/1694",
-      "excerto": "«Aos vinte e hum dias do mes de maio [...] noventa e quatro annos [...] a João [...] de Paulo Gonçalves e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada.",
-      "nota": "Em 05/12/2026 retirou-se a referência a S8-B1-m0004-e-03: esse assento é de Manuel, filho de «Sal…zes»? Gonçalves e Catarina Martins, e não de Paulo Gonçalves e Maria Martins."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «M.a»). «Aos vinte e hum dias do mes de M[ar]ço» de 1694; filha de Paulo? Antunes e de M[ari]a? Afonso, do primeiro matrimónio de ambos; padrinhos Luís Carrilho, natural da vila de Alfaiates, e Francisca? de Abreu?. Publicado até 05/12/2026 como João, batizado a 21/05/1694, filho de Paulo Gonçalves e Maria Martins: criança, mês e apelidos não correspondem ao original.",
+      "leitura_anterior": "Publicado até 05/12/2026 como João, batismo 21/05/1694, filho(a) de Paulo Gonçalves e Maria Martins.",
+      "duvidas": [
+        "Nome próprio do pai sob traço de pena (Paulo?).",
+        "Nome próprio da mãe abreviado e riscado (Maria?)."
+      ],
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0011-e-01",
@@ -1055,27 +1072,26 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Domingos; aparente 2 de abril de 1694; pai Domingos Gonçalves; nome materno permanece coberto por tinta transpassada.",
+      "leitura_parcial": "Domingos. «Aos dez? dias do mes de Abril» de 1694; filho de Domingos Gonçalves e de sua mulher …, com o nome sob uma mancha de tinta; do primeiro matrimónio de ambos; padrinhos D… e sua mulher Maria Gomes. Segue-se uma nota datada do Souto, 14 de maio de 1694.",
+      "leitura_anterior": "Domingos; aparente 2 de abril de 1694; pai Domingos Gonçalves; nome materno permanece coberto por tinta transpassada.",
       "duvidas": [
-        "Confirmar numeral do dia e nome completo da mãe."
+        "Nome da mãe sob mancha de tinta.",
+        "Numeral do dia sob a mancha (dez?)."
       ],
-      "nota_revisao": "12/11/2026: Releitura sem resolução da filiação materna; conserva-se pendente."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0011-e-02",
       "imagem": "m0011",
       "lado": "esquerda",
       "ordem": 2,
-      "estado": "confirmado",
-      "duvidas": [],
-      "data_batismo": "26/05/1694",
-      "crianca": {
-        "nome": "Gonçalo",
-        "sexo": "M"
-      },
-      "pai": "Domingos Martins",
-      "mae": "Guiomar Lopes",
-      "excerto": "«Aos vinte e seis dias do mes de maio [...] noventa e quatro annos [...] a Gonçalo filho de Domingos Martins e de sua mulher Guiomar Lopes». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "estado": "pendente",
+      "leitura_parcial": "Francisco (margem «Fran.co»). «Aos vinte e seis dias do mes de Mayo» de 1694; filho de Domingos, com o apelido acrescentado na entrelinha (Nunes?), e de sua mulher Guiomar Lopes; do primeiro matrimónio de ambos; padrinhos D[omingo]s Barbado? e sua mulher Maria Gomes. Publicado até 05/12/2026 como Gonçalo, filho de Domingos Martins: o nome da criança é Francisco.",
+      "leitura_anterior": "Publicado até 05/12/2026 como Gonçalo, batismo 26/05/1694, filho(a) de Domingos Martins e Guiomar Lopes.",
+      "duvidas": [
+        "Apelido do pai acrescentado na entrelinha, de leitura insegura (Nunes?)."
+      ],
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0011-e-03",
@@ -1083,12 +1099,12 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "António; aparente 7 de junho de 1694; pai Manuel Cardoso; mãe aparentemente Maria, seguida de palavras que parecem incluir Ana e Lopes.",
+      "leitura_parcial": "António. «Aos sete dias do mes de Junho» de 1694; filho de Manuel Cardoso e de sua mulher Maria Ana? Borges?, naturais do lugar de Sampaio, termo da vila de Gouveia, bispado de Coimbra; do primeiro matrimónio de ambos; padrinhos João Marques, solteiro, irmão de José Marques, natural de um lugar do bispado de Coimbra, e … deste lugar do Souto.",
+      "leitura_anterior": "António; aparente 7 de junho de 1694; pai Manuel Cardoso; mãe aparentemente Maria, seguida de palavras que parecem incluir Ana e Lopes.",
       "duvidas": [
-        "Confirmar data e nome completo da mãe, incluindo a delimitação das palavras.",
-        "Conferir apelido paterno."
+        "Nome da mãe com delimitação insegura das palavras (Maria Ana Borges? Mariana Borges?)."
       ],
-      "nota_revisao": "12/11/2026: A ampliação melhora a filiação, mas não permite fixar o nome materno composto."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0011-e-04",
@@ -1096,29 +1112,38 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "António; aparente 19 de junho de 1694; pai Bento, apelido por confirmar; mãe Ana, apelido por confirmar. A continuação no topo direito contém o segundo matrimónio e os padrinhos.",
+      "leitura_parcial": "António. «Aos dezanove dias do mes de Junho» de 1694; filho de Martim? Pires e de sua mulher M[ari]a? …, abreviado; continua no topo da página direita: do primeiro matrimónio de ambos; padrinhos António Gonçalves, moço, e Isabel, solteira, filha de Gonçalo Pereira e de Maria Nunes. A leitura anterior (pai Bento, mãe Ana) não se confirma.",
+      "leitura_anterior": "António; aparente 19 de junho de 1694; pai Bento, apelido por confirmar; mãe Ana, apelido por confirmar. A continuação no topo direito contém o segundo matrimónio e os padrinhos.",
       "duvidas": [
-        "Confirmar filiação completa e data com o fim da página esquerda e o topo direito."
+        "Nome próprio do pai de leitura insegura (Martim?).",
+        "Nome da mãe abreviado no fim da página."
       ],
       "nota": "O assento continua no topo da página direita de m0011. Essa continuação não é um segundo batismo.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.",
       "continuacao": {
         "imagem": "m0011",
         "lado": "direita",
         "posicao": "topo, antes do assento de Isabel"
-      },
-      "nota_revisao": "12/11/2026: Conferida a continuidade entre os lados da mesma imagem; não se criou novo assento."
+      }
     },
     {
       "id": "S8-B1-m0011-d-01",
       "imagem": "m0011",
       "lado": "direita",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Isabel; aparente 9 de julho de 1694; pai Francisco Vicente; mãe Maria, seguida de palavra de leitura insegura.",
-      "duvidas": [
-        "Confirmar apelido ou segundo nome da mãe; não o normalizar por semelhança."
-      ],
-      "nota_revisao": "12/11/2026: Recorte ampliado não resolve a palavra após Maria; conserva-se pendente."
+      "estado": "confirmado",
+      "leitura_anterior": "Isabel; aparente 9 de julho de 1694; pai Francisco Vicente; mãe Maria, seguida de palavra de leitura insegura.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Francisco Vicente",
+      "mae": "Maria Manca",
+      "data_batismo": "09/07/1694",
+      "excerto": "«Aos nove dias do mes de Julho de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Izabel filha de Francisco Vicente e de sua mulher Maria manca». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos José Marques, natural de um lugar do bispado de Coimbra, e sua mulher Isabel «manca». O apelido da mãe está escrito por extenso e com minúscula, como o da madrinha; mantém-se a forma do original.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0011-d-02",
@@ -1126,15 +1151,18 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Manuel, batismo 15/07/1694, filho(a) de Gaspar Fernandes e Domingas Gonçalves.",
       "duvidas": [],
-      "data_batismo": "15/07/1694",
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
       },
-      "pai": "Gaspar Fernandes",
+      "pai": "Gaspar Gonçalves",
       "mae": "Domingas Gonçalves",
-      "excerto": "«Aos quinze dias do mes de julho [...] noventa e quatro annos [...] a Manuel filho de Gaspar Fernandes [...] e de sua mulher Domingas Gonçalves». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "data_batismo": "15/07/1694",
+      "excerto": "«Aos quinze dias do mes de Julho de mil e seis centos e noventa e quatro annos baptizei a Manoel filho de Gaspar Gonçalves deste lugar do Souto natural e morador e de sua mulher Domingas Gonçalves». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Mãe natural da vila do Sabugal; do primeiro matrimónio de ambos; padrinhos Martim? Nunes e sua mulher Maria Nunes, moradores no Sabugal; recebeu também os santos óleos. Corrige a publicação anterior, que dava o pai Gaspar Fernandes.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0011-d-03",
@@ -1142,11 +1170,13 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Maria; julho de 1694; o dia parece vinte e oito, mas permanece inseguro; nomes dos pais cobertos por tinta transpassada.",
+      "leitura_parcial": "Maria (margem «M.a»). «Aos vinte e oito dias do mes de Julho» de 1694; filha de José? Ferraz? e de sua mulher …, com o nome sob um borrão de tinta; do primeiro matrimónio de ambos; padrinhos D[omingo]s Ferreira? e sua mulher Maria Dias.",
+      "leitura_anterior": "Maria; julho de 1694; o dia parece vinte e oito, mas permanece inseguro; nomes dos pais cobertos por tinta transpassada.",
       "duvidas": [
-        "Confirmar dia e filiação completa."
+        "Nome da mãe sob borrão de tinta.",
+        "Nome do pai sob tinta transpassada (José Ferraz?)."
       ],
-      "nota_revisao": "12/11/2026: A hipótese vinte e oito não foi convertida em data confirmada."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0012-e-01",
@@ -1154,27 +1184,37 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Helena, batismo 28/07/1694, filho(a) de Gabriel Nunes e Helena Marques.",
       "duvidas": [],
-      "data_batismo": "28/07/1694",
       "crianca": {
         "nome": "Helena",
         "sexo": "F"
       },
       "pai": "Gabriel Nunes",
-      "mae": "Helena Marques",
-      "excerto": "«Aos vinte e oito dias do mes de julho [...] noventa e quatro annos [...] a Helena filha de Gabriel Nunes e de sua mulher Helena Marques». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "mae": "Helena Antunes",
+      "data_batismo": "28/07/1694",
+      "excerto": "«Aos vinte e oito dias do mes de Julho de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Hellena filha de Gabriel Nunes e de sua mulher Hellena Antunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do segundo matrimónio da parte dele; padrinhos Francisco Antunes, solteiro, e Maria, solteira, filha de Manuel Afonso …. Corrige a publicação anterior, que dava a mãe Helena Marques.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0012-e-02",
       "imagem": "m0012",
       "lado": "esquerda",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Maria; aparente 9 de agosto de 1694; pai Bartolomeu, apelido por confirmar; mãe aparentemente Maria Antunes.",
-      "duvidas": [
-        "Confirmar filiação completa e data."
-      ],
-      "nota_revisao": "12/11/2026: Acrescentada hipótese do nome materno; não foram usados nomes de padrinhos como progenitores."
+      "estado": "confirmado",
+      "leitura_anterior": "Maria; aparente 9 de agosto de 1694; pai Bartolomeu, apelido por confirmar; mãe aparentemente Maria Antunes.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Bartolomeu Martins",
+      "mae": "Maria Antunes",
+      "data_batismo": "09/08/1694",
+      "excerto": "«Aos nove dias do mes de Agosto de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Maria f[ilh]a de Bart[o]lo[meu] M[art]i[n]z e de sua m[ulhe]r M[ari]a Antunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Manuel …, da vila do Sabugal, e Isabel Nunes, mulher de João Martins. Nome do pai abreviado «Bart.lo Miz», desenvolvido Bartolomeu Martins.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0012-e-03",
@@ -1182,11 +1222,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Manuel; aparente 13 de agosto de 1694; pai João Martins; mãe aparentemente Inês, apelido por confirmar.",
+      "leitura_parcial": "Manuel. «Aos treze dias do mes de Agosto» de 1694; filho de João M[art]i[n]z Pais? e de sua mulher In[ê]s? Afonso; do primeiro matrimónio de ambos; padrinhos Manuel, solteiro, filho de Francisco … Frade?, e Maria, filha de Manuel … Calvo?.",
+      "leitura_anterior": "Manuel; aparente 13 de agosto de 1694; pai João Martins; mãe aparentemente Inês, apelido por confirmar.",
       "duvidas": [
-        "Confirmar nome completo da mãe e data."
+        "Apelido do pai com palavra adicional de leitura insegura (Pais?).",
+        "Nome próprio da mãe abreviado (Inês?)."
       ],
-      "nota_revisao": "12/11/2026: Primeiro nome materno apenas como hipótese visual."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0012-e-04",
@@ -1194,15 +1236,18 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Ana, batismo 15/08/1694, filho(a) de Diogo Lourenço e Águeda Pires.",
       "duvidas": [],
-      "data_batismo": "15/08/1694",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "Diogo Lourenço",
-      "mae": "Águeda Pires",
-      "excerto": "«Aos quinze dias do mes de agosto [...] noventa e quatro annos [...] a Ana [...] de Diogo Lourenço e de sua mulher Águeda Pires». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "mae": "Isabel Pires",
+      "data_batismo": "15/08/1694",
+      "excerto": "«Aos quinze dias do mes de Agosto de mil e seis centos e noventa e quatro annos baptizei a Anna e lhe pus os santos oleos f[ilh]a de Diogo Lourenço e de sua m[ulhe]r Izabel P[ire]z». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Domingos Nunes, sapateiro, e sua mulher Guiomar Nunes. Corrige a publicação anterior, que dava a mãe Águeda Pires; o nome está partido entre linhas («Iza-/bel») e o apelido abreviado «Piz», desenvolvido Pires.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0012-d-01",
@@ -1210,11 +1255,13 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Ana; aparente 6 de setembro de 1694; pai António, com apelido inseguro; mãe aparentemente Maria Pires.",
+      "leitura_parcial": "Ana. «Aos seis? dias do mes de Setembro» de 1694; filha de António Gonçalves e de sua mulher M[ari]a? P…z?, sob mancha de tinta; do primeiro matrimónio de ambos; padrinhos o vigário António Baeça de Azevedo e Maria Pereira, mulher de … Mendes.",
+      "leitura_anterior": "Ana; aparente 6 de setembro de 1694; pai António, com apelido inseguro; mãe aparentemente Maria Pires.",
       "duvidas": [
-        "Confirmar filiação completa e data; apelido paterno não resolvido."
+        "Nome da mãe sob mancha de tinta.",
+        "Numeral do dia na margem superior gasta."
       ],
-      "nota_revisao": "12/11/2026: Nome materno mais legível, mas permanece provisório."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0012-d-02",
@@ -1222,15 +1269,18 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Maria, batismo 05/09/1694, filho(a) de António Martins e Maria Morais.",
       "duvidas": [],
-      "data_batismo": "05/09/1694",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
       "pai": "António Martins",
-      "mae": "Maria Morais",
-      "excerto": "«Aos cinco dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de António Martins e de sua mulher Maria Morais». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "mae": "Maria Nabais",
+      "data_batismo": "05/09/1694",
+      "excerto": "«Aos sinco dias do mes de Setembro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Maria filha de Antonio Martins e de sua mulher Maria Nabais». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Francisco, solteiro, filho de António …, assistente num lugar do reino de Castela, e Isabel Martins, mulher de Domingos Jorge. Corrige a publicação anterior, que dava a mãe Maria Morais.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0012-d-03",
@@ -1238,28 +1288,37 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Domingos, batismo 20/09/1694, filho(a) de João Lopes e Maria Lourença.",
       "duvidas": [],
-      "data_batismo": "20/09/1694",
       "crianca": {
         "nome": "Domingos",
         "sexo": "M"
       },
       "pai": "João Lopes",
       "mae": "Maria Lourença",
-      "excerto": "«Aos vinte dias do mes de setembro [...] noventa e quatro annos [...] a Domingos filho de João Lopes e de sua mulher Maria Lourença». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "data_batismo": "08/09/1694",
+      "excerto": "«Aos oito dias do mes de Setembro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Domingos filho de João Lopes e de sua mulher Maria Lourença». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Francisco Antunes, solteiro, filho de Francisco Antunes …, e Maria, solteira. Corrige a data publicada (20/09/1694): o numeral é «oito».",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0012-d-04",
       "imagem": "m0012",
       "lado": "direita",
       "ordem": 4,
-      "estado": "pendente",
-      "leitura_parcial": "Teresa; 12 de outubro de 1694; pai Bento, com expressão que parece «da Costa»; mãe Manuela Gomes. O texto segue com naturalidades.",
-      "duvidas": [
-        "Confirmar o apelido ou expressão após Bento; da Costa permanece hipótese.",
-        "Conferir as naturalidades sem as incorporar nos nomes."
-      ],
-      "nota_revisao": "12/11/2026: Nome materno e dia legíveis em ampliação; a leitura do nome paterno ainda impede confirmação."
+      "estado": "confirmado",
+      "leitura_anterior": "Teresa; 12 de outubro de 1694; pai Bento, com expressão que parece «da Costa»; mãe Manuela Gomes. O texto segue com naturalidades.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Teresa",
+        "sexo": "F"
+      },
+      "pai": "Bento da Costa",
+      "mae": "Maria Gomes",
+      "data_batismo": "12/09/1694",
+      "excerto": "«Aos doze dias do mes de Setembro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Thereza f[ilh]a de Bento da Costa e de sua m[ulhe]r Maria Gomes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos, naturais de um lugar do termo da vila da Covilhã, bispado da Guarda; padrinhos Luís Carrilho e sua mulher Ana Gonçalves. A leitura anterior (12 de outubro; mãe Manuela Gomes) não se confirma: o mês é Setembro e a mãe Maria.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0013-e-01",
@@ -1268,14 +1327,16 @@
       "ordem": 1,
       "estado": "confirmado",
       "duvidas": [],
-      "data_batismo": "24/09/1694",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
       "pai": "Manuel Gonçalves",
       "mae": "Maria Gonçalves",
-      "excerto": "«Aos vinte e quatro dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de Manuel Gonçalves [...] e de sua mulher Maria Gonçalves». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "data_batismo": "24/09/1694",
+      "excerto": "«Aos vinte e quatro dias do mes de Setembro de mil e seis [centos] e noventa e quatro annos baptizei e pus os santos oleos a Maria filha de Manoel Gonçalves natural do lugar de … Bispado de Coimbra e de sua m[ulhe]r Maria Gonçalves». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Reconfirmado. Do primeiro matrimónio de ambos; padrinhos Manuel, solteiro, filho de … Carvalho, e Ana Gonçalves, mulher de Luís Carrilho.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0013-e-02",
@@ -1283,15 +1344,18 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como Maria, batismo 22/09/1694, filho(a) de António Pires e Maria Inês.",
       "duvidas": [],
-      "data_batismo": "22/09/1694",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "António Pires",
-      "mae": "Maria Inês",
-      "excerto": "«Aos vinte e dois dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de António Pires e de sua mulher Maria Inês». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+      "pai": "Francisco Nabais",
+      "mae": "Maria Pires",
+      "data_batismo": "26/09/1694",
+      "excerto": "«Aos vinte e seis dias do mes de Setembro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Maria f[ilh]a de Fran[cis]co Nabais e de sua m[ulhe]r Maria Pires». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos Domingos Lopes e sua mulher Domingas Pires. Corrige a publicação anterior, que dava 22/09/1694 e os pais António Pires e Maria Inês.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0013-e-03",
@@ -1299,11 +1363,12 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Ana; «Aos nove dias do mes de Outubro baptizei Anna»; filiação aparente António Lourenço e Maria Pires. Não há ano explícito legível nesta abertura.",
+      "leitura_parcial": "Ana. «Aos nove dias do mes de Outubro baptizei a Anna», sem ano no assento; filha de António Lourenço do Forte? e de sua mulher Maria Pires; do primeiro matrimónio de ambos; padrinhos Domingos M[artin]z do Forte e Domingas, solteira, filha de Domingos …; também recebeu os santos óleos.",
+      "leitura_anterior": "Ana; «Aos nove dias do mes de Outubro baptizei Anna»; filiação aparente António Lourenço e Maria Pires. Não há ano explícito legível nesta abertura.",
       "duvidas": [
-        "Confirmar filiação e fundamento documental para o ano; não inferir 1694 só pela posição na página."
+        "O assento não declara o ano; não se infere 1694 pela posição."
       ],
-      "nota_revisao": "12/11/2026: Mantida a ausência de data completa; a sequência cronológica não substitui uma remissão explícita."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0013-e-04",
@@ -1311,17 +1376,18 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 05/12/2026 como João, batismo 02/10/1694, filho(a) de Gonçalo Garcia e Catarina Fernandes.",
       "duvidas": [],
-      "data_batismo": "02/10/1694",
       "crianca": {
         "nome": "João",
         "sexo": "M"
       },
-      "pai": "Gonçalo Garcia",
+      "pai": "Francisco Garcia",
       "mae": "Catarina Fernandes",
-      "excerto": "«Aos dois dias do mes de Outubro de mil e seis centos e noventa e quatro annos baptizei e pus os sanctos oleos a João filho de Gonçalo Garcia [...] e de sua m[ulher] Catherina Fernandes». Excerto parcial; reticências e expansão de abreviaturas editoriais, nomes normalizados.",
-      "nota_revisao": "12/11/2026: Data e filiação relidas na página e em recorte ampliado. Nenhuma data de nascimento inferida.",
-      "leitura_anterior": "João; aparente 2 de outubro de 1694; pai Gonçalo Garcia."
+      "data_batismo": "10/10/1694",
+      "excerto": "«Aos des dias do mes de Outubro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a João filho de Francisco Gracia natural da villa do Sabugal e de sua m[ulhe]r Catherina Fernandes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Padrinhos Domingos Esteves e sua mulher Isabel …; acrescento no fim: do segundo matrimónio da parte dele. Corrige a publicação anterior, que dava o pai Gonçalo Garcia e o dia 2: o numeral é «des» (dez) e o apelido «Gracia», normalizado Garcia.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0013-d-01",
@@ -1329,59 +1395,57 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Domingos; aparente 1 de outubro de 1694; pai António Nunes; mãe aparentemente Brígida, sem apelido seguro.",
+      "leitura_parcial": "Domingos. «Aos dezasete dias do mes de Outubro» de 1694; filho de António Antunes e de sua mulher D…? G[onçalve]z, abreviado; do primeiro matrimónio de ambos; padrinhos Miguel? Ferraz e sua mulher Isabel Dias. A leitura anterior (1 de outubro; pai António Nunes; mãe Brígida) não se confirma.",
+      "leitura_anterior": "Domingos; aparente 1 de outubro de 1694; pai António Nunes; mãe aparentemente Brígida, sem apelido seguro.",
       "duvidas": [
-        "Confirmar data e nome completo da mãe; não completar o apelido a partir dos padrinhos."
+        "Nome próprio da mãe abreviado e de leitura dupla (Domingas?)."
       ],
-      "nota_revisao": "12/11/2026: Primeiro nome materno mais legível; identidade não estabelecida."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0013-d-02",
       "imagem": "m0013",
       "lado": "direita",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Maria; aparente 24 de outubro de 1694; pai Bartolomeu, com nome completo por confirmar; mãe aparentemente Helena Pires. O texto inclui naturalidade e bispado paternos.",
-      "duvidas": [
-        "Confirmar data e nomes completos dos pais.",
-        "Distinguir naturalidade e bispado do apelido paterno."
-      ],
-      "nota_revisao": "12/11/2026: Acrescentada hipótese do nome materno, preservando as dúvidas."
+      "estado": "confirmado",
+      "leitura_anterior": "Maria; aparente 24 de outubro de 1694; pai Bartolomeu, com nome completo por confirmar; mãe aparentemente Helena Pires. O texto inclui naturalidade e bispado paternos.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Bartolomeu Francisco",
+      "mae": "Maria Pires",
+      "data_batismo": "24/10/1694",
+      "excerto": "«Aos vinte e quatro dias do mes de Outubro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Maria filha de Bartholameu Francisco natural da villa de Manteigas Bispado da cidade da Guarda e de sua mulher Maria Pires deste lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do primeiro matrimónio de ambos; padrinhos o vigário António Baeça de Azevedo e Ana, solteira, filha de André Lourenço e de sua mulher Ana Rodrigues, assistentes no Souto. A leitura anterior (pai Bartolomeu sem apelido; mãe Helena?) não se confirma; o nome da mãe está partido entre linhas («Ma-/ria»).",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0013-d-03",
       "imagem": "m0013",
       "lado": "direita",
       "ordem": 3,
-      "estado": "confirmado",
-      "duvidas": [],
-      "data_batismo": "18/11/1694",
-      "crianca": {
-        "nome": "Gonçalo",
-        "sexo": "M"
-      },
-      "pai": "Cândido Lopes",
-      "mae": "Maria Martins",
-      "excerto": "«Aos dezoito dias do mes de Novembro de mil e seis centos e noventa e quatro annos baptizei e pus os sanctos oleos a Gonçalo filho de Candido Lopes e de sua m[ulher] M[ari]a M[artin]s». Excerto parcial; reticências e expansão de abreviaturas editoriais, nomes normalizados.",
-      "nota_revisao": "12/11/2026: Apelido materno abreviado, expandido como Martins; data explícita relida em ampliação.",
-      "leitura_anterior": "Gonçalo; aparente 18 de novembro de 1694; pai Cândido Lopes; mãe Maria."
+      "estado": "pendente",
+      "leitura_parcial": "Francisco (margem «Fran.co»). «Aos dezoito dias do mes de Novembro» de 1694; filho de Francisco …pes (apelido sob borrão de tinta; Lopes?) e de sua mulher M[ari]a M[art]i[n]z; do primeiro matrimónio de ambos; padrinhos D[omingo]s Barbado e sua mulher Maria Gomes. Publicado até 05/12/2026 como Gonçalo, filho de Cândido Lopes e Maria Martins: a criança é Francisco e o nome próprio do pai tem a mesma forma de «Francisco».",
+      "leitura_anterior": "Publicado até 05/12/2026 como Gonçalo, batismo 18/11/1694, filho(a) de Cândido Lopes e Maria Martins.",
+      "duvidas": [
+        "Apelido do pai parcialmente sob borrão de tinta (Lopes?)."
+      ],
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0013-d-04",
       "imagem": "m0013",
       "lado": "direita",
       "ordem": 4,
-      "estado": "confirmado",
-      "duvidas": [],
-      "data_batismo": "22/11/1694",
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "Domingos Lopes",
-      "mae": "Guiomar Nunes",
-      "excerto": "«Aos vinte e dois [dias] do mes de novembro [...] noventa e quatro annos [...] a Maria filha de Domingos Lopes e de sua mulher Guiomar Nunes». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada.",
-      "nota": "Possível mesmo casal de S8-B1-m0004-d-02 (Manuel, 26/12/1692): nomes dos pais coincidem e datas são compatíveis. Filhos não fundidos; identidade do casal por confirmar."
+      "estado": "pendente",
+      "leitura_parcial": "Maria. «Aos uinse dias do mes de Novembro» de 1694; filha de D[omingo]s Lopes e de sua mulher Guiomar Nunes; do segundo matrimónio da parte dela; padrinhos D[omingo]s Barbado e sua mulher Maria Gomes. Publicado até 05/12/2026 com a data 22/11/1694, que o numeral escrito não confirma.",
+      "leitura_anterior": "Publicado até 05/12/2026 como Maria, batismo 22/11/1694, filho(a) de Domingos Lopes e Guiomar Nunes.",
+      "duvidas": [
+        "Numeral do dia escrito «uinse», de leitura dupla (quinze ou vinte)."
+      ],
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0013-d-05",
@@ -1389,25 +1453,32 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Brígida; «No mesmo dia mes era ut supra pus os s[antos] oleos»; «que baptizei em caza por necessidade»; pai Domingos Pais; mãe Margarida, sem apelido seguro.",
+      "leitura_parcial": "Brígida. «No mesmo dia mes era ut supra pus os S[an]tos oleos a Brizida que baptizei em caza por necessidade», filha de D[omingo]s Barbado e de sua mulher M[ari]a Gomes, naturais e moradores no Souto.",
+      "leitura_anterior": "Brígida; «No mesmo dia mes era ut supra pus os s[antos] oleos»; «que baptizei em caza por necessidade»; pai Domingos Pais; mãe Margarida, sem apelido seguro.",
       "duvidas": [
-        "Confirmar nomes completos dos pais.",
-        "A remissão para 22/11/1694 refere-se aos santos óleos; conferir data própria do batismo em casa."
+        "Batismo de necessidade em casa sem data; a remissão é a um assento de dia incerto."
       ],
       "data_por_remissao": "S8-B1-m0013-d-04",
-      "nota_revisao": "12/11/2026: Remissão ao assento anterior conservada, sem usar a data dos santos óleos como data do batismo."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0014-e-01",
       "imagem": "m0014",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "André; aparente 24 de novembro de 1694; pai aparentemente Gonçalo Nabais; mãe Isabel, com apelido que parece Afonso.",
-      "duvidas": [
-        "Confirmar filiação completa e data; Afonso permanece hipótese visual."
-      ],
-      "nota_revisao": "12/11/2026: Não foram convertidas as cláusulas de naturalidade em apelidos."
+      "estado": "confirmado",
+      "leitura_anterior": "André; aparente 24 de novembro de 1694; pai aparentemente Gonçalo Nabais; mãe Isabel, com apelido que parece Afonso.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "André",
+        "sexo": "M"
+      },
+      "pai": "Francisco Nabais",
+      "mae": "Isabel Afonso",
+      "data_batismo": "24/11/1694",
+      "excerto": "«Aos vinte e quatro dias do mes de Novembro de mil e seis centos e noventa e quatro annos baptizei e pus os santos oleos a Andre filho de Francisco Nabais e de sua m[ulhe]r Izabel Affonso natural do lugar de Rendo». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Do terceiro matrimónio da parte dele; padrinhos Domingos Lopes … e Domingas, solteira, filha de Domingos Dias. A leitura anterior dava o pai Gonçalo Nabais. Homónimo do pai de m0013 esquerda, 2 (Francisco Nabais, casado com Maria Pires); não se identificam.",
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0014-e-02",
@@ -1830,15 +1901,15 @@
       "ordem": 2,
       "estado": "confirmado",
       "duvidas": [],
-      "data_batismo": "12/02/1696",
       "crianca": {
         "nome": "António",
         "sexo": "M"
       },
       "pai": "António Martins",
       "mae": "Maria Martins",
+      "data_batismo": "12/02/1696",
       "excerto": "«Aos doze dias do mes de fevereiro [...] noventa e seis annos [...] a António filho de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/02/1694): os nomes dos dois pais coincidem e as datas são compatíveis. Identidade do casal por confirmar; sem fusão de famílias ou filhos."
+      "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/01/1694): os nomes dos dois pais coincidem e as datas são compatíveis. Identidade do casal por confirmar; sem fusão de famílias ou filhos."
     },
     {
       "id": "S8-B1-m0018-e-03",
@@ -2356,15 +2427,15 @@
       "ordem": 2,
       "estado": "confirmado",
       "duvidas": [],
-      "data_batismo": "02/02/1697",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "Domingos Lopes",
       "mae": "Guiomar Nunes",
+      "data_batismo": "02/02/1697",
       "excerto": "«Aos dois dias do mes de fevereiro [...] noventa e sete annos [...] a Ana filha de Domingos Lopes e de sua mulher Guiomar Nunes». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "nota": "Possível mesmo casal de S8-B1-m0004-d-02 (Manuel, 26/12/1692) e S8-B1-m0013-d-04 (Maria, 22/11/1694): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos."
+      "nota": "Possível mesmo casal de S8-B1-m0004-d-02 (Manuel, 23/09/1692): nomes de ambos os pais coincidem e datas são compatíveis. Os mesmos nomes aparecem em S8-B1-m0013-d-04 (Maria, novembro de 1694, pendente). Identidade por confirmar; sem fusão de famílias ou filhos."
     },
     {
       "id": "S8-B1-m0022-d-03",
@@ -2637,15 +2708,15 @@
       "ordem": 4,
       "estado": "confirmado",
       "duvidas": [],
-      "data_batismo": "06/01/1698",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "António Martins",
       "mae": "Maria Martins",
+      "data_batismo": "06/01/1698",
       "excerto": "«Aos seis dias do mes de janeiro [...] noventa e oito annos [...] a Ana filha de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/02/1694) e S8-B1-m0018-e-02 (António, 12/02/1696): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos. As duas crianças chamadas Ana são mantidas como pessoas distintas."
+      "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/01/1694) e S8-B1-m0018-e-02 (António, 12/02/1696): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos. As duas crianças chamadas Ana são mantidas como pessoas distintas."
     },
     {
       "id": "S8-B1-m0026-e-01",
@@ -2716,15 +2787,15 @@
       "ordem": 2,
       "estado": "confirmado",
       "duvidas": [],
-      "data_batismo": "07/06/1698",
       "crianca": {
         "nome": "Gabriel",
         "sexo": "M"
       },
       "pai": "Gabriel Nunes",
       "mae": "Helena Marques",
+      "data_batismo": "07/06/1698",
       "excerto": "«Aos sete dias do mes de junho [...] noventa e oito annos [...] a Gabriel filho de Gabriel Nunes e de sua mulher Helena Marques». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "nota": "Possível mesmo casal de S8-B1-m0012-e-01 (Helena, 28/07/1694): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos."
+      "nota": "O pai coincide com o de S8-B1-m0012-e-01 (Helena, 28/07/1694), mas a mãe desse assento lê-se Helena Antunes desde a revisão de 05/12/2026 (antes Helena Marques); apelido materno deste assento a reconferir na revisão de 1698. Sem fusão de famílias ou filhos."
     },
     {
       "id": "S8-B1-m0026-d-03",
@@ -16640,6 +16711,682 @@
         }
       ],
       "observacoes": "1693 (m0006 esquerda, 4 a m0009 direita, 4; 27 assentos). Dos 9 confirmados anteriores, 7 tinham erros no original: nomes de criança (Catarina por Ana; Dionísio por Francisco, duas vezes), pais (António Dias por António João, Manuel Jorge por António Jorge, Manuel Lopes por Manuel Pires, Manuel Marcos por Manuel Monteiro), mães (Maria Luís por Maria Dias, Beatriz Luís por Beatriz Pires) e uma data (21/09 por 29/09); m0006 esquerda, 4 volta a pendente (pai Francisco e não João, dia e mãe incertos). Os batismos em caso de necessidade de m0007 direita, 3 e m0008 direita, 3 continuam pendentes. Seguem-se os batismos de 1694, a partir de m0010 esquerda, 1."
+    },
+    {
+      "data": "2026-12-05",
+      "imagens": [
+        "m0010",
+        "m0011",
+        "m0012",
+        "m0013",
+        "m0014"
+      ],
+      "metodo": "Revisão dirigida dos batismos de 1694: leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 7, corrigidos 8, despromovidos 4, reconfirmados 1, pendentes revistos 13, notas ajustadas 5.",
+      "assentos_revistos": [
+        "S8-B1-m0010-e-01",
+        "S8-B1-m0010-e-02",
+        "S8-B1-m0010-e-03",
+        "S8-B1-m0010-e-04",
+        "S8-B1-m0010-d-01",
+        "S8-B1-m0010-d-02",
+        "S8-B1-m0010-d-03",
+        "S8-B1-m0010-d-04",
+        "S8-B1-m0011-e-01",
+        "S8-B1-m0011-e-02",
+        "S8-B1-m0011-e-03",
+        "S8-B1-m0011-e-04",
+        "S8-B1-m0011-d-01",
+        "S8-B1-m0011-d-02",
+        "S8-B1-m0011-d-03",
+        "S8-B1-m0012-e-01",
+        "S8-B1-m0012-e-02",
+        "S8-B1-m0012-e-03",
+        "S8-B1-m0012-e-04",
+        "S8-B1-m0012-d-01",
+        "S8-B1-m0012-d-02",
+        "S8-B1-m0012-d-03",
+        "S8-B1-m0012-d-04",
+        "S8-B1-m0013-e-01",
+        "S8-B1-m0013-e-02",
+        "S8-B1-m0013-e-03",
+        "S8-B1-m0013-e-04",
+        "S8-B1-m0013-d-01",
+        "S8-B1-m0013-d-02",
+        "S8-B1-m0013-d-03",
+        "S8-B1-m0013-d-04",
+        "S8-B1-m0013-d-05",
+        "S8-B1-m0014-e-01",
+        "S8-B1-m0004-d-02",
+        "S8-B1-m0018-e-02",
+        "S8-B1-m0022-d-02",
+        "S8-B1-m0025-d-04",
+        "S8-B1-m0026-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0010-e-01",
+        "S8-B1-m0010-e-02",
+        "S8-B1-m0010-e-03",
+        "S8-B1-m0010-e-04",
+        "S8-B1-m0010-d-01",
+        "S8-B1-m0010-d-02",
+        "S8-B1-m0010-d-03",
+        "S8-B1-m0010-d-04",
+        "S8-B1-m0011-e-01",
+        "S8-B1-m0011-e-02",
+        "S8-B1-m0011-e-03",
+        "S8-B1-m0011-e-04",
+        "S8-B1-m0011-d-01",
+        "S8-B1-m0011-d-02",
+        "S8-B1-m0011-d-03",
+        "S8-B1-m0012-e-01",
+        "S8-B1-m0012-e-02",
+        "S8-B1-m0012-e-03",
+        "S8-B1-m0012-e-04",
+        "S8-B1-m0012-d-01",
+        "S8-B1-m0012-d-02",
+        "S8-B1-m0012-d-03",
+        "S8-B1-m0012-d-04",
+        "S8-B1-m0013-e-01",
+        "S8-B1-m0013-e-02",
+        "S8-B1-m0013-e-03",
+        "S8-B1-m0013-e-04",
+        "S8-B1-m0013-d-01",
+        "S8-B1-m0013-d-02",
+        "S8-B1-m0013-d-03",
+        "S8-B1-m0013-d-04",
+        "S8-B1-m0013-d-05",
+        "S8-B1-m0014-e-01",
+        "S8-B1-m0004-d-02",
+        "S8-B1-m0018-e-02",
+        "S8-B1-m0022-d-02",
+        "S8-B1-m0025-d-04",
+        "S8-B1-m0026-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0010-e-02",
+        "S8-B1-m0010-d-02",
+        "S8-B1-m0011-d-01",
+        "S8-B1-m0012-e-02",
+        "S8-B1-m0012-d-04",
+        "S8-B1-m0013-d-02",
+        "S8-B1-m0014-e-01"
+      ],
+      "corrigidos": [
+        "S8-B1-m0010-e-03",
+        "S8-B1-m0011-d-02",
+        "S8-B1-m0012-e-01",
+        "S8-B1-m0012-e-04",
+        "S8-B1-m0012-d-02",
+        "S8-B1-m0012-d-03",
+        "S8-B1-m0013-e-02",
+        "S8-B1-m0013-e-04"
+      ],
+      "despromovidos": [
+        "S8-B1-m0010-d-04",
+        "S8-B1-m0011-e-02",
+        "S8-B1-m0013-d-03",
+        "S8-B1-m0013-d-04"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B1-m0010-e-01",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Luís, nome aparente no corpo; «No mesmo dia mes era ut supra pus os sanctos oleos»; filho aparentemente de Luís Jorge e Ana; «foi baptizado em caza de necessidade».",
+          "duvidas": [
+            "Confirmar nome, sexo e filiação completa.",
+            "Conferir remissão ao assento de m0009 direita e data própria do batismo de urgência."
+          ],
+          "nota_revisao": "12/11/2026: Leitura provisória Luís acrescentada; a aplicação dos santos óleos não fornece automaticamente a data do batismo."
+        },
+        {
+          "id": "S8-B1-m0010-e-02",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Ana; aparente 20 de janeiro de 1694; mãe Madalena, apelido por confirmar. O texto refere que a criança foi batizada por um vigário e que «hoje [...] os sanctos oleos».",
+          "duvidas": [
+            "Confirmar filiação completa e a identidade do ministro do batismo.",
+            "A data do assento refere a aplicação dos santos óleos; conferir data própria do batismo anterior."
+          ],
+          "nota_revisao": "12/11/2026: Mantida a distinção entre o ministro do batismo e o pai; nenhum nome foi integrado a partir dessa confusão."
+        },
+        {
+          "id": "S8-B1-m0010-e-03",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "18/02/1694",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "António Martins",
+          "mae": "Maria Martins",
+          "excerto": "«Aos dezoito dias do mes de fevereiro [...] noventa e quatro annos [...] a Ana filha de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0010-e-04",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos; abril de 1694; pai Pedro Martins; nome materno e numeral do dia ainda inseguros.",
+          "duvidas": [
+            "Confirmar numeral do dia e nome completo da mãe."
+          ],
+          "nota_revisao": "12/11/2026: Releitura da página e conservação da pendência; não se escolheu o dia nas linhas manchadas."
+        },
+        {
+          "id": "S8-B1-m0010-d-01",
+          "imagem": "m0010",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Maria; aparente 6 de fevereiro de 1694; pai Domingos Dias; mãe aparentemente Maria, apelido por confirmar.",
+          "duvidas": [
+            "Confirmar filiação materna e data; distinguir os nomes dos padrinhos dos pais."
+          ],
+          "nota_revisao": "12/11/2026: Acrescentada hipótese do primeiro nome materno; restante filiação insegura."
+        },
+        {
+          "id": "S8-B1-m0010-d-02",
+          "imagem": "m0010",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "José; aparente 14 de maio de 1694; pai aparentemente José, com apelido por confirmar; mãe Domingas. O texto inclui naturalidades de ambos.",
+          "duvidas": [
+            "Confirmar nomes completos dos pais e data.",
+            "Não confundir naturalidades com apelidos."
+          ],
+          "nota_revisao": "12/11/2026: Primeiro nome paterno apenas como hipótese; conservadas as dúvidas sobre as cláusulas de naturalidade."
+        },
+        {
+          "id": "S8-B1-m0010-d-03",
+          "imagem": "m0010",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caza por necessidade»; pai aparentemente João Dias e mãe Isabel Nunes.",
+          "duvidas": [
+            "Confirmar filiação e remissão ao assento anterior.",
+            "A data dos santos óleos não assegura a data do batismo em casa."
+          ],
+          "nota_revisao": "12/11/2026: Acrescentada hipótese de filiação e explicitada a distinção entre as duas cerimónias."
+        },
+        {
+          "id": "S8-B1-m0010-d-04",
+          "imagem": "m0010",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "João",
+            "sexo": "M"
+          },
+          "pai": "Paulo Gonçalves",
+          "mae": "Maria Martins",
+          "data_batismo": "21/05/1694",
+          "excerto": "«Aos vinte e hum dias do mes de maio [...] noventa e quatro annos [...] a João [...] de Paulo Gonçalves e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada.",
+          "nota": "Em 05/12/2026 retirou-se a referência a S8-B1-m0004-e-03: esse assento é de Manuel, filho de «Sal…zes»? Gonçalves e Catarina Martins, e não de Paulo Gonçalves e Maria Martins."
+        },
+        {
+          "id": "S8-B1-m0011-e-01",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos; aparente 2 de abril de 1694; pai Domingos Gonçalves; nome materno permanece coberto por tinta transpassada.",
+          "duvidas": [
+            "Confirmar numeral do dia e nome completo da mãe."
+          ],
+          "nota_revisao": "12/11/2026: Releitura sem resolução da filiação materna; conserva-se pendente."
+        },
+        {
+          "id": "S8-B1-m0011-e-02",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "26/05/1694",
+          "crianca": {
+            "nome": "Gonçalo",
+            "sexo": "M"
+          },
+          "pai": "Domingos Martins",
+          "mae": "Guiomar Lopes",
+          "excerto": "«Aos vinte e seis dias do mes de maio [...] noventa e quatro annos [...] a Gonçalo filho de Domingos Martins e de sua mulher Guiomar Lopes». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0011-e-03",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "António; aparente 7 de junho de 1694; pai Manuel Cardoso; mãe aparentemente Maria, seguida de palavras que parecem incluir Ana e Lopes.",
+          "duvidas": [
+            "Confirmar data e nome completo da mãe, incluindo a delimitação das palavras.",
+            "Conferir apelido paterno."
+          ],
+          "nota_revisao": "12/11/2026: A ampliação melhora a filiação, mas não permite fixar o nome materno composto."
+        },
+        {
+          "id": "S8-B1-m0011-e-04",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "António; aparente 19 de junho de 1694; pai Bento, apelido por confirmar; mãe Ana, apelido por confirmar. A continuação no topo direito contém o segundo matrimónio e os padrinhos.",
+          "duvidas": [
+            "Confirmar filiação completa e data com o fim da página esquerda e o topo direito."
+          ],
+          "nota": "O assento continua no topo da página direita de m0011. Essa continuação não é um segundo batismo.",
+          "continuacao": {
+            "imagem": "m0011",
+            "lado": "direita",
+            "posicao": "topo, antes do assento de Isabel"
+          },
+          "nota_revisao": "12/11/2026: Conferida a continuidade entre os lados da mesma imagem; não se criou novo assento."
+        },
+        {
+          "id": "S8-B1-m0011-d-01",
+          "imagem": "m0011",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Isabel; aparente 9 de julho de 1694; pai Francisco Vicente; mãe Maria, seguida de palavra de leitura insegura.",
+          "duvidas": [
+            "Confirmar apelido ou segundo nome da mãe; não o normalizar por semelhança."
+          ],
+          "nota_revisao": "12/11/2026: Recorte ampliado não resolve a palavra após Maria; conserva-se pendente."
+        },
+        {
+          "id": "S8-B1-m0011-d-02",
+          "imagem": "m0011",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "15/07/1694",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Gaspar Fernandes",
+          "mae": "Domingas Gonçalves",
+          "excerto": "«Aos quinze dias do mes de julho [...] noventa e quatro annos [...] a Manuel filho de Gaspar Fernandes [...] e de sua mulher Domingas Gonçalves». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0011-d-03",
+          "imagem": "m0011",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Maria; julho de 1694; o dia parece vinte e oito, mas permanece inseguro; nomes dos pais cobertos por tinta transpassada.",
+          "duvidas": [
+            "Confirmar dia e filiação completa."
+          ],
+          "nota_revisao": "12/11/2026: A hipótese vinte e oito não foi convertida em data confirmada."
+        },
+        {
+          "id": "S8-B1-m0012-e-01",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "28/07/1694",
+          "crianca": {
+            "nome": "Helena",
+            "sexo": "F"
+          },
+          "pai": "Gabriel Nunes",
+          "mae": "Helena Marques",
+          "excerto": "«Aos vinte e oito dias do mes de julho [...] noventa e quatro annos [...] a Helena filha de Gabriel Nunes e de sua mulher Helena Marques». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0012-e-02",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Maria; aparente 9 de agosto de 1694; pai Bartolomeu, apelido por confirmar; mãe aparentemente Maria Antunes.",
+          "duvidas": [
+            "Confirmar filiação completa e data."
+          ],
+          "nota_revisao": "12/11/2026: Acrescentada hipótese do nome materno; não foram usados nomes de padrinhos como progenitores."
+        },
+        {
+          "id": "S8-B1-m0012-e-03",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Manuel; aparente 13 de agosto de 1694; pai João Martins; mãe aparentemente Inês, apelido por confirmar.",
+          "duvidas": [
+            "Confirmar nome completo da mãe e data."
+          ],
+          "nota_revisao": "12/11/2026: Primeiro nome materno apenas como hipótese visual."
+        },
+        {
+          "id": "S8-B1-m0012-e-04",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "15/08/1694",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Diogo Lourenço",
+          "mae": "Águeda Pires",
+          "excerto": "«Aos quinze dias do mes de agosto [...] noventa e quatro annos [...] a Ana [...] de Diogo Lourenço e de sua mulher Águeda Pires». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0012-d-01",
+          "imagem": "m0012",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Ana; aparente 6 de setembro de 1694; pai António, com apelido inseguro; mãe aparentemente Maria Pires.",
+          "duvidas": [
+            "Confirmar filiação completa e data; apelido paterno não resolvido."
+          ],
+          "nota_revisao": "12/11/2026: Nome materno mais legível, mas permanece provisório."
+        },
+        {
+          "id": "S8-B1-m0012-d-02",
+          "imagem": "m0012",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "05/09/1694",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Martins",
+          "mae": "Maria Morais",
+          "excerto": "«Aos cinco dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de António Martins e de sua mulher Maria Morais». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0012-d-03",
+          "imagem": "m0012",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "20/09/1694",
+          "crianca": {
+            "nome": "Domingos",
+            "sexo": "M"
+          },
+          "pai": "João Lopes",
+          "mae": "Maria Lourença",
+          "excerto": "«Aos vinte dias do mes de setembro [...] noventa e quatro annos [...] a Domingos filho de João Lopes e de sua mulher Maria Lourença». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0012-d-04",
+          "imagem": "m0012",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Teresa; 12 de outubro de 1694; pai Bento, com expressão que parece «da Costa»; mãe Manuela Gomes. O texto segue com naturalidades.",
+          "duvidas": [
+            "Confirmar o apelido ou expressão após Bento; da Costa permanece hipótese.",
+            "Conferir as naturalidades sem as incorporar nos nomes."
+          ],
+          "nota_revisao": "12/11/2026: Nome materno e dia legíveis em ampliação; a leitura do nome paterno ainda impede confirmação."
+        },
+        {
+          "id": "S8-B1-m0013-e-01",
+          "imagem": "m0013",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "24/09/1694",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Gonçalves",
+          "mae": "Maria Gonçalves",
+          "excerto": "«Aos vinte e quatro dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de Manuel Gonçalves [...] e de sua mulher Maria Gonçalves». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0013-e-02",
+          "imagem": "m0013",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "22/09/1694",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Pires",
+          "mae": "Maria Inês",
+          "excerto": "«Aos vinte e dois dias do mes de setembro [...] noventa e quatro annos [...] a Maria filha de António Pires e de sua mulher Maria Inês». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada."
+        },
+        {
+          "id": "S8-B1-m0013-e-03",
+          "imagem": "m0013",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Ana; «Aos nove dias do mes de Outubro baptizei Anna»; filiação aparente António Lourenço e Maria Pires. Não há ano explícito legível nesta abertura.",
+          "duvidas": [
+            "Confirmar filiação e fundamento documental para o ano; não inferir 1694 só pela posição na página."
+          ],
+          "nota_revisao": "12/11/2026: Mantida a ausência de data completa; a sequência cronológica não substitui uma remissão explícita."
+        },
+        {
+          "id": "S8-B1-m0013-e-04",
+          "imagem": "m0013",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "02/10/1694",
+          "crianca": {
+            "nome": "João",
+            "sexo": "M"
+          },
+          "pai": "Gonçalo Garcia",
+          "mae": "Catarina Fernandes",
+          "excerto": "«Aos dois dias do mes de Outubro de mil e seis centos e noventa e quatro annos baptizei e pus os sanctos oleos a João filho de Gonçalo Garcia [...] e de sua m[ulher] Catherina Fernandes». Excerto parcial; reticências e expansão de abreviaturas editoriais, nomes normalizados.",
+          "nota_revisao": "12/11/2026: Data e filiação relidas na página e em recorte ampliado. Nenhuma data de nascimento inferida.",
+          "leitura_anterior": "João; aparente 2 de outubro de 1694; pai Gonçalo Garcia."
+        },
+        {
+          "id": "S8-B1-m0013-d-01",
+          "imagem": "m0013",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos; aparente 1 de outubro de 1694; pai António Nunes; mãe aparentemente Brígida, sem apelido seguro.",
+          "duvidas": [
+            "Confirmar data e nome completo da mãe; não completar o apelido a partir dos padrinhos."
+          ],
+          "nota_revisao": "12/11/2026: Primeiro nome materno mais legível; identidade não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0013-d-02",
+          "imagem": "m0013",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Maria; aparente 24 de outubro de 1694; pai Bartolomeu, com nome completo por confirmar; mãe aparentemente Helena Pires. O texto inclui naturalidade e bispado paternos.",
+          "duvidas": [
+            "Confirmar data e nomes completos dos pais.",
+            "Distinguir naturalidade e bispado do apelido paterno."
+          ],
+          "nota_revisao": "12/11/2026: Acrescentada hipótese do nome materno, preservando as dúvidas."
+        },
+        {
+          "id": "S8-B1-m0013-d-03",
+          "imagem": "m0013",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "18/11/1694",
+          "crianca": {
+            "nome": "Gonçalo",
+            "sexo": "M"
+          },
+          "pai": "Cândido Lopes",
+          "mae": "Maria Martins",
+          "excerto": "«Aos dezoito dias do mes de Novembro de mil e seis centos e noventa e quatro annos baptizei e pus os sanctos oleos a Gonçalo filho de Candido Lopes e de sua m[ulher] M[ari]a M[artin]s». Excerto parcial; reticências e expansão de abreviaturas editoriais, nomes normalizados.",
+          "nota_revisao": "12/11/2026: Apelido materno abreviado, expandido como Martins; data explícita relida em ampliação.",
+          "leitura_anterior": "Gonçalo; aparente 18 de novembro de 1694; pai Cândido Lopes; mãe Maria."
+        },
+        {
+          "id": "S8-B1-m0013-d-04",
+          "imagem": "m0013",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "22/11/1694",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Domingos Lopes",
+          "mae": "Guiomar Nunes",
+          "excerto": "«Aos vinte e dois [dias] do mes de novembro [...] noventa e quatro annos [...] a Maria filha de Domingos Lopes e de sua mulher Guiomar Nunes». Excerto parcial de leitura; reticências editoriais e grafia dos nomes normalizada.",
+          "nota": "Possível mesmo casal de S8-B1-m0004-d-02 (Manuel, 26/12/1692): nomes dos pais coincidem e datas são compatíveis. Filhos não fundidos; identidade do casal por confirmar."
+        },
+        {
+          "id": "S8-B1-m0013-d-05",
+          "imagem": "m0013",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Brígida; «No mesmo dia mes era ut supra pus os s[antos] oleos»; «que baptizei em caza por necessidade»; pai Domingos Pais; mãe Margarida, sem apelido seguro.",
+          "duvidas": [
+            "Confirmar nomes completos dos pais.",
+            "A remissão para 22/11/1694 refere-se aos santos óleos; conferir data própria do batismo em casa."
+          ],
+          "data_por_remissao": "S8-B1-m0013-d-04",
+          "nota_revisao": "12/11/2026: Remissão ao assento anterior conservada, sem usar a data dos santos óleos como data do batismo."
+        },
+        {
+          "id": "S8-B1-m0014-e-01",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "André; aparente 24 de novembro de 1694; pai aparentemente Gonçalo Nabais; mãe Isabel, com apelido que parece Afonso.",
+          "duvidas": [
+            "Confirmar filiação completa e data; Afonso permanece hipótese visual."
+          ],
+          "nota_revisao": "12/11/2026: Não foram convertidas as cláusulas de naturalidade em apelidos."
+        },
+        {
+          "id": "S8-B1-m0004-d-02",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "leitura_anterior": "Publicado até 05/12/2026 como Manuel, batismo 26/12/1692, filho(a) de Domingos Lopes e Guiomar Nunes.",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Domingos Lopes",
+          "mae": "Guiomar Nunes",
+          "data_batismo": "23/09/1692",
+          "data_por_remissao": "S8-B1-m0004-d-01",
+          "excerto": "«No mesmo dia mes era ut supra baptizei e pus os santos oleos a Manoel filho de Domingos Lopes e de sua m[ulhe]r Guimar Nunes do segundo matrimonio da parte della». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+          "nota": "Data por remissão ao assento anterior (m0004 direita, 1), agora 23/09/1692 e não 26/12/1692. Padrinhos Domingos Barbado? e sua mulher Maria Gomes. Possível mesmo casal de S8-B1-m0013-d-04 (Maria, 22/11/1694), sem fusão.",
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
+        },
+        {
+          "id": "S8-B1-m0018-e-02",
+          "imagem": "m0018",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "12/02/1696",
+          "crianca": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "pai": "António Martins",
+          "mae": "Maria Martins",
+          "excerto": "«Aos doze dias do mes de fevereiro [...] noventa e seis annos [...] a António filho de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/02/1694): os nomes dos dois pais coincidem e as datas são compatíveis. Identidade do casal por confirmar; sem fusão de famílias ou filhos."
+        },
+        {
+          "id": "S8-B1-m0022-d-02",
+          "imagem": "m0022",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "02/02/1697",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Domingos Lopes",
+          "mae": "Guiomar Nunes",
+          "excerto": "«Aos dois dias do mes de fevereiro [...] noventa e sete annos [...] a Ana filha de Domingos Lopes e de sua mulher Guiomar Nunes». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "nota": "Possível mesmo casal de S8-B1-m0004-d-02 (Manuel, 26/12/1692) e S8-B1-m0013-d-04 (Maria, 22/11/1694): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos."
+        },
+        {
+          "id": "S8-B1-m0025-d-04",
+          "imagem": "m0025",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "06/01/1698",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "António Martins",
+          "mae": "Maria Martins",
+          "excerto": "«Aos seis dias do mes de janeiro [...] noventa e oito annos [...] a Ana filha de António Martins e de sua mulher Maria Martins». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "nota": "Possível mesmo casal de S8-B1-m0010-e-03 (Ana, 18/02/1694) e S8-B1-m0018-e-02 (António, 12/02/1696): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos. As duas crianças chamadas Ana são mantidas como pessoas distintas."
+        },
+        {
+          "id": "S8-B1-m0026-d-02",
+          "imagem": "m0026",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "data_batismo": "07/06/1698",
+          "crianca": {
+            "nome": "Gabriel",
+            "sexo": "M"
+          },
+          "pai": "Gabriel Nunes",
+          "mae": "Helena Marques",
+          "excerto": "«Aos sete dias do mes de junho [...] noventa e oito annos [...] a Gabriel filho de Gabriel Nunes e de sua mulher Helena Marques». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "nota": "Possível mesmo casal de S8-B1-m0012-e-01 (Helena, 28/07/1694): nomes de ambos os pais coincidem e datas são compatíveis. Identidade por confirmar; sem fusão de famílias ou filhos."
+        }
+      ],
+      "observacoes": "1694 (m0010 esquerda, 1 a m0014 esquerda, 1; 33 assentos; páginas com tinta transpassada e manchas). Dos 13 confirmados anteriores, só um estava certo: 8 corrigidos (datas 18/02→18/01, 20/09→08/09, 22/09→26/09 e 02/10→10/10; pais Gaspar Fernandes→Gonçalves, António Pires→Francisco Nabais, Gonçalo→Francisco Garcia; mães Helena Marques→Antunes, Águeda→Isabel Pires, Maria Morais→Nabais) e 4 despromovidos (m0010 direita, 4: João por Maria e maio por março; m0011 esquerda, 2 e m0013 direita, 3: Gonçalo por Francisco, com apelido paterno inseguro; m0013 direita, 4: numeral «uinse»). Seguem-se os batismos de 1695, a partir de m0014 esquerda, 2."
     }
   ]
 }

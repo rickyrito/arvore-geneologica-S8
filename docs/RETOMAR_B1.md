@@ -4,7 +4,7 @@ Atualizado em 05/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **222 confirmadas e 743 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **225 confirmadas e 740 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1694, a partir de m0010 esquerda, 1.** Este assento são santos óleos «no mesmo dia mes era ut supra»: confirmar a que assento remete antes de o atribuir a 1693 ou 1694.
+**Retomar nos batismos de 1695, a partir de m0014 esquerda, 2.** O mês desse assento parece janeiro, mas a palavra está gasta: não o deduzir dos assentos seguintes.
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1693: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco e «quatro» com um traçado parecido com «quoado».
+- Escrivão de 1692–1694: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez e «quatro» com um traçado parecido com «quoado»; o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0014 têm tinta transpassada e manchas: ampliar cada nome antes de decidir.
 
 ## Resultados por ano
 
@@ -33,6 +33,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 |---|---|---:|---:|---:|---:|---|
 | 1692 | m0003 d – m0006 e | 22 | 3 | 5 | 2 | 8/14 |
 | 1693 | m0006 e – m0009 d | 27 | 9 | 7 | 1 | 17/10 |
+| 1694 | m0010 e – m0014 e | 33 | 7 | 8 | 4 | 16/17 |
 
 ### 1692
 
@@ -89,3 +90,38 @@ Dos 9 assentos confirmados antes da revisão, só um estava certo (m0008 d-02, A
   - Santos óleos após batismo de necessidade (m0007 d-03, m0008 d-03).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 024 pessoas S8 iguais por fonte, +9 −1 assentos, 16 amostras, reciprocidade e carregamento duplo OK.
+
+### 1694
+
+As m0010–m0014 estão manchadas e com tinta transpassada. Dos 13 confirmados antes da revisão, só um estava certo (m0013 e-01, Maria, 24/09, filha de Manuel Gonçalves e Maria Gonçalves).
+
+- **Promovidos:**
+  - m0010 e-02: Ana, 11/01/1694, filha de António Jorge e Madalena Ferreira, batizada pelo cura de Aldeia do Bispo com licença.
+  - m0010 d-02: José, 14/03, filho de José de Almeida e Isabel Domingues.
+  - m0011 d-01: Isabel, 09/07, filha de Francisco Vicente e Maria «manca» (forma do original, também usada para a madrinha).
+  - m0012 e-02: Maria, 09/08, filha de Bartolomeu Martins e Maria Antunes.
+  - m0012 d-04: Teresa, 12/09 e não outubro, filha de Bento da Costa e Maria Gomes.
+  - m0013 d-02: Maria, 24/10, filha de Bartolomeu Francisco e Maria Pires.
+  - m0014 e-01: André, 24/11, filho de Francisco Nabais e Isabel Afonso.
+- **Corrigidos:**
+  - m0010 e-03: Ana, 18/01 e não 18/02.
+  - m0011 d-02: pai Gaspar Gonçalves, e não Gaspar Fernandes.
+  - m0012 e-01: mãe Helena Antunes, e não Helena Marques. A nota de S8-B1-m0026-d-02 (Gabriel Nunes e Helena Marques, 1698) foi ajustada para reconferir esse apelido.
+  - m0012 e-04: mãe Isabel Pires, e não Águeda Pires.
+  - m0012 d-02: mãe Maria Nabais, e não Maria Morais.
+  - m0012 d-03: Domingos, 08/09 e não 20/09.
+  - m0013 e-02: Maria, 26/09, filha de Francisco Nabais e Maria Pires, e não 22/09, de António Pires e Maria Inês.
+  - m0013 e-04: João, 10/10, filho de Francisco Garcia («Gracia»), e não 02/10, de Gonçalo Garcia.
+- **Despromovidos:**
+  - m0010 d-04: é Maria, de 21 de março, filha de Paulo? Antunes e M.ª? Afonso, e não João, de maio, filho de Paulo Gonçalves e Maria Martins.
+  - m0011 e-02: é Francisco e não Gonçalo; o apelido do pai está na entrelinha (Nunes?).
+  - m0013 d-03: é Francisco e não Gonçalo; o apelido do pai está sob um borrão.
+  - m0013 d-04: o numeral do dia está escrito «uinse» (quinze ou vinte), e não 22.
+- **Pendentes com motivo concreto:**
+  - Nome da mãe sob borrão, mancha ou tinta (m0010 e-04, d-01, m0011 e-01, d-03, m0012 d-01).
+  - Nome abreviado ou de leitura dupla (m0011 e-03, e-04, m0012 e-03, m0013 d-01).
+  - Sem ano no assento (m0013 e-03).
+  - Santos óleos após batismo de necessidade (m0010 e-01, d-03, m0013 d-05).
+- **Notas ajustadas noutros anos:** m0004 d-02, m0018 e-02, m0022 d-02, m0025 d-04 e m0026 d-02 citavam datas ou assentos alterados.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 036 pessoas S8 iguais por fonte, +7 −4 assentos, 15 amostras, reciprocidade e carregamento duplo OK.
