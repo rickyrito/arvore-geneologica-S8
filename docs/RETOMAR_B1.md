@@ -4,7 +4,7 @@ Atualizado em 05/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **224 confirmadas e 741 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **222 confirmadas e 743 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1697, a partir de m0022 esquerda, 1.**
+**Retomar nos batismos de 1698, a partir de m0025 direita, 1.**
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1696: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0021 têm tinta transpassada e manchas: ampliar cada nome antes de decidir.
+- Escrivão de 1692–1697: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0025 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
 
 ## Resultados por ano
 
@@ -36,6 +36,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1694 | m0010 e – m0014 e | 33 | 7 | 8 | 4 | 16/17 |
 | 1695 | m0014 e – m0017 d | 27 | 2 | 8 | 2 | 14/13 |
 | 1696 | m0017 d – m0021 d | 34 | 4 | 8 | 5 | 14/20 |
+| 1697 | m0022 e – m0025 e | 23 | 3 | 3 | 4 | 6/17 |
 
 ### 1692
 
@@ -159,7 +160,7 @@ Dos 15 confirmados antes da revisão, 2 estavam certos (m0018 e-01, m0019 e-01).
 
 - **Promovidos:**
   - m0017 d-04: Manuel, 19/01/1696, filho de Manuel Gomes e Maria Gomes.
-  - m0019 d-03: José, 11/07, filho de João Dias e Maria Fernandes.
+  - m0019 d-03: José, 11/07, filho de João Dias e Maria Fernandes (pai corrigido para João Vaz na revisão de 1697).
   - m0019 d-04: Ana, 19/07, filha de Domingos Miguel e Maria Nunes (assento que continua em m0020 esquerda).
   - m0021 e-04: António, 10/11, filho de Domingos Gonçalves e Brígida Gonçalves; a leitura anterior dava «2 de janeiro».
 - **Corrigidos:**
@@ -183,3 +184,31 @@ Dos 15 confirmados antes da revisão, 2 estavam certos (m0018 e-01, m0019 e-01).
   - Mãe omitida (m0018 e-04); nome da criança ilegível no corpo (m0018 d-04); santos óleos após batismo de necessidade (m0021 e-03).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 042 pessoas S8 iguais por fonte, +4 −5 assentos, 14 amostras, reciprocidade e carregamento duplo OK.
+
+### 1697
+
+Nenhum dos 7 confirmados antes da revisão estava certo.
+
+- **Promovidos:**
+  - m0023 e-01: Domingos, 06/04/1697, filho de Francisco Vicente e Maria «manca».
+  - m0023 d-01: Isabel, 26/05, filha de Bernardo Lourenço e Isabel Segura, de Vila Boa.
+  - m0025 e-04: Maria, 17/12 (não novembro), filha de Manuel Gomes e Maria Gomes.
+- **Corrigidos:**
+  - m0022 e-04: Ana, 27/01 e não 28/01; pai Bartolomeu Francisco («Fran.co»), de Manteigas, e não Bartolomeu Fernandes.
+  - m0022 d-02: Ana, 10/02 («des») e não 02/02.
+  - m0023 e-03: João, pai Manuel Nunes, natural do Sabugal, e não Manuel Dias.
+- **Despromovidos:**
+  - m0022 d-01: apelido do pai sob mancha; a madrinha chama-lhe «o dito Domingos Vaz», não Serrão.
+  - m0022 d-03: Catarina, 03/03 e não 16/03; pai António «Ioaõ»/«Vaas» (João? Vaz?) e mãe Maria Martins, e não António Dias e Maria Pires.
+  - m0023 e-02: mãe Catarina «Ioaõ»/«Vaas» (João? Vaz?), e não Catarina Dias.
+  - m0025 e-03: nome próprio do pai sob traço; o último apelido pode ser Pais ou Pires.
+- **Correções de anos anteriores** (grafia «Vas»/«Vaas»):
+  - m0014 d-02 (1695): volta a pendente; a mãe é Catarina «Vaas»/«Ioaõ», e não Catarina Dias.
+  - m0019 d-03 (1696): pai João Vaz («Vas»), e não João Dias.
+- **Pendentes com motivo concreto:**
+  - Santos óleos após batismo de necessidade (m0022 e-02, m0024 d-03, possíveis gémeos Manuel e Domingos, m0025 e-02).
+  - Data por remissão a assento pendente, em batismos feitos com licença por outros sacerdotes (m0024 e-01, e-03).
+  - Nome sob mancha, traço ou tinta transpassada (m0022 e-01, m0023 d-03, m0024 d-01, d-02, m0025 e-01).
+  - Apelido abreviado ou de leitura insegura (m0022 e-03, m0023 d-02, m0024 e-02).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 051 pessoas S8 iguais por fonte, +3 −5 assentos, 7 amostras, reciprocidade e carregamento duplo OK.
