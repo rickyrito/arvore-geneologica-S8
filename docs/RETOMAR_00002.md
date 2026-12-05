@@ -1,23 +1,23 @@
-# Livro 00002 — revisão de 1860 a 1867 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
+# Livro 00002 — revisão de 1860 a 1868 concluída (n.os 1–20 de 1862 corrigidos em 04/12/2026)
 
 Atualizado em 05/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-00002`, catálogo 08/01/1860–13/12/1869, 652 imagens. Transcrição: `fontes/S8/transcricoes/N00002-1860-1869.json`; IDs `S8-N00002-…`.
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 297 confirmadas e 205 pendentes**.
+Inventário m0001–m0652 completo: **502 entradas, 352 confirmadas e 150 pendentes**.
 
 - **1860** (n.os 1–39, m0007–m0057): 30 confirmados e 9 pendentes. Snapshots em `revisoes[1]`.
 - **1861** (n.os 1–40, m0063–m0107): 24 promoções e 16 pendentes. Dos 24 confirmados, 23 têm nascimento expresso; no n.º 14 (m0077) o dia do nascimento está sobrescrito e não foi registado. Os 37 objetos alterados têm snapshots integrais em `revisoes[2]`.
 - m0058–m0062: fecho do visto de 1860, página em branco, encerramento de 1860, abertura do duplicado de 1861 e outra página em branco.
 - m0107: fecho do n.º 40 e **visto de correição de 22/02/1862** (Vila Boa). O visto considera ininteligível a redação dos avós do n.º 15 e nota a falta da assinatura da madrinha no n.º 39. A filiação das crianças não é posta em causa; os dois ficam confirmados com a observação na nota.
 
-**Retomar no n.º 1 de 1868, em m0491.** Estão concluídos 1863 (n.os 1–41, m0203–m0239, com o visto de 24/05/1864 em m0239), 1864 (n.os 1–66, m0263–m0323, com o visto de 25/05/1865 em m0323) 1865 (n.os 1–46, m0327–m0374, com o visto de 28/11/1866 em m0374) 1866 (n.os 1–56, m0379–m0434, com o visto de Maio de 1867 em m0434) e 1867 (n.os 1–39, m0441–m0480, com o visto de 28/05/1868 em m0480); ver as secções próprias abaixo.
+**Retomar em 1869, a partir de m0599 (abertura dos batizados de 1869).** Estão concluídos 1863 (n.os 1–41, m0203–m0239, com o visto de 24/05/1864 em m0239), 1864 (n.os 1–66, m0263–m0323, com o visto de 25/05/1865 em m0323) 1865 (n.os 1–46, m0327–m0374, com o visto de 28/11/1866 em m0374) 1866 (n.os 1–56, m0379–m0434, com o visto de Maio de 1867 em m0434), 1867 (n.os 1–39, m0441–m0480, com o visto de 28/05/1868 em m0480) e 1868 (n.os 1–63, m0491–m0572, com o visto de 20/12/1869 em m0572); ver as secções próprias abaixo.
 
 Em 1862 foram revistos os 61 documentos, dos quais **44 batismos confirmados e 17 pendentes**. Dos 44 confirmados, 43 têm data de nascimento expressa. Os objetos anteriores dos n.os 1 a 20 estão em `revisoes[3]`, os dos n.os 21 a 61 em `revisoes[4]` e os nove assentos corrigidos em 04/12/2026 em `revisoes[5]`.
 
 | Ano | 1860 | 1861 | 1862 | 1863 | 1864 | 1865 | 1866 | 1867 | 1868 | 1869 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Pendentes | 9 | 16 | 17 | 11 | 16 | 7 | 9 | 6 | 63 | 51 |
+| Pendentes | 9 | 16 | 17 | 11 | 16 | 7 | 9 | 6 | 8 | 51 |
 
 ## Pendentes de 1860 (9), com dúvidas específicas no JSON
 
@@ -344,6 +344,53 @@ Leitura visual das páginas m0441–m0480 e de recortes ampliados com contraste,
 
 Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores: +33 assentos, +99 pessoas e +33 núcleos; base 22 207/9253 intacta; as 9496 pessoas S8 anteriores iguais por fonte; nomes, pais, nascimentos e batismos dos 33 novos confirmados conferidos (sem nascimento nos n.os 13, 21 e 23); famílias recíprocas; carregamento duplo idempotente.
 
+## Revisão de 1868, n.os 1–63 (05/12/2026)
+
+Leitura visual das páginas m0491–m0572 e de recortes ampliados com contraste, sem OCR; todos os corpos reconferidos, sem aproveitar a primeira leitura. **55 batismos confirmados, 51 com nascimento expresso, e 8 pendentes.** Snapshots integrais dos 63 objetos em `revisoes[11]`.
+
+| N.º | Imagem | Motivo do pendente |
+|---|---|---|
+| 28, 31, 37, 41, 42, 55 | m0525, m0529, m0536, m0541, m0542, m0560 | Santos óleos após batismo em casa, em perigo de vida (pelo vigário nos n.os 28 e 31, pela parteira nos restantes), sem data desse batismo. O n.º 37 é Ana, «gémea com José» do n.º 36. |
+| 43 | m0543 | Nome do pai escrito «Bardo», sem marca de abreviatura; provavelmente Bernardo (os mesmos pais e avós do batismo de 1863 em m0217), mas não se normaliza sem leitura expressa. |
+| 51 | m0555 | Registo lavrado a 08/10/1868, por ordem do arcipreste, do batismo de José Fernandes Ruço a 10/01/1834 pelo pároco José Gonçalves Limão; fora do intervalo do catálogo. |
+
+- **Nascimento não fixado**, confirmando-se só o batismo:
+  - n.º 29 (m0527): ano do nascimento escrito 1867 para um batismo de 07/06/1868;
+  - n.º 54 (m0559): primeiras letras do dia cobertas por borrão («…rre»);
+  - n.º 57 (m0563): «do dia vinte e quatro do anno de mil oito centos sessenta e oito», sem o mês;
+  - n.º 58 (m0564): mês com letras reescritas a tinta escura e um traço solto antes da palavra, sem ressalva.
+- **Gémeos (n.os 36 e 37, m0534 e m0536):** José, batizado solenemente, e Ana, santos óleos no mesmo dia, filhos de Joaquim Alves e Maria Martins, nascidos a 15/06/1868. Ficam como assentos separados.
+- **Quem batiza:** muitos batismos são feitos, com licença do vigário, pelo coadjutor José Nunes ou pelo capelão Joaquim Fernandes Monteiro, e assinados pelo vigário João António Monteiro. O n.º 12 foi batizado pelo pároco de Forcalhos.
+- **Apelido «Loura» (n.º 48, m0551):** fica como escrito para o pai, Domingos Antunes Loura, como no batismo de 1836 do livro B4 (m0273, Bernardo Antunes Loura). Não se normaliza para Louro nem para Lousa.
+- **«Jerus» é Jesus:** no n.º 62 a avó materna é «Maria do Jerus Gonçalves», que o batismo de 1863 (m0217) dá como Maria Gonçalves de Jesus; o mesmo se lê no n.º 43 e, como leitura incerta, no apelido da mãe do n.º 42.
+- **Grafias normalizadas pela forma corrente**, com a escrita na nota:
+  - «Luira» → Luísa e «Luria» → Luzia;
+  - «Rora» → Rosa (n.º 41);
+  - «Rhobalo», «Rhobala» → Robalo (n.os 52, 53 e 60);
+  - «Larvalho» → Carvalho e «Larmo» → Carmo;
+  - «Ambrorio» → Ambrósio;
+  - «da Nabaes» → da Nabais;
+  - «Affaiata» → Alfaiata;
+  - «Ferador» → Ferrador (n.º 61);
+  - «Leanor», «Leonar» → Leonor;
+  - «Barbalena» → Barbacena, bispado de Elvas (n.º 42).
+- **Primeiras leituras erradas corrigidas** (o corpo prevalece):
+  - n.os 34, 52, 53 e 60: apelido Rabato, que é Robalo;
+  - n.º 51: apelido Breu, que é Ruço;
+  - n.º 29: pai Manuel Vaz da Furriela (não Teixeira);
+  - n.º 36: pai Joaquim Alves (não Aires);
+  - n.º 40: nascimento 26/06 (não 25/06);
+  - n.º 41: mãe Maria Rosa, nascimento 21/06 (não Maria Moreira, 25/06);
+  - n.º 43: batismo 26/07 e mãe Felizarda Gomes (não 22/07 e Teresa Gomes);
+  - n.º 48: José, filho de Domingos Antunes Loura (não José António, filho de Domingos Antunes Lourenço);
+  - datas também corrigidas nos n.os 3, 5, 15, 17 e 27.
+- **Averbamentos marginais posteriores**, só anotados: casamentos de 1889 e 1905 e óbito de 1929 no n.º 40; óbito no n.º 42; cédulas de 1924 e 1929 nos n.os 56, 57 e 62.
+- **Visto do arcipreste (m0572, Vila Boa, 20/12/1869):** assinatura «Arcip.te M.el Vasques da C.a Galliano». Julga os assentos conformes com o decreto de 2 de Abril de 1862 e com o outro exemplar.
+
+## Validação de 1868 (05/12/2026)
+
+Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; `git diff --check` limpo. Verificação node contra os dados anteriores: +55 assentos, +165 pessoas e +55 núcleos; base 22 207/9253 intacta; as 9595 pessoas S8 anteriores iguais por fonte; nomes, pais, nascimentos e batismos dos 55 novos confirmados conferidos (sem nascimento nos n.os 29, 54, 57 e 58); famílias recíprocas; carregamento duplo idempotente.
+
 ## Critérios e grafias deste escrivão
 
 - Leitura visual da página e de recortes ampliados, **sem OCR**. A margem não prevalece sobre o corpo; no n.º 34 de 1860, a margem diz novembro e o corpo dezembro, e prevalece o corpo.
@@ -357,7 +404,7 @@ Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; 
 - **Retoques e emendas:**
   - retoques a tinta escura que só reforçam a mesma palavra não impedem a confirmação;
   - nomes sobrescritos sobre outra palavra ficam pendentes, salvo se o vigário ressalvar a emenda no fecho (1866 n.º 17);
-  - se o dia do nascimento estiver sobrescrito, o assento confirma-se sem data de nascimento; o mesmo quando o mês do nascimento está reescrito sem ressalva (1867 n.os 13, 21 e 23).
+  - se o dia do nascimento estiver sobrescrito, o assento confirma-se sem data de nascimento; o mesmo quando o mês do nascimento está reescrito sem ressalva (1867 n.os 13, 21 e 23; 1868 n.º 58), quando falta o mês (1868 n.º 57), quando o dia está coberto por borrão (1868 n.º 54) ou quando o ano escrito é anterior ao do batismo (1868 n.º 29).
 - **Ofícios e apelidos:**
   - ofícios ligados ao nome sem vírgula (almocreve, jornaleiro, moleiro) ficam na nota e não entram no nome do pai. No n.º 39 de 1861, «Manoel Antunes Maleiro» foi registado como Manuel Antunes; o termo seguinte fica na nota como ofício, porque outros assentos do livro dão «Manuel Antunes, moleiro, e Luísa Gomes»;
   - Gatteiro/Gatteira é apelido: normalizado Gateiro no campo do pai e conservado como escrito nas notas.
@@ -384,10 +431,9 @@ Gerador e `--check` coerentes; 11 testes OK; design sem violações nem avisos; 
 
 ## Casos que exigem atenção nos anos seguintes
 
-- m0555 e m0641: suprimentos de batismos anteriores ao intervalo do catálogo (1834 e 1832, hipóteses). Não usar a data de redação como data de batismo. Os de m0406–m0407 (1866 n.os 30 e 31) e m0444 (1867 n.º 4) foram revistos: batismos de Outubro de 1836 e de 22/08/1837, pendentes.
-- m0529: ano do nascimento provisoriamente lido 1867, cerimónia de 1868; não corrigir pela sequência.
-- m0534/m0536: José Aires/Ana Garcia Aires, mesma filiação e nascimento aparentes; relação ainda não confirmada.
-- m0540: vários averbamentos posteriores; não criar eventos sem leitura integral.
+- m0641: suprimento de um batismo anterior ao intervalo do catálogo (1832, hipótese). Não usar a data de redação como data de batismo. Os de m0406–m0407 (1866 n.os 30 e 31), m0444 (1867 n.º 4) e m0555 (1868 n.º 51) foram revistos: batismos de Outubro de 1836, de 22/08/1837 e de 10/01/1834, pendentes.
+- «Horaria» (1865 n.º 16, m0343; 1867 n.º 17, m0457): em 1868 n.º 19 (m0514) o nome Rosária está escrito «Rorarias», com o s como r. Reconferir se «Horaria» é «Roraria», isto é Rosária, comparando o H com o R maiúsculo deste escrivão.
+- m0540 (1868 n.º 40) e outras margens de 1868: averbamentos posteriores só anotados; não criar eventos sem leitura integral.
 - m0573–m0596: folhas em branco; m0597 encerramento de 1868, m0599 abertura de 1869. m0647 fecha o n.º 51 e contém visto de 22/05/1870; m0648 termo de folhas; m0649–m0652 guardas/contracapa.
 - Muitas primeiras leituras deste livro trocam padrinhos por pais ou erram o dia do nascimento: reconferir sempre o corpo em ampliação.
 
@@ -436,6 +482,8 @@ No fecho de 1865: **5392 entradas, 3173 confirmadas e 2219 pendentes**; suplemen
 
 No fecho de 1866: **5392 entradas, 3220 confirmadas e 2172 pendentes**; suplemento **9496 pessoas/3159 núcleos**; aplicação **31 703 pessoas/12 412 famílias**; cache **87**.
 
-Totais atuais dos sete livros, após 1867: **5392 entradas, 3253 confirmadas e 2139 pendentes**. Suplemento **9595 pessoas/3192 núcleos**. Aplicação **31 802 pessoas/12 445 famílias**. Cache **88**.
+No fecho de 1867: **5392 entradas, 3253 confirmadas e 2139 pendentes**; suplemento **9595 pessoas/3192 núcleos**; aplicação **31 802 pessoas/12 445 famílias**; cache **88**.
+
+Totais atuais dos sete livros, após 1868: **5392 entradas, 3308 confirmadas e 2084 pendentes**. Suplemento **9760 pessoas/3247 núcleos**. Aplicação **31 967 pessoas/12 500 famílias**. Cache **89**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
