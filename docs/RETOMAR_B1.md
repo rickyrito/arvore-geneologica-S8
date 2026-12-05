@@ -4,7 +4,7 @@ Atualizado em 05/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **214 confirmadas e 751 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **222 confirmadas e 743 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1693, a partir de m0006 esquerda, 4.**
+**Retomar nos batismos de 1694, a partir de m0010 esquerda, 1.** Este assento são santos óleos «no mesmo dia mes era ut supra»: confirmar a que assento remete antes de o atribuir a 1693 ou 1694.
 
 ## Regras da revisão
 
@@ -25,13 +25,14 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura.
+- Escrivão de 1692–1693: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco e «quatro» com um traçado parecido com «quoado».
 
 ## Resultados por ano
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1692 | m0003 d – m0006 e | 22 | 3 | 5 | 2 | 8/14 |
+| 1693 | m0006 e – m0009 d | 27 | 9 | 7 | 1 | 17/10 |
 
 ### 1692
 
@@ -56,3 +57,35 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
   - Santos óleos após batismo de necessidade (m0005 e-04, Francisco, e não João).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 024 pessoas S8 iguais por fonte, +3 −2 assentos, 8 amostras, reciprocidade e carregamento duplo OK.
+
+### 1693
+
+Dos 9 assentos confirmados antes da revisão, só um estava certo (m0008 d-02, Ana, 26/07, filha de João Martins e Isabel Nunes).
+
+- **Promovidos:**
+  - m0006 d-03: Isabel, 01/02/1693, filha de António Dias e Isabel Gonçalves (o ano é «noventa e tres»).
+  - m0006 d-04: Manuel, 08/02, filho de Manuel Gonçalves Fortes e Inês Martins.
+  - m0007 e-03: Ana, 04/04, filha de Domingos de Carvalho e Isabel Nabais.
+  - m0007 e-04: Domingos, 24/04, filho de Sebastião Afonso e Maria Lopes.
+  - m0008 e-01: António, 05/06, filho de Manuel Fernandes do Vale e Isabel Nunes.
+  - m0008 e-02: Ana, 05/06 por remissão, filha de João Duarte e Isabel Gonçalves.
+  - m0008 e-03: António, 15/06, filho de Manuel Francisco e Maria Marques.
+  - m0008 d-01: Catarina, 19/07, filha de Francisco Lourenço e Catarina Coelho.
+  - m0009 d-02: Isabel, 28/10, filha de António Nabais e Maria Martins, batizada pelo cura de Vale de Espinho com licença do vigário.
+- **Corrigidos:**
+  - m0006 d-01: pai António João, e não António Dias.
+  - m0006 d-02: pai António Jorge, e não Manuel Jorge.
+  - m0007 e-01: Ana, e não Catarina; mãe Maria Dias, e não Maria Luís.
+  - m0007 e-02: mãe Beatriz Pires, e não Beatriz Luís.
+  - m0009 e-01: Francisco, e não Dionísio.
+  - m0009 d-01: Francisco, 29/09, filho de Manuel Pires, e não Dionísio, 21/09, filho de Manuel Lopes.
+  - m0009 d-03: pai Manuel Monteiro, e não Manuel Marcos.
+- **Despromovido:** m0006 e-04. O pai é Francisco, e não João, Rodrigues Coelho; o dia (sete ou treze) e o apelido da mãe não se fixam.
+- **Pendentes com motivo concreto:**
+  - Nome da mãe incompleto (m0007 d-01).
+  - Numeral do dia ou nomes sob tinta transpassada (m0007 d-02, m0009 e-03, e-04).
+  - Apelido da mãe abreviado ou sob borrão (m0008 d-04, m0009 d-04).
+  - Nome próprio do pai abreviado com leitura dupla, Domingos ou José (m0009 e-02).
+  - Santos óleos após batismo de necessidade (m0007 d-03, m0008 d-03).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 024 pessoas S8 iguais por fonte, +9 −1 assentos, 16 amostras, reciprocidade e carregamento duplo OK.
