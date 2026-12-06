@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **307 confirmadas e 146 pendentes**.
+O B3 tem 453 entradas: **296 confirmadas e 157 pendentes**.
 
-**Retomar em m0035 esquerda, 1 (próximo lote: m0035–m0037).** O alto de m0035 esquerda é o fim de m0034-d-03; m0035-e-01, publicado a 09/11/1789, parece começar «Aos onze dias do mez de Setembro». Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0038 esquerda, 1 (próximo lote: m0038–m0040).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -25,6 +25,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1788 | m0026 e – m0028 d | 16 | 0 | 3 | 10 | 4/12 |
 | 1788–1789 | m0029 e – m0031 d | 14 | 0 | 2 | 8 | 4/10 |
 | 1789 | m0032 e – m0034 d | 16 | 0 | 1 | 11 | 4/12 |
+| 1789–1790 | m0035 e – m0037 d | 17 | 0 | 0 | 11 | 2/15 |
 
 ### 1786 (m0002–m0004)
 
@@ -352,6 +353,38 @@ São despromovidos 11:
 Continua pendente 1:
 
 - Antónia (m0034-e-02; não António), filha de Manuel da «Fon.ca» (não de França), dos Meios (Guarda), e Luísa «Fr.z», 13/06/1789; a margem dá à mãe o apelido Jorge e um nome que parece Luzia.
+
+### 1789–1790 (m0035–m0037)
+
+17 assentos, de m0035 esquerda, 1 a m0037 direita, 3, todos da letra do cura José Baptista Dias. Dois termos de 1789 não trazem ano próprio e remetem por «era ut supra» para termos pendentes (m0035-e-02 e m0036-d-02). Em dois termos o cura só pôs os santos óleos a crianças batizadas em casa por necessidade, sem dizer quando (m0036-e-02 e m0036-d-02).
+
+Ficam reconfirmados 2:
+
+- Manuel (m0035-d-02), filho de Sebastião Vaz e Ana Garcia («Gracia»), 13/11/1789 («treze»; acaba em «e», não é «tres»).
+- Luísa (m0037-e-02), filha de Domingos Dias e Luísa Nunes («Luira»), 06/01/1790.
+
+São despromovidos 11:
+
+- Manuel (m0035-e-01), filho de Domingos «Lou.ro» (Lourenço? Loureiro?; não Antunes) e Maria Jorge, 11/09/1789 (não 09/11).
+- Manuel (m0035-e-02), filho de Manuel Vaz e Maria Ramos, 29 de setembro (não 25/12), sem ano próprio. Avós paternos os de m0035-d-02; sem fusão.
+- Leonardo (m0035-d-01), filho de Manuel Luís e Maria Nabais («Luira Nabais digo M.a Nabais»; margem «M.a Gon.ces»), 18/10/1789 (não 04/10). Avós maternos os paternos de m0032-d-01; sem fusão.
+- Manuel (m0035-d-03), filho de Manuel «M.iz» e Doroteia Pires, 28/11/1789 (não 24); acaba no alto de m0036 esquerda.
+- Domingas (m0036-e-02; não José), filha de Manuel «M.iz» e Maria «M.iz», santos óleos a 06/12/1789, batizada em casa sem data.
+- Maria (m0036-d-01), filha de Manuel «Fr.z» da Mansa (não Fernandes Galhardo) e Maria «Fr.z», 20/12/1789 (não 23).
+- Vicente (m0036-d-03), filho de José Robalo e Maria «Gon.ces», 02/01/1790; cruzes na margem.
+- Manuel (m0037-e-03), filho de Miguel «M.iz» e Isabel «Gon.ces», solteiros, 11/02/1790 (não 09/03); cruzes na margem.
+- Isabel (m0037-d-01), filha de Domingos «Gon.ces» de Matos e Isabel «Gon.ces», 04/03/1790.
+- Isabel (m0037-d-02), filha de Manuel Nunes e Rita «M.iz», 04/03/1790 (não 05).
+- Leonardo (m0037-d-03), filho de Francisco «P.ra» (não Pires) e Luísa Nunes, 07/04/1790. A madrinha Maria «Perera»? pode trazer o apelido por extenso, mas a leitura não basta. Pais os de m0022-e-03; o pai é irmão de António «P.ra» (m0034-d-01); sem fusão.
+
+Continuam pendentes 4:
+
+- [nome em branco] (m0035-e-03), filho de António Garcia e Maria Nunes, 08/10/1789; acaba no alto de m0035 direita.
+- André (m0036-e-01), filho de António Soares, de Quadrazais (não António João Gago), e Rosária «Corr.a», 06/12/1789.
+- Manuel (m0036-d-02), filho de Francisca Pires, solteira, e de António Soares, casado (não André Nunes), santos óleos a 20 de dezembro. Avós paternos os de m0036-e-01; sem fusão.
+- Isabel (m0037-e-01), filha de Francisco de Carvalho? (não Lopes) e Maria «M.iz», 04/01/1790.
+
+Corrigida a nota de m0036 esquerda (Domingas, não José, e sem batismo sob condição).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
