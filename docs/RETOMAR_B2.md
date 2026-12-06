@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **665 confirmadas e 265 pendentes**.
+O B2 tem 930 entradas: **663 confirmadas e 267 pendentes**.
 
-**Retomar nos batismos de 1740, a partir de m0071 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1741, a partir de m0074 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -30,6 +30,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1739 (1.ª parte) | m0062 e – m0064 d | 15 | 4 | 4 | 1 | 8/7 |
 | 1739 (2.ª parte) | m0065 e – m0068 e | 16 | 2 | 4 | 3 | 6/10 |
 | 1740 (1.ª parte) | m0068 e – m0070 d | 14 | 2 | 5 | 2 | 8/6 |
+| 1740 (2.ª parte) | m0071 e – m0073 d | 16 | 0 | 4 | 2 | 8/8 |
 
 ### 1728–1729
 
@@ -94,6 +95,10 @@ Escreve o mesmo cura; quatro é «coatro», dois «doij», dezasseis «delaseis�
 ### 1740 (m0068–m0070)
 
 Escreve o mesmo cura; fevereiro é «feuereiro», março «Marso», dezoito «dezouto» e dezanove «dezanoue». Em junho batiza com a sua licença o padre Francisco Nabais. Dos 8 confirmados anteriores, 5 foram corrigidos: Ana, filha de Manuel Antunes e Catarina Nunes, a 07/02 e não 07/01 (m0068-e-02); Manuel, filho de Manuel Lopes Rebelo (lido Velho) e Catarina Nunes, 20/03 (m0069-e-01; o avô é João Lopes Rebelo; o casal é padrinho de m0063-e-02, m0064-e-02 e m0066-d-01); Ana, filha de António Luís, natural de Guimarães, e Domingas Gonçalves, a 27/03 e não 28/03 (m0069-e-02); Manuel, filho de Manuel Fernandes Calvo e Maria Lourença, a 18/06 e não 12/06 (m0069-d-02, «dezouto»); Francisco, filho de Domingos Jorge e Maria Gonçalves, 19/07 (m0070-d-01; «Bola» era «todos»). Reconfirmada Maria, filha de Baltasar Martins e Maria Gonçalves, 25/02/1740, por «Marso digo de feuereiro» (m0068-d-01). Voltam a pendentes Manuel, filho de António «Mrz.» e Josefa Pinheira, 01/05/1740 (m0069-d-01; lido António Luís), e Manuel, filho de Marcos Fernandes e Isabel Fernandes (m0070-e-02; o dia tem h inicial alto, «honze»?, e não o «noue» de m0067-d-02; lido 09/07). Promovidas: Isabel, filha de Manuel Gonçalves Quinteiro e Maria Afonso, 06/03/1740 (m0068-d-02; lido Guincheiro); Isabel, filha de Domingos Jorge e Maria Gonçalves «jigante», 26/07/1740 (m0070-d-02). Os dois casais Domingos Jorge e Maria Gonçalves de m0070-d-01 e d-02 têm avós diferentes e filhos com uma semana de intervalo; sem fusão. Continuam pendentes m0068-d-03, m0070-e-01 e m0070-d-03 (santos óleos após batismo em casa) e m0069-e-03 (Francisco, filho de Francisco «Gorlez»?, mãe ilegível; os avós parecem os de m0070-e-02).
+
+### 1740 (m0071–m0073)
+
+Escreve o mesmo cura, que desde setembro diz batizar «nesta Igreja deste Souto, freguesia de Nossa Senhora da Conceição»; Francisco é «Fran.co» e Marcos «Marlos». Em dezembro batizam com a sua licença dois padres do lugar (m0073-d-01 e d-02). Dos 10 confirmados anteriores, 4 foram corrigidos: Francisco, não António, filho de Manuel de Carvalho e Maria João, 07/08 (m0071-e-02; a mãe é filha de Domingos João e Maria Lourença); Maria, filha de José Lopes Rebelo (lido Velho) e Ana Fernandes, 25/09 (m0072-e-01; irmão de Manuel Lopes Rebelo, m0069-e-01); Bernardo, filho de João Gralha («Joam gralia», lido Garcia) e Maria João, 01/10 (m0072-d-01; o casal de m0056-d-01; avós paternos os de m0065-e-03); Manuel, filho de Manuel Jorge e Maria Rodrigues, 20/12 (m0073-d-01; «Fortes» era «todos»). Reconfirmados: Ana, filha de Manuel Pires e Josefa Martins, por remissão a m0071-e-02 (m0071-e-03); José, filho de Luís Carrilho e Isabel Nabais, 07/10 (m0072-d-02); António, filho de António Nunes e Maria Nabais, 01/11 (m0073-e-02); Manuel, filho de Francisco Nunes e Isabel Nabais, 24/12 (m0073-d-02). Voltam a pendentes João, filho de João Fernandes e Ana «Vaz»? (m0072-e-02; lida Lopes, 23/09; o dia é 26), e Domingos, filho de Francisco «Fermoso»? e Ana Gonçalves (m0073-e-01; lido Lourenço, 17/10; dia «vinte»?). Continuam pendentes m0071-e-01 (pai Manuel Mendes «Guago»?, com os avós aparentemente trocados em relação a m0064-e-02), m0071-d-01 (Bartolomeu, pai «Joseph digo de Ant.o Lopes», dia «coatro» sobre emenda), m0071-d-02 (santos óleos após batismo em casa), m0071-d-03 (José, de dia e mês incertos, «sethembro»?, lido dezembro), m0072-d-03 (Ana, filha de Francisco Lopes e Domingas Monteira, de outubro e não dezembro, dia incerto) e m0073-e-03 (Ana, pai «M.el de Chicoira»?, 17/12; avós maternos os de m0065-e-03).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
