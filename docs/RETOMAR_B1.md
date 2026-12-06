@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **246 confirmadas e 719 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **252 confirmadas e 713 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1697, a partir de m0079 esquerda, 1.** Os óbitos de 1692 a outubro de 1697 (m0064 direita, 1 a m0078 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1698, a partir de m0081 esquerda, 5.** Os óbitos de 1692–1697 (m0064 direita, 1 a m0081 esquerda, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -432,6 +432,7 @@ Regras próprias dos óbitos:
 | 1696 (2.º lote) | m0073 e – m0075 e | 21 | 5 | 0 | 2 | 5/16 |
 | 1697 (1.º lote) | m0075 e – m0076 d | 17 | 2 | 3 | 2 | 7/10 |
 | 1697 (2.º lote) | m0077 e – m0078 d | 19 | 5 | 2 | 1 | 13/6 |
+| 1697 (3.º lote) | m0079 e – m0081 e | 22 | 7 | 1 | 1 | 12/10 |
 
 ### 1692–1693
 
@@ -580,3 +581,28 @@ Segundo lote de 1697, de m0077 esquerda, 1 a m0078 direita, 5 (19 assentos). A p
 - **Correções de leitura dos pendentes:** m0078 e-02 é filha de Francisco Nabais, filho de João Nabais, e não de Francisco Ribeiro e Joana Nabais.
 
 Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9905 pessoas S8 iguais por fonte, 6 reconfirmadas só com excerto novo, 3 de assentos corrigidos ou despromovidos, +5 −1 assentos, 13 amostras, reciprocidade e carregamento duplo OK. A amostra de cada óbito confere agora a data de óbito da ficha, que fica vazia num termo só com sepultura.
+
+### 1697 (m0079–m0081)
+
+Terceiro lote de 1697, de m0079 esquerda, 1 a m0081 esquerda, 4 (22 assentos), até ao último óbito do ano (30/12/1697). Em m0080 esquerda, 4 (04/12/1697) volta a mão do vigário («falleceo», «me assigney», meses por extenso). Dos 6 confirmados antes da revisão, 4 mantiveram-se, 1 foi corrigido e 1 despromovido; foram promovidos 7.
+
+- **Promovidos:**
+  - m0079 e-05: Ana, 27/10/1697, filha de Francisco Martins da Manca. A leitura anterior dava António, filho.
+  - m0079 d-01: Domingos Jorge («D.os Jorge»), 29/10/1697. A leitura anterior dava João, com o apelido sob uma mancha.
+  - m0079 d-04: Isabel Vaz, 11/11/1697, mulher de Manuel Álvares. A leitura anterior dava Catarina, mulher de Manuel Luís.
+  - m0080 e-01: António, 13/11/1697, filho de António … (L[ui]z? de Clara?). A leitura anterior dava o pai como António Luís Lucas.
+  - m0080 e-04: Maria Álvares («M.a Alures»), 04/12/1697. A leitura anterior dava Madalena. Outra Maria Álvares morreu a 27/09/1697 (m0077 d-04), sem fusão.
+  - m0080 d-01: Domingos Nunes, sapateiro, 07/12/1697.
+  - m0080 d-04: João Francisco, pedreiro, 12/12/1697, natural de um lugar do arcebispado de Braga (Couto de Tibães?). A leitura anterior dava viúvo.
+- **Reconfirmados:** m0079 e-02 (José Marques, 22/10/1697), e-03 (Sebastião Martins, 24/10/1697), d-02 (Maria Antunes, viúva de Domingos Vaz, lavrador, 05/11/1697) e m0080 d-05 (Maria Lopes, 14/12/1697).
+- **Corrigido:** m0080 e-02: Manuel Álvares («M.el Alures»), 14/11/1697, e não Maria Alves. A abreviatura tem o «el» sobreposto.
+- **Despromovido:** m0081 e-01: estava publicado como António Martins Serrano, 17/12/1697. O corpo diz «Antonio M[art]i[n]z Saramana», com o último elemento de leitura e sentido inseguros (alcunha? Saramago?).
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0079 e-04, m0080 d-02, d-03, m0081 e-03).
+  - Apelido sob uma mancha: m0079 e-01 (D[omingo]s V… Lavrador, 17/10/1697). Em m0079 d-02, Maria Antunes é «v[iuv]a de D[omingo]s Vaz Lavrador», mas o apelido não se completa a partir de outro assento.
+  - Apelido abreviado «Friz» (Fernandes?): m0079 d-03 (Clara, mulher de António Ter…?, com um traço grosso sobre o ano) e m0080 e-03 (Maria, mulher de António … Saramana?, 20/11/1697).
+  - Palavra insegura depois do apelido: m0081 e-02 (Francisco Gonçalves «tinureiro?», 19/12/1697: tintureiro, ofício? alcunha?).
+  - «No mesmo dia» de um pendente: m0081 e-04 (Manuel, filho de António Martins …) remete para m0081 e-03, uma criança sem nome de 30/12/1697. É o segundo caso, depois de m0072 e-03.
+- **Correções de leitura dos pendentes:** m0079 e-04 é de 25/10 («do d[it]o mes e era») e não «no mesmo dia»; em m0080 d-03 natural de Lamego é o padre Manuel Rodrigues, que batizou a criança, e não os pais.
+
+Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9912 pessoas S8 iguais por fonte, 4 reconfirmadas só com excerto novo, 2 de assentos corrigidos ou despromovidos, +7 −1 assentos, 12 amostras, reciprocidade e carregamento duplo OK.

@@ -8727,12 +8727,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "João Vaz Lavrador (conferir); outubro de 1697. Sem testamento; mulher e sacramentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Apelido sob uma mancha de tinta: legível só a inicial V. Em S8-B1-m0079-d-02 (05/11/1697), Maria Antunes é «v[iuv]a de D[omingo]s Vaz Lavrador», mas o apelido não se completa a partir de outro assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezassete de outubro de 1697; João Vaz lavrador provisoriamente. Sem testamento, sacramentos e sepultura; sobrenome parcialmente coberto."
+      "leitura_parcial": "Homem casado (margem 250). «Aos desasete dias do mes de 8br[o] de mil e seis c[en]tos e noventa e sete annos faleceu D[omingo]s V… Lavrador não fes testam[en]to recebeu todos os sacram[en]tos sua m[ulhe]r está obrigada ao bem de alma está sepultado nesta Igr[ej]a do lugar do Souto», com o apelido sob uma mancha de tinta. A leitura anterior dava João Vaz Lavrador.",
+      "leitura_anterior": "João Vaz Lavrador (conferir); outubro de 1697. Sem testamento; mulher e sacramentos.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0079-e-02",
@@ -8746,8 +8747,10 @@
         "nome": "José Marques",
         "sexo": "M"
       },
-      "excerto": "«Aos vinte e dois dias do mês de outubro de mil e seiscentos e noventa e sete anos faleceu José Marques [...]». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "data_obito": "22/10/1697"
+      "data_obito": "22/10/1697",
+      "excerto": "«Aos vinte e dois dias do mes de 8br[o] de mil e seis c[en]tos e noventa e sete annos faleceu Joseph Marques sua m[ulhe]r está obrigada ao testam[en]to recebeu todos os sacram[en]tos está sepultado nesta Igr[ej]a do lugar do Souto fes testam[en]to». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. Parentes citados não criam ligações genealógicas. Reconfirmado.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0079-e-03",
@@ -8761,8 +8764,10 @@
         "nome": "Sebastião Martins",
         "sexo": "M"
       },
-      "excerto": "«Aos vinte e quatro dias do mês de outubro de mil e seiscentos e noventa e sete anos faleceu Sebastião Martins [...]». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
-      "data_obito": "24/10/1697"
+      "data_obito": "24/10/1697",
+      "excerto": "«Aos vinte e quatro dias do mes de 8br[o] de mil e seis c[en]tos e noventa e sete annos faleceu Sebast[iã]o M[art]i[n]z recebeu todos os sacram[en]tos sua m[ulhe]r está obrigada ao bem de alma fes testam[en]to está sepultado nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. Parentes citados não criam ligações genealógicas. Reconfirmado.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0079-e-04",
@@ -8770,38 +8775,49 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de dois dias, filha de António Nabais (conferir); enterrada no mesmo dia do assento anterior.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Foi sepultada no dia vinte e cinco do mesmo mês; idade dois dias, pai António Nabais provisoriamente. Não inferida data de falecimento."
+      "leitura_parcial": "«Aos vinte e sinco do d[it]o mes e era se sepultou nesta Igr[ej]a do lugar do Souto hũa criança de tres dias f[ilh]a de Fr[ancis]co? Nabais …», com o fim do termo de leitura insegura. Margem 100. O mês e o ano são os do termo anterior (outubro de 1697). A leitura anterior dava cerca de dois dias, filha de António Nabais, enterrada no mesmo dia do assento anterior.",
+      "leitura_anterior": "Criança de cerca de dois dias, filha de António Nabais (conferir); enterrada no mesmo dia do assento anterior.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0079-e-05",
       "imagem": "m0079",
       "lado": "esquerda",
       "ordem": 5,
-      "estado": "pendente",
-      "leitura_parcial": "António, filho de Francisco Martins da Manca (conferir); outubro de 1697. Sem testamento.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e oito de outubro de 1697; António, filho de Francisco Martins da Manca, provisoriamente. Sacramentos, sepultura e encargo do pai; nome completo não seguro."
+      "leitura_anterior": "António, filho de Francisco Martins da Manca (conferir); outubro de 1697. Sem testamento.",
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "27/10/1697",
+      "excerto": "«Aos vinte e sete do mes de 8br[o] de mil e seis c[en]tos e noventa e sete faleceu Anna f[ilh]a de Fr[ancis]co M[art]i[n]z da Manca recebeu todos os sacram[en]tos seu Pay está obrigado ao bem de alma está sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Só o nome próprio no corpo. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava António, filho de Francisco Martins da Manca.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0079-d-01",
       "imagem": "m0079",
       "lado": "direita",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "João, apelido sob mancha; outubro de 1697. Sem testamento; referência à filha e sacramentos.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e nove de outubro de 1697; João com apelido sob mancha, filha com encargo de missas. Sacramentos e sepultura."
+      "leitura_anterior": "João, apelido sob mancha; outubro de 1697. Sem testamento; referência à filha e sacramentos.",
+      "falecido": {
+        "nome": "Domingos Jorge",
+        "sexo": "M"
+      },
+      "data_obito": "29/10/1697",
+      "excerto": "«Aos vinte e nove dias do mes de 8br[o] de mil e seis centos e noventa e sete annos faleceu D[omingo]s Jorge seus f[ilh]os estão obrigados ao bem de alma recebeu todos os sacram[en]tos excepto o viatico … está enterrado na Igr[ej]a Matriz deste lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. O motivo de não receber o viático está sob tinta transpassada. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava João, com o apelido sob uma mancha.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0079-d-02",
@@ -8817,9 +8833,9 @@
         "sexo": "F"
       },
       "data_obito": "05/11/1697",
-      "excerto": "«Aos sinco dias do mes de 9bro de mil e seis centos e noventa e sete annos falleceu Maria Antunes [...] fez testamento [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos sinco dias do mes de 9br[o] de mil e seis centos e noventa e sete annos faleceu M[ari]a Antunes v[iuv]a de D[omingo]s Vaz Lavrador fes testam[en]to seu Irmão Fr[ancis]co Antunes está obrigado a registar o testam[en]to por ser testamenteiro recebeu todos os sacram[en]tos está sepultada na Igr[ej]a Matriz deste lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. Viúva de Domingos Vaz, lavrador. Parentes citados não criam ligações genealógicas. Reconfirmado.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0079-d-03",
@@ -8827,38 +8843,50 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Catarina Vaz, mulher de António (apelido por confirmar); novembro de 1697. Testamento e sacramentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Apelido abreviado de leitura insegura («Friz»: Fernandes?).",
+        "Data parcialmente coberta: um traço grosso risca o ano e o fim do mês (novembro?)."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Seis de novembro aparentemente; Catarina Vaz, marido António com apelido coberto. Testamento, sacramentos e sepultura. Conferir mês e nome completo."
+      "leitura_parcial": "Mulher casada (margem «Fes testam.to», 250). «Aos seis dias do mes de 9br[o]? … faleceu Clara Friz? m[ulhe]r de Ant[oni]o Ter…? fes testam[en]to seu marido está obrigado a satisfação delle recebeu todos os sacram[en]tos está sepultada na Igr[ej]a Matriz deste lugar», com um traço grosso sobre o resto da data. A leitura anterior dava Catarina Vaz.",
+      "leitura_anterior": "Catarina Vaz, mulher de António (apelido por confirmar); novembro de 1697. Testamento e sacramentos.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0079-d-04",
       "imagem": "m0079",
       "lado": "direita",
       "ordem": 4,
-      "estado": "pendente",
-      "leitura_parcial": "Catarina, mulher de Manuel Luís (conferir); novembro de 1697. Sem testamento; nome e dia por confirmar.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezasseis de novembro de 1697; Catarina, mulher de Manuel Luís, provisoriamente. Sem testamento, sacramentos e sepultura; nome completo não seguro."
+      "leitura_anterior": "Catarina, mulher de Manuel Luís (conferir); novembro de 1697. Sem testamento; nome e dia por confirmar.",
+      "falecido": {
+        "nome": "Isabel Vaz",
+        "sexo": "F"
+      },
+      "data_obito": "11/11/1697",
+      "excerto": "«Aos onze dias do mes de 9br[o] de mil e seis centos e noventa e sete annos faleceu Izabel Vaz m[ulhe]r de M[ano]el Alures não fes testam[en]to recebeu todos os sacram[en]tos está sepultada na Igr[ej]a deste lugar seu marido está obrigado ao bem de alma». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. «Alures» é Álvares. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava Catarina, mulher de Manuel Luís.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-e-01",
       "imagem": "m0080",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "António, filho de António Luís Lucas (conferir); novembro de 1697. Sem testamento.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Treze de novembro de 1697; António, filho de António Luís Lucas, provisoriamente. Sem testamento, pai com encargo de missas; sepultura. Nome completo não seguro."
+      "leitura_anterior": "António, filho de António Luís Lucas (conferir); novembro de 1697. Sem testamento.",
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "13/11/1697",
+      "excerto": "«Aos treze dias do mes de 9br[o] de 1697 faleceu Ant[oni]o f[ilh]o de Ant[oni]o … não fes testam[en]to seu Pay está obrigado ao bem de alma está sepultado nesta Igr[ej]a do lugar do Souto … recebeu todos os sacram[en]tos». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. O nome do pai continua de leitura insegura («L[ui]z? de Clara?»); «recebeu todos os sacram[en]tos» vem depois da fórmula final. Só o nome próprio no corpo. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava o pai como António Luís Lucas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-e-02",
@@ -8868,15 +8896,15 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "Maria Alves; novembro de 1697. Testamento e primo Francisco Nunes (conferir).",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Maria Alves em 14/11/1697.",
       "falecido": {
-        "nome": "Maria Alves",
-        "sexo": "F"
+        "nome": "Manuel Álvares",
+        "sexo": "M"
       },
       "data_obito": "14/11/1697",
-      "excerto": "«Aos 14 dias do mes de novembro de mil e seis centos e noventa e sete annos falleceu Maria Alves fez testamento [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos 14 dias do mes de novembro de mil e seis c[en]tos e noventa e sete annos faleceu M[ano]el Alures fes testam[en]to seu Irmão D[omingo]s Nunes está obrigado a registar está sepultado nesta Igr[ej]a do lugar do Souto recebeu todos os sacram[en]tos». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. «M[ano]el» e não «M[ari]a»: a abreviatura tem o «el» sobreposto, e «Alures» é Álvares. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 como Maria Alves, mulher: é Manuel Álvares.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-e-03",
@@ -8884,38 +8912,49 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Catarina Vaz, mulher de António Martins Lavrador (conferir); novembro, ano por confirmar. Testamento e sacramentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Apelido abreviado de leitura insegura («Friz»: Fernandes?), como em S8-B1-m0079-d-03."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Catarina Vaz, mulher de António Martins lavrador, provisoriamente; onze de novembro aparentemente. Ano parcialmente sobreposto; não inferido pela sequência. Testamento, sacramentos e sepultura."
+      "leitura_parcial": "Mulher casada (margem «Fes testam.to», 250). «Aos vinte dias do mes de 9br[o] de mil e seis centos e noventa e sete annos faleceu [palavra riscada] Maria Friz? m[ulhe]r de Ant[oni]o … Saramana? fes testam[en]to seu marido está obrigado a satisfação delle recebeu todos os sacram[en]tos está sepultada nesta Igr[ej]a do lugar do Souto». A leitura anterior dava Catarina Vaz, mulher de António Martins Lavrador.",
+      "leitura_anterior": "Catarina Vaz, mulher de António Martins Lavrador (conferir); novembro, ano por confirmar. Testamento e sacramentos.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0080-e-04",
       "imagem": "m0080",
       "lado": "esquerda",
       "ordem": 4,
-      "estado": "pendente",
-      "leitura_parcial": "Madalena; dezembro de 1697. Testamento; marido e apelido por confirmar.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quatro de dezembro de 1697 aparentemente; Madalena com apelido inseguro. Testamento, marido com encargo de missas, sacramentos e sepultura."
+      "leitura_anterior": "Madalena; dezembro de 1697. Testamento; marido e apelido por confirmar.",
+      "falecido": {
+        "nome": "Maria Álvares",
+        "sexo": "F"
+      },
+      "data_obito": "04/12/1697",
+      "excerto": "«Aos coatro dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo M[ari]a Alures fes testam[en]to seu marido está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. Volta a mão do vigário («falleceo», «me assigney»). «Alures» é Álvares; outra Maria Álvares morreu a 27/09/1697 (S8-B1-m0077-d-04), sem fusão. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava Madalena.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-d-01",
       "imagem": "m0080",
       "lado": "direita",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Domingos Sapateiro; dezembro de 1697. Sem testamento; mulher Guiomar Marques (conferir).",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Sete de dezembro de 1697; Domingos, referido como sapateiro. Sem testamento; mulher Guiomar Marques provisoriamente, com encargo de missas. Sacramentos e sepultura. Não tratar profissão como apelido demonstrado."
+      "leitura_anterior": "Domingos Sapateiro; dezembro de 1697. Sem testamento; mulher Guiomar Marques (conferir).",
+      "falecido": {
+        "nome": "Domingos Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "07/12/1697",
+      "excerto": "«Aos sete dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo D[omingo]s Nunes Sapateiro não fes testam[en]to sua m[ulhe]r Guimar … está obrigada a pagar o bem de alma recebeo todos os sacram[en]tos foi sepultado nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. «Sapateiro» é o ofício; o apelido da mulher, Guiomar, tem uma palavra riscada. Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava Domingos Sapateiro, com a mulher Guiomar Marques.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-d-02",
@@ -8923,12 +8962,13 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de doze dias, filha de Domingos Martins (conferir); no mesmo dia do assento anterior. Referência a criança enjeitada/criada em casa, a conferir.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Remissão ao mesmo dia; criança de doze dias, filha de Domingos Martins de Barroco, batizada em casa por necessidade. A hipótese de enjeitamento não ficou sustentada nesta releitura; nome não fixado."
+      "leitura_parcial": "«No mesmo dia falleceo hũa criança q[ue] seria de idade de doze dias filha de D[omingo]s M[art]i[n]z de Barbosa foi baptizada em casa por necessid[ad]e foi sepultada nesta Igr[ej]a do lugar do Souto». Margem 100. O termo de referência é S8-B1-m0080-d-01 (07/12/1697).",
+      "leitura_anterior": "Criança de doze dias, filha de Domingos Martins (conferir); no mesmo dia do assento anterior. Referência a criança enjeitada/criada em casa, a conferir.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0080-d-03",
@@ -8936,25 +8976,31 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de nove dias, filha de António Martins; dezembro de 1697. Pais naturais de fora do lugar, a conferir.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Nove de dezembro de 1697; criança de nove dias, pai António Martins e mãe Maria Dias, provisoriamente, naturais da cidade de Lamego. Batismo por necessidade e sepultura; nome da criança não seguro."
+      "leitura_parcial": "«Aos nove dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo hũa criança de idade de 9 dias f[ilh]a de Antonio M[art]i[n]z … a baptizou o P[adr]e Manoel Roiz natural da cid[ad]e de Lamego em caso de necessid[ad]e está sepultada nesta Igr[ej]a do lugar do Souto». Margem 100. A leitura anterior dava os pais como naturais de fora; natural de Lamego é o padre que a batizou.",
+      "leitura_anterior": "Criança de nove dias, filha de António Martins; dezembro de 1697. Pais naturais de fora do lugar, a conferir.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0080-d-04",
       "imagem": "m0080",
       "lado": "direita",
       "ordem": 4,
-      "estado": "pendente",
-      "leitura_parcial": "João Francisco, viúvo; dezembro de 1697. Natural de outro lugar; nome completo e dia por confirmar.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Doze de dezembro de 1697; João Francisco viúvo, naturalidade sob tinta. Sem testamento, sacramentos e sepultura. Nome e naturalidade exigem conferência."
+      "leitura_anterior": "João Francisco, viúvo; dezembro de 1697. Natural de outro lugar; nome completo e dia por confirmar.",
+      "falecido": {
+        "nome": "João Francisco",
+        "sexo": "M"
+      },
+      "data_obito": "12/12/1697",
+      "excerto": "«Aos doze dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo João Francisco Pedreiro natural … Arcebispado de Braga recebeo todos os sacram[en]tos foi sepultado nesta Igreja do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. «Pedreiro» é o ofício. Natural de um lugar do arcebispado de Braga de leitura insegura (Couto de Tibães?). Parentes citados não criam ligações genealógicas. Era pendente: a leitura anterior dava João Francisco, viúvo.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0080-d-05",
@@ -8970,27 +9016,23 @@
         "sexo": "F"
       },
       "data_obito": "14/12/1697",
-      "excerto": "«Aos quatorze dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceu Maria Lopes [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos quatorze dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo M[ari]a Lopes m[ulhe]r de Bastião … não fes testam[en]to seu marido está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Parentes citados não criam ligações genealógicas. Reconfirmado.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0081-e-01",
       "imagem": "m0081",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "confirmado",
-      "duvidas": [],
+      "estado": "pendente",
+      "duvidas": [
+        "Último elemento do nome de leitura e sentido inseguros («Saramana»: alcunha? Saramago?); não é Serrano."
+      ],
       "tipo": "obito",
-      "leitura_anterior": "António Martins Serrano (conferir); dezembro de 1697. Sem testamento; irmão João Martins.",
-      "falecido": {
-        "nome": "António Martins Serrano",
-        "sexo": "M"
-      },
-      "data_obito": "17/12/1697",
-      "excerto": "«Aos dezasete dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo Antonio Martins Sarrano [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "leitura_parcial": "Homem (margem «Fes testam.to», 250). «Aos dezasete dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo Antonio M[art]i[n]z Saramana fes testam[en]to seu Irmão João M[art]i[n]z está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultado nesta Igr[ej]a do lugar do Souto». Publicado até 06/12/2026 como António Martins Serrano.",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de António Martins Serrano em 17/12/1697.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0081-e-02",
@@ -8998,12 +9040,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Francisco Gonçalves, apelido adicional por confirmar; dezembro de 1697. Testamento e João Marques, testamenteiro.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Palavra depois do apelido de leitura insegura («tinureiro»: tintureiro, ofício? alcunha?)."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezanove de dezembro de 1697; Francisco Gonçalves com palavra adicional insegura. Testamento, João Marques testamenteiro, sacramentos e sepultura."
+      "leitura_parcial": "Homem (margem «Fes testam.to», 250). «Aos dezanove dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo Fran[cis]co Gonçalves tinureiro? fes testamento João Marques ficou por testamenteiro está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultado nesta Igr[ej]a do lugar do Souto».",
+      "leitura_anterior": "Francisco Gonçalves, apelido adicional por confirmar; dezembro de 1697. Testamento e João Marques, testamenteiro.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0081-e-03",
@@ -9011,12 +9054,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de um ano e meio, filha de João Luís de Almeida (conferir); dezembro de 1697.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Trinta de dezembro de 1697; idade um ano e meio. Pai João Luís de Almeida, provisoriamente; nome da criança inseguro."
+      "leitura_parcial": "«Aos trinta dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo hũa criança q[ue] tinha idade de anno e meio f[ilh]a de … foi sepultada nesta Igr[ej]a do lugar do Souto», com a filiação de leitura insegura (… de Almeida?). Margem 100. A leitura anterior dava filha de João Luís de Almeida.",
+      "leitura_anterior": "Criança de cerca de um ano e meio, filha de João Luís de Almeida (conferir); dezembro de 1697.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0081-e-04",
@@ -9024,12 +9068,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Manuel, filho de António Martins, de dez anos (conferir); no mesmo dia do assento anterior. Sem testamento; referência a sacramentos limitados pela idade.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "A data remete («no mesmo dia») para S8-B1-m0081-e-03, que fica pendente por ser de uma criança sem nome próprio."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Manuel, filho de António Martins, provisoriamente; dez anos. Remissão à data anterior; sem testamento, penitência e extrema-unção, sepultura. Data e nome completo por conferir."
+      "leitura_parcial": "Rapaz (margem «Não fes testamento», 250). «No mesmo dia mes e era ut supra falleceo Manoel f[ilh]o de Antonio Martins … não fes testam[en]to seu … João M[art]i[n]z de … está obrigado a registar recebeo os sacram[en]tos excepto o do Viatico por não ser capaz foi sepultado nesta Igr[ej]a do lugar do Souto». O termo de referência é S8-B1-m0081-e-03 (30/12/1697).",
+      "leitura_anterior": "Manuel, filho de António Martins, de dez anos (conferir); no mesmo dia do assento anterior. Sem testamento; referência a sacramentos limitados pela idade.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0081-e-05",
@@ -26252,6 +26297,391 @@
         }
       ],
       "observacoes": "Óbitos de 1697, segundo lote (m0077 esquerda, 1 a m0078 direita, 5; 19 assentos). A partir de m0077 esquerda, 4 (13/08/1697), escreve uma nova mão («faleceu», «C[atari]na», meses em «7br[o]» e «8br[o]») e o vigário só assina. Promovidos 5: Maria, filha de Domingos Martins de Barbosa (13/08); Leonor Nabais (21/08); Catarina, filha de António Martins Alferes (05/10); Manuel, filho de Manuel Álvares, «no mesmo dia» desse termo (05/10); e Maria, filha de Domingos Vaz Lavrador, sepultada «no mesmo dia» do óbito de Catarina Jorge (13/10), pela regra de 06/12/2026. Corrigidas 2: Maria Álvares a 27/09 e não Maria Afonso a 26/09; Catarina Jorge, mulher de António Manço, e não Catarina Gonçalves. Reconfirmados 6. Despromovida 1: a Maria Afonso de 04/09 tem o dia emendado. Os 4 óbitos de crianças sem nome próprio ficam pendentes com esse motivo, e m0078-d-01 fica pendente pelo nome sob uma mancha. Seguem-se os óbitos de 1697 a partir de m0079 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0079",
+        "m0080",
+        "m0081"
+      ],
+      "metodo": "Revisão dirigida dos óbitos de 1697 (m0079–m0081): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos de óbito do período, confirmados e pendentes. Confirmados só com nome, sexo e data do falecimento (ou da sepultura) legíveis no corpo; parentes citados não criam ligações; óbitos de crianças sem nome próprio mantidos pendentes com esse motivo, depois de conferidos no original; nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 7, corrigidos 1, despromovidos 1, reconfirmados 4, pendentes revistos 9, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B1-m0079-e-01",
+        "S8-B1-m0079-e-02",
+        "S8-B1-m0079-e-03",
+        "S8-B1-m0079-e-04",
+        "S8-B1-m0079-e-05",
+        "S8-B1-m0079-d-01",
+        "S8-B1-m0079-d-02",
+        "S8-B1-m0079-d-03",
+        "S8-B1-m0079-d-04",
+        "S8-B1-m0080-e-01",
+        "S8-B1-m0080-e-02",
+        "S8-B1-m0080-e-03",
+        "S8-B1-m0080-e-04",
+        "S8-B1-m0080-d-01",
+        "S8-B1-m0080-d-02",
+        "S8-B1-m0080-d-03",
+        "S8-B1-m0080-d-04",
+        "S8-B1-m0080-d-05",
+        "S8-B1-m0081-e-01",
+        "S8-B1-m0081-e-02",
+        "S8-B1-m0081-e-03",
+        "S8-B1-m0081-e-04"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0079-e-01",
+        "S8-B1-m0079-e-02",
+        "S8-B1-m0079-e-03",
+        "S8-B1-m0079-e-04",
+        "S8-B1-m0079-e-05",
+        "S8-B1-m0079-d-01",
+        "S8-B1-m0079-d-02",
+        "S8-B1-m0079-d-03",
+        "S8-B1-m0079-d-04",
+        "S8-B1-m0080-e-01",
+        "S8-B1-m0080-e-02",
+        "S8-B1-m0080-e-03",
+        "S8-B1-m0080-e-04",
+        "S8-B1-m0080-d-01",
+        "S8-B1-m0080-d-02",
+        "S8-B1-m0080-d-03",
+        "S8-B1-m0080-d-04",
+        "S8-B1-m0080-d-05",
+        "S8-B1-m0081-e-01",
+        "S8-B1-m0081-e-02",
+        "S8-B1-m0081-e-03",
+        "S8-B1-m0081-e-04"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0079-e-05",
+        "S8-B1-m0079-d-01",
+        "S8-B1-m0079-d-04",
+        "S8-B1-m0080-e-01",
+        "S8-B1-m0080-e-04",
+        "S8-B1-m0080-d-01",
+        "S8-B1-m0080-d-04"
+      ],
+      "corrigidos": [
+        "S8-B1-m0080-e-02"
+      ],
+      "despromovidos": [
+        "S8-B1-m0081-e-01"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B1-m0079-e-01",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "João Vaz Lavrador (conferir); outubro de 1697. Sem testamento; mulher e sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezassete de outubro de 1697; João Vaz lavrador provisoriamente. Sem testamento, sacramentos e sepultura; sobrenome parcialmente coberto."
+        },
+        {
+          "id": "S8-B1-m0079-e-02",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "falecido": {
+            "nome": "José Marques",
+            "sexo": "M"
+          },
+          "excerto": "«Aos vinte e dois dias do mês de outubro de mil e seiscentos e noventa e sete anos faleceu José Marques [...]». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "data_obito": "22/10/1697"
+        },
+        {
+          "id": "S8-B1-m0079-e-03",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "falecido": {
+            "nome": "Sebastião Martins",
+            "sexo": "M"
+          },
+          "excerto": "«Aos vinte e quatro dias do mês de outubro de mil e seiscentos e noventa e sete anos faleceu Sebastião Martins [...]». Excerto parcial de leitura; reticências editoriais, abreviaturas expandidas e grafia dos nomes normalizada.",
+          "data_obito": "24/10/1697"
+        },
+        {
+          "id": "S8-B1-m0079-e-04",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de dois dias, filha de António Nabais (conferir); enterrada no mesmo dia do assento anterior.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Foi sepultada no dia vinte e cinco do mesmo mês; idade dois dias, pai António Nabais provisoriamente. Não inferida data de falecimento."
+        },
+        {
+          "id": "S8-B1-m0079-e-05",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "António, filho de Francisco Martins da Manca (conferir); outubro de 1697. Sem testamento.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e oito de outubro de 1697; António, filho de Francisco Martins da Manca, provisoriamente. Sacramentos, sepultura e encargo do pai; nome completo não seguro."
+        },
+        {
+          "id": "S8-B1-m0079-d-01",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "João, apelido sob mancha; outubro de 1697. Sem testamento; referência à filha e sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e nove de outubro de 1697; João com apelido sob mancha, filha com encargo de missas. Sacramentos e sepultura."
+        },
+        {
+          "id": "S8-B1-m0079-d-02",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Maria Antunes, filha de João Vaz Lavrador (conferir); novembro de 1697. Testamento e irmão António Antunes (conferir).",
+          "falecido": {
+            "nome": "Maria Antunes",
+            "sexo": "F"
+          },
+          "data_obito": "05/11/1697",
+          "excerto": "«Aos sinco dias do mes de 9bro de mil e seis centos e noventa e sete annos falleceu Maria Antunes [...] fez testamento [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0079-d-03",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Catarina Vaz, mulher de António (apelido por confirmar); novembro de 1697. Testamento e sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Seis de novembro aparentemente; Catarina Vaz, marido António com apelido coberto. Testamento, sacramentos e sepultura. Conferir mês e nome completo."
+        },
+        {
+          "id": "S8-B1-m0079-d-04",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Catarina, mulher de Manuel Luís (conferir); novembro de 1697. Sem testamento; nome e dia por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezasseis de novembro de 1697; Catarina, mulher de Manuel Luís, provisoriamente. Sem testamento, sacramentos e sepultura; nome completo não seguro."
+        },
+        {
+          "id": "S8-B1-m0080-e-01",
+          "imagem": "m0080",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "António, filho de António Luís Lucas (conferir); novembro de 1697. Sem testamento.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Treze de novembro de 1697; António, filho de António Luís Lucas, provisoriamente. Sem testamento, pai com encargo de missas; sepultura. Nome completo não seguro."
+        },
+        {
+          "id": "S8-B1-m0080-e-02",
+          "imagem": "m0080",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Maria Alves; novembro de 1697. Testamento e primo Francisco Nunes (conferir).",
+          "falecido": {
+            "nome": "Maria Alves",
+            "sexo": "F"
+          },
+          "data_obito": "14/11/1697",
+          "excerto": "«Aos 14 dias do mes de novembro de mil e seis centos e noventa e sete annos falleceu Maria Alves fez testamento [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0080-e-03",
+          "imagem": "m0080",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Catarina Vaz, mulher de António Martins Lavrador (conferir); novembro, ano por confirmar. Testamento e sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Catarina Vaz, mulher de António Martins lavrador, provisoriamente; onze de novembro aparentemente. Ano parcialmente sobreposto; não inferido pela sequência. Testamento, sacramentos e sepultura."
+        },
+        {
+          "id": "S8-B1-m0080-e-04",
+          "imagem": "m0080",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Madalena; dezembro de 1697. Testamento; marido e apelido por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quatro de dezembro de 1697 aparentemente; Madalena com apelido inseguro. Testamento, marido com encargo de missas, sacramentos e sepultura."
+        },
+        {
+          "id": "S8-B1-m0080-d-01",
+          "imagem": "m0080",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos Sapateiro; dezembro de 1697. Sem testamento; mulher Guiomar Marques (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Sete de dezembro de 1697; Domingos, referido como sapateiro. Sem testamento; mulher Guiomar Marques provisoriamente, com encargo de missas. Sacramentos e sepultura. Não tratar profissão como apelido demonstrado."
+        },
+        {
+          "id": "S8-B1-m0080-d-02",
+          "imagem": "m0080",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de doze dias, filha de Domingos Martins (conferir); no mesmo dia do assento anterior. Referência a criança enjeitada/criada em casa, a conferir.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Remissão ao mesmo dia; criança de doze dias, filha de Domingos Martins de Barroco, batizada em casa por necessidade. A hipótese de enjeitamento não ficou sustentada nesta releitura; nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0080-d-03",
+          "imagem": "m0080",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de nove dias, filha de António Martins; dezembro de 1697. Pais naturais de fora do lugar, a conferir.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Nove de dezembro de 1697; criança de nove dias, pai António Martins e mãe Maria Dias, provisoriamente, naturais da cidade de Lamego. Batismo por necessidade e sepultura; nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0080-d-04",
+          "imagem": "m0080",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "João Francisco, viúvo; dezembro de 1697. Natural de outro lugar; nome completo e dia por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Doze de dezembro de 1697; João Francisco viúvo, naturalidade sob tinta. Sem testamento, sacramentos e sepultura. Nome e naturalidade exigem conferência."
+        },
+        {
+          "id": "S8-B1-m0080-d-05",
+          "imagem": "m0080",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Maria Lopes, mulher de António Afonso; dezembro de 1697. Sem testamento.",
+          "falecido": {
+            "nome": "Maria Lopes",
+            "sexo": "F"
+          },
+          "data_obito": "14/12/1697",
+          "excerto": "«Aos quatorze dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceu Maria Lopes [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0081-e-01",
+          "imagem": "m0081",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "António Martins Serrano (conferir); dezembro de 1697. Sem testamento; irmão João Martins.",
+          "falecido": {
+            "nome": "António Martins Serrano",
+            "sexo": "M"
+          },
+          "data_obito": "17/12/1697",
+          "excerto": "«Aos dezasete dias do mes de Dezembro de mil e seis centos e noventa e sete annos falleceo Antonio Martins Sarrano [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0081-e-02",
+          "imagem": "m0081",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Francisco Gonçalves, apelido adicional por confirmar; dezembro de 1697. Testamento e João Marques, testamenteiro.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezanove de dezembro de 1697; Francisco Gonçalves com palavra adicional insegura. Testamento, João Marques testamenteiro, sacramentos e sepultura."
+        },
+        {
+          "id": "S8-B1-m0081-e-03",
+          "imagem": "m0081",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de um ano e meio, filha de João Luís de Almeida (conferir); dezembro de 1697.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Trinta de dezembro de 1697; idade um ano e meio. Pai João Luís de Almeida, provisoriamente; nome da criança inseguro."
+        },
+        {
+          "id": "S8-B1-m0081-e-04",
+          "imagem": "m0081",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, filho de António Martins, de dez anos (conferir); no mesmo dia do assento anterior. Sem testamento; referência a sacramentos limitados pela idade.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Manuel, filho de António Martins, provisoriamente; dez anos. Remissão à data anterior; sem testamento, penitência e extrema-unção, sepultura. Data e nome completo por conferir."
+        }
+      ],
+      "observacoes": "Óbitos de 1697, terceiro lote (m0079 esquerda, 1 a m0081 esquerda, 4; 22 assentos), até ao último óbito do ano (30/12/1697). Em m0080 esquerda, 4 (04/12/1697) volta a mão do vigário. Promovidos 7: Ana, filha de Francisco Martins da Manca (27/10); Domingos Jorge (29/10); Isabel Vaz, mulher de Manuel Álvares (11/11); António, filho de António … (13/11); Maria Álvares (04/12); Domingos Nunes, sapateiro (07/12); João Francisco, pedreiro, natural do arcebispado de Braga (12/12). Corrigido 1: a Maria Alves de 14/11 é Manuel Álvares. Reconfirmados 4. Despromovido 1: o António Martins Serrano de 17/12 é «Antonio M[art]i[n]z Saramana», com o último elemento inseguro. Os 4 óbitos de crianças sem nome próprio ficam pendentes com esse motivo; ficam ainda pendentes um apelido sob mancha, dois apelidos abreviados «Friz», uma palavra insegura depois do apelido e um «no mesmo dia» que remete para uma criança sem nome. Seguem-se os óbitos de 1698 a partir de m0081 esquerda, 5."
     }
   ]
 }
