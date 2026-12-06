@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1218 confirmadas e 633 pendentes**.
+O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
 
-Retomar em m0020 esquerda, depois da Maria de 17/01/1806 (m0019-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0023 esquerda, depois da Maria de 02/06/1806 (m0022-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
@@ -20,6 +20,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1804–1805 | m0011 e – m0013 d | 12 | 1 | 9 (1 reconfirmado) | 0 | 11/1 |
 | 1805 | m0014 e – m0016 d | 13 | 1 | 8 | 1 | 9/4 |
 | 1805–1806 | m0017 e – m0019 d | 12 | 3 | 7 (1 reconfirmado) | 1 | 11/1 |
+| 1806 | m0020 e – m0022 d | 13 | 1 | 8 | 3 | 9/4 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -192,6 +193,35 @@ São promovidos 3:
 É despromovido 1:
 
 - Maria (m0017-e-01), filha de João Rodrigues, 18/08/1805. Estava como filha de João Rodrigues Cambra e Catarina Nunes, de 07/08; a mãe lê-se Maria Nunes no corpo, mas a margem abrevia o apelido como «M.iz».
+
+### 1806 (m0020–m0022)
+
+13 assentos, de janeiro a junho de 1806, de m0020 esquerda, 1 a m0022 direita, 2. Nestas páginas as linhas descem à direita na página esquerda e sobem na direita; leram-se com recortes rodados nos dois sentidos. Dois batismos foram feitos pelo padre Manuel Martins Vaz com licença do cura, que escreve o termo. Há dois termos de santos óleos a crianças batizadas em casa por perigo de vida.
+
+São corrigidos 8:
+
+- Manuel (m0020-e-01), filho de Manuel Nunes e Antónia Martins, 27/01/1806. Estava como Francisco, filho de Joana Martins.
+- Maria (m0020-d-01), filha de Sebastião Gonçalves Ambrósio e Maria Martins, 29/01/1806. Estava como filha de Sebastião Lopes e Isabel Gonçalves, de 04/02.
+- Alexandre (m0020-d-02), filho de Manuel Pereira e Teresa Garcia, 09/03/1806. Estava como Manuel, filho de Maria Gonçalves.
+- Domingos (m0021-e-01), filho de António Nunes e Maria Fernandes, 22/03/1806. Estava como filho de Maria Gonçalves.
+- Manuel (m0021-d-02), filho de José Fernandes e Maria Carvalha, 27/04/1806. Estava como filho de Maria Carvalho.
+- Teresa (m0022-e-01), filha de Manuel Fernandes Claro e Maria Nunes, 07/05/1806. Estava como Rodrigo, filho de Francisco Fernandes, de 10/05; o corpo diz «a Luiza digo Thereza» e a margem «Thereza».
+- Quitéria (m0022-d-01), filha de Manuel Fernandes e Isabel Joaquina, 31/05/1806. Estava como Catarina, filha de João Gonçalves e Maria Lopes.
+- Maria (m0022-d-02), filha de Manuel Jorge e Maria Antónia, 02/06/1806. Estava com a data de 02/07; o mês é «Junho», como no primeiro termo de m0023.
+
+É promovido 1:
+
+- Maria (m0021-e-03), filha de Manuel Gonçalves de António e Isabel Lopes, 08/04/1806. Estava pendente como filha de António Gonçalves [...] e Isabel Nunes, de 4 de abril.
+
+São despromovidos 3:
+
+- Luísa (m0020-e-02), filha de Manuel Jorge de Pascoal e Luísa Carvalha, santos óleos em 27/01/1806, sem o dia do batismo em casa. Estava como filha de Manuel Jorge e Isabel Gonçalves.
+- Maria (m0021-e-02), filha de Domingos Lourenço e Isabel Nunes, santos óleos em 22/03/1806, sem o dia do batismo em casa.
+- Quitéria (m0022-e-02), filha de Francisco Martins André e Antónia Ma[...] Gonçalves, 30/05/1806. Estava como Quintéria, filha de Antónia Martins Gonçalves, de 20/05; o apelido do meio da mãe, partido na mudança de linha, não se fixa.
+
+Continua pendente 1, com leitura nova:
+
+- Emídio (m0021-d-01), filho de Gabriel Nunes e Isabel? Martins, 23/04/1806. Estava pendente como Rosa, de 23 de março; o nome da mãe tem letras retocadas e um borrão na margem.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
