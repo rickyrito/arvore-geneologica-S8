@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
 
-**Retomar nos batismos de 1757, a partir de m0231 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1758, a partir de m0234 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -83,6 +83,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1756–1757 | m0222 e – m0224 d | 11 | 2 | 2 | 0 | 10/1 |
 | 1757 | m0225 e – m0227 d | 13 | 1 | 2 | 2 | 10/3 |
 | 1757 | m0228 e – m0230 d | 11 | 1 | 2 | 1 | 9/2 |
+| 1757–1758 | m0231 e – m0233 d | 11 | 0 | 4 | 0 | 11/0 |
 
 ### 1728–1729
 
@@ -969,6 +970,26 @@ São corrigidos 2:
 - Isabel (m0228-d-01), filha de António Fernandes e Maria Diega, 05/10/1757. O corpo parte o apelido no fim da linha («Die-/ga») e a margem escreve-o inteiro («diega»): as duas escritas concordam.
 
 Continua pendente m0230-d-01, Isabel, filha de Domingos Nunes e Maria Martins. O termo regista os santos óleos a 10/12/1757 e diz que não teve padrinhos por ter sido batizada em casa, por necessidade, mas não dá a data desse batismo. O padrinho por procuração da leitura anterior não está neste termo.
+
+### 1757–1758 (m0231–m0233)
+
+11 assentos, de m0231 esquerda, 1 a m0233 direita, 1, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Os 11 estavam confirmados. Ficam reconfirmados 7:
+
+- Crispiniano (m0231-e-01), filho de Manuel Jacinto e Rosa Luís, 20/12/1757. O mês começa pelo «d» de laço, como «dezem-/bro» em m0230-e-02, e não pelo «S» descendente de «Seten-/bro» (m0228-e-01). Uma nota marginal posterior («aliás Ant.o», 1773) não altera o nome do batismo.
+- Manuel (m0231-d-01), filho de António Gonçalves e Rosa Gonçalves, 26/01/1758; a margem tem um «digo», mas o corpo é claro.
+- Ângela (m0231-d-02), filha de Manuel Lopes e Catarina Nunes, 26/01/1758, por remissão direta a m0231-d-01.
+- Domingos (m0232-e-01), filho de Manuel Dias e Maria Nunes, 31/01/1758.
+- Manuel (m0233-e-02), filho de Manuel Nunes e Isabel Vaz, 22/04/1758, e Manuel (m0233-e-03), filho de Manuel Nunes e Catarina Jorge, 12/05/1758: são homónimos, com mães diferentes, e não se fundem.
+- Luísa (m0233-d-01), filha de António Vaz Lavrador e Maria Nunes, 21/06/1758; os avós maternos vêm numa declaração depois do fecho.
+
+São corrigidos 4:
+
+- A filha de 25/12/1757 (m0231-e-02) é Luísa («Luiza»), não Isabel: o pingo do «i» vem antes do «z» de haste alta, no corpo e na margem. O pai é Manuel Pereiro: o apelido começa pelo «P» descendente, é diferente do «F» de «Fernandes» na mesma linha, e a margem abrevia «Pr.». Não é Garcia.
+- José (m0232-e-02), 15/02/1758: o pai é João de Carvalho («Jo-/ão», e «João de / Carv.o» na margem), natural de Espeja, bispado de Cidade Rodrigo. Manuel de Carvalho é o avô.
+- José (m0232-d-01), filho de Sebastião Afonso e Maria Gonçalves, é de 27/03/1758 («vinte e Sete»), não de dia 28.
+- Angélica Maria (m0233-e-01), 16/04/1758: o pai é João Luís Nabais («Nabaes»), com o complemento. Por cima do termo há o princípio de uma linha sob uma tira de restauro, sem data nem nome, a que não se atribui assento.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
