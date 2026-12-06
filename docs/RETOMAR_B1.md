@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1695, a partir de m0069 direita, 4.** Os óbitos de 1692–1694 (m0064 direita, 1 a m0069 direita, 3) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1696, a partir de m0071 esquerda, 3.** Os óbitos de 1692–1695 (m0064 direita, 1 a m0071 esquerda, 2) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -424,6 +424,7 @@ Regras próprias dos óbitos:
 |---|---|---:|---:|---:|---:|---|
 | 1692–1693 | m0064 d – m0067 e | 26 | 3 | 1 | 1 | 6/20 |
 | 1694 | m0067 e – m0069 d | 22 | 2 | 5 | 1 | 8/14 |
+| 1695 | m0069 d – m0071 e | 14 | 0 | 5 | 0 | 6/8 |
 
 ### 1692–1693
 
@@ -464,3 +465,23 @@ No alto de m0068 esquerda está um visto de visitação («Visto em visitação 
 - **Correções de leitura dos pendentes:** m0067 e-04 é de uma criança de oito dias e não de vinte e três; m0067 e-05 é de fevereiro e não de janeiro; m0068 d-02 é de julho, filha de Domingos Jorge; m0068 d-05 e m0069 d-01 são filhas de Manuel Monteiro e Maria Rodrigues, naturais do Sabugal; m0069 e-02 é filha de Francisco Luís do Fundão?, com três anos, e não de Francisco Gonçalves, o Jurado; o pai dos gémeos de m0069 d-03 é «Ioaõ? Vaas?», e não Brás Pires.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 10 079 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, +2 −1 assentos, 8 amostras, reciprocidade e carregamento duplo OK.
+
+### 1695
+
+No fim de m0070 direita está um visto de visitação («Visto em vizitação Souto 4 de Novembro de 1695»), sem assento. Os 6 confirmados mantêm-se confirmados: 1 reconfirmado e 5 corrigidos. Não houve promoções nem despromoções.
+
+- **Reconfirmado:** m0070 e-01 (Brás Martins, 06/01/1695).
+- **Corrigidos:**
+  - m0069 d-05: Catarina Pires, viúva, 02/01/1695, e não Catarina Luís; Manuel Gonçalves é o genro e não o sobrinho.
+  - m0070 e-03: Miguel Dias, viúvo, 25/01/1695, e não Miguel Dias Duro.
+  - m0070 e-04: Baltasar, solteiro, 14/02/1695, sepultado na capela da Santa Misericórdia por disposição do testamento, e não Baltasar Soleiro.
+  - m0070 d-03: Maria Gonçalves morreu a 08/06/1695 («oito»), e não a 10/06; o marido é António Nunes e não António Monteiro.
+  - m0071 e-02: Domingos Lourenço, viúvo, 31/12/1695, sepultado na capela da Santa Misericórdia por ser muito pobre, e não Domingos Lourenço Duro.
+- **Leitura que se repete:** o vigário escreve «Veuvo» e «Veuva» com um V parecido com D; a primeira leitura tomou «Veuvo» pelo apelido «Duro» (m0070 e-03, m0071 e-02). Vigiar o mesmo engano nos anos seguintes.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0070 e-02, e-05, e-06, d-02, d-04, m0071 e-01).
+  - Nome e apelido ou alcunha inseguros (m0069 d-04, «Bras? q[ue] … Lignas?», 01/01/1695).
+  - Tinta transpassada densa (m0070 d-01, «Maria? Lourença», viúva, maio? de 1695; a leitura anterior tomou o filho António pela falecida).
+- **Correções de leitura dos pendentes:** m0070 e-05 é filha de Domingos Miguel, de três anos, e não de Brás Martins; m0070 e-06 é de abril? e filha de João Duarte; m0070 d-04 é filha de António Segura e Maria Afonso, morta logo depois do batismo, e não de três anos.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 10 081 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, 5 corrigidas, +0 −0 assentos, 6 amostras, reciprocidade e carregamento duplo OK.
