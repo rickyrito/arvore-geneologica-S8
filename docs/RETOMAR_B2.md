@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
+O B2 tem 930 entradas: **587 confirmadas e 343 pendentes**.
 
-**Retomar nos batismos de 1758, a partir de m0234 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1758, a partir de m0237 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -84,6 +84,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1757 | m0225 e – m0227 d | 13 | 1 | 2 | 2 | 10/3 |
 | 1757 | m0228 e – m0230 d | 11 | 1 | 2 | 1 | 9/2 |
 | 1757–1758 | m0231 e – m0233 d | 11 | 0 | 4 | 0 | 11/0 |
+| 1758 | m0234 e – m0236 d | 11 | 1 | 3 | 0 | 10/1 |
 
 ### 1728–1729
 
@@ -990,6 +991,35 @@ São corrigidos 4:
 - José (m0232-e-02), 15/02/1758: o pai é João de Carvalho («Jo-/ão», e «João de / Carv.o» na margem), natural de Espeja, bispado de Cidade Rodrigo. Manuel de Carvalho é o avô.
 - José (m0232-d-01), filho de Sebastião Afonso e Maria Gonçalves, é de 27/03/1758 («vinte e Sete»), não de dia 28.
 - Angélica Maria (m0233-e-01), 16/04/1758: o pai é João Luís Nabais («Nabaes»), com o complemento. Por cima do termo há o princípio de uma linha sob uma tira de restauro, sem data nem nome, a que não se atribui assento.
+
+### 1758 (m0234–m0236)
+
+11 assentos, de m0234 esquerda, 1 a m0236 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+No livro, os dois termos de 23/07/1758 do alto de m0234 esquerda vêm antes dos de 01/07 e 10/07 (m0234 direita). O mês lê-se «Ju-/llo», com dois traços altos, como «Jullo» em m0234-d-01, e não «Junlo». A ordem não altera a leitura e não se infere nada pela sequência.
+
+Dos 9 confirmados, ficam reconfirmados 6:
+
+- Miguel António (m0234-e-01), filho de Manuel Mendes Gago e Maria Carrilha, 23/07/1758; o complemento «gago» está no corpo.
+- Isabel (m0234-e-02), filha de Francisco Lourenço e Isabel Gonçalves, 23/07/1758, por remissão direta a m0234-e-01.
+- Manuel (m0234-d-01), filho de António Gonçalves e Maria Martins, 01/07/1758 («O primeiro dia do mes de Jullo»).
+- João (m0234-d-02), filho de José Nabais e Isabel Nabais, 10/07/1758 («des», com o «d» de laço alto).
+- Maria (m0235-e-01), filha de Manuel Rodrigues Ponta e Maria Martins, 23/07/1758.
+- António (m0236-e-02), filho de João Peres e Catarina Sanches, 26/08/1758 («Seis», com o «S» longo descendente); os avós maternos e os pais são de Torre de «gonçalo»?, bispado de Coria.
+
+São corrigidos 3:
+
+- Manuel (m0235-e-02), filho de António Lourenço Quinteiro e Ana Antunes, é de 03/08/1758 («tres», com o «t» em forma de «b», como em m0228-e-02), não de dia 10.
+- Manuel (m0236-e-01), filho de Manuel Gonçalves Balão e Ana Martins: «No mesmo dia» remete diretamente a m0235-d-01, que fecha m0235 direita, e a data passa a 22/08/1758 (estava 26/08, a do termo seguinte).
+- O filho de Manuel Martins da Nave e Ana Martins (m0236-d-01), 15/09/1758, é Francisco («a Francisco filho», e «Fr.co» na margem), não Bernarda. O complemento «da Nave» mantém-se: os pais são naturais do Souto, e a Nave é a naturalidade dos avós paternos.
+
+Dos 2 pendentes, é promovido 1:
+
+- Silvestre José (m0235-d-01), filho de José Martins Pais e Ana Nunes, 22/08/1758. O apelido é «Paes» no corpo e na margem: a inicial é diferente do «g» minúsculo de «gago» (m0234-e-01), e «Gago» precisaria de descendentes. O dia é «dois», não «seis».
+
+Continua pendente 1:
+
+- Maria (m0236-d-02), filha de Domingos Jorge «Barrolo»? e Catarina Gonçalves, 22/09/1758 («dois», com a forma do «dois» de m0235-d-01, e não 26). O complemento do pai lê-se «Barrolo» no corpo, «Barrelo»? no avô e «Barralo»? na margem; em m0229-d-01 o mesmo Domingos Jorge, padrinho, foi lido «Barrela»?. Não se pode tirar o complemento.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
