@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **354 confirmadas e 99 pendentes**.
+O B3 tem 453 entradas: **348 confirmadas e 105 pendentes**.
 
-**Retomar em m0020 esquerda, 1 (próximo lote: m0020–m0022).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0023 esquerda, 1 (próximo lote: m0023–m0025).** O alto de m0023 esquerda é o fecho de m0022 direita, 2. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -20,6 +20,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1786–1787 | m0011 e – m0013 d | 12 | 0 | 2 | 3 | 8/4 |
 | 1787 | m0014 e – m0016 d | 12 | 0 | 3 | 2 | 7/5 |
 | 1787 | m0017 e – m0019 d | 12 | 0 | 5 | 4 | 7/5 |
+| 1787–1788 | m0020 e – m0022 d | 14 | 0 | 4 | 6 | 5/9 |
 
 ### 1786 (m0002–m0004)
 
@@ -192,6 +193,36 @@ Continua pendente 1:
 - Bernarda (m0019-e-01), filha de Manuel «F.z» de Marcos (não Manuel Gonçalves de Marcos) e Ana Nunes, 21/08, com o ano escrito «oitenta, e quatro» (1784).
 
 Ligações anotadas, sem fusão: os avós paternos de m0019-d-02 (Manuel Martins Gurriel e Luzia Martins) têm os nomes dos de m0013-e-01; o padrinho de m0018-d-02 é um José Martins «da Lu…ia», com a mulher Maria Nunes.
+
+### 1787–1788 (m0020–m0022)
+
+14 assentos, de m0020 esquerda, 1 a m0022 direita, 2 (o último acaba no alto de m0023 esquerda), todos da letra do cura José Baptista Dias. Os termos «No mesmo dia» e «da era supra» só confirmam por remissão a um termo confirmado: aqui encadeiam-se em termos pendentes (m0020-d-01 → d-02 → m0021-e-01; m0021-e-02 → e-03; m0021-d-01 → d-02; m0022-e-03 → d-01). A Isabel dos santos óleos de 06/10 vem depois de termos de 14/10.
+
+Fica reconfirmado 1:
+
+- Domingos (m0020-e-02), filho de Jacinto Nunes e Rosária Martins, 14/10/1787.
+
+São corrigidos 4:
+
+- Teresa (m0020-e-01), filha de José Carrilho e Vitória «M.iz» (Martins por extenso na margem), 03/09/1787. Estava como Bernarda.
+- Manuel (m0022-e-01), filho de Francisco de Carvalho e Maria Martins, 22/12/1787. Estava como Maria, filha de António Ludovico de Carvalho e Maria Martins, a 02/01/1787.
+- Maria (m0022-e-02), filha de Manuel Nunes e Luísa («Luira») Garcia, 26/12/1787. Estava com a mãe Joana Garcia, a 22/12. Pais, avós paternos e padrinhos iguais aos da Maria de m0011-d-01; sem fusão.
+- Maria (m0022-d-02), filha de Sebastião Antunes e Angélica «M.iz» (Martins por extenso na avó materna, em m0023 esquerda), 12/01/1788. Estava com os pais João Antunes e Joaquina Martins.
+
+São despromovidos 6:
+
+- José (m0020-d-02), filho de Jerónimo Pires (não José Firmino) e Doroteia Palos: «No mesmo dia» de m0020-d-01, pendente.
+- José (m0021-e-01), filho de Manuel Lopes de Clara e Vitória Martins (não Antónia): «No mesmo dia» de m0020-d-02, pendente.
+- Luís (m0021-e-03), filho de João Robalo e Maria «Gon.ces»: «No mesmo dia» de m0021-e-02, pendente.
+- Bárbara (m0021-d-01), filha de José Esteves, dos Foios, e Bárbara «Gon.ces» (não Gomes), 01/12/1787.
+- Manuel (m0021-d-02), filho de José Carrilho e Quitéria Nunes, 12/12 («doze»; não 10), «da era supra» de m0021-d-01, pendente.
+- Maria (m0022-e-03), filha de Francisco «Br.o» (não Francisco José) e Luísa Nunes, 06/01/1788 («seis»; não 9).
+
+Continuam pendentes 3:
+
+- Maria (m0020-d-01), filha de Manuel «F.z» da Mansa e Maria «F.z» (não Maria Martins Fernandes), 14/10/1787.
+- Isabel (m0021-e-02), filha de Domingos Luís e Maria Vaz: santos óleos a 06/10/1787; a margem diz «foi baptizada em caza», sem data. Estava como Eufémia, com o texto «interrompido».
+- José (m0022-d-01), filho de José Gomes e Maria «de Oliv.ra» (não Calveira/Caldeira), 07/01, «da era supra» de m0022-e-03.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
