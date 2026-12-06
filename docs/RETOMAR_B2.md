@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **609 confirmadas e 321 pendentes**.
 
-**Retomar nos batismos de 1750, a partir de m0162 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1750, a partir de m0165 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -60,6 +60,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1748–1749 | m0153 e – m0155 d | 11 | 0 | 2 | 1 | 8/3 |
 | 1749 | m0156 e – m0158 d | 11 | 1 | 2 | 3 | 5/6 |
 | 1749–1750 | m0159 e – m0161 d | 14 | 0 | 3 | 2 | 6/8 |
+| 1750 | m0162 e – m0164 d | 14 | 1 | 2 | 1 | 12/2 |
 
 ### 1728–1729
 
@@ -426,6 +427,21 @@ Continuam pendentes:
 - Maria, a 17 de agosto, filha de Manuel Fernandes e Inácia …: o apelido da mãe está sobreposto e ilegível (não é Maria Antónia). O ano tem letras a mais («corenta e noue e da»?) e não se lê «quarenta e oito».
 - Maria (02/09/1749), filha de João Jorge e Maria «Galos»? (ou «Pasos»?).
 - Quatro termos de santos óleos sem data do batismo em casa: Manuel (17/09/1749), filho de «Diogo»? Martins «Corceiro»? e Maria Lopes, de Quadrazais (estava Gregório Martins Correia); Ana, filha de Manuel Nunes «do Forte»? e Helena Gonçalves (não Domingas); Manuel, filho de Manuel Martins «Roim»? e Isabel Martins; Manuel, filho de Francisco Martins Manso e Maria Jorge.
+
+### 1750 (m0162–m0164)
+
+14 assentos, de m0162 esquerda, 1 a m0164 direita, 2, numerados na margem de 56 a 69. Uns termos são da letra do cura que assina «Hippolito Tavares»?, outros de outra mão («mandei fazer»). Anastácia (27/04/1750) foi batizada pelo padre Francisco Nabais; Luzia e Vitória (12/05/1750), pelo padre José Correia Rabelo, cura de Vila Boa; ambos com licença do cura. Custódio tem a mãe das Casas do «Soeiro»?, «deste bispado de Lamego».
+
+Dos 12 confirmados anteriores, 9 ficam reconfirmados. Em Maria Teresa (19/02/1750), o «G» de laço de «Gallos» é o maiúsculo desta mão, cujo «g» minúsculo tem a forma de «ʒ». São corrigidos 2:
+
+- João (21/03/1750) é filho de José Nunes, não de José Manuel; o avô paterno é Manuel Nunes. O dia é «vinte e hum», não 28.
+- José (25/07/1750) é filho de Manuel Dias, não de Manuel Pires: o «D» desta mão tem a forma de «9», como em «Domingos».
+
+Volta a pendente Ana, filha de Manuel Pereira e Helena Fernandes: o dia está escrito «dês» (10?), contra os 2 gravados.
+
+É promovido Estanislau (14/06/1750), filho de Francisco Domingues e Maria Nunes, que tinha sido lido Francisco. O nome «Stanislao» está na margem e no corpo, e o ano é «çinco enta» (cincoenta), partido em dois.
+
+Continua pendente Domingos (santos óleos), filho de Rosa Gonçalves, solteira, e de João Fernandes Ferreiro, «casado com Anna Vaz». A filiação fica por decidir. Tinha sido lida como mãe Joana Fernandes Ferreira, «também chamada Ana Vaz».
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
