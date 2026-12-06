@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **584 confirmadas e 346 pendentes**.
+O B2 tem 930 entradas: **583 confirmadas e 347 pendentes**.
 
-**Retomar nos batismos de 1759, a partir de m0246 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1759, a partir de m0249 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -88,6 +88,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1758 | m0237 e – m0239 d | 10 | 1 | 5 | 1 | 7/3 |
 | 1758–1759 | m0240 e – m0242 d | 10 | 0 | 2 | 4 | 6/4 |
 | 1759 | m0243 e – m0245 d | 11 | 1 | 4 | 0 | 8/3 |
+| 1759 | m0246 e – m0248 d | 11 | 0 | 1 | 1 | 9/2 |
 
 ### 1728–1729
 
@@ -1102,6 +1103,33 @@ Continuam pendentes 3:
 - Ana (m0243-e-02), filha de Domingos Martins «do quimar»? ou «do guimar»? e Ana Martins, 17/02/1759: o complemento do pai, igual no corpo e na margem, não se normaliza.
 - m0244-d-02, filha de João Luís e Maria Nunes, 15/07/1759 («Jullo»): «Luiza» na margem e «Maria» no corpo, na continuação de m0245 esquerda, sem emenda.
 - José (m0245-d-02), filho de Manuel Fernandes «da Igracia»? ou «da Igreja»? e Inácia Gonçalves, 05/08/1759 («Julho digo de agosto»). O avô paterno tem outro complemento («da Cal-/va»?).
+
+### 1759 (m0246–m0248)
+
+11 assentos, de m0246 esquerda, 1 a m0248 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 10 confirmados, ficam reconfirmados 8:
+
+- Manuel (m0246-e-02), filho de Manuel Nunes e Luísa Nunes («Luiza», com o «i» antes do «z»), 06/08/1759 («Seis»).
+- Teresa (m0246-d-01), filha de Manuel Martins Roim e Isabel Rodrigues, 15/08/1759. «Roim» lê-se igual no pai, no avô e na margem, com o «R» de «Rodrigues» do mesmo termo; não se associa a outras grafias.
+- Manuel (m0246-d-02), filho de José Lourenço Nabais (complemento só no corpo) e Ana Lourença, 20/08/1759.
+- Ângela Maria (m0247-e-01), filha de Domingos Jorge e Guiomar («guimar») Nunes, 20/08/1759, por remissão direta a m0246-d-02.
+- Manuel (m0247-d-01), filho de José Vaz e Maria Gonçalves, 03/09/1759 («tres»).
+- Luísa (m0248-e-01), filha de Gonçalo Martins e Maria Lopes, 03/09/1759, por remissão direta a m0247-d-01.
+- Manuel (m0248-e-02), filho de Francisco Gonçalves Garrido, da Nave, e Maria Jorge, 09/09/1759. A avó paterna é Maria João; os padrinhos, Afonso Martins e Maria Fernandes.
+- Brízida (m0248-d-01), filha de António Luís e Ana Jorge, 09/09/1759, por remissão direta a m0248-e-02.
+
+É corrigido 1:
+
+- Agostinho (m0247-e-02), 26/08/1759 («Seis»): o pai é Domingos Manso, natural de Naves Frias, bispado de Cidade Rodrigo, no corpo e na margem; Manuel Martins Manso é o avô. Não é Domingos Martins Manso.
+
+É despromovido 1:
+
+- Manuel (m0246-e-01), filho de António Gonçalves e Maria Martins: a data vem só por «No mesmo dia», que remete a m0245-d-02, pendente. Os pais são homónimos dos de Luís (m0245-e-01), com outros avós; sem fusão.
+
+Continua pendente 1:
+
+- José (m0248-d-02), filho de José Martins «Pois»?, «Bois»? ou «Gois»? e Ana Nunes, setembro de 1759 («doze»?): o complemento do pai, igual no corpo, na margem e no avô, tem uma inicial de laço ambígua; não se lê «Barris» e não se infere por outros termos. O termo acaba no alto de m0249 esquerda.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
