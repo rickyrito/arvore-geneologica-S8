@@ -1,12 +1,12 @@
-# B3: revisão integral por ano, em curso
+# B3: revisão integral por ano, concluída
 
 ## Revisão integral de dezembro de 2026
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **280 confirmadas e 173 pendentes**.
+O B3 tem 454 entradas: **281 confirmadas e 173 pendentes**.
 
-**Retomar em m0119 esquerda (próximo lote: m0119–m0121).** m0119 esquerda começa com a conclusão do Domingos? filho de José Gonçalves (m0118-d-02, de 21 de janeiro de 1800, quase todo sob tinta transpassada), seguida de termos novos de 1800. A tinta transpassada é forte desde m0117. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Revisão integral concluída em 06/12/2026, até m0122 (julho de 1800, fim do livro digitalizado). Segue-se o B4 (`docs/RETOMAR_B4.md`).** Na revisão acrescentou-se um termo que não estava inventariado, m0121-d-03; o B3 passou de 453 para 454 entradas. Nota para releituras: a letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -53,6 +53,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1799 | m0110 e – m0112 d | 11 | 0 | 6 | 2 | 7/4 |
 | 1799 | m0113 e – m0115 d | 10 | 3 | 6 | 0 | 9/1 |
 | 1799–1800 | m0116 e – m0118 d | 11 | 1 | 4 | 1 | 6/5 |
+| 1800 | m0119 e – m0122 | 14 (1 acrescentado) | 4 | 0 | 3 | 4/10 |
 
 ### 1786 (m0002–m0004)
 
@@ -1099,6 +1100,38 @@ Continuam pendentes 4, com leitura nova:
 - Joaquim? (m0117-d-01), 1 de novembro de 1799? (não 26): quase todo sob tinta transpassada; avós maternos João Garcia e Joaquina Nunes; padrinhos Domingos [...] e Luísa Antunes.
 - Vitória (m0118-e-01), filha de Luís Lourenço e Luísa Martins (não Maria Luís), 23/11/1799 (não 15/12): nome da criança coberto no corpo, só na margem. Os pais de m0094-d-01 (sem fusão).
 - Domingos? (m0118-d-02; não Maria), filho de José Gonçalves (não Manuel Pires) e de Isabel Nunes?, 21/01/1800?: filiação sob tinta transpassada.
+
+### 1800 (m0119–m0122)
+
+13 assentos inventariados e 1 acrescentado, de m0119 esquerda, 1 a m0122, 2, da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada muito forte em m0119–m0121. m0122 é página única e a última imagem do livro digitalizado; o último termo acaba nos padrinhos, sem fecho.
+
+m0121 direita tem três termos, não dois. O inventário só tinha dois, com as leituras trocadas: m0121-d-01 tinha a leitura da Maria «Em o mesmo dia acima», e m0121-d-02 («Francisca, filha de António Lopes e Luísa Gonçalves, continua na m0122») misturava o António de santos óleos com o Manuel de 28 de junho. Repôs-se a ordem física: d-01 António, d-02 Maria, d-03 Manuel (acrescentado, pendente). A margem do Manuel está no topo de m0122.
+
+São promovidos 4:
+
+- Paulo (m0119-e-01; não Camilo), filho de Manuel Rodrigues Penha e Joaquina Nunes (não Manuel Pires [de Vieira]), 09/02/1800.
+- Maria (m0119-e-02), filha de José Carvalho e Maria Gonçalves (não Sebastião Gonçalves), 11/02/1800 («onle»; não 20).
+- Maria (m0122-e-01), filha de Manuel Fernandes Claro, no terceiro matrimónio, e Maria Fernandes Farinha (não Manuel Gonçalves Costeiro), 12/07/1800 («dôle»; não 2). Na margem, uma nota emenda a naturalidade dos avós maternos (Pena Garcia, bispado de Castelo Branco?).
+- Manuel (m0122-e-02), filho de Domingos Fernandes («da Clara»? de fora; não Domingos Pires Fernandes) e Luísa Garcia (não Maria), 13/07/1800.
+
+São despromovidos 3:
+
+- Rita (m0121-e-02; não Vitória), filha de José P[...]? (não Martins) e Maria Gonçalves, 04/05/1800: o apelido do pai («Pires»? «Roiz»?) está sob a tinta transpassada.
+- António (m0121-d-01), filho de José Marques e Luísa Gonçalves: santos óleos a 21/06/1800; na margem, «foi batizado em casa por estar em perigo de vida», sem data nem ministro. Antes, este id tinha a leitura da Maria seguinte.
+- Maria (m0121-d-02), filha de José Carvalho e Luísa Nunes: «Em o mesmo dia acima», com remissão a um termo de santos óleos pendente. Antes, este id tinha a leitura misturada «Francisca».
+
+É acrescentado 1, pendente:
+
+- Manuel (m0121-d-03), filho de Manuel Dias e Maria Carrilha, 28/06/1800: nome e pais sob tinta transpassada no corpo; só a margem, no topo de m0122, os dá por inteiro.
+
+Continuam pendentes 6, com leitura nova:
+
+- Maria (m0119-d-01), 21/02/1800: filiação sob tinta transpassada muito forte.
+- Leonardo (m0120-e-01): dia, mês e pais cobertos; batizado por outro padre com licença do cura.
+- António? (m0120-e-02), filho de Pedro Garcia e Luísa de Oliveira?, o casal de m0082-d-01 e m0101-d-01 (sem fusão); Manuel Gonçalves Lucas, o «pai» da leitura anterior, é o padrinho.
+- Isabel (m0120-d-01), filha de Manuel Jorge e Maria Antónia (não Manuel Gonçalves Martins e Maria Jorge), abril de 1800, dia ilegível.
+- José (m0120-d-02; não Domingos), filho de Sebastião Gonçalves e Maria Martins (não João Nunes Garcia e Isabel Gonçalves Dias), 8 de abril? (ou maio?) de 1800, batizado por um padre Sebastião [...] com licença do cura.
+- José (m0121-e-01), abril? de 1800: quase todo sob tinta transpassada.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 

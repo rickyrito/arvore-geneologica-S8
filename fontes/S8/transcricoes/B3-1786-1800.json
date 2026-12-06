@@ -720,7 +720,7 @@
     {
       "imagem": "m0119",
       "lado": "esquerda",
-      "nota": "Topo conclui Maria da m0118; duas novas entradas na esquerda e uma na direita. Tinta transpassada impede leitura segura de várias filiações."
+      "nota": "Topo: conclusão do Domingos? de S8-B3-m0118-d-02 (padrinhos o capitão Manuel Alves e sua mulher Maria da Silva); duas novas entradas na esquerda e uma na direita. Tinta transpassada impede leitura segura de várias filiações."
     },
     {
       "imagem": "m0120",
@@ -730,12 +730,12 @@
     {
       "imagem": "m0121",
       "lado": "esquerda",
-      "nota": "Assentos de maio de 1800 fora da ordem cronológica; forte tinta transpassada."
+      "nota": "Forte tinta transpassada: o José (S8-B3-m0121-e-01), de abril? de 1800, quase não se lê; a Rita (S8-B3-m0121-e-02) é de 4 de maio de 1800. A direita tem três termos, não dois: António (santos óleos, 21/06/1800), Maria («Em o mesmo dia acima») e Manuel (28/06/1800, S8-B3-m0121-d-03, acrescentado em 06/12/2026)."
     },
     {
       "imagem": "m0122",
       "lado": "esquerda",
-      "nota": "Imagem final mostra só uma página: topo conclui Francisca da m0121; duas novas entradas, Maria e Manuel. Não existe m0123 neste livro; o final de Manuel está encoberto e não se observa fecho legível."
+      "nota": "Imagem final mostra só uma página: topo conclui o Manuel de 28 de junho, S8-B3-m0121-d-03, com a margem dele («M.el / de M.el / Dias / e de / M.a Ca-/rrilha») e os padrinhos; duas novas entradas, Maria e Manuel. Não existe m0123 neste livro; o final de Manuel está encoberto e não se observa fecho legível."
     }
   ],
   "assentos": [
@@ -8645,13 +8645,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Camilo, nove de fevereiro de 1800 provável; Manuel Pires com complemento de Vieira e mãe fortemente encoberta.",
-      "duvidas": [
-        "Complemento paterno e nome materno não recuperados com segurança."
-      ],
-      "leitura_anterior": "Camilo, filho/a de Manuel Pires [de Vieira?] e [ilegível]. Batismo aparentemente 09/02/1800. Nome e complementos dos pais carecem de conferência. Avós e padrinhos muito afetados por tinta transpassada.",
-      "nota_revisao": "21/11/2026: Camilo, nove de fevereiro de 1800 provável; Manuel Pires com complemento de Vieira e mãe fortemente encoberta."
+      "estado": "confirmado",
+      "leitura_anterior": "Camilo, nove de fevereiro de 1800 provável; Manuel Pires com complemento de Vieira e mãe fortemente encoberta.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Paulo",
+        "sexo": "M"
+      },
+      "pai": "Manuel Rodrigues Penha",
+      "mae": "Joaquina Nunes",
+      "data_batismo": "09/02/1800",
+      "excerto": "«Aos nove dias do mez de Fe-/vereiro de mil e oito Centos annos / Battizei Solemnemente a Paulo / filho legitimo de Manoel Ro-/drigues Penha e de Joaquina / Nunes neto paterno de [...] / Rodrigues Penha e de Ma-/ria Martins [...] materno de / João [...] e de [...] Rodrigues / natural da Nave [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. Margem «Paulo / de M.el / Roiz Pe-/nha e / de Joa-/quina / Nunes». A criança é Paulo, não Camilo, e os pais Manuel Rodrigues Penha e Joaquina Nunes, não Manuel Pires [de Vieira]; a tinta transpassada passa sobre o termo, mas o nome, os pais e a data leem-se. Padrinhos [...] e sua mulher Maria Fernandes [...], desta freguesia. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Camilo, 9 de fevereiro de 1800 provável, filho de Manuel Pires [de Vieira].",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0119-e-02",
@@ -8659,13 +8665,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria, vinte de fevereiro de 1800 provável; Sebastião Gonçalves e Maria Gonçalves na filiação, continua no topo da direita.",
-      "duvidas": [
-        "Complementos e data encobertos; não confirmar os nomes truncados."
-      ],
-      "leitura_anterior": "Maria, filho/a de Sebastião Gonçalves e Maria Gonçalves. Data inicial aparentemente 20/02/1800; nomes e complementos encobertos. Continua no topo direito.",
-      "nota_revisao": "21/11/2026: Maria, vinte de fevereiro de 1800 provável; Sebastião Gonçalves e Maria Gonçalves na filiação, continua no topo da direita."
+      "estado": "confirmado",
+      "leitura_anterior": "Maria, vinte de fevereiro de 1800 provável; Sebastião Gonçalves e Maria Gonçalves na filiação, continua no topo da direita.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Carvalho",
+      "mae": "Maria Gonçalves",
+      "data_batismo": "11/02/1800",
+      "excerto": "«Aos onze dias do mez de Fe-/vereiro de mil e oito Centos / annos Battizei Solemnemen-/te a Maria filha legitima / de Jozé Carvalho e de sua m.er / Maria gonçalves neta [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. Margem «M.a / de Jozé / Carv.o e / de M.a / Gon.es». O dia é 11 («onle»), não 20, e os pais José Carvalho e Maria Gonçalves, não Sebastião Gonçalves e Maria Gonçalves. O termo acaba no topo de m0119 direita, sob tinta transpassada forte: avós e padrinhos não se leem com segurança. Homónimo do pai de S8-B3-m0121-d-02, casado com Luísa Nunes (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, 20 de fevereiro de 1800 provável, filha de Sebastião Gonçalves e Maria Gonçalves.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0119-d-01",
@@ -8674,12 +8686,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria; abertura parece vinte e um de fevereiro de 1800. Filiação central não recuperável com segurança pela tinta transpassada.",
+      "leitura_parcial": "Maria (margem «M.a / de / M.[...] / [...] / e de M.a [...]», sob tinta transpassada). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos vinte e hum dias do mez / de Fevereiro de mil e oito Cen-/tos Battizei Solemnemente a Ma-/ria filha legitima de [...]», com a filiação, os avós e os padrinhos sob tinta transpassada muito forte. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, 21 de fevereiro de 1800 provável, com a filiação não recuperável.",
+      "leitura_anterior": "Maria; abertura parece vinte e um de fevereiro de 1800. Filiação central não recuperável com segurança pela tinta transpassada.",
       "duvidas": [
-        "Dia e nomes parentais permanecem inseguros."
+        "Filiação sob tinta transpassada muito forte, no corpo e na margem."
       ],
-      "leitura_anterior": "Maria, filho/a de [ilegível] e [ilegível]. Data inicial aparentemente 21/02/1800. Filiação e texto central gravemente encobertos por tinta transpassada.",
-      "nota_revisao": "21/11/2026: Maria; abertura parece vinte e um de fevereiro de 1800. Filiação central não recuperável com segurança pela tinta transpassada."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0120-e-01",
@@ -8688,12 +8700,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Leonardo; abertura de março de 1800 provável. Manuel Gonçalves Martins e Maria Luís são hipóteses na filiação coberta.",
+      "leitura_parcial": "Leonardo (margem «Leonardo / de M.el / [...]», o resto sob tinta transpassada). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos [...] dias do mez de / [...] de mil e oito Centos / Battizou Solemnemente de / minha Licença o Reverendo / [...] a Leonardo / filho legitimo de Manoel [...]», com a filiação, os avós e os padrinhos quase todos sob tinta transpassada. Batizou outro padre, com licença do cura. O dia, o mês e os pais (Manuel Gonçalves Martins e Maria Luís, na leitura anterior) não se leem com segurança. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Leonardo, março de 1800 provável, com Manuel Gonçalves Martins e Maria Luís como hipóteses.",
+      "leitura_anterior": "Leonardo; abertura de março de 1800 provável. Manuel Gonçalves Martins e Maria Luís são hipóteses na filiação coberta.",
       "duvidas": [
-        "Data e filiação completa ainda não resolvidas; não integrar pela margem."
+        "Dia, mês e filiação sob tinta transpassada muito forte."
       ],
-      "leitura_anterior": "Leonardo, filho/a de Manuel Gonçalves Martins e Maria Luís. Data inicial aparentemente 04/03/1800. Filiação difícil de fixar. Avós paternos Domingos [...], maternos Luís Lourenço e Maria Jorge, provisório.",
-      "nota_revisao": "21/11/2026: Leonardo; abertura de março de 1800 provável. Manuel Gonçalves Martins e Maria Luís são hipóteses na filiação coberta."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0120-e-02",
@@ -8702,12 +8714,13 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "António; abertura de março de 1800, Manuel Gonçalves Lucas e Joana Fernandes prováveis.",
+      "leitura_parcial": "António? (margem «Ant.o / [...] / P.o garlia? / e de Luiza / de Oli-/veira»?). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos dôle? dias do mez de A[bril]? / de mil e oito Centos Ba-/ttizei Solemnemente a An-/tonio? filho legitimo de Pe-/dro garlia e de Luiza de / Oliveira neto paterno de Jozé / garlia [...] foraõ padrinhos Manoel gon-/çalves Lucas e sua m.er Izabel / garlia desta dita freguezia [...]». Os pais parecem ser Pedro Garcia e Luísa de Oliveira, o casal de S8-B3-m0082-d-01 e S8-B3-m0101-d-01 (sem fusão); Manuel Gonçalves Lucas, o pai da leitura anterior, é o padrinho. A tinta transpassada cobre o nome da criança, o dia e o mês. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como António, março de 1800, filho provável de Manuel Gonçalves Lucas e Joana Fernandes.",
+      "leitura_anterior": "António; abertura de março de 1800, Manuel Gonçalves Lucas e Joana Fernandes prováveis.",
       "duvidas": [
-        "Dia, complementos e filiação ainda encobertos; sem confirmação."
+        "Nome da criança, dia e mês sob tinta transpassada.",
+        "Filiação («Pedro garlia e Luiza de Oliveira») lida com dúvida."
       ],
-      "leitura_anterior": "António, filho/a de Manuel Gonçalves Lucas e Joana Fernandes. Data inicial aparentemente 10/03/1800; filiação e complementos a conferir, tinta transpassada.",
-      "nota_revisao": "21/11/2026: António; abertura de março de 1800, Manuel Gonçalves Lucas e Joana Fernandes prováveis."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0120-d-01",
@@ -8716,12 +8729,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Isabel, abertura de abril de 1800 provável; Manuel Gonçalves Martins e Maria Jorge na filiação, com larga sobreposição.",
+      "leitura_parcial": "Isabel (margem «Iza-/bel / de M.el / Jorge / [...] / Anto-/nia»?). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos [...] dias do mez / de Abril de mil e oito Centos / Battizei Solemnemente a Iza-/bel filha legitima de Ma-/noel Jorge e de Maria An-/tonia neta paterna de [...]», com o resto sob tinta transpassada. A mãe é Maria Antónia, não Maria Jorge, e o pai Manuel Jorge, não Manuel Gonçalves Martins; o dia não se lê. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Isabel, abril de 1800 provável, filha de Manuel Gonçalves Martins e Maria Jorge.",
+      "leitura_anterior": "Isabel, abertura de abril de 1800 provável; Manuel Gonçalves Martins e Maria Jorge na filiação, com larga sobreposição.",
       "duvidas": [
-        "Dia e nomes parentais completos não seguros."
+        "Dia do batismo sob tinta transpassada."
       ],
-      "leitura_anterior": "Isabel, filho/a de Manuel Gonçalves Martins e Maria Jorge. Data inicial aparentemente 10/04/1800; parte da filiação encoberta. Avós maternos Manuel Jorge Lobão e Maria Gonçalves, provisório.",
-      "nota_revisao": "21/11/2026: Isabel, abertura de abril de 1800 provável; Manuel Gonçalves Martins e Maria Jorge na filiação, com larga sobreposição."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0120-d-02",
@@ -8730,12 +8743,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Domingos, abertura vinte de abril de 1800 provável; João Nunes Garcia e Isabel Gonçalves Dias parecem na filiação.",
+      "leitura_parcial": "José (margem «Jozé / de Se-/bastião / G.lz / e de M.a / M.rz»; mais abaixo, uma nota ilegível sobre os avós). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos outo dias do mez de A[bril]? / de mil e oito Centos Battizou / Solemnemente de minha li-/cença o Padre Sebastião [...] / [...] a Jozé filho / legitimo de Sebastião gonçalves / e de sua m.er Maria Martins / neto paterno de Domingos gonçal-/ves [...] e de Maria Nunes materno de / [...] Martins [...] e de Brizida / Martins todos desta freg.a foraõ / padrinhos Jozé gonçalves de / Ambrozio e sua m.er Izabel Mar-/tins desta m.ma freg.a [...]», assinado «27 do mez». Os pais são Sebastião Gonçalves e Maria Martins, não João Nunes Garcia e Isabel Gonçalves Dias, e a criança José, não Domingos; o mês (abril? maio?) não se lê com segurança. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Domingos, 20 de abril de 1800 provável, filho de João Nunes Garcia e Isabel Gonçalves Dias.",
+      "leitura_anterior": "Domingos, abertura vinte de abril de 1800 provável; João Nunes Garcia e Isabel Gonçalves Dias parecem na filiação.",
       "duvidas": [
-        "Nomes completos e data ainda sujeitos a sobreposição de tinta."
+        "Mês do batismo inseguro sob a tinta transpassada (abril? maio?)."
       ],
-      "leitura_anterior": "Domingos, filho/a de João Nunes Garcia e Isabel Gonçalves Dias. Data inicial aparentemente 20/04/1800; conferir nomes dos pais, encobertos. Avós paternos Domingos Gonçalves e Maria Jorge; maternos Manuel [...], leitura provisória.",
-      "nota_revisao": "21/11/2026: Domingos, abertura vinte de abril de 1800 provável; João Nunes Garcia e Isabel Gonçalves Dias parecem na filiação."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0121-e-01",
@@ -8744,12 +8757,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "José, abertura de maio de 1800; nomes parentais quase integralmente cobertos.",
+      "leitura_parcial": "José (margem «Jozé / f.o de / Jozé / [...]», o resto sob tinta transpassada). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos [...] dias do mez de / A[bril]? de mil e oito Centos / Battizou Solemnemente de / minha Licença o Padre Se-/bastião [...] a Jozé / filho legitimo de Jozé [...]», e o resto sob tinta transpassada muito forte. Batizou, com licença do cura, um padre Sebastião [...], talvez o de S8-B3-m0120-d-02. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como José, maio de 1800, com os nomes dos pais cobertos.",
+      "leitura_anterior": "José, abertura de maio de 1800; nomes parentais quase integralmente cobertos.",
       "duvidas": [
-        "Filiação e dia não resolvidos; não preencher a partir da leitura marginal."
+        "Tinta transpassada sobre quase todo o termo: dia, mês e filiação inseguros."
       ],
-      "leitura_anterior": "José, filho/a de Manuel Gonçalves [Tre... ?] e Maria [...]. Data inicial aparentemente 15/05/1800. Nomes parentais e parte da data fortemente encobertos; não integrar na árvore.",
-      "nota_revisao": "21/11/2026: José, abertura de maio de 1800; nomes parentais quase integralmente cobertos."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0121-e-02",
@@ -8757,19 +8770,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Vitória",
-        "sexo": "F"
-      },
-      "pai": "José Martins",
-      "mae": "Maria Gonçalves",
-      "data_batismo": "04/05/1800",
-      "leitura_anterior": "Vitória, filho/a de José Martins e Maria Gonçalves. Batismo em 04/05/1800. Avós paternos Manuel João e Brízida Gonçalves, maternos Domingos Dias e Maria Gonçalves; leitura provisória. Data anterior ao assento precedente, conservar como escrita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Vitória; pai José Martins; mãe Maria Gonçalves; batismo 04/05/1800.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Data escrita de 04/05/1800 conservada apesar da posição após outro assento de maio."
+      "estado": "pendente",
+      "leitura_parcial": "Rita (margem «Ritta / de J.e [...] / e M.a / Gon.s», com a dobra a cortar o apelido do pai). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos quatro dias do mez de Mayo de / mil e oito Centos Battizei Solem-/nemente a Ritta filha legitima / de Jozé P[...]? e de sua molher Ma-/ria gonçalves neta paterna de / [...] e de Rita Roballa / materna de Domingos Lopes e de / Maria gonçalves todos naturaes des-/ta freguezia foraõ padrinhos / Jozé Roballo e sua m.er Maria / Fernandes desta mesma freg.a [...]». A criança é Rita, não Vitória; o apelido do pai («Pires»? «Roiz»?) está sob a tinta transpassada e não é seguro, e não é «Martins». Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Vitória, filha de José Martins e Maria Gonçalves, 04/05/1800.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Vitória, batismo 04/05/1800, filho(a) de José Martins e Maria Gonçalves.",
+      "duvidas": [
+        "Apelido do pai inseguro sob a tinta transpassada («Pires»? «Roiz»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0121-d-01",
@@ -8777,19 +8784,13 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "José Gonçalves",
-      "mae": "Maria Antunes",
-      "data_batismo": "04/05/1800",
-      "leitura_anterior": "Maria, filho/a de José Gonçalves e Maria Antunes. Batismo em 04/05/1800. Data por referência 'no mesmo dia'. Avós paternos José Nunes e Antónia, maternos Domingos Nunes e Maria Antunes; leitura provisória. Padrinhos Manuel Fernandes e Manuel Nunes, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves; mãe Maria Antunes; batismo 04/05/1800.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Referência 'no mesmo dia' remetida ao assento de Vitória, 04/05/1800."
+      "estado": "pendente",
+      "leitura_parcial": "António (margem «Ant.o / de Jozé / Mar-/ques e / de Luiza / Gon.s»; mais abaixo «foi Bat-/tizado em / Caza por es-/tar em perigo / de vida»). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos vinte e hum dias do mez de / Junho de mil e oito Centos puz / os Santos oleos a Antonio filho / legitimo de Jozé Marques e de / sua m.er Luiza Gonçalves neto / paterno de Manoel Marques e / de [...] Martins materno de João / Baptista Affonso e de Maria / gonçalves todos desta fregue-/zia [...]», assinado «23 do mez». O termo do António não estava inventariado: até 06/12/2026, este id guardava a leitura do termo seguinte, a Maria «Em o mesmo dia acima» (agora S8-B3-m0121-d-02), e os nomes do António (José e Manuel Marques, Luísa Gonçalves) tinham passado para a leitura de S8-B3-m0121-d-02. O termo regista só a imposição dos santos óleos; o batismo em casa, por perigo de vida, não tem data nem, às vezes, ministro, e a data dos óleos não é a do batismo. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de José Gonçalves e Maria Antunes, 04/05/1800 (leitura do termo seguinte).",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 04/05/1800, filho(a) de José Gonçalves e Maria Antunes.",
+      "duvidas": [
+        "Termo só de santos óleos (21/06/1800); o batismo em casa não tem data nem ministro."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0121-d-02",
@@ -8797,19 +8798,26 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Francisca",
-        "sexo": "F"
-      },
-      "pai": "António Lopes",
-      "mae": "Luísa Gonçalves",
-      "data_batismo": "20/06/1800",
-      "leitura_anterior": "Francisca, filho/a de António Lopes e Luísa Gonçalves. Batismo em 20/06/1800. Avós paternos Manuel Marques e [...]; maternos António Martins e Rosa [...], provisório. Continua na m0122.",
-      "excerto": "Leitura normalizada dos campos essenciais: Francisca; pai António Lopes; mãe Luísa Gonçalves; batismo 20/06/1800.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «M.a / de J.e / Carv.o / e de / Luiza / Nunes»). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Em o mesmo dia acima dito Battizei / Solemnemente a Maria / filha legitima de Jozé Carvalho / e de sua m.er Luiza Nunes neta / paterna de Manoel Carvalho e de / [...] Antunes e materna de / Domingos Nunes e de Maria Nunes / [...] foraõ padrinhos Manoel Fer-/nandes Claro e sua m.er Maria [...] / desta freg.a [...]», assinado «23 de Junho de 1800». Os pais são José Carvalho e Luísa Nunes. A data é a do termo anterior, S8-B3-m0121-d-01, que regista só santos óleos e está pendente. Até 06/12/2026, este id guardava a leitura do termo de 28 de junho (agora S8-B3-m0121-d-03), lido como Francisca, filha de António Lopes e Luísa Gonçalves, com nomes do termo do António; a leitura desta Maria estava em S8-B3-m0121-d-01. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Francisca, filha de António Lopes e Luísa Gonçalves, 20/06/1800 (leitura misturada de dois termos).",
+      "leitura_anterior": "Publicado até 06/12/2026 como Francisca, batismo 20/06/1800, filho(a) de António Lopes e Luísa Gonçalves.",
+      "duvidas": [
+        "Data só por remissão («Em o mesmo dia acima») a um termo de santos óleos pendente, S8-B3-m0121-d-01 (21/06/1800)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-B3-m0121-d-03",
+      "imagem": "m0121",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "leitura_parcial": "Manuel (margem no topo de m0122: «M.el / de M.el / Dias / e de / M.a Ca-/rrilha»; em m0121, só uma cruz, sem data de óbito). Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. «Aos vinte e outo dias do mez de / Junho de mil e oito Centos Battizei / Solemnemente a Manoel filho le-/gitimo de Manoel Dias e de Maria / Carrilha neto paterno de Sebastião Dias e / de Maria [...] materno de Jozé / Carrilho e de Vitoria Martins foraõ // padrinhos Manoel solteiro e sua / irmã Luiza solteira filhos / de Jozé Carrilho e da Vitoria Martins / todos naturaes desta freg.a [...]». Termo antes não inventariado: a leitura anterior de S8-B3-m0121-d-02 (Francisca, «continua na m0122») misturava-o com o termo do António. No corpo, a tinta transpassada passa sobre o nome da criança e os pais; a margem, no topo de m0122, dá-os por inteiro. Avós e padrinhos não criam ligações genealógicas.",
+      "duvidas": [
+        "Tinta transpassada sobre o nome da criança e a filiação no corpo; só a margem, no topo de m0122, os dá por inteiro."
+      ],
+      "nota_revisao": "06/12/2026: termo antes não inventariado, acrescentado na revisão integral; página e recortes ampliados lidos visualmente, sem OCR; pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0122-e-01",
@@ -8817,13 +8825,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria, dois de julho de 1800; Manuel Gonçalves com complemento Costeiro e Maria Fernandes Farinha. Imagem de página única consultada inteira; o termo encerra antes do batismo de Manuel.",
-      "duvidas": [
-        "Complemento paterno ainda inseguro, sem completar pela ascendência."
-      ],
-      "leitura_anterior": "Maria, filho/a de Manuel Gonçalves Costeiro e Maria Fernandes Farinha. Batismo em 02/07/1800. Conferir complemento do pai. Avós paternos Francisco Fernandes Farinha e Maria Jacinta Lopes Gonçalves; maternos Domingos Fernandes [...], provisório. Padrinhos Domingos Martins e sua mulher Catarina, provisório.",
-      "nota_revisao": "21/11/2026: Maria, dois de julho de 1800; Manuel Gonçalves com complemento Costeiro e Maria Fernandes Farinha. Imagem de página única consultada inteira; o termo encerra antes do batismo de Manuel."
+      "estado": "confirmado",
+      "leitura_anterior": "Maria, dois de julho de 1800; Manuel Gonçalves com complemento Costeiro e Maria Fernandes Farinha. Imagem de página única consultada inteira; o termo encerra antes do batismo de Manuel.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Manuel Fernandes Claro",
+      "mae": "Maria Fernandes Farinha",
+      "data_batismo": "12/07/1800",
+      "excerto": "«Aos dôle dias do mez de Julho de / mil e oito Centos Battizei Solemne-/mente a Maria filha legitima do / terceiro matrimonio da parte do pae / de Manoel Fernandes Claro e de Maria / Fernandes Farinha natural da / Penna garlia Bispado da Guarda / neta paterna de Francisco Fernandes / Claro e de Maria Solenta digo gonçal-/ves Solenta naturaes desta freg.a / e materna de Domingos Fernandes [...] / e de Izabel gonçalves [...] / naturaes da Penna garlia Bispado / da Guarda foraõ padrinhos Domingos / Martins e sua m.er Catharina Lopes / desta mesma freg.a [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. Margem «M.a / de / M.el / F.rz / Claro / e de / M.a / F.rz / Farinha»; mais abaixo, uma nota emenda a naturalidade dos avós maternos («[...] natural / de Pena / Garcia / Bispado / de Cas-/telo / Branco»?). O dia é 12 («dôle»), não 2, e o pai Manuel Fernandes Claro, no terceiro matrimónio, não Manuel Gonçalves Costeiro. O casal é o dos padrinhos de S8-B3-m0115-e-01 (sem fusão). Padrinhos Domingos Martins e sua mulher Catarina Lopes, desta freguesia. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, 2 de julho de 1800, filha de Manuel Gonçalves [Costeiro] e Maria Fernandes Farinha.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0122-e-02",
@@ -8831,13 +8845,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel, treze de julho de 1800; Domingos Pires Fernandes e Maria Garcia prováveis. Imagem única inteira: há fecho e assinatura no fundo, não corte automático em duas páginas nem ausência total de fecho.",
-      "duvidas": [
-        "Nome completo materno e parte dos campos essenciais ainda encobertos, sem imagem posterior que os esclareça."
-      ],
-      "leitura_anterior": "Manuel, filho/a de Domingos Pires Fernandes e Maria Garcia. Batismo em 13/07/1800. Avós paternos António Pires e Rosa [...]; maternos António [...] e Ana [...], provisório. Último assento fotografado, texto final encoberto e aparentemente truncado pela terminação do volume.",
-      "nota_revisao": "21/11/2026: Manuel, treze de julho de 1800; Domingos Pires Fernandes e Maria Garcia prováveis. Imagem única inteira: há fecho e assinatura no fundo, não corte automático em duas páginas nem ausência total de fecho."
+      "estado": "confirmado",
+      "leitura_anterior": "Manuel, treze de julho de 1800; Domingos Pires Fernandes e Maria Garcia prováveis. Imagem única inteira: há fecho e assinatura no fundo, não corte automático em duas páginas nem ausência total de fecho.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Domingos Fernandes",
+      "mae": "Luísa Garcia",
+      "data_batismo": "13/07/1800",
+      "excerto": "«Aos treze dias de Julho de mil e / Oito Centos Battizei Solemnemente / a Manoel filho legitimo de Domingos / Fernandes da Clara? e de Luiza gar-/lia neto paterno de Antonio Fer-/nandes [...] e de Maria [...] / materno de Antonio garlia e de / Anna [...] foraõ padrinhos / Manoel Martins e sua m.er / Roza Martins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Alex.e Fr.co Roiz» (Alexandre Francisco Rodrigues), que escreve o «z» alto, como um «l» («Jolé» por Jozé, «Luila» por Luiza, «onle» por onze, «dôle» por doze), e «garlia» por Garcia; a margem dá só o nome e a filiação, sem data. A placa do arquivo assinala tinta transpassada nestas folhas, muito forte em m0119–m0121. Margem «M.el / de D.os / F.rz / da Cla-/ra e de / Luiza / garcia». O pai é Domingos Fernandes, não Domingos Pires Fernandes, e a mãe Luísa Garcia («garlia»), não Maria Garcia; o complemento do pai («da Clara»?) não é seguro e fica de fora. É o último termo do livro digitalizado: a imagem acaba nos padrinhos, sem o fecho nem a assinatura. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Manuel, 13 de julho de 1800, filho de Domingos Pires Fernandes e Maria Garcia.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     }
   ],
   "revisoes": [
@@ -22082,6 +22102,264 @@
         }
       ],
       "observacoes": "Batismos de setembro de 1799 a janeiro de 1800 (m0116 esquerda, 1 a m0118 direita, 2), da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada forte em m0117 e m0118; 11 assentos. Dos 6 confirmados, 1 foi reconfirmado, 4 corrigidos e 1 despromovido; dos 5 pendentes, 1 foi promovido e 4 continuam pendentes, com leitura nova. Reconfirmada: Maria, filha de José Antunes e Maria Lourença. Corrigidos: Maria, filha de Luís Martins (não Garrido) e Bernarda (não Brízida) Gonçalves, 20 (não 21) de setembro, «no mesmo dia» da Teresa de m0115; Rita (não Vitória), filha de José Lourenço e Maria Vaz (não José Lourenço Nunes e Maria José); Pedro, filho de José Lourenço e Ângela Garcia (não Maria Lopes), 10/12/1799 (não 02/01/1800); Paulo, filho de José de Matos e Catarina Lourença (não Manuel de Melo e Catarina Dias), 1 (não 19) de janeiro de 1800. Promovido: Domingos (não José), filho de Domingos Gonçalves Lages e Maria Gonçalves Garcia, 27/10/1799, batizado pelo Reverendo José Gonçalves Lages, da Nave. Despromovida: Bárbara (não Brízida), filha de José Gonçalves e Rosária? Martins (não Domingos Luís Cardo e Maria Martins), 12 (não 7) de outubro, com o nome da mãe sob borrão. Pendentes com leitura nova: João, filho de João Garcia e Maria Martins Mansa, de santos óleos; Joaquim?, 1 de novembro de 1799?, quase todo sob tinta transpassada; Vitória, filha de Luís Lourenço e Luísa Martins, 23/11/1799, com o nome coberto no corpo; Domingos?, filho de José Gonçalves, 21/01/1800, com a mãe ilegível. Seguem-se os batismos de 1800, a partir de m0119 esquerda."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0119",
+        "m0120",
+        "m0121",
+        "m0122"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1800 (m0119–m0122): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 4, corrigidos 0, despromovidos 3, reconfirmados 0, pendentes revistos 6, notas ajustadas 0, termos antes não inventariados acrescentados 1.",
+      "assentos_revistos": [
+        "S8-B3-m0119-e-01",
+        "S8-B3-m0119-e-02",
+        "S8-B3-m0119-d-01",
+        "S8-B3-m0120-e-01",
+        "S8-B3-m0120-e-02",
+        "S8-B3-m0120-d-01",
+        "S8-B3-m0120-d-02",
+        "S8-B3-m0121-e-01",
+        "S8-B3-m0121-e-02",
+        "S8-B3-m0121-d-01",
+        "S8-B3-m0121-d-02",
+        "S8-B3-m0122-e-01",
+        "S8-B3-m0122-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-B3-m0119-e-01",
+        "S8-B3-m0119-e-02",
+        "S8-B3-m0119-d-01",
+        "S8-B3-m0120-e-01",
+        "S8-B3-m0120-e-02",
+        "S8-B3-m0120-d-01",
+        "S8-B3-m0120-d-02",
+        "S8-B3-m0121-e-01",
+        "S8-B3-m0121-e-02",
+        "S8-B3-m0121-d-01",
+        "S8-B3-m0121-d-02",
+        "S8-B3-m0122-e-01",
+        "S8-B3-m0122-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-B3-m0119-e-01",
+        "S8-B3-m0119-e-02",
+        "S8-B3-m0122-e-01",
+        "S8-B3-m0122-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [
+        "S8-B3-m0121-e-02",
+        "S8-B3-m0121-d-01",
+        "S8-B3-m0121-d-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B3-m0119-e-01",
+          "imagem": "m0119",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Camilo, nove de fevereiro de 1800 provável; Manuel Pires com complemento de Vieira e mãe fortemente encoberta.",
+          "duvidas": [
+            "Complemento paterno e nome materno não recuperados com segurança."
+          ],
+          "leitura_anterior": "Camilo, filho/a de Manuel Pires [de Vieira?] e [ilegível]. Batismo aparentemente 09/02/1800. Nome e complementos dos pais carecem de conferência. Avós e padrinhos muito afetados por tinta transpassada.",
+          "nota_revisao": "21/11/2026: Camilo, nove de fevereiro de 1800 provável; Manuel Pires com complemento de Vieira e mãe fortemente encoberta."
+        },
+        {
+          "id": "S8-B3-m0119-e-02",
+          "imagem": "m0119",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, vinte de fevereiro de 1800 provável; Sebastião Gonçalves e Maria Gonçalves na filiação, continua no topo da direita.",
+          "duvidas": [
+            "Complementos e data encobertos; não confirmar os nomes truncados."
+          ],
+          "leitura_anterior": "Maria, filho/a de Sebastião Gonçalves e Maria Gonçalves. Data inicial aparentemente 20/02/1800; nomes e complementos encobertos. Continua no topo direito.",
+          "nota_revisao": "21/11/2026: Maria, vinte de fevereiro de 1800 provável; Sebastião Gonçalves e Maria Gonçalves na filiação, continua no topo da direita."
+        },
+        {
+          "id": "S8-B3-m0119-d-01",
+          "imagem": "m0119",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; abertura parece vinte e um de fevereiro de 1800. Filiação central não recuperável com segurança pela tinta transpassada.",
+          "duvidas": [
+            "Dia e nomes parentais permanecem inseguros."
+          ],
+          "leitura_anterior": "Maria, filho/a de [ilegível] e [ilegível]. Data inicial aparentemente 21/02/1800. Filiação e texto central gravemente encobertos por tinta transpassada.",
+          "nota_revisao": "21/11/2026: Maria; abertura parece vinte e um de fevereiro de 1800. Filiação central não recuperável com segurança pela tinta transpassada."
+        },
+        {
+          "id": "S8-B3-m0120-e-01",
+          "imagem": "m0120",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Leonardo; abertura de março de 1800 provável. Manuel Gonçalves Martins e Maria Luís são hipóteses na filiação coberta.",
+          "duvidas": [
+            "Data e filiação completa ainda não resolvidas; não integrar pela margem."
+          ],
+          "leitura_anterior": "Leonardo, filho/a de Manuel Gonçalves Martins e Maria Luís. Data inicial aparentemente 04/03/1800. Filiação difícil de fixar. Avós paternos Domingos [...], maternos Luís Lourenço e Maria Jorge, provisório.",
+          "nota_revisao": "21/11/2026: Leonardo; abertura de março de 1800 provável. Manuel Gonçalves Martins e Maria Luís são hipóteses na filiação coberta."
+        },
+        {
+          "id": "S8-B3-m0120-e-02",
+          "imagem": "m0120",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "António; abertura de março de 1800, Manuel Gonçalves Lucas e Joana Fernandes prováveis.",
+          "duvidas": [
+            "Dia, complementos e filiação ainda encobertos; sem confirmação."
+          ],
+          "leitura_anterior": "António, filho/a de Manuel Gonçalves Lucas e Joana Fernandes. Data inicial aparentemente 10/03/1800; filiação e complementos a conferir, tinta transpassada.",
+          "nota_revisao": "21/11/2026: António; abertura de março de 1800, Manuel Gonçalves Lucas e Joana Fernandes prováveis."
+        },
+        {
+          "id": "S8-B3-m0120-d-01",
+          "imagem": "m0120",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Isabel, abertura de abril de 1800 provável; Manuel Gonçalves Martins e Maria Jorge na filiação, com larga sobreposição.",
+          "duvidas": [
+            "Dia e nomes parentais completos não seguros."
+          ],
+          "leitura_anterior": "Isabel, filho/a de Manuel Gonçalves Martins e Maria Jorge. Data inicial aparentemente 10/04/1800; parte da filiação encoberta. Avós maternos Manuel Jorge Lobão e Maria Gonçalves, provisório.",
+          "nota_revisao": "21/11/2026: Isabel, abertura de abril de 1800 provável; Manuel Gonçalves Martins e Maria Jorge na filiação, com larga sobreposição."
+        },
+        {
+          "id": "S8-B3-m0120-d-02",
+          "imagem": "m0120",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Domingos, abertura vinte de abril de 1800 provável; João Nunes Garcia e Isabel Gonçalves Dias parecem na filiação.",
+          "duvidas": [
+            "Nomes completos e data ainda sujeitos a sobreposição de tinta."
+          ],
+          "leitura_anterior": "Domingos, filho/a de João Nunes Garcia e Isabel Gonçalves Dias. Data inicial aparentemente 20/04/1800; conferir nomes dos pais, encobertos. Avós paternos Domingos Gonçalves e Maria Jorge; maternos Manuel [...], leitura provisória.",
+          "nota_revisao": "21/11/2026: Domingos, abertura vinte de abril de 1800 provável; João Nunes Garcia e Isabel Gonçalves Dias parecem na filiação."
+        },
+        {
+          "id": "S8-B3-m0121-e-01",
+          "imagem": "m0121",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, abertura de maio de 1800; nomes parentais quase integralmente cobertos.",
+          "duvidas": [
+            "Filiação e dia não resolvidos; não preencher a partir da leitura marginal."
+          ],
+          "leitura_anterior": "José, filho/a de Manuel Gonçalves [Tre... ?] e Maria [...]. Data inicial aparentemente 15/05/1800. Nomes parentais e parte da data fortemente encobertos; não integrar na árvore.",
+          "nota_revisao": "21/11/2026: José, abertura de maio de 1800; nomes parentais quase integralmente cobertos."
+        },
+        {
+          "id": "S8-B3-m0121-e-02",
+          "imagem": "m0121",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Vitória",
+            "sexo": "F"
+          },
+          "pai": "José Martins",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "04/05/1800",
+          "leitura_anterior": "Vitória, filho/a de José Martins e Maria Gonçalves. Batismo em 04/05/1800. Avós paternos Manuel João e Brízida Gonçalves, maternos Domingos Dias e Maria Gonçalves; leitura provisória. Data anterior ao assento precedente, conservar como escrita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Vitória; pai José Martins; mãe Maria Gonçalves; batismo 04/05/1800.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Data escrita de 04/05/1800 conservada apesar da posição após outro assento de maio."
+        },
+        {
+          "id": "S8-B3-m0121-d-01",
+          "imagem": "m0121",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "José Gonçalves",
+          "mae": "Maria Antunes",
+          "data_batismo": "04/05/1800",
+          "leitura_anterior": "Maria, filho/a de José Gonçalves e Maria Antunes. Batismo em 04/05/1800. Data por referência 'no mesmo dia'. Avós paternos José Nunes e Antónia, maternos Domingos Nunes e Maria Antunes; leitura provisória. Padrinhos Manuel Fernandes e Manuel Nunes, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves; mãe Maria Antunes; batismo 04/05/1800.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Referência 'no mesmo dia' remetida ao assento de Vitória, 04/05/1800."
+        },
+        {
+          "id": "S8-B3-m0121-d-02",
+          "imagem": "m0121",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Francisca",
+            "sexo": "F"
+          },
+          "pai": "António Lopes",
+          "mae": "Luísa Gonçalves",
+          "data_batismo": "20/06/1800",
+          "leitura_anterior": "Francisca, filho/a de António Lopes e Luísa Gonçalves. Batismo em 20/06/1800. Avós paternos Manuel Marques e [...]; maternos António Martins e Rosa [...], provisório. Continua na m0122.",
+          "excerto": "Leitura normalizada dos campos essenciais: Francisca; pai António Lopes; mãe Luísa Gonçalves; batismo 20/06/1800.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0122-e-01",
+          "imagem": "m0122",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, dois de julho de 1800; Manuel Gonçalves com complemento Costeiro e Maria Fernandes Farinha. Imagem de página única consultada inteira; o termo encerra antes do batismo de Manuel.",
+          "duvidas": [
+            "Complemento paterno ainda inseguro, sem completar pela ascendência."
+          ],
+          "leitura_anterior": "Maria, filho/a de Manuel Gonçalves Costeiro e Maria Fernandes Farinha. Batismo em 02/07/1800. Conferir complemento do pai. Avós paternos Francisco Fernandes Farinha e Maria Jacinta Lopes Gonçalves; maternos Domingos Fernandes [...], provisório. Padrinhos Domingos Martins e sua mulher Catarina, provisório.",
+          "nota_revisao": "21/11/2026: Maria, dois de julho de 1800; Manuel Gonçalves com complemento Costeiro e Maria Fernandes Farinha. Imagem de página única consultada inteira; o termo encerra antes do batismo de Manuel."
+        },
+        {
+          "id": "S8-B3-m0122-e-02",
+          "imagem": "m0122",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, treze de julho de 1800; Domingos Pires Fernandes e Maria Garcia prováveis. Imagem única inteira: há fecho e assinatura no fundo, não corte automático em duas páginas nem ausência total de fecho.",
+          "duvidas": [
+            "Nome completo materno e parte dos campos essenciais ainda encobertos, sem imagem posterior que os esclareça."
+          ],
+          "leitura_anterior": "Manuel, filho/a de Domingos Pires Fernandes e Maria Garcia. Batismo em 13/07/1800. Avós paternos António Pires e Rosa [...]; maternos António [...] e Ana [...], provisório. Último assento fotografado, texto final encoberto e aparentemente truncado pela terminação do volume.",
+          "nota_revisao": "21/11/2026: Manuel, treze de julho de 1800; Domingos Pires Fernandes e Maria Garcia prováveis. Imagem única inteira: há fecho e assinatura no fundo, não corte automático em duas páginas nem ausência total de fecho."
+        }
+      ],
+      "assentos_novos": [
+        "S8-B3-m0121-d-03"
+      ],
+      "observacoes": "Batismos de fevereiro a julho de 1800 (m0119 esquerda, 1 a m0122, 2), da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada muito forte em m0119–m0121; fim do livro digitalizado. 13 assentos inventariados e 1 acrescentado. Promovidos 4: Paulo (não Camilo), filho de Manuel Rodrigues Penha e Joaquina Nunes, 09/02/1800; Maria, filha de José Carvalho e Maria Gonçalves, 11/02/1800; Maria, filha de Manuel Fernandes Claro e Maria Fernandes Farinha, 12/07/1800 (não 2); Manuel, filho de Domingos Fernandes e Luísa Garcia, 13/07/1800. Despromovidos 3: Rita (não Vitória), filha de José P[...]? e Maria Gonçalves, 04/05/1800, com o apelido do pai inseguro; e os dois primeiros termos de m0121 direita, cujas leituras estavam trocadas e misturadas: António, filho de José Marques e Luísa Gonçalves, de santos óleos (21/06/1800), e Maria, filha de José Carvalho e Luísa Nunes, «Em o mesmo dia acima». Acrescentado, pendente: Manuel, filho de Manuel Dias e Maria Carrilha, 28/06/1800 (S8-B3-m0121-d-03), termo antes não inventariado. Pendentes com leitura nova 6: Maria, 21/02/1800, com a filiação coberta; Leonardo; António?, filho de Pedro Garcia e Luísa de Oliveira?; Isabel, filha de Manuel Jorge e Maria Antónia; José, filho de Sebastião Gonçalves e Maria Martins; José, abril? de 1800. Fica concluída a revisão integral do B3; segue-se o B4."
     }
   ],
   "revisto_em": "2026-12-06"
