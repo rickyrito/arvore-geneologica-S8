@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **228 confirmadas e 737 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **226 confirmadas e 739 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1704, a partir de m0056 esquerda, 1.** O m0055 direita, 4 (Maria, dezembro de 1703) é o último batismo de 1703 e já foi revisto.
+**Retomar nos batismos de 1705, a partir de m0062 esquerda, 1.** O m0061 direita, 4 (Ana, com o ano sob um borrão) foi revisto no lote de 1704 e ficou pendente; não se inferiu 1705 pela posição.
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1703: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0055 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, e em 1703 o padre João Rodrigues.
+- Escrivão de 1692–1704: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0061 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, em 1703 o padre João Rodrigues, e em 1704 os padres Manuel Fernandes e Manuel Rodrigues («Lima»?, de Aldeia Velha).
 
 ## Resultados por ano
 
@@ -43,6 +43,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1701 | m0040 d – m0045 d | 35 | 4 | 3 | 4 | 7/28 |
 | 1702 | m0045 d – m0052 e | 43 | 2 | 0 | 4 | 3/40 |
 | 1703 | m0052 d – m0055 d | 26 | 2 | 0 | 2 | 3/23 |
+| 1704 | m0056 e – m0061 d | 43 | 0 | 0 | 2 | 1/42 |
 
 ### 1692
 
@@ -377,3 +378,19 @@ Dos 3 confirmados antes da revisão, só 1 se manteve. No alto de m0052 direita 
 - **Correções de leitura dos pendentes:** Luzia e não Lúcia (m0054 d-01); Leonor (margem «Leanor») e não Lourenço (m0054 d-02); a mãe de m0054 e-01 é Ana Pereira e não Joana Baptista; a de m0054 e-04 é Catarina Vicente e não Catarina Franco. O m0054 d-03 (Francisco, 31/07) é filho de Catarina Rodrigues, solteira, com o pai apenas «dito».
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +2 −2 assentos, 3 amostras, reciprocidade e carregamento duplo OK.
+
+### 1704
+
+Dos 3 confirmados antes da revisão, só 1 se manteve, e não houve promoções: a tinta transpassada cobre a filiação em quase todas as páginas (m0056–m0061). Batizam com licença os padres Manuel Fernandes e Manuel Rodrigues, que não são pais. O vigário escreve o ano «mil e setecentos e coatro annos».
+
+- **Reconfirmado:** m0060 e-04: António, 09/10 («nove», «Outubro» com uma mancha no meio da palavra), filho de António Pires e Maria Gonçalves, naturais dos Fóios, anexa à matriz da Nave do Sabugal, assistentes no Souto. O assento continua no alto de m0060 direita.
+- **Despromovidos:**
+  - m0057 d-03: Diogo, 19/06, filho de Diogo …, com o apelido sob um traço (Lourenço?), e de Isabel Fernandes, e não de José Fernandes.
+  - m0058 e-03: João, santos óleos de 26/07 depois de batismo em casa, filho de António Fernandes Cardoso?, de Manteigas, e de Isabel Antunes?, de Aldeia Velha, e não batismo de 20/07, filho de Francisco Fernandes.
+- **Pendentes com motivo concreto:**
+  - Santos óleos após batismo em casa (m0056 e-03, m0058 e-03, d-02, d-04, m0059 e-01, d-03). O m0059 e-01 (Lourenço) é filho de António Lourenço Velho e Ana Gonçalves, o casal de m0046 d-02 (1702); sem fusão.
+  - Nomes ou numerais sob tinta transpassada, borrão ou traço (m0056 e-01, e-02, e-04, d-01, d-02, d-03, d-04, m0057 e-01, e-02, e-03, e-04, d-01, d-02, d-03, m0058 e-01, e-02, d-01, d-03, m0059 e-02, e-03, d-01, d-02, m0060 e-01, e-02, e-03, d-01, d-02, d-03, m0061 e-01, e-02, e-03, e-04, d-01, d-02, d-03).
+  - O m0061 d-04 (Ana, filha de Sebastião Afonso e Isabel Gonçalves) tem a palavra do ano sob um borrão e o mês com duas leituras (Janeiro? Junho?); o ano não se infere pela posição depois de dezembro de 1704. O casal coincide com m0053 e-01 (1703); sem fusão.
+- **Correções de leitura dos pendentes:** o padre licenciado tinha sido tomado por pai em m0056 d-02 (Isabel, filha de Francisco Nabais); a criança de m0059 d-02 é Maria (margem «M.ª») e não Ana; m0061 e-04 é José (margem «Josep.»), filho de António Antunes, e não Teresa; a mãe de m0061 e-02 é Domingas …, e não Isabel Gonçalves; o pai de m0061 d-02 (Jorge) é «…ran.co Nabais», com a inicial sob um borrão, e não António; o m0061 d-01 (Francisco) tem os padrinhos do corpo emendados por uma nota marginal.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +0 −2 assentos, 1 amostra, reciprocidade e carregamento duplo OK.
