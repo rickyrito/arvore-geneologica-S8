@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **613 confirmadas e 317 pendentes**.
+O B2 tem 930 entradas: **611 confirmadas e 319 pendentes**.
 
-**Retomar nos batismos de 1749, a partir de m0156 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1749, a partir de m0159 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -58,6 +58,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1748 | m0146 e – m0148 d | 12 | 1 | 3 | 2 | 9/3 |
 | 1748 | m0149 e – m0152 d | 11 | 1 | 1 | 3 | 4/7 |
 | 1748–1749 | m0153 e – m0155 d | 11 | 0 | 2 | 1 | 8/3 |
+| 1749 | m0156 e – m0158 d | 11 | 1 | 2 | 3 | 5/6 |
 
 ### 1728–1729
 
@@ -381,6 +382,28 @@ Continuam pendentes:
 
 - Páscoa da Ressurreição, a 05/04/1749, filha de Manuel Gomes «Lagarito»? e Leonor Martins, tendo por padrinho o próprio cura. Tinha sido lida Isabel, filha de Joana Martins. Os avós são os de Domingos em m0143 esquerda, 1 (pais lidos Manuel Gomes «Caganiz»? e «Mianor»? Martins); sem fusão. Na margem há uma nota posterior sobre o crisma («1779»?).
 - Ana, filha de Manuel de Carvalho e Maria João (santos óleos).
+
+### 1749 (m0156–m0158)
+
+11 assentos, de m0156 esquerda, 1 a m0158 direita, 2, numerados na margem de 31 a 41. Os termos são do cura que assina «Hippolito Tavares»?. Os de 37 a 40 estão em letra floreada, com o cura na primeira pessoa («eu o Cura Hippolito Tavares Baptizei»). No termo de «Felícia»? Rosa, Aldeia da Ponte é dita «deste Bispado de Lamego».
+
+Dos 7 confirmados anteriores, 2 ficam reconfirmados: Gabriel (11/07/1749) e Domingos (17/08/1749). São corrigidos 2:
+
+- Pelónia (30/07/1749) é filha de António Vaz, não de António Pires; o avô paterno é «Joseph Vas». O mês «Jullo» está na entrelinha, sobre uma mancha.
+- Manuel (11/08/1749) é filho de Domingos Gonçalves de Antão e Quitéria Gonçalves. O complemento «de Antam» está escrito no pai e no avô paterno. Ficam sem fusão Maria (m0188 direita, 1), filha de Domingos Gonçalves e Quitéria Gonçalves, e Domingos (m0173 direita, 2), filho de Domingos Gonçalves de Antão e Catarina Gonçalves.
+
+Voltam a pendentes 3:
+
+- Maria, filha de Manuel Pereira (do Souto, arcebispado de Braga) e Catarina «Monsa»?, do Souto de Cima. O dia lê-se «dois»? (estava 10) e a mãe não é Nunes.
+- Gabriel, filho de Manuel Nunes e Luísa Nunes: «vinte e doos» (22?), contra os 21 gravados, como em Francisco (m0152 esquerda, 2). Na margem está a conta «93 / 49 / 44».
+- «Felícia»? Rosa, filha de Manuel «Frz» Manso e Maria Antunes, a 10/08/1749, não em novembro. O apelido do pai só está abreviado e o nome da criança é incerto.
+
+É promovido Manuel (11/08/1749), filho de João de Carvalho, natural de Espeja (reino de Castela, bispado de Cidade Rodrigo), e de Catarina Nabais. O pai lê-se «Joaõ», com til, nas duas ocorrências; não é José. O «digo» só corrige o avô paterno, para Manuel de Carvalho. Os padrinhos, Manuel Gonçalves Balão e Ana Nabais, são os pais de Isabel (m0155 esquerda, 1), de quem João de Carvalho e Catarina Nabais foram padrinhos; sem fusão.
+
+Continuam pendentes:
+
+- Manuel, filho de Manuel de Carvalho e Ana «Nunes»?, e Brízida, filha de António Galos e Ana Pereira: santos óleos sem data do batismo em casa. Os avós paternos de Manuel são os de Maria (m0155 direita, 2); sem fusão.
+- Manuel, a 10/08/1749, filho de Manuel Nunes e Ana Gonçalves depois do «digo» (começava por António Gonçalves Ambrósio). Os avós paternos são Gonçalves Ambrósio e os maternos Nunes, ao contrário da filiação corrigida. Os padrinhos são Manuel «Robalo»? e Catarina Nunes, os mesmos de Gabriel.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
