@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
+O B2 tem 930 entradas: **649 confirmadas e 281 pendentes**.
 
-**Retomar nos batismos de 1744, a partir de m0101 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1744, a partir de m0104 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -40,6 +40,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1743 | m0092 e – m0094 d | 8 | 0 | 2 | 3 | 2/6 |
 | 1743 (2.ª parte) | m0095 e – m0097 d | 8 | 1 | 3 | 0 | 5/3 |
 | 1743–1744 | m0098 e – m0100 d | 8 | 0 | 3 | 1 | 6/2 |
+| 1744 | m0101 e – m0103 d | 8 | 0 | 3 | 4 | 3/5 |
 
 ### 1728–1729
 
@@ -167,6 +168,15 @@ O cura que assinava «Cura Paulo Ant.o Mont…» é Paulo Antunes Monteiro: o no
 - Despromovido: Manuel (m0099-d-01), 03/12/1743, filho de António Antunes e de Maria «Alvrs», de Vila Boa (apelido abreviado; lido Maria Alves, a 10/12).
 - Pendente com leitura nova: o filho de Sebastião Pais e Maria Jorge (m0098-e-02), 15/10/1743, com o nome «Fram…» no corpo, sem o fim, e «Jorge»? na margem (lido José, filho de Sebastião Manso e Maria Josefa).
 - Ligações anotadas, sem fusão: os avós maternos de Ana (m0098-e-01) são Domingos Gonçalves Louceiro e Maria João (m0078-e-01, m0088-e-02, m0090-d-01); os pais e os quatro avós de José (m0100-d-01) são os de Maria (m0083-e-02); os pais do filho de Sebastião Pais são os padrinhos de Manuel (m0093-e-01).
+
+### 1744 (m0101–m0103)
+
+Escreve e assina todos os termos o padre Francisco Nabais, que desde 17/02/1744 se diz «Cura actual» do Souto. O fundo de m0101 direita e de m0102 esquerda está rasgado.
+
+- Corrigidos: António (m0101-e-01), 17/02/1744, filho de Manuel Gonçalves de Mato e Catarina Afonso (lido Matos e Catarina Lopes; «Affonso» no corpo e na margem); António (m0103-e-01), 15/04, filho de Manuel Martins «Ruim» e Isabel Lopes (lido Manuel Martins João; «Ruim» no corpo e na margem); Manuel (m0103-d-01), 14/05, filho de Manuel Lourenço e Maria Lourença (lido 13/05; a abertura diz «catorze»).
+- Despromovidos: Maria (m0101-d-01), 26/02, filha de José Lopes «da Barr…»? e Catarina Pereira (complemento sem leitura segura); Domingos? (m0102-e-01), abril, com o dia incerto e o nome e a mãe rasgados no corpo (margem «Domingos f.o de Dom.os G.lz Ambrozio e de Luzia alves»; lido 06/04, filho de Domingos Gonçalves Antrais e Isabel Gonçalves); Luísa (m0102-d-01), abril, dia incerto, filha de Manuel Lopes «Lobal»? e Catarina Nunes (lido Lobato, a 12/04); José (m0103-e-02), maio, dia incerto («dez»?), filho de Domingos Jorge e Guiomar Nunes (lido Isabel, a 10/05).
+- Pendente com leitura nova: Manuel (m0101-d-02), 21/03, ano rasgado, filho de Manuel Gonçalves Ambrósio e Maria Nunes (a continuação em m0102 esquerda dá o apelido por extenso).
+- Ligações anotadas, sem fusão: os pais de António (m0101-e-01) e de José (m0103-e-02) são padrinhos um do outro; os pais e os quatro avós de Manuel (m0103-d-01) são os de Joaquim (m0089-d-01); os avós paternos do Manuel de 21/03 são os maternos de Catarina (m0099-e-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 

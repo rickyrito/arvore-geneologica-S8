@@ -6888,18 +6888,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como António, batismo 17/02/1744, filho(a) de Manuel Gonçalves de Matos e Catarina Lopes.",
       "duvidas": [],
       "crianca": {
         "nome": "António",
         "sexo": "M"
       },
-      "pai": "Manuel Gonçalves de Matos",
-      "mae": "Catarina Lopes",
+      "pai": "Manuel Gonçalves de Mato",
+      "mae": "Catarina Afonso",
       "data_batismo": "17/02/1744",
-      "leitura_anterior": "António, filho de Manuel Gonçalves de Matos e Catarina Lopes. Batismo aparentemente em 17 de fevereiro de 1744. Avós paternos Domingos Gonçalves de Matos e Maria Gonçalves; maternos António Ribeiro e Catarina Lopes. Continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel Gonçalves de Matos; mãe Catarina Lopes; batismo 17/02/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos dezasepte dias do mez de Fevereiro da era de mil e septe centos e quarenta e quatro annos em esta freguezia de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais Cura actual deste lugar do Souto baptizei solemnemente e pus os santos oleos a Antonio filho de Manoel Gonçalves de Mato e de sua molher Catharina Affonso naturaes e moradores deste lugar do Souto [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «Ant.o f.o de Manoel G.lz de Mato e de sua m.er Cat.a Affonso». Avós paternos Domingos Gonçalves de Mato e Maria Gonçalves (os de S8-B2-m0096-e-01 e S8-B2-m0097-e-02); maternos António Lourenço «Guindeiro»? e Maria Afonso, todos do Souto; o termo acaba em m0101 direita: padrinhos Domingos Jorge, que assina, e sua mulher Guiomar Nunes (os pais de S8-B2-m0103-e-02). Os pais são os padrinhos de S8-B2-m0103-e-02; sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Manuel Gonçalves de Matos e a mãe Catarina Lopes: o corpo e a margem dão «Affonso».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0101-d-01",
@@ -6907,19 +6907,13 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "José Lopes",
-      "mae": "Catarina Pereira",
-      "data_batismo": "26/02/1744",
-      "leitura_anterior": "Maria, filha de José Lopes e Catarina Pereira. Batismo aparentemente em 26 de fevereiro de 1744. Avós paternos José Lopes e Maria (nome adicional por conferir), maternos António Martins e Francisca (nome adicional por conferir). Página rasgada na margem.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Lopes; mãe Catarina Pereira; batismo 26/02/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «Maria f.a de Jozeph Lopes e C.a Pereira»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos vinte e seis dias do mez de Fevereiro da era de mil e septe centos e quarenta e quatro annos [...] Eu o Padre Francisco Nabais Cura deste deste lugar do Souto baptizei solemnemente e pus os santos oleos a Maria filha de Jozeph Lopes da Barr…?» (o complemento acaba a linha sem leitura segura) «e de sua molher Catharina Pereira ambos deste lugar do Souto»; avós paternos José Lopes e Maria Lourença?; maternos António Martins e Isabel Pereira, todos do Souto; padrinhos o capitão João Martins Gaião, que assina «Joam M.z Gaiam de Amaral», e sua mulher Maria Fernandes; «he do primeiro matrimonio de entre ambos». Publicado até 06/12/2026 como confirmado, filha de José Lopes, sem o complemento, e de Catarina Pereira, a 26/02/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 26/02/1744, filho(a) de José Lopes e Catarina Pereira.",
+      "duvidas": [
+        "Complemento do apelido do pai sem leitura segura («da Barr…»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0101-d-02",
@@ -6928,12 +6922,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Releitura da abertura rasgada e continuação m0102 esquerda: Manuel, filho de Manuel Gonçalves (possível Ambrósio) e Maria Nunes; lê-se vinte e um de março, mas o ano está danificado.",
+      "leitura_parcial": "Manuel (margem «Manoel f.o de Man.el G.lz …»). Abertura no fundo rasgado de m0101 direita: «Aos vinte e hum dias do mes de março» e, na linha seguinte, só fragmentos («… Centos e …»), sem o ano. O termo acaba em m0102 esquerda, no punho do padre Francisco Nabais, «Cura actual»: «a Manoel filho de Manoel Gonçalves Ambrozio e de sua molher Maria Nunes ambos deste lugar do Souto»; avós paternos Domingos Gonçalves Ambrósio e Catarina Vila (os maternos de S8-B2-m0099-e-01); maternos Manuel Nunes e Isabel Esteves, todos do Souto; «he do primeiro matrimonio de entre ambos»; padrinhos Francisco Gonçalves Correia?, que assina, e sua mulher Catarina Esteves?. Está entre termos de fevereiro e abril de 1744. Publicado até 06/12/2026 como pendente, com o pai Manuel Gonçalves «possível Ambrósio» e o ano danificado.",
+      "leitura_anterior": "Releitura da abertura rasgada e continuação m0102 esquerda: Manuel, filho de Manuel Gonçalves (possível Ambrósio) e Maria Nunes; lê-se vinte e um de março, mas o ano está danificado.",
       "duvidas": [
-        "Ano e designação integral do pai não resolvidos; não completar pela sequência."
+        "Ano rasgado; não completar pela sequência."
       ],
-      "leitura_anterior": "Manuel, filho de Manuel Gonçalves e Maria Nunes. Abertura no fundo rasgado da página, aparentemente em 21 de março de 1744; continua em m0102 esquerda. Avós paternos Domingos Gonçalves Luís e Catarina (apelido por conferir); maternos Manuel Nunes e Isabel Alves, provisórios. Padrinhos Gabriel Gonçalves Cunca e Catarina Alves, provisório.",
-      "nota_revisao": "20/11/2026: Releitura da abertura rasgada e continuação m0102 esquerda: Manuel, filho de Manuel Gonçalves (possível Ambrósio) e Maria Nunes; lê-se vinte e um de março, mas o ano está danificado."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0102-e-01",
@@ -6941,19 +6935,14 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Domingos",
-        "sexo": "M"
-      },
-      "pai": "Domingos Gonçalves Antrais",
-      "mae": "Isabel Gonçalves",
-      "data_batismo": "06/04/1744",
-      "leitura_anterior": "Domingos, filho de Domingos Gonçalves Antrais e Isabel Gonçalves, primeiro matrimónio. Batismo aparentemente em 6 de abril de 1744. Avós maternos Sebastião Luís e Ana Caracol; avós paternos Domingos Gonçalves Antrais e Isabel Gonçalves, leitura inicial na continuação. Padrinhos João Rodrigues e Catarina Afonso.",
-      "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Domingos Gonçalves Antrais; mãe Isabel Gonçalves; batismo 06/04/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Domingos? (margem «Domingos f.o de Dom.os G.lz Ambrozio e de Luzia alves»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos …? (outo? seis?) dias do mes de Abril da era de mil e septe centos e quarenta e quatro annos em esta freguezia de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais Cura deste mesmo lugar baptizei solemnemente e pus os santos oleos a» [o fundo da página está rasgado: o nome da criança perde-se] «… de Domingos Gonçalves Ambrozio» [rasgado] «…zia alves ambos deste» [lugar]; o termo acaba em m0102 direita: «neto» pela parte paterna de Domingos Gonçalves Ambrósio e de Brásia? Gonçalves; maternos Sebastião? Alves e Ana Fernandes?, do Souto; «he do primeiro matrimonio de entre ambos»; padrinhos Gabriel Rodrigues, que assina de cruz, e sua mulher Catarina …?. Publicado até 06/12/2026 como confirmado, filho de Domingos Gonçalves Antrais e Isabel Gonçalves, a 06/04/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Domingos, batismo 06/04/1744, filho(a) de Domingos Gonçalves Antrais e Isabel Gonçalves.",
+      "duvidas": [
+        "Numeral do dia sem leitura segura.",
+        "Nome da criança e da mãe rasgados no corpo (só a margem os dá)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0102-d-01",
@@ -6961,19 +6950,14 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Luísa",
-        "sexo": "F"
-      },
-      "pai": "Manuel Lopes Lobato",
-      "mae": "Catarina Nunes",
-      "data_batismo": "12/04/1744",
-      "leitura_anterior": "Luísa, filha de Manuel Lopes Lobato e Catarina Nunes. Batismo aparentemente em 12 de abril de 1744. Avós paternos Simão Lopes Lobato e Domingas Nunes; maternos João Nunes e Catarina (apelido por conferir). Padrinhos João Nunes e Maria Gonçalves, leituras provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Manuel Lopes Lobato; mãe Catarina Nunes; batismo 12/04/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Luísa (margem «Luiza f.a de Manoel Lopes e de C.na Nunes»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos …? (outo? doze?) dias do mes de Abril da era de mil e septe centos e quarenta e quatro annos em esta freguezia de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais Cura deste mesmo lugar baptizei solemnemente e pus os santos oleos a Luiza filha de Manoel Lopes Lobal?» (assim; «Robal»?) «e de sua molher Catharina Nunes ambos deste mesmo lugar»; avós paternos João? Lopes «Lobal»? e Domingas Nunes; maternos João Nunes e Catarina Nunes, todos naturais do Souto; «he do primeiro matrimonio de entre ambos»; padrinhos João Nunes e Maria Gonçalves, deste lugar. Publicado até 06/12/2026 como confirmado, filha de Manuel Lopes Lobato, a 12/04/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Luísa, batismo 12/04/1744, filho(a) de Manuel Lopes Lobato e Catarina Nunes.",
+      "duvidas": [
+        "Numeral do dia sem leitura segura.",
+        "Complemento do apelido do pai sem leitura segura («Lobal»? «Robal»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0103-e-01",
@@ -6982,18 +6966,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como António, batismo 15/04/1744, filho(a) de Manuel Martins João e Isabel Lopes.",
       "duvidas": [],
       "crianca": {
         "nome": "António",
         "sexo": "M"
       },
-      "pai": "Manuel Martins João",
+      "pai": "Manuel Martins Ruim",
       "mae": "Isabel Lopes",
       "data_batismo": "15/04/1744",
-      "leitura_anterior": "António, filho de Manuel Martins João e Isabel Lopes. Batismo aparentemente em 15 de abril de 1744. Avós paternos Domingos Martins e Maria Pires; maternos João Luís e Maria Lourença. Padrinhos José Lopes e Catarina Pires, leituras provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel Martins João; mãe Isabel Lopes; batismo 15/04/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos quinze dias do mez de Abril da era de mil e septe centos e quarenta e quatro annos em esta freguezia de Nossa Senhora da Conceiçam Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto baptizei solemnemente e pus os santos oleos a Antonio filho de Manoel martins Ruim e de sua molher Izabel Lopes naturaes deste lugar do Souto [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «Ant.o f.o de M.el M.iz Ruim e de Izabel Lopes»: o complemento «Ruim» está no corpo e na margem. Avós paternos Domingos Martins e Maria Pires; maternos João Lopes e Maria Lourença, todos naturais do Souto; «do segundo matrimonio da parte paterna»; padrinhos José Lopes, que assina de cruz, e Catarina Pires, deste lugar. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Manuel Martins João.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0103-e-02",
@@ -7001,19 +6985,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Isabel",
-        "sexo": "F"
-      },
-      "pai": "Domingos Jorge",
-      "mae": "Guiomar Nunes",
-      "data_batismo": "10/05/1744",
-      "leitura_anterior": "Isabel, filha de Domingos Jorge e Guiomar Nunes. Batismo aparentemente em 10 de maio de 1744. Primeiro matrimónio de ambos. Avós paternos Domingos Jorge e Catarina Nabais; maternos Manuel Nunes, designação adicional por conferir, e Maria Martins, leituras provisórias. Continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Domingos Jorge; mãe Guiomar Nunes; batismo 10/05/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "José (margem «Jozeph f.o de Dom.os Jorge e Guimar Nunes»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos …? (dez?) dias do mes de Maio da era de mil septe centos e quarenta e quatro annos em esta freguezia de Nossa Senhora da Conceiçam Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto baptizei solemnemente e pus os santos oleos a Jozeph filho de Domingos Jorge e de sua molher Guimar Nunes ambos deste lugar do Souto e he do primeiro matrimonio de entre ambos»; avós paternos Domingos Jorge e Catarina Martins «da Desfundra»?; o termo acaba em m0103 direita: maternos Manuel Nunes «Jumiel»? e Maria Martins, todos do Souto; padrinhos Manuel Gonçalves de Mato, que assina, e sua mulher Catarina Afonso (os pais de S8-B2-m0101-e-01). Os pais são os padrinhos de S8-B2-m0101-e-01. Publicado até 06/12/2026 como confirmado, com a criança lida Isabel, a 10/05/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Isabel, batismo 10/05/1744, filho(a) de Domingos Jorge e Guiomar Nunes.",
+      "duvidas": [
+        "Numeral do dia sem leitura segura («dez»? «tres»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0103-d-01",
@@ -7022,18 +7000,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 13/05/1744, filho(a) de Manuel Lourenço e Maria Lourença.",
       "duvidas": [],
-      "leitura_anterior": "Manuel, filho de Manuel Lourenço e Maria Lourença, segundo matrimónio do pai. Batismo em maio de 1744, dia aparentemente 13. Avós paternos Bernardo Lourenço e Isabel (apelido por conferir); maternos Manuel Lourenço e Isabel Vaz. Continua em m0104 esquerda.",
-      "nota_revisao": "20/11/2026: A abertura diz treze de maio de 1744; filiação lida no corpo, com fecho em m0104 esquerda.",
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
       },
       "pai": "Manuel Lourenço",
       "mae": "Maria Lourença",
-      "data_batismo": "13/05/1744",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lourenço; mãe Maria Lourença; batismo 13/05/1744.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "data_batismo": "14/05/1744",
+      "excerto": "«Aos catorze dias do mez de Maio de mil e septe centos e coarenta e coatro annos em esta freguezia de Nossa Senhora da Conceiçam Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto baptizei solemnemente e pus os santos oleos a Manoel filho de Manoel Lourenço e de sua molher Maria Lourença ambos deste lugar do Souto naturaes e moradores [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «M.el f.o de M.el L.co e Maria Lourença». «He do segundo matrimonio da parte delle». Avós paternos Bernardo Lourenço e Isabel Segura; maternos Manuel Lourenço e Isabel Vaz, todos do Souto; padrinhos Manuel Martins da Fonseca, natural da freguesia de São João de …?, arcebispado de Braga, e sua mulher Ana Segura, natural e moradora no Souto; o termo acaba em m0104 esquerda. Os pais e os quatro avós são os de S8-B2-m0089-d-01 (Joaquim); sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o batismo a 13/05/1744: o numeral é «catorze».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0104-e-01",
@@ -33907,6 +33885,204 @@
         }
       ],
       "observacoes": "Batismos de 1743–1744 (m0098 esquerda, 1 a m0100 direita, 2, com o fim em m0101 esquerda; 8 assentos). O cura que assina «Cura Paulo Ant.… Mont…» é Paulo Antunes Monteiro, nome por extenso em três termos deste lote; o padre Francisco Nabais batiza com licença dele quatro vezes e escreve três desses termos. Dos 7 confirmados anteriores, 3 foram reconfirmados (José, 27/11; Catarina, 29/11; Maria, 16/12), 3 corrigidos (Ana, 25/09, filha de António Gracia, lido Gouveia; José, 22/12, filho de António Pais e Ana Pereira, lido filho de António Pires e Ana Dias, a 21/12; António, 07/01/1744, lido 06/01) e 1 deixa de estar confirmado: Manuel, 03/12, filho de António Antunes e de Maria «Alvrs», apelido abreviado (lido Alves, a 10/12). O pendente continua pendente, com leitura nova: o filho de Sebastião Pais e Maria Jorge, 15/10, com o nome «Fram…» no corpo e «Jorge»? na margem (lido José, filho de Sebastião Manso). Seguem-se os batismos de 1744, a partir de m0101 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0101",
+        "m0102",
+        "m0103"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1744 (m0101–m0103): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 0, corrigidos 3, despromovidos 4, reconfirmados 0, pendentes revistos 1, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0101-e-01",
+        "S8-B2-m0101-d-01",
+        "S8-B2-m0101-d-02",
+        "S8-B2-m0102-e-01",
+        "S8-B2-m0102-d-01",
+        "S8-B2-m0103-e-01",
+        "S8-B2-m0103-e-02",
+        "S8-B2-m0103-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0101-e-01",
+        "S8-B2-m0101-d-01",
+        "S8-B2-m0101-d-02",
+        "S8-B2-m0102-e-01",
+        "S8-B2-m0102-d-01",
+        "S8-B2-m0103-e-01",
+        "S8-B2-m0103-e-02",
+        "S8-B2-m0103-d-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [
+        "S8-B2-m0101-e-01",
+        "S8-B2-m0103-e-01",
+        "S8-B2-m0103-d-01"
+      ],
+      "despromovidos": [
+        "S8-B2-m0101-d-01",
+        "S8-B2-m0102-e-01",
+        "S8-B2-m0102-d-01",
+        "S8-B2-m0103-e-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0101-e-01",
+          "imagem": "m0101",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "pai": "Manuel Gonçalves de Matos",
+          "mae": "Catarina Lopes",
+          "data_batismo": "17/02/1744",
+          "leitura_anterior": "António, filho de Manuel Gonçalves de Matos e Catarina Lopes. Batismo aparentemente em 17 de fevereiro de 1744. Avós paternos Domingos Gonçalves de Matos e Maria Gonçalves; maternos António Ribeiro e Catarina Lopes. Continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel Gonçalves de Matos; mãe Catarina Lopes; batismo 17/02/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0101-d-01",
+          "imagem": "m0101",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "José Lopes",
+          "mae": "Catarina Pereira",
+          "data_batismo": "26/02/1744",
+          "leitura_anterior": "Maria, filha de José Lopes e Catarina Pereira. Batismo aparentemente em 26 de fevereiro de 1744. Avós paternos José Lopes e Maria (nome adicional por conferir), maternos António Martins e Francisca (nome adicional por conferir). Página rasgada na margem.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Lopes; mãe Catarina Pereira; batismo 26/02/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0101-d-02",
+          "imagem": "m0101",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Releitura da abertura rasgada e continuação m0102 esquerda: Manuel, filho de Manuel Gonçalves (possível Ambrósio) e Maria Nunes; lê-se vinte e um de março, mas o ano está danificado.",
+          "duvidas": [
+            "Ano e designação integral do pai não resolvidos; não completar pela sequência."
+          ],
+          "leitura_anterior": "Manuel, filho de Manuel Gonçalves e Maria Nunes. Abertura no fundo rasgado da página, aparentemente em 21 de março de 1744; continua em m0102 esquerda. Avós paternos Domingos Gonçalves Luís e Catarina (apelido por conferir); maternos Manuel Nunes e Isabel Alves, provisórios. Padrinhos Gabriel Gonçalves Cunca e Catarina Alves, provisório.",
+          "nota_revisao": "20/11/2026: Releitura da abertura rasgada e continuação m0102 esquerda: Manuel, filho de Manuel Gonçalves (possível Ambrósio) e Maria Nunes; lê-se vinte e um de março, mas o ano está danificado."
+        },
+        {
+          "id": "S8-B2-m0102-e-01",
+          "imagem": "m0102",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Domingos",
+            "sexo": "M"
+          },
+          "pai": "Domingos Gonçalves Antrais",
+          "mae": "Isabel Gonçalves",
+          "data_batismo": "06/04/1744",
+          "leitura_anterior": "Domingos, filho de Domingos Gonçalves Antrais e Isabel Gonçalves, primeiro matrimónio. Batismo aparentemente em 6 de abril de 1744. Avós maternos Sebastião Luís e Ana Caracol; avós paternos Domingos Gonçalves Antrais e Isabel Gonçalves, leitura inicial na continuação. Padrinhos João Rodrigues e Catarina Afonso.",
+          "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Domingos Gonçalves Antrais; mãe Isabel Gonçalves; batismo 06/04/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0102-d-01",
+          "imagem": "m0102",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Luísa",
+            "sexo": "F"
+          },
+          "pai": "Manuel Lopes Lobato",
+          "mae": "Catarina Nunes",
+          "data_batismo": "12/04/1744",
+          "leitura_anterior": "Luísa, filha de Manuel Lopes Lobato e Catarina Nunes. Batismo aparentemente em 12 de abril de 1744. Avós paternos Simão Lopes Lobato e Domingas Nunes; maternos João Nunes e Catarina (apelido por conferir). Padrinhos João Nunes e Maria Gonçalves, leituras provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Manuel Lopes Lobato; mãe Catarina Nunes; batismo 12/04/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0103-e-01",
+          "imagem": "m0103",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "pai": "Manuel Martins João",
+          "mae": "Isabel Lopes",
+          "data_batismo": "15/04/1744",
+          "leitura_anterior": "António, filho de Manuel Martins João e Isabel Lopes. Batismo aparentemente em 15 de abril de 1744. Avós paternos Domingos Martins e Maria Pires; maternos João Luís e Maria Lourença. Padrinhos José Lopes e Catarina Pires, leituras provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel Martins João; mãe Isabel Lopes; batismo 15/04/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0103-e-02",
+          "imagem": "m0103",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "Domingos Jorge",
+          "mae": "Guiomar Nunes",
+          "data_batismo": "10/05/1744",
+          "leitura_anterior": "Isabel, filha de Domingos Jorge e Guiomar Nunes. Batismo aparentemente em 10 de maio de 1744. Primeiro matrimónio de ambos. Avós paternos Domingos Jorge e Catarina Nabais; maternos Manuel Nunes, designação adicional por conferir, e Maria Martins, leituras provisórias. Continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Domingos Jorge; mãe Guiomar Nunes; batismo 10/05/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0103-d-01",
+          "imagem": "m0103",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Manuel, filho de Manuel Lourenço e Maria Lourença, segundo matrimónio do pai. Batismo em maio de 1744, dia aparentemente 13. Avós paternos Bernardo Lourenço e Isabel (apelido por conferir); maternos Manuel Lourenço e Isabel Vaz. Continua em m0104 esquerda.",
+          "nota_revisao": "20/11/2026: A abertura diz treze de maio de 1744; filiação lida no corpo, com fecho em m0104 esquerda.",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Manuel Lourenço",
+          "mae": "Maria Lourença",
+          "data_batismo": "13/05/1744",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lourenço; mãe Maria Lourença; batismo 13/05/1744.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        }
+      ],
+      "observacoes": "Batismos de 1744 (m0101 esquerda, 1 a m0103 direita, 1, com o fim em m0104 esquerda; 8 assentos). Escreve e assina todos os termos o padre Francisco Nabais, que a partir de 17/02/1744 se diz «Cura actual» do Souto; m0101 e m0102 têm o fundo rasgado. Dos 7 confirmados anteriores, 3 foram corrigidos (António, 17/02, filho de Manuel Gonçalves de Mato e Catarina Afonso, lida Catarina Lopes; António, 15/04, filho de Manuel Martins «Ruim», lido Manuel Martins João; Manuel, 14/05, filho de Manuel Lourenço, lido 13/05) e 4 deixam de estar confirmados: Maria, 26/02, filha de José Lopes «da Barr…»? (complemento sem leitura segura); Domingos?, de abril, com o dia incerto e o nome e a mãe rasgados no corpo (lido 06/04, filho de Domingos Gonçalves Antrais e Isabel Gonçalves; a margem dá Luzia Alves); Luísa, de abril, com o dia incerto e o pai Manuel Lopes «Lobal»? (lido Lobato, a 12/04); José, de maio, filho de Domingos Jorge e Guiomar Nunes, com o dia incerto (lido Isabel, a 10/05). O pendente continua pendente, com leitura nova: Manuel, 21/03, filho de Manuel Gonçalves Ambrósio e Maria Nunes, com o ano rasgado. Seguem-se os batismos de 1744, a partir de m0104 esquerda, 1."
     }
   ]
 }
