@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **654 confirmadas e 276 pendentes**.
+O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
 
-**Retomar nos batismos de 1743, a partir de m0098 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1744, a partir de m0101 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -39,6 +39,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1742–1743 | m0089 e – m0091 d | 8 | 4 | 1 | 1 | 7/1 |
 | 1743 | m0092 e – m0094 d | 8 | 0 | 2 | 3 | 2/6 |
 | 1743 (2.ª parte) | m0095 e – m0097 d | 8 | 1 | 3 | 0 | 5/3 |
+| 1743–1744 | m0098 e – m0100 d | 8 | 0 | 3 | 1 | 6/2 |
 
 ### 1728–1729
 
@@ -156,6 +157,16 @@ Escreve o cura que assina «Cura Paulo Ant.o Mont…». As três imagens têm ti
 - Reconfirmado: Manuel (m0096-d-01), 06/09, filho de Domingos Martins Manso e Maria Afonso.
 - Pendentes com leitura nova: José (m0095-e-01), filho de Mónica, solteira, escrava de Manuel Robalo, capitão-mor, e de pai incógnito, 16?/04 (lido 19/05); Ana (m0097-e-01), 11/09, filha de Domingos João e de Maria Gonçalves «Manta»? (lida filha de Domingos Lombo); Paula (m0097-d-01), santos óleos a 25/09 depois de batismo em casa por António Pereira.
 - Ligações anotadas, sem fusão: Domingos Gonçalves de Mato e Maria Gonçalves são avós maternos de João (m0096-e-01) e de Ana (m0097-e-02); os pais e avós paternos de Manuel (m0096-d-01) são os de Domingos (m0083-d-01), mas a avó materna é lá Maria Martins e aqui Maria Lopes; os padrinhos da primeira Ana são os pais de Maria (m0092-d-02).
+
+### 1743–1744 (m0098–m0100)
+
+O cura que assinava «Cura Paulo Ant.o Mont…» é Paulo Antunes Monteiro: o nome está por extenso em m0098-e-02, m0098-d-01 e m0099-e-01. O padre Francisco Nabais batiza com licença dele quatro vezes e escreve três desses termos (m0098-e-02, m0100-d-01, m0100-d-02). Sem tinta repassada que cubra campos essenciais.
+
+- Corrigidos: Ana (m0098-e-01), 25/09/1743, filha de António «Gracia» e Maria Gonçalves (lido Gouveia; «Gracia» no corpo, na margem e no avô paterno); José (m0100-d-01), 22/12/1743, filho de António Pais e Ana Pereira (lido filho de António Pires e Ana Dias, a 21/12); António (m0100-d-02), 07/01/1744, filho de Luís Carrilho e Isabel Nabais (lido 06/01; o termo acaba em m0101 esquerda).
+- Reconfirmados: José (m0098-d-01), 27/11, filho de Manuel Gonçalves Balão e Ana Nabais; Catarina (m0099-e-01), 29/11, filha de Manuel Nunes e Ana Gonçalves; Maria (m0100-e-01), 16/12, filha de Domingos Nunes e Ana Afonso.
+- Despromovido: Manuel (m0099-d-01), 03/12/1743, filho de António Antunes e de Maria «Alvrs», de Vila Boa (apelido abreviado; lido Maria Alves, a 10/12).
+- Pendente com leitura nova: o filho de Sebastião Pais e Maria Jorge (m0098-e-02), 15/10/1743, com o nome «Fram…» no corpo, sem o fim, e «Jorge»? na margem (lido José, filho de Sebastião Manso e Maria Josefa).
+- Ligações anotadas, sem fusão: os avós maternos de Ana (m0098-e-01) são Domingos Gonçalves Louceiro e Maria João (m0078-e-01, m0088-e-02, m0090-d-01); os pais e os quatro avós de José (m0100-d-01) são os de Maria (m0083-e-02); os pais do filho de Sebastião Pais são os padrinhos de Manuel (m0093-e-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
