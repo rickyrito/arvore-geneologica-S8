@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1697, a partir de m0075 esquerda, 2.** Os óbitos de 1692–1696 (m0064 direita, 1 a m0075 esquerda, 1) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1697, a partir de m0077 esquerda, 1.** Os óbitos de 1692 a junho de 1697 (m0064 direita, 1 a m0076 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -429,6 +429,7 @@ Regras próprias dos óbitos:
 | 1695 | m0069 d – m0071 e | 14 | 0 | 5 | 0 | 6/8 |
 | 1696 (1.º lote) | m0071 e – m0072 d | 17 | 6 | 1 | 0 | 8/9 |
 | 1696 (2.º lote) | m0073 e – m0075 e | 21 | 5 | 0 | 2 | 5/16 |
+| 1697 (1.º lote) | m0075 e – m0076 d | 17 | 2 | 3 | 2 | 7/10 |
 
 ### 1692–1693
 
@@ -532,3 +533,26 @@ Segundo lote de 1696, de m0073 esquerda, 1 a m0075 esquerda, 1 (21 assentos), at
 - **Leitura que se repete:** m0074 d-02 é outro «Veuvo» lido como «Duro» (a leitura anterior dava Francisco Martins Duro; Francisco é o genro).
 
 Validação do lote: gerador e `--check` coerentes; 18 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9909 pessoas S8 iguais por fonte, 2 de assentos despromovidos, +5 −2 assentos, 5 amostras, reciprocidade e carregamento duplo OK.
+
+### 1697 (m0075–m0076)
+
+Primeiro lote de 1697, de m0075 esquerda, 2 a m0076 direita, 4 (17 assentos). Entre m0075 direita, 2 e 3, está o visto da visitação de 19/02/1697, sem assento. Dos 7 confirmados antes da revisão, 2 mantiveram-se, 3 foram corrigidos e 2 despromovidos; foram promovidos 2.
+
+- **Promovidos:**
+  - m0076 e-01: Domingos Martins, 02/04/1697, com o filho (ou pai?) Francisco Martins por testamenteiro. A leitura anterior pedia o apelido.
+  - m0076 d-01: Pedro Lopes, 06/05/1697. A leitura anterior dava Maria, mulher de Francisco Lopes; Francisco Lopes é o irmão.
+- **Reconfirmados:** m0076 e-03 (Maria Afonso, «Affonça», 26/04/1697, sem viático por ter vómitos) e m0076 d-03 (Isabel, solteira, 07/06/1697).
+- **Corrigidos:**
+  - m0075 d-02: Batista, solteira, 14/02/1697, e não Catarina. «Baptista» é aqui nome próprio de mulher («f[ilh]a», «sepultada»).
+  - m0076 e-02: Ana Gonçalves morreu a 08/04/1697 («oito»), e não a 03/04.
+  - m0076 d-04: Maria, solteira, filha de Francisco Luís, 08/06/1697, e não Maria Luís.
+- **Despromovidos:**
+  - m0076 e-04: estava publicado como António Luís, 25/04/1697. O corpo diz «Antonio Roiz?» (Rodrigues? Luís?) a 28/04 («vinte e oito»).
+  - m0076 d-02: estava publicado como Manuel Fernandes, 04/05/1697. O dia é «quatorze», e depois de Fernandes há um último elemento do nome inseguro (Leite? alcunha «o Gato»?).
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0075 e-02, e-03, e-04, e-05, d-03, d-04).
+  - Apelido inseguro: m0075 d-01 (Manuel …ardozo, natural de Sampaio, termo de Gouveia, bispado de Coimbra, 31/01/1697; a leitura anterior dava Vilar Maior).
+  - Mês ambíguo: m0075 d-05 (Maria Nabais, mulher de Domingos Fernandes Caro, 27 de março? ou abril?; a sequência favorece março).
+- **Correções de leitura dos pendentes:** m0075 e-05 morreu no dia do batismo e não nasceu morta; m0075 e-03 é filha de Manuel Fernandes, o moço; m0075 d-04 é de março e não de abril.
+
+Validação do lote: gerador e `--check` coerentes; 18 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9907 pessoas S8 iguais por fonte, 2 reconfirmadas só com excerto novo, 5 de assentos corrigidos ou despromovidos, +2 −2 assentos, 7 amostras, reciprocidade e carregamento duplo OK.
