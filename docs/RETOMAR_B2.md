@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **674 confirmadas e 256 pendentes**.
 
-**Retomar nos batismos de julho de 1731, a partir de m0024 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1732, a partir de m0027 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -19,6 +19,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | Reposições de 1730 | m0013 e – m0016 e | 11 | 1 | 0 | 0 | 1/10 |
 | 1730, agosto a dezembro | m0016 d – m0020 e | 16 | 0 | 7 | 2 | 12/4 |
 | 1731, fevereiro a 1 de julho | m0020 d – m0023 d | 13 | 2 | 7 | 1 | 12/1 |
+| 1731, julho a novembro | m0024 e – m0027 e | 14 | 1 | 4 | 1 | 10/4 |
 
 ### 1728–1729
 
@@ -39,6 +40,10 @@ Dos 14 confirmados anteriores só 5 estavam certos. Crianças corrigidas: Brígi
 ### Fevereiro a 1 de julho de 1731
 
 Dos 11 confirmados anteriores só 3 estavam certos. Crianças corrigidas: Luzia (m0022-e-01, não Lúcia, filha de Domingos Antunes e não Martins, a 17/05 e não 27/05) e António (m0023-e-01, não Silvério, filho de António Manso e não Marques). Também corrigidos a mãe Helena Antunes (m0020-d-01, não Maria, a 14/02 e não 04/01), o pai Domingos Gonçalves Alferes (m0022-d-01, não Alves) e os dias 25/02 (m0020-d-02, «Feuereiro», não janeiro), 06/04 (m0021-e-02) e 22/06 (m0023-e-02). Promovidos José (m0021-e-01, filho de Francisco Gonçalves «di Antam», designado pelo nome do avô; na margem «Fran.co» riscado e corrigido para «Jose») e Domingos (m0023-d-02, filho de Domingos Vaz Lavrador, não «Lambão», nascido a 22/06 e batizado a 01/07/1731). Volta a pendente m0022-d-02 (Ana, pai Manuel Fernandes «Cadrazenho?», mãe Isabel da Silveira; não Pedra Verde nem Teixeira). Visto de visita de 11/05/1731 em m0021 direita, sem assento.
+
+### Julho a novembro de 1731
+
+Dos 10 confirmados anteriores, 5 estavam certos. m0025-e-02 é Filipe («Felipe»), filho de Afonso Martins, batizado a 23/08, e não Isabel, filha de António Martins, a 25/08. m0027-e-01 (José, filho de Francisco Lourenço) nasceu a 03/11 e foi batizado em casa nesse dia por Domingos Gonçalves de Matos, batismo examinado pelo cura; os santos óleos são posteriores. Confirma-se com essa data (não 10/11). Nascimentos corrigidos: 04/08 («Coatro», m0024-d-02) e 16/10 («dezaseis», m0026-e-02). Promovido m0024-e-02 (Manuel, filho de Manuel Gonçalves Fortes, nascido a 07/07 e batizado a 15/07). Volta a pendente m0026-d-01 (Maria, pai Manuel Gonçalves «Barroso?», não João Fernandes Ramos). Continuam pendentes m0025-e-01 (pai «Balam», não Bolama; mãe corrigida por «digo» para Maria Pires; batismo em casa sem data e batismo sob condição em dia ilegível), m0025-d-02 (Brígida, 13/09 e 20/09, não fevereiro; pai Manuel Martins «Tisea?», o casal de m0010-e-01) e m0026-d-02 (dezena do nascimento e «no mesmo d[ia]» no rasgão). Os avós de m0026-d-02 (Francisco Vigário e Domingas Gonçalves Vigária) e a mãe Ana Nabais sugerem que o «Pegr.o?» das reposições m0013-d-02 e m0014-e-02 é «Vig.ro»; sem alteração, por serem anteriores ao catálogo. Já relidos m0027-d-01 e d-02 (Ana, 25/02/1732; Leonor, 30/03/1732), que se mantêm e entram no lote de 1732.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
