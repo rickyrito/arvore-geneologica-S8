@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **288 confirmadas e 165 pendentes**.
+O B3 tem 453 entradas: **290 confirmadas e 163 pendentes**.
 
-**Retomar em m0077 esquerda, 1 (próximo lote: m0077–m0079).** m0076 direita acaba com a assinatura do termo de Luís, filho de Joaquim de Amaral (m0076-d-01), pelo que m0077 esquerda deve abrir um termo novo. A letra é a do cura Alexandre Francisco Rodrigues, que escreve o «z» alto, como um «l» («Jolé» = Jozé, «dôle» = doze, «quatole» = quatorze); a margem dá só o nome e a filiação, sem data. Confirmar sempre se o alto de uma página continua a anterior.
+**Retomar em m0080 esquerda (próximo lote: m0080–m0082).** O alto de m0080 esquerda é o fim de José, filho de Francisco Bernardo (m0079-d-02); o primeiro termo novo começa depois dessa assinatura. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -39,6 +39,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1792–1793 | m0068 e – m0070 d | 10 | 1 | 4 | 1 | 8/2 |
 | 1793–1795 | m0071 e – m0073 d | 8 | 0 | 5 | 2 | 5/3 |
 | 1795 | m0074 e – m0076 d | 10 | 1 | 4 | 4 | 5/5 |
+| 1795 | m0077 e – m0079 d (e m0074-e-01) | 11 + 1 | 2 | 6 | 0 | 12/0 |
 
 ### 1786 (m0002–m0004)
 
@@ -725,6 +726,31 @@ São despromovidos 4:
 Continua pendente 1:
 
 - Isabel (m0076-e-02), filha de Domingos Fernandes «de Claro» (não Domingos Cardo) e Luiza Gracia, 24 de agosto: o corpo omite o ano, e a margem parece dar outro apelido à mãe.
+
+### 1795 (m0077–m0079)
+
+11 assentos, de m0077 esquerda, 1 a m0079 direita, 2, da letra do cura Alexandre Francisco Rodrigues, e a reabertura de m0074-e-01. Neste lote fica resolvida a forma «Guarlia»/«garlia»: em m0079-e-01 serve à mãe, Catarina Garcia («garçia» na margem), e ao padrinho «Pedro garlia», casado com Luísa de Oliveira (o Pedro Garcia de Carvalho de m0067-d-02 e m0073-e-02). É Garcia, escrito Garzia com o «z» alto e, às vezes, «Gua» por «Ga», como em «Guabriel» e «Guarrido». Em m0078-d-01 batizou, com licença, o padre José Gonçalves Lopes, que em m0079-e-02 já é capelão da freguesia.
+
+Ficam reconfirmados 4:
+
+- Luísa (m0077-d-01), filha de Domingos Dias e Luísa Nunes, 18/09/1795.
+- Luísa (m0078-e-01), filha de Manuel Nunes e Luísa Garcia («Guarlia»), 26/09/1795.
+- António (m0078-e-02), filho de José Francisco, natural de Monte «Gordo»?, e Maria Robalo («Roballa»), 08/10/1795.
+- Manuel (m0079-e-02), filho de Sebastião Antunes e Ângela Martins, 15/11/1795.
+
+São corrigidos 6:
+
+- José (m0077-e-01), filho de José Gonçalves de Marcos e Catarina Lourença, 11/09/1795 («onle»; não 07/09).
+- Ana (m0077-e-02), filha de Manuel João e Bernarda Fernandes, 11/09/1795 por remissão a m0077-e-01 (não 07/09).
+- Manuel (m0078-d-01), filho de Domingos Gonçalves de Matos (o complemento está no corpo e na margem) e Isabel Gonçalves, 19/10/1795.
+- Luísa (m0079-e-01), filha de Domingos Nunes e Catarina Garcia, 07/11/1795; não José Gonçalves e Maria Pires.
+- Maria (m0079-d-01), filha de Domingos Lagares, natural da Nave, e Maria Gonçalves Garrido («Guarrida»), 16/11/1795; não Domingos Jorge.
+- José (m0079-d-02), filho de Francisco Bernardo e Luísa Nunes (não Teresa Martins), 22/11/1795 (não 29/11).
+
+São promovidos 2:
+
+- Isabel (m0077-d-02), filha de Manuel Martins Nunes e Maria Gonçalves Balona, 20/09/1795; os pais do José de m0062-e-02 (sem fusão).
+- José (m0074-e-01), filho de António Garcia («Guarlia») e Maria Nunes, 26/02/1795, despromovido no lote anterior pelo apelido do pai.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
