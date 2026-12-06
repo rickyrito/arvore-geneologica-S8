@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **588 confirmadas e 342 pendentes**.
+O B2 tem 930 entradas: **590 confirmadas e 340 pendentes**.
 
-**Retomar nos batismos de 1755, a partir de m0210 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1756, a partir de m0213 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -76,6 +76,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1754 | m0201 e – m0203 d | 12 | 0 | 0 | 3 | 9/3 |
 | 1754–1755 | m0204 e – m0206 d | 12 | 0 | 5 | 1 | 9/3 |
 | 1755 | m0207 e – m0209 d | 11 | 0 | 2 | 2 | 8/3 |
+| 1755 | m0210 e – m0212 d | 13 | 3 | 4 | 1 | 12/1 |
 
 ### 1728–1729
 
@@ -759,6 +760,35 @@ São despromovidos 2:
 - Brízida (m0208-d-01, 27/07/1755, por remissão a m0208-e-02), filha de Domingos de Frias e Brízida «Galos»?: a inicial do apelido da mãe e do avô André desce abaixo da linha como o «P» de «Pires» no mesmo termo. É a dúvida de m0205-e-02. A margem começa por «Anna»?, contra «Brizida» no corpo, e o corpo prevalece. Em m0162-e-01 e m0189-e-02, Domingos Gonçalves de Oliveira e Brízida Galos têm os mesmos avós e padrinhos; sem fusão.
 
 Continua pendente Manuel (m0209-d-02), filho de João Rodrigues e Quitéria Jorge: santos óleos a 29/08/1755, depois de batismo de necessidade sem data, sem padrinhos.
+
+### 1755 (m0210–m0212)
+
+13 assentos, de m0210 esquerda, 1 a m0212 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 10 confirmados anteriores, 5 ficam reconfirmados:
+
+- Brízida (m0210-e-02), filha de Francisco Nunes e Isabel Nabais, 08/09/1755 («outo»).
+- João (m0210-d-02), filho de João Luís e Guiomar Nunes, do «mesmo dia» de m0210-d-01 (16/09/1755).
+- Ana (m0210-d-03), filha de Domingos Gonçalves e Quitéria Gonçalves, do «mesmo dia» de m0210-d-02; acaba no alto de m0211 esquerda.
+- Miguel (m0211-e-02), filho de Domingos Gonçalves Lucas e Maria Martins, 29/09/1755.
+- Maria (m0212-e-01), filha de Sebastião Afonso e Maria Gonçalves, 15/10/1755.
+
+São corrigidos 4:
+
+- José (m0210-d-01, 16/09/1755) é filho de António Fernandes Ruço, não Rico: no corpo, «Ru» com dois traços e «ç» com cedilha; no avô, «Ruco»; na margem, «Ru-/co».
+- Manuel (m0211-d-01), filho de Manuel Dias e Maria Nunes, é de 12/10/1755: «doze», com o «d» de laço e o «z» curto do «doze» de m0207-e-02; não 9.
+- Manuel (m0211-d-02), do «mesmo dia» de m0211-d-01, é de 12/10/1755 e filho de Manuel Martins e Luzia Martins («Luzia», não Lúcia, como em m0179-e-02).
+- Maria (m0212-d-02), filha de Manuel Lopes e Catarina Nunes («Jorge» riscado na margem; o corpo dá Nunes), é do «mesmo dia» de m0212-d-01, 03/12/1755; não 06/12.
+
+São promovidos os 3 pendentes:
+
+- Maria (m0211-e-01), filha de Manuel Nunes Alfaiate e Catarina Jorge, 19/09/1755 («dezanoue»; não 25). O complemento é «Albaate» no corpo e «Albaata» na margem, com o «f» em forma de «b» de «Albaatez» (Alfaiates) em m0208-d-01; não António nem Antão.
+- José (m0212-e-02), filho de Francisco Lopes da Clara e Domingas Monteira, 12/11/1755 («doze»; não 10). A margem dá «Lopes da / Clara» e o corpo «daclara»; a leitura assenta neste termo, sem harmonizar com m0185-d-01, onde a margem omite o complemento.
+- António (m0212-d-01), filho de Manuel Fernandes Farinha e Isabel Martins, 03/12/1755 («tres», com o «t» cortado; não seis). «Farinla» está no corpo, na margem e no avô; neste punho «nl» é «nh». O Domingos do fim do termo é Domingos de Frias, que «tocou a criança» em nome do padrinho António de Lamprea; não é o nome da criança. Em m0205-d-02 (pendente), Francisco Fernandes «Farilla»?/«Farinla»? tem os mesmos avós paternos; sem fusão.
+
+É despromovida Brites (m0210-e-01; não Beatriz), filha de Francisco Martins e Maria Domingues: o «mesmo dia» remete para m0209-d-02, os santos óleos de 29/08/1755, pendente.
+
+Fora do lote, a mesma leitura de «Ruço» corrige o pai de Ana (m0176-e-01, 19/09/1751): é João Fernandes Ruço, não Rico. No corpo lê-se «Ru-/ço», com a cedilha; no avô, «Ruço»; na margem, «Ruco». Pela mesma leitura, passam a Ruço a leitura de m0176-d-01 (pendente; «Ant.o Fr.z Ruco» no corpo e na margem) e a nota de m0183-d-01 (avô e padrinho). Em m0220-e-02 e m0239-d-02, ainda por rever, o pai está publicado como João Fernandes Rico.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
