@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **589 confirmadas e 341 pendentes**.
+O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
 
-**Retomar nos batismos de 1756, a partir de m0216 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1756, a partir de m0219 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -78,6 +78,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1755 | m0207 e – m0209 d | 11 | 0 | 2 | 2 | 8/3 |
 | 1755 | m0210 e – m0212 d | 13 | 3 | 4 | 1 | 12/1 |
 | 1756 | m0213 e – m0215 d | 13 | 0 | 3 | 1 | 10/3 |
+| 1756 | m0216 e – m0218 d | 12 | 0 | 4 | 3 | 8/4 |
 
 ### 1728–1729
 
@@ -817,6 +818,34 @@ Continuam pendentes:
 
 - José (m0213-e-02, 15/01/1756), filho de Manuel Martins «Roimomoco»? e Isabel Martins; o complemento é o de m0199-e-02 («Raimomoco»?), com outros avós.
 - Luísa (m0213-d-01, 23/01/1756), filha de Manuel Fernandes «Ramajais»? ou «Ramagais»?, natural de Aldeia da Ponte, e Maria Antunes; o g/j fica incerto no corpo e na margem.
+
+### 1756 (m0216–m0218)
+
+12 assentos, de m0216 esquerda, 1 a m0218 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 11 confirmados anteriores, 4 ficam reconfirmados:
+
+- Caetano (m0216-d-02), filho de Francisco Rodrigues e Maria Afonso Correia, 19/07/1756 («dezanove», «Jullo»); acaba no alto de m0217 esquerda.
+- Maria (m0217-e-02), filha de João Luís e Maria Antunes, 06/08/1756.
+- José (m0217-d-01), filho de António Lourenço Quinteiro e Ana Vaz, 07/08/1756.
+- Manuel (m0218-d-02), filho de Sebastião Lopes e Maria Amara, 10/09/1756; acaba no alto de m0219 esquerda.
+
+São corrigidos 4:
+
+- Pedro (m0216-e-02), filho de António Nunes e Maria Nabais, é de 09/06/1756. O mês é «Junlo», junho, porque neste punho «nl» é «nh»: tem uma só haste alta, contra as duas de «Jullo» em m0216-d-01. Não é julho.
+- Domingos (m0216-d-01), filho de António Antunes e Inês Nabais, é de 18/07/1756 («dezaouto»): a terminação tem o traçado do «outo» de m0210-e-02. Não é 14.
+- Miguel (m0217-e-01), filho de Manuel Nunes e Luísa («Luiza») Nunes, é de 23/07/1756 («tres», com o «t» em forma de «b»), não 28.
+- João (m0218-d-01), filho de António Pires e Rosa Gonçalves, é de 23/08/1756 («tres»), não 28.
+
+São despromovidos 3:
+
+- Doroteia (m0217-d-02), filha de António «Palos»? e Ana Pereira, 10/08/1756. A inicial do apelido, no pai, no avô, na madrinha e na margem, tem o bojo no alto e a haste descendente do «P» de «P.ra» (margem) e de «Pereira» (corpo). É a dúvida de m0197-d-03, com o mesmo casal.
+- Tomás António (m0218-e-01), filho de José «Palos»? e Maria Jorge, 19/08/1756. No corpo, a inicial é o oval fechado do «P» de «Pires» no mesmo termo. É a dúvida de m0205-e-02, com o mesmo casal.
+- Luísa (m0218-e-02), filha de Martinho Martins e Isabel Nunes: o «mesmo dia» remete para m0218-e-01, agora pendente.
+
+Continua pendente m0216-e-01, com a leitura refeita: é Doroteia da Ascensão, de 27/05/1756 (quinta-feira da Ascensão), filha de António Fernandes «de c?lara» e Maria Nunes; não Domingas Jacinta, de 26 de junho. O complemento do pai, repetido no avô, pode ser «de Clara», mas há um traço entre o «c» e o «l» no corpo, e não é seguro.
+
+Nota sobre Galos/Palos: este cura usa duas formas de «P» maiúsculo, o oval fechado («Pereira», «Pires») e o de haste descendente com bojo no alto («Paula», «P.ra»). A descida abaixo da linha não basta, por isso, para ler «G». O critério que confirmou Galos em m0183-d-02 (inicial descendente contra o «P» de «Pires» assente na linha) deve ser revisto com esta comparação, tal como m0162-e-01 e m0189-e-02 (Brízida Galos). Nos lotes seguintes, os casais de José e de António «Galos»? (m0225-e-01, m0229-d-01, m0237-d-02, m0240-d-01, m0242-e-01) leem-se com o mesmo cuidado.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
