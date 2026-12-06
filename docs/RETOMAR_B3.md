@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **326 confirmadas e 127 pendentes**.
+O B3 tem 453 entradas: **318 confirmadas e 135 pendentes**.
 
-**Retomar em m0029 esquerda, 1 (próximo lote: m0029–m0031).** O alto de m0029 esquerda é o fecho de m0028 direita, 3. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0032 esquerda, 1 (próximo lote: m0032–m0034).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -23,6 +23,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1787–1788 | m0020 e – m0022 d | 14 | 0 | 4 | 6 | 5/9 |
 | 1788 | m0023 e – m0025 d | 14 | 0 | 0 | 12 | 1/13 |
 | 1788 | m0026 e – m0028 d | 16 | 0 | 3 | 10 | 4/12 |
+| 1788–1789 | m0029 e – m0031 d | 14 | 0 | 2 | 8 | 4/10 |
 
 ### 1786 (m0002–m0004)
 
@@ -288,6 +289,36 @@ Continuam pendentes 2:
 - José (m0028-d-03), filho de Nicolau «P.ra» e Ana «Gon.ces», 20/10/1788.
 
 Nota de página de m0029 esquerda corrigida: padrinhos de m0028-d-03 Manuel «Gon.ces» de Luís e sua mulher Maria «Gon.ces» (não Maria José).
+
+### 1788–1789 (m0029–m0031)
+
+14 assentos, de m0029 esquerda, 1 a m0031 direita, 2, todos da letra do cura José Baptista Dias. A 18/01/1789 o cura escreveu dois pares de termos repetidos, com os mesmos pais, avós e padrinhos: m0030-e-02 e m0030-d-03 (este sem o nome da criança nem o da mãe); m0030-d-01 (datado «Dezembro de 1789») e m0031-e-01 (a 18/01/1789, sem o nome da criança). Ficam todos pendentes, sem fusão.
+
+Ficam reconfirmados 2:
+
+- Bárbara (m0029-e-03), filha de Matias Dias e Maria Jorge, 09/12/1788.
+- Manuel (m0031-e-02), filho de Domingos Nunes e Catarina Garcia («Gracia»), 22/01/1789.
+
+São corrigidos 2:
+
+- Maria (m0029-e-01), filha de Jacinto de Proença («Proenra»; não Brença) e Ana Antunes, 02/11/1788. Os avós paternos (Luís Francisco e Isabel Esteves, de Penamacor) são os avós maternos das Angélicas de m0016-e-01 e m0026-d-03; sem fusão.
+- Isabel (m0030-e-01), filha de Manuel Manso e Rosária Jorge, 28/12/1788 («vinte e oito»; não 24).
+
+São despromovidos 8:
+
+- Maria (m0029-e-02), filha de António «Fr.z» de Clara e Vitória Lopes, 20/11/1788.
+- Francisca (m0029-d-01), filha de Manuel Lourenço Logrado (não Pires) e Bárbara «M.iz» («Anna Fr.z digo Barbara M.iz»), 21/12/1788; cruz na margem.
+- Luís (m0029-d-02), filho de Manuel Nunes Meirinho (não Merino) e Luísa «M.iz», 26/12/1788 («vinte, e seis»; não 22).
+- José (m0030-e-02), filho de José «M.iz» (margem «da Lu-/zia»?) e Maria Nunes («Luira Nunes digo Maria Nunes»), 18/01/1789 (não 20); repetido em m0030-d-03. Pais e avós os de m0013-e-01.
+- Maria (m0030-d-01), filha de José Gonçalves de Matos e Catarina «Lour.ça» (não Luísa), datada «Dezembro de 1789»; repetida em m0031-e-01.
+- Maria (m0030-d-02), filha de Bernardo «da Fon.ca» (não Leitão), da Guarda, e Rosária Segura (não Nunes), de Malcata, 18/01/1789.
+- Manuel (m0031-d-01), filho de José Gomes e Maria «de Oliv.ra», 27/01/1789; avô materno «do Teixozo», bispado da Guarda.
+- Paulo (m0031-d-02), filho de Manuel «Fr.z» Carinha? (não Fernandes Carrilho), 02/02/1789 (não 09/02); o corpo não nomeia a mãe, só a margem.
+
+Continuam pendentes 2:
+
+- [nome em branco] (m0030-d-03), repetição de m0030-e-02, 18/01/1789 (não 01/02).
+- [nome em branco] (m0031-e-01), repetição de m0030-d-01, 18/01/1789 (não 11/01).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
