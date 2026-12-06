@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **596 confirmadas e 334 pendentes**.
+O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1753, a partir de m0195 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1754, a partir de m0198 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -71,6 +71,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1752–1753 | m0186 e – m0188 d | 9 | 0 | 1 | 0 | 8/1 |
 | 1753 | m0189 e – m0191 d | 10 | 0 | 3 | 0 | 9/1 |
 | 1753 | m0192 e – m0194 d | 13 | 1 | 3 | 0 | 10/3 |
+| 1753–1754 | m0195 e – m0197 d | 13 | 0 | 5 | 1 | 11/2 |
 
 ### 1728–1729
 
@@ -633,6 +634,30 @@ São corrigidos 3:
 É promovida Maria (m0192-d-01), filha de Manuel Fernandes Farinha e Isabel Martins, 23/06/1753 («vinte e tres», não 28): «Farinla» na margem, no pai e no avô, com «nl» por «nh», e a inicial é o «F» de «Fernandes» na mesma linha.
 
 Continuam pendentes José (m0192-d-02), filho de José de Carvalho e Maria Gonçalves, e Maria (m0194-d-01), filha de Francisco Martins e Maria Domingues, com santos óleos e batismo em casa sem data; e Maria (m0194-e-01), filha de Manuel Fernandes «Ramajais»? e Maria Antunes, com o complemento do pai sem forma segura.
+
+### 1753–1754 (m0195–m0197)
+
+13 assentos, de m0195 esquerda, 1 a m0197 direita, 3, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. Vários termos dizem «fillo de»/«filla de», sem «legítimo»; confirmam com nota.
+
+Dos 12 confirmados anteriores, 6 ficam reconfirmados:
+
+- Maria (m0195-e-01), filha de João Luís e Maria Nunes, 07/10/1753.
+- José (m0195-d-01), filho de João de Carvalho e Catarina Lourença, 22/10/1753; Manuel (m0195-d-02), filho de José Nabais e Isabel Nabais, do «mesmo dia».
+- Domingos (m0196-d-01), filho de Brás Luís e Catarina Martins, 20/11/1753 («fillo de»).
+- Paula (m0197-e-02), filha de Manuel Nunes e Luísa Nunes, 15/12/1753 («filla de»).
+- Manuel (m0197-d-02), filho de António Vaz Lavrador e Maria Martins, 29/12/1753.
+
+São corrigidos 5:
+
+- Vitória (m0195-e-02, 15/10/1753) é filha de Manuel Fernandes «daignacia», com as mesmas letras de «Ignacia», o nome da mãe, na mesma linha; não da Igreja.
+- Gabriel (m0196-e-01, 27/10/1753) é filho de Manuel Manso Vaz («Manso» na margem, no pai e no avô); não Mourão.
+- m0196-d-02 (20/11/1753, por remissão a m0196-d-01) é Helena («Elena» na margem e no corpo, com o «E» de «Elena João», a avó, e de «Elena Gonçalves», a madrinha), filha de Joaquim Gonçalves e Maria Nunes; não Ana.
+- Catarina (m0197-e-01), filha de Domingos Nunes do Alferes e Maria Martins, é de 03/12/1753: o «t» de «tres» é o de «e tres» no ano; não 9.
+- Manuel (m0197-d-01), filho de Manuel Luís e Rosa Gonçalves, é de 26/12/1753 («seis», com o «s» longo); não 22.
+
+É despromovido Paulo José (m0196-e-02, 29/10/1753), filho de João Esteves e Maria Jorge: o complemento do pai lê-se «omolo»?, como o do padrinho João Esteves em m0176-d-02; não é Marçal e não tem leitura segura.
+
+Continua pendente Custódio (m0197-d-03, 20/01/1754, «aliás José» num averbamento de 1779), filho de António «Galos»? e Ana Pereira: a inicial do apelido do pai e do avô tem o laço da inicial de «Pereira» no mesmo termo, e só em «Brizida Galos», a madrinha, o «G» desce abaixo da linha. Não se infere pela família dos padrinhos.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
