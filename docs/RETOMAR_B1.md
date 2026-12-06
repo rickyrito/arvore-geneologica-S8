@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1703, a partir de m0052 direita, 1.** O m0052 esquerda, 3 (Ana, dezembro de 1702) é o último batismo de 1702 e já foi revisto.
+**Retomar nos batismos de 1704, a partir de m0056 esquerda, 1.** O m0055 direita, 4 (Maria, dezembro de 1703) é o último batismo de 1703 e já foi revisto.
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1702: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0052 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes.
+- Escrivão de 1692–1703: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0055 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, e em 1703 o padre João Rodrigues.
 
 ## Resultados por ano
 
@@ -42,6 +42,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1700 | m0035 e – m0040 e | 31 | 6 | 2 | 2 | 8/23 |
 | 1701 | m0040 d – m0045 d | 35 | 4 | 3 | 4 | 7/28 |
 | 1702 | m0045 d – m0052 e | 43 | 2 | 0 | 4 | 3/40 |
+| 1703 | m0052 d – m0055 d | 26 | 2 | 0 | 2 | 3/23 |
 
 ### 1692
 
@@ -357,3 +358,22 @@ Dos 5 confirmados antes da revisão, só 1 se manteve; os outros 4 voltaram a pe
 - **Correções de leitura dos pendentes:** Teodora/Doroteia e não Madalena (m0046 d-01); Marcos e não Mateus (m0049 d-02); Caetano, filho de Domingos de Carvalho e Isabel Nabais, e não Francisco, filho de Domingos Coelho (m0050 e-02; casal de m0007 e-03, m0015 d-01 e m0038 d-03, sem fusão); José e não Isabel (m0050 e-03); Domingos e não José (m0050 d-03); Ana? e não Joana (m0051 e-01); Francisco e não Tomás (m0051 e-02); Isabel e não Manuel (m0051 e-03); Isabel de m0052 e-02 é filha de Bartolomeu «Fran.» e Maria Vicente, a 17/12, e não de António Fernandes. O m0049 d-01 (Manuel, 10/08) tem os mesmos pais e padrinhos de m0041 d-04 (André Paul…s e Ana Mendes); sem fusão.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +2 −4 assentos, 3 amostras, reciprocidade e carregamento duplo OK.
+
+### 1703
+
+Dos 3 confirmados antes da revisão, só 1 se manteve. No alto de m0052 direita há um termo de visita de 04/01/1703, sem assento. Há muitos santos óleos depois de batismo em casa (7 dos 26 assentos).
+
+- **Promovidos:**
+  - m0053 d-01: Manuel, 16/04 («dezaseis»), filho de Manuel Ferreira, do bispado de Viseu, e de Isabel Jorge, deste lugar.
+  - m0053 d-04: Manuel, 18/05, filho de António Vaz («Vas») e Ana Rodrigues, batizado com licença pelo padre João Rodrigues. O casal coincide com m0031 e-02 (1699); identidade por confirmar, sem fusão.
+- **Reconfirmado:** m0053 e-01: Ana, 19/02 («dezanove»), filha de Sebastião Afonso e Isabel Gonçalves. O casal coincide com m0042 e-01 (1701); sem fusão.
+- **Despromovidos:**
+  - m0052 d-02: Francisco, 22/01, filho de … Martins, da Cabreira, e de Catarina Gonçalves, e não de Domingos Pires e Francisca Gonçalves; o nome próprio do pai está sob um traço.
+  - m0052 d-03: Manuel, 05/02 («sinco»), filho de João Nunes; o nome próprio da mãe é uma abreviatura que parece «Cnª» (Catarina) e não «M.ª» (Maria).
+- **Pendentes com motivo concreto:**
+  - Santos óleos após batismo em casa (m0053 e-04, m0054 e-01, e-03, e-04, d-01, d-02, d-03).
+  - Nomes ou numerais sob tinta transpassada, borrão ou traço (m0052 d-01, m0053 e-02, d-02, d-03, m0054 e-02, m0055 e-01, e-02, e-03, e-04, d-01, d-02, d-03, d-04).
+  - Numeral do dia de leitura dupla (m0053 e-03, onze? doze?).
+- **Correções de leitura dos pendentes:** Luzia e não Lúcia (m0054 d-01); Leonor (margem «Leanor») e não Lourenço (m0054 d-02); a mãe de m0054 e-01 é Ana Pereira e não Joana Baptista; a de m0054 e-04 é Catarina Vicente e não Catarina Franco. O m0054 d-03 (Francisco, 31/07) é filho de Catarina Rodrigues, solteira, com o pai apenas «dito».
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +2 −2 assentos, 3 amostras, reciprocidade e carregamento duplo OK.
