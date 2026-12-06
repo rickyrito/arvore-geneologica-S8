@@ -4,17 +4,18 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **365 confirmadas e 88 pendentes**.
+O B3 tem 453 entradas: **364 confirmadas e 89 pendentes**.
 
-**Retomar em m0005 esquerda, 1 (próximo lote: m0005–m0007).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0008 esquerda, 1 (próximo lote: m0008–m0010).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
-Escrivão: o cura que assina «o Cura Hippolito Tavares», o mesmo do fim do B2, com o nome e a filiação na margem. Mantém-se a paleografia do B2: o «tt» parece «st» ou «ll» («Mathias» lê-se «Mostias»), «noue» é nove, «Seis» tem o «S» longo descendente, e «outenta» é oitenta.
+Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito Tavares», o mesmo do fim do B2, com o nome e a filiação na margem. Mantém-se a paleografia do B2: o «tt» parece «st» ou «ll» («Mathias» lê-se «Mostias»), «noue» é nove, «Seis» tem o «S» longo descendente, e «outenta» é oitenta. A partir do Manuel de 28/06/1786 (m0006 esquerda, 1), o cura que assina «o Cura Joze Bapt.a Dias»: letra mais clara, «baptizei … e puz os Santos oleos», avós com «e de Sua mulher»; o «z» tem a forma de um «r» («Irabel», «Luira» = Luiza); «outo» é oito; «-am» final é «-ão» («Joam», «Adream» = Adrião); «Gonçalves» abrevia-se «Gon.ces».
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1786 | m0002 d – m0004 d | 10 | 0 | 1 | 3 | 2/8 |
+| 1786 | m0005 e – m0007 d | 11 | 2 | 4 | 3 | 7/4 |
 
 ### 1786 (m0002–m0004)
 
@@ -41,6 +42,36 @@ Continuam pendentes 5, três com a leitura corrigida:
 - Maria (m0003-e-02), 27/02/1786: filha de José «L.co» Logrado e Maria Nabais, não de Manuel Lourenço Logrado e Maria Alves; «L.co» só abreviado.
 - Isabel (m0004-e-02), 10/04/1786: filha de António «M.iz» «do Ferreiro»? (antes «Jofares») e Lúcia Robala.
 - Maria (m0004-d-01), 25/04/1786: filha de Manuel «do Jon.va»?, natural dos Meios, e Luísa «Fr.z»; não de José Rodrigues dos Melões e Juliana Fernandes.
+
+### 1786 (m0005–m0007)
+
+11 assentos, de m0005 esquerda, 1 a m0007 direita, 2. Em m0005 direita há uma nota de visita (4 de junho de 1786). A partir de 28 de junho escreve o cura José Baptista Dias.
+
+São promovidos 2:
+
+- Bernardo (m0006-e-02), filho de António Pereira de Carvalho e Joaquina Nunes, 08/07/1786 («outo»): o apelido do pai continua por extenso no alto de m0006 direita; não é Gonçalves «do Rato».
+- José (m0006-d-02), filho de Manuel Gonçalves de Ambrósio («Gon.ces de Ambrozio»; «Gonçalves» por extenso no avô) e Isabel de Oliveira, 15/07/1786; não «de António» nem «Carlicia».
+
+Fica reconfirmada 1:
+
+- Ana (m0007-d-01), filha de Manuel Gonçalves Correia («Corr-/eia» por extenso na margem) e Maria Martins, 07/08/1786.
+
+São corrigidos 4:
+
+- Manuel (m0006-e-01), filho de Manuel Carrilho e Luísa («Luira») Gonçalves, não Lúcia, 28/06/1786.
+- José (m0006-d-01), filho de Modesto Nunes (não Maduro) e Maria Dias, 14/07/1786.
+- Angélica (m0007-e-01), filha de João Gonçalves Correia (não Brás) e Maria Fernandes, 15/07/1786 por remissão direta a m0006-d-02, agora confirmado.
+- José (m0007-e-02), filho de Manuel Gonçalves de Adrião («de Adream», no corpo e no avô; não Adriano) e Isabel Martins, 22/07/1786. A margem tem um borrão sobre o complemento («Am…»); o corpo prevalece.
+
+São despromovidos 3:
+
+- José (m0005-e-01), 13/05/1786, filho de «L.co Joze» e de um apelido inseguro («Teiteiro»?, «Feiteiro»?), natural de Manteigas, e de Maria da Conceição, da Covilhã. Estava com o pai José Caetano.
+- Rosa (m0005-d-01), filha de Manuel e Maria «M.iz»: a data vem só por remissão a m0005-e-01, agora pendente.
+- Teresa (m0005-d-02), filha de Paulo João e Ana «P.ra» (só abreviado; não Francisca), 12/06/1786 («doze»), não 9.
+
+Continua pendente 1:
+
+- Maria (m0007-d-02), 13/08/1786, filha de José «Gon.ces» de Ambrósio e Isabel Martins: o corpo diz «a Maria» (não Antónia), mas o nome na margem está escrito por cima de outro, e «Gonçalves» só vem abreviado.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
