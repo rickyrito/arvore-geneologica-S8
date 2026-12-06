@@ -1,4 +1,56 @@
-# Retomar os casos difíceis do B4 a partir de m0040-e-01
+# B4: revisão integral por ano
+
+## Revisão integral de dezembro de 2026
+
+Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
+
+O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
+
+Retomar em m0005 esquerda: o topo fecha o Manuel de 26/02/1804 (m0004-d-03, já revisto); seguem-se os termos de março de 1804. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+
+Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
+
+Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução.
+
+| Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
+|---|---|---:|---:|---:|---:|---|
+| 1803–1804 | m0002 – m0004 d | 15 (1 acrescentado) | 1 | 7 | 3 | 8/7 |
+
+### 1803–1804 (m0002–m0004)
+
+15 assentos, de m0002, 1 a m0004 direita, 3, um deles acrescentado (m0003-d-03). m0002 é uma folha isolada, escura e de pouca resolução, com a primeira linha rasgada, e nela os meses não se leem; m0003 começa a 30 de outubro de 1803.
+
+São corrigidos 7:
+
+- Leonardo (m0003-e-02), filho de Manuel Gonçalves e Joaquina Nunes, 05/11/1803. Estava como Lourenço, filho de António Luís e Catarina Lopes, 05/08/1803.
+- Isabel (m0003-e-03), filha de Pedro Antunes e Quitéria Rodrigues, 06/11/1803. Estava como filha de José Nunes de Carvalho e Maria Gonçalves, 10/12/1803.
+- Isabel (m0003-d-01), filha de Agostinho Manso e Maria Garcia, 08/11/1803: é um termo próprio no alto da direita, não a continuação da Isabel da esquerda. Estava como Maria, filha de Vicente Cardo e Maria Martins, 27/12/1803.
+- Manuel (m0003-d-02), filho de Manuel Matias e Maria Martins, 27/12/1803. Estava como José, filho de Manuel Esteves Dias e Isabel Carvalho, 05/01/1804; esse termo passa a m0003-d-03.
+- Luísa (m0004-e-01), filha de Bernardo Nunes e Maria Nunes, 24/01/1804. Estava como Maria.
+- Luísa (m0004-e-02), filha de Domingos Dias e Maria Lopes, 29/01/1804. Estava como Lourenço, filho de Domingos Luís Cardo e Maria Martins.
+- Manuel (m0004-d-01), filho de Manuel Martins André e Maria Nunes, 20/02/1804. Estava como Maria, filha de Manuel Martins André e Joaquina Pereira, 22/01/1804.
+
+É promovido 1:
+
+- José (m0004-d-02), filho de Manuel Pereira e Teresa Garcia, 23/02/1804. Estava pendente como filho de Manuel Lourenço Pires.
+
+São despromovidos 3:
+
+- Isabel (m0002-e-02), filha de Luís (não José Luís) Gonçalves e Luísa [...] Gonçalves, 13 (não 12) de um mês ilegível de 1803.
+- Maria (m0002-e-03), 30 de um mês ilegível de 1803: o pai não se lê, e a mãe só com dúvida (Maria Car[valha]?). A filiação publicada (Manuel Gonçalves Cardo e Luísa Gonçalves) não está no original.
+- Manuel (m0004-d-03), 26/02/1804: o corpo nomeia o padre Manuel Martins Vaz, e a filiação, sob mancha, não se lê. Fecha no topo de m0005, com os padrinhos Pascoal Fernandes e sua mulher [...] Gonçalves.
+
+É acrescentado, pendente:
+
+- José (m0003-d-03), filho de Manuel Dias e Marta? Carvalha, 05/01/1804: o primeiro nome da mãe não se fixa.
+
+Continuam pendentes, com leitura nova, 3:
+
+- Maria? (m0002-e-01), filha de António Lo[...] e Ana Fer[...]: a linha da data está rasgada.
+- Marta? (m0003-e-01), filha de Bernardo da Fonseca, da Guarda, e Rosária Sequeira, de Malcata, 30/10/1803: o nome da criança, junto ao rasgão, lê-se «[...]tha».
+- Maria (m0004-e-03), filha de [José? Estêvão?] Carvalho e Luísa Nunes, 04/02/1804: os avós coincidem com os de S8-B3-m0121-d-02 (José Carvalho e Luísa Nunes, 1800), mas o primeiro nome do pai está sob uma mancha.
+
+## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
 Resumo de 28/11/2026. Comunicar em português e poupar contexto. **Leitura inicial e revisão dirigida concluídas até m0373, fim da pasta.** A nova passagem dos casos difíceis chegou a m0037-e-01: neste lote foram reexaminados 17 pendentes, sem promoções. Não procurar m0374. B4 ainda tem 632 pendentes; não declarar o livro integralmente resolvido.
 

@@ -386,7 +386,7 @@
     {
       "imagem": "m0002",
       "lado": "esquerda",
-      "nota": "Primeira página isolada, escura e manchada; começo incompleto e três blocos de assentos delimitados por assinaturas."
+      "nota": "Primeira página isolada, escura e manchada; a primeira linha está rasgada e a digitalização tem pouca resolução; três termos de 1803 delimitados por assinaturas, com o mês ilegível."
     },
     {
       "imagem": "m0003",
@@ -396,7 +396,7 @@
     {
       "imagem": "m0003",
       "lado": "direita",
-      "nota": "Topo conclui Isabel da esquerda, sem duplicação. Dois novos assentos; o último abre o ano de 1804."
+      "nota": "Três termos, não dois: Isabel (08/11/1803), Manuel (27/12/1803) e José (05/01/1804, S8-B4-m0003-d-03, acrescentado em 06/12/2026, com «1804» na margem). O topo não continua a Isabel da esquerda, que fecha com a assinatura do cura."
     },
     {
       "imagem": "m0004",
@@ -406,7 +406,7 @@
     {
       "imagem": "m0004",
       "lado": "direita",
-      "nota": "Três entradas; Manuel continua no topo esquerdo da m0005. Há datas aparentemente fora da ordem."
+      "nota": "Três entradas; Manuel continua no topo esquerdo da m0005. As datas seguem a ordem (20, 23 e 26 de fevereiro de 1804); o termo de 26 de fevereiro fecha no topo de m0005 com os padrinhos."
     },
     {
       "imagem": "m0005",
@@ -3722,12 +3722,13 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Fragmento superior da página única reconferido no original e com ajuste de contraste: conserva fim de termo e assinatura, mas a abertura e a filiação não se recuperam com segurança. Os termos inferiores já inventariados não completam este fragmento.",
+      "leitura_parcial": "Maria? (margem «M.a / f.a de / Ant.o Lo[...] / [...] / e de Anna / Fer[...]», com a ponta rasgada). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. A digitalização de m0002 tem pouca resolução e a página, isolada, está escura e manchada. A linha da data está rasgada; o corpo conserva «[...] Batizei solemnemente a Maria [...] filha legitima de Ant.o [...] e de Anna Fer[...] naturais desta freguezia neta paterna de [...] Lourenço e de Maria [...] e materna de Francisco [...] e de Isabel Jorge [...] foram padrinhos Manoel [...]», com o fecho e a assinatura do cura. Sem data, e com o pai e o apelido da mãe incompletos, fica pendente. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como fragmento sem abertura nem filiação.",
+      "leitura_anterior": "Fragmento superior da página única reconferido no original e com ajuste de contraste: conserva fim de termo e assinatura, mas a abertura e a filiação não se recuperam com segurança. Os termos inferiores já inventariados não completam este fragmento.",
       "duvidas": [
-        "Falta a abertura do próprio termo; não transportar nomes ou datas dos termos inferiores nem criar outra entrada."
+        "Linha da data rasgada: dia e mês perdidos.",
+        "Nome do pai incompleto (António Lo[...]) e apelido da mãe inseguro (Fernandes?)."
       ],
-      "leitura_anterior": "[nome por fixar], filho/a de [pai por fixar] e [mãe por fixar]. Fragmento inicial manchado e mutilado, com fecho do cura; parece um assento de 1803, início e campos essenciais por fixar. Não deduzidos nomes de avós nem padrinhos.",
-      "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Fragmento superior da página única reconferido no original e com ajuste de contraste: conserva fim de termo e assinatura, mas a abertura e a filiação não se recuperam com segurança. Os termos inferiores já inventariados não completam este fragmento."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0002-e-02",
@@ -3735,19 +3736,14 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Isabel",
-        "sexo": "F"
-      },
-      "pai": "José Luís Gonçalves",
-      "mae": "Luísa Gonçalves",
-      "data_batismo": "12/06/1803",
-      "leitura_anterior": "Isabel, filho/a de José Luís Gonçalves e Luísa Gonçalves. Batismo em 12/06/1803. Avós e padrinhos parcialmente encobertos; leitura inicial menciona Miguel [...], Ana Garcia e João [...], provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai José Luís Gonçalves; mãe Luísa Gonçalves; batismo 12/06/1803.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Isabel (margem «Isabel / f.a de Luiz / Gon.[...] / [...]», escura). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. A digitalização de m0002 tem pouca resolução e a página, isolada, está escura e manchada. «Aos treze dias do mes de [...] de / mil e oito centos e tres Batizei solemne-/mente a Isabel de parto singelo filha / legitima de Luiz Gonçalves e de Luiza / [...] Gonçalves neta paterna de Mano-/el [...] Gonçalves [...] e de Isabel Gon-/çalves [...]». O dia é 13, não 12, e o pai Luís Gonçalves, sem «José»; o mês não se lê (a palavra parece acabar em «[...]bro», e não se encontra junho), e o nome da mãe tem um segmento ilegível. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Isabel, filha de José Luís Gonçalves e Luísa Gonçalves, 12/06/1803.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Isabel, batismo 12/06/1803, filho(a) de José Luís Gonçalves e Luísa Gonçalves.",
+      "duvidas": [
+        "Mês do batismo ilegível.",
+        "Nome da mãe com um segmento ilegível entre Luísa e Gonçalves."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0002-e-03",
@@ -3755,19 +3751,14 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "Manuel Gonçalves Cardo",
-      "mae": "Luísa Gonçalves",
-      "data_batismo": "30/06/1803",
-      "leitura_anterior": "Maria, filho/a de Manuel Gonçalves Cardo e Luísa Gonçalves. Batismo em 30/06/1803. Conferir filiação. Avós paternos Domingos [...]; maternos [...]; padrinhos Manuel [...] e [...], texto escurecido.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Gonçalves Cardo; mãe Luísa Gonçalves; batismo 30/06/1803.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «M.a / f.a de / [...] / [...]», escura). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. A digitalização de m0002 tem pouca resolução e a página, isolada, está escura e manchada. «Aos trinta dias do mes de [...] de mil e oito centos e tres Batizei so-/lemnemente a Maria [...] de parto singelo filha legitima de [...] e de Maria? Car[...] neta paterna de Manoel [...]». O dia e o nome da criança leem-se; o mês e o pai não, e a mãe só com dúvida. A filiação publicada (Manuel Gonçalves Cardo e Luísa Gonçalves) não se encontra no corpo nem na margem. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de Manuel Gonçalves Cardo e Luísa Gonçalves, 30/06/1803.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 30/06/1803, filho(a) de Manuel Gonçalves Cardo e Luísa Gonçalves.",
+      "duvidas": [
+        "Mês do batismo e nome do pai ilegíveis.",
+        "Nome da mãe inseguro (Maria Car[valha]?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0003-e-01",
@@ -3776,12 +3767,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria; abertura parcialmente destruída, favorece trinta de julho de 1803. A perda de suporte atinge linhas da filiação; Manuel e Gonçalves não permitem recompor o nome paterno completo nem a mãe.",
+      "leitura_parcial": "Marta? (o nome lê-se «[...]tha»; a margem está rasgada). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Aos trinta dias do mes de outubro de / mil e oito centos e tres Batizei so-/lemnemente a [...]tha filha legitima / de Bernardo da Fonseca natural da / Guarda e de Rosaria Sequeira natural / de Malcata neta paterna de Franc.[...] / [...] da Fonseca e de Maria Cerejo? natu-/rais [...] e materna de José Caetano / Sequeira e de [...] Sequeira naturais de Malcata [...] foram padrinhos [...]». Os pais são Bernardo da Fonseca, da Guarda, e Rosária Sequeira, de Malcata, e a data é 30 de outubro, não de julho, de 1803; o nome da criança, junto ao rasgão do canto, não se fixa. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, 30 de julho de 1803 provável, com a filiação perdida (Manuel [...] Gonçalves).",
+      "leitura_anterior": "Maria; abertura parcialmente destruída, favorece trinta de julho de 1803. A perda de suporte atinge linhas da filiação; Manuel e Gonçalves não permitem recompor o nome paterno completo nem a mãe.",
       "duvidas": [
-        "Texto materialmente perdido na filiação; os avós e os assentos vizinhos não preenchem a lacuna."
+        "Nome da criança inseguro («[...]tha», Marta?); a margem está rasgada."
       ],
-      "leitura_anterior": "Maria, filho/a de Manuel [...] Gonçalves e [ilegível]. Data inicial aparentemente 30/07/1803; rasgo remove parte esquerda do começo. Padrinho legível como Gaspar Fernandes, restantes menções provisórias.",
-      "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Maria; abertura parcialmente destruída, favorece trinta de julho de 1803. A perda de suporte atinge linhas da filiação; Manuel e Gonçalves não permitem recompor o nome paterno completo nem a mãe."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0003-e-02",
@@ -3790,18 +3781,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Lourenço, batismo 05/08/1803, filho(a) de António Luís e Catarina Lopes.",
       "duvidas": [],
       "crianca": {
-        "nome": "Lourenço",
+        "nome": "Leonardo",
         "sexo": "M"
       },
-      "pai": "António Luís",
-      "mae": "Catarina Lopes",
-      "data_batismo": "05/08/1803",
-      "leitura_anterior": "Lourenço, filho/a de António Luís e Catarina Lopes. Batismo em 05/08/1803. Avós paternos Lourenço Luís e Isabel Martins, maternos Domingos Gonçalves e Isabel Gonçalves, leitura provisória. Padrinhos Manuel Luís e Maria José, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Lourenço; pai António Luís; mãe Catarina Lopes; batismo 05/08/1803.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Manuel Gonçalves",
+      "mae": "Joaquina Nunes",
+      "data_batismo": "05/11/1803",
+      "excerto": "«Aos cinco dias do mes de novem-/bro de mil e oito centos e tres Ba-/tizei solemnemente a Leonardo / [...] filho legitimo de Manoel Gonçal-/ves e de Joaquina Nunes neto / paterno de [...] Gonçalves e de / Brizida Nunes materno de Do-/mingos Jorge e de Maria Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «Leonardo / [...] / Gon.[...] / e de Joaq.na / Nunes he / p.to singelo». A criança é Leonardo, filho de Manuel Gonçalves e Joaquina Nunes, não Lourenço, filho de António Luís e Catarina Lopes, e o mês é novembro, não agosto. Padrinhos Manuel Luís e sua mulher Maria Gonçalves (leitura provisória). Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Lourenço, filho de António Luís e Catarina Lopes, 05/08/1803.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0003-e-03",
@@ -3810,18 +3801,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Isabel, batismo 10/12/1803, filho(a) de José Nunes de Carvalho e Maria Gonçalves.",
       "duvidas": [],
       "crianca": {
         "nome": "Isabel",
         "sexo": "F"
       },
-      "pai": "José Nunes de Carvalho",
-      "mae": "Maria Gonçalves",
-      "data_batismo": "10/12/1803",
-      "leitura_anterior": "Isabel, filho/a de José Nunes de Carvalho e Maria Gonçalves. Batismo em 10/12/1803. Avós paternos António [...] e Juliana Rodrigues; maternos Manuel [...] e Luísa [...], provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai José Nunes de Carvalho; mãe Maria Gonçalves; batismo 10/12/1803.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Pedro Antunes",
+      "mae": "Quitéria Rodrigues",
+      "data_batismo": "06/11/1803",
+      "excerto": "«Aos seis dias do mes de Novembro de mil / e oito centos e tres Batizei Solemnemente a / Isabel de parto singelo filha legitima / de P.dro Antunes e Quiteria Rodrigues / neta paterna de Manoel Antunes [...] / e de Maria Nunes [...] materna / de José Gomes e de Luiza [...] foram / Padrinhos Manoel Martins [...] e sua / mulher Maria Nunes todos naturais desta / freguezia [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem rasgada («Isabel / [...]»). Os pais são Pedro Antunes e Quitéria Rodrigues, não José Nunes de Carvalho e Maria Gonçalves, e a data é 6 de novembro, não 10 de dezembro, de 1803; o termo fecha na própria página, com a assinatura do cura. Homónimos dos pais de S8-B4-m0057-d-01 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Isabel, filha de José Nunes de Carvalho e Maria Gonçalves, 10/12/1803.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0003-d-01",
@@ -3830,18 +3821,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 27/12/1803, filho(a) de Vicente Cardo e Maria Martins.",
       "duvidas": [],
       "crianca": {
-        "nome": "Maria",
+        "nome": "Isabel",
         "sexo": "F"
       },
-      "pai": "Vicente Cardo",
-      "mae": "Maria Martins",
-      "data_batismo": "27/12/1803",
-      "leitura_anterior": "Maria, filho/a de Vicente Cardo e Maria Martins. Batismo em 27/12/1803. Avós paternos Manuel Nunes e Catarina Nunes; maternos José Martins Juncal e Maria Martins, provisório. Padrinhos Bernardo Nunes e sua mulher Maria Martins, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Vicente Cardo; mãe Maria Martins; batismo 27/12/1803.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Agostinho Manso",
+      "mae": "Maria Garcia",
+      "data_batismo": "08/11/1803",
+      "excerto": "«Aos oito dias do mes de novem-/bro de mil e oito centos e tres / Batizei solemnemente a / Isabel de parto singelo filha / legitima de Ag[os]tinho Manso e / de Maria Garcia neta paterna / de Domingos Manso e de Anna [...] / e materna de Manoel Garcia / e de Anna Nunes foram padrinhos [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «Isabel / [...] / Manso / [...] / garcia [...]», em parte sob a mancha. É um termo próprio, não a continuação da Isabel de m0003 esquerda, que fecha com a assinatura do cura no fundo da página. O selo cobre o meio do nome do pai («Ag[...]tinho»), mas o apelido lê-se no corpo, na margem e no avô paterno (Domingos Manso). A leitura publicada nesta posição (Maria, filha de Vicente Cardo e Maria Martins, 27/12/1803) não é deste termo. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de Vicente Cardo e Maria Martins, 27/12/1803.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0003-d-02",
@@ -3850,18 +3841,31 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como José, batismo 05/01/1804, filho(a) de Manuel Esteves Dias e Isabel Carvalho.",
       "duvidas": [],
       "crianca": {
-        "nome": "José",
+        "nome": "Manuel",
         "sexo": "M"
       },
-      "pai": "Manuel Esteves Dias",
-      "mae": "Isabel Carvalho",
-      "data_batismo": "05/01/1804",
-      "leitura_anterior": "José, filho/a de Manuel Esteves Dias e Isabel Carvalho. Batismo em 05/01/1804. Ano 1804 escrito na margem e no corpo. Avós paternos José Dias e [...]; maternos Manuel Carvalho e Vitória Lopes, leitura provisória.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Esteves Dias; mãe Isabel Carvalho; batismo 05/01/1804.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Manuel Matias",
+      "mae": "Maria Martins",
+      "data_batismo": "27/12/1803",
+      "excerto": "«Aos vinte e sete dias do mes de De-/zembro de mil e oito centos e tres Ba-/tizei solemnemente a Manoel nas-/cido de parto singelo filho legitimo de / Manoel Matias e de Maria Martins ne-/to paterno de Manoel Matias e de / Catharina Nunes materno de José / Martins [...] e de Maria Martins fo-/ram padrinhos Bernardo Nunes e sua / mulher Maria [...] todos natu-/rais desta freguezia [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «M.el / de M.el / Matias e / de M.a M.[...] / he de parto / singelo». O apelido do pai, «Matias» (com o pingo do «i»), repete-se no avô paterno e na margem; Manuel Matias e Catarina Nunes são também os avós maternos de S8-B4-m0004-e-01 (sem fusão). A criança é Manuel, filho de Manuel Matias e Maria Martins: a leitura publicada nesta posição era o José de 5 de janeiro de 1804, que passa a S8-B4-m0003-d-03. Padrinhos Bernardo Nunes e sua mulher Maria [...]. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: José, filho de Manuel Esteves Dias e Isabel Carvalho, 05/01/1804.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
+    },
+    {
+      "id": "S8-B4-m0003-d-03",
+      "imagem": "m0003",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "leitura_parcial": "José (margem «[...] / M.el Dias / e de M.[...] / Carv.[...] / [...] / sing.lo», sob mancha; antes do termo, na margem, «1804»). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Aos cinco dias do mes de Janeiro de / mil oito centos e quatro Batizei so-/lemnemente a José nascido de parto / singelo filho legitimo de Manoel / Dias e de Martha? Carvalha neto paterno / de José Dias e de Domingas Gon-/çalves materno de [...] e / de Vitoria Martins foram padrinhos / Manoel Carrilho? e sua [...] Isa-/bel solteira todos naturais desta fre-/guezia [...]». O pai é Manuel Dias e o primeiro nome da mãe parece Marta («Martha»), não Isabel, mas não se fixa. O termo não estava inventariado à parte: a leitura publicada como S8-B4-m0003-d-02 (José, filho de Manuel Esteves Dias e Isabel Carvalho, 05/01/1804) era uma leitura imperfeita deste termo, e a posição d-02 passa ao Manuel de 27 de dezembro de 1803. Avós e padrinhos não criam ligações genealógicas. Acrescentado em 06/12/2026.",
+      "duvidas": [
+        "Primeiro nome da mãe inseguro («Martha»?, Marta), sob mancha no corpo e na margem."
+      ],
+      "nota_revisao": "06/12/2026: termo antes não inventariado, acrescentado na revisão integral; página e recortes ampliados lidos visualmente, sem OCR; pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0004-e-01",
@@ -3870,18 +3874,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 24/01/1804, filho(a) de Bernardo Nunes e Maria Nunes.",
       "duvidas": [],
       "crianca": {
-        "nome": "Maria",
+        "nome": "Luísa",
         "sexo": "F"
       },
       "pai": "Bernardo Nunes",
       "mae": "Maria Nunes",
       "data_batismo": "24/01/1804",
-      "leitura_anterior": "Maria, filho/a de Bernardo Nunes e Maria Nunes. Batismo em 24/01/1804. Avós paternos Domingos Nunes e Maria Afonso; maternos Domingos Nunes e Maria [...], leitura provisória. Padrinhos José de António Lopes e Maria Gonçalves, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Bernardo Nunes; mãe Maria Nunes; batismo 24/01/1804.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte e quatro dias do mes / de Janeiro de mil e oito centos e / quatro Batizei solemnemente / a Luiza de parto singelo filha le-/gitima de Bernardo Nunes e de / Maria Nunes neta paterna de / Manoel Nunes Alfaiate e de Maria / Gonçalves neta materna de Manoel / Matias e de Catharina Nunes foram / padrinhos [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «Luiza / [...] Bernar-/do Nunes / [...] Nu-/nes he de / p.to singe-/lo». A criança é Luísa, não Maria; os pais e a data confirmam-se. Os avós maternos, Manuel Matias e Catarina Nunes, são os paternos de S8-B4-m0003-d-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de Bernardo Nunes e Maria Nunes, 24/01/1804.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0004-e-02",
@@ -3890,18 +3894,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Lourenço, batismo 29/01/1804, filho(a) de Domingos Luís Cardo e Maria Martins.",
       "duvidas": [],
       "crianca": {
-        "nome": "Lourenço",
-        "sexo": "M"
+        "nome": "Luísa",
+        "sexo": "F"
       },
-      "pai": "Domingos Luís Cardo",
-      "mae": "Maria Martins",
+      "pai": "Domingos Dias",
+      "mae": "Maria Lopes",
       "data_batismo": "29/01/1804",
-      "leitura_anterior": "Lourenço, filho/a de Domingos Luís Cardo e Maria Martins. Batismo em 29/01/1804. Avós paternos António Luís e Maria Nunes, maternos Manuel Luís e Maria Gonçalves, provisório. Padrinhos Francisco Martins Luís e Luísa Lopes, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Lourenço; pai Domingos Luís Cardo; mãe Maria Martins; batismo 29/01/1804.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte e nove dias do mes de Ja-/neiro de mil e oito centos e quatro Bati-/zei solemnemente a Luiza nascida de / parto singelo filha legitima de / Domingos Dias e de Maria Lopes neta / paterna de Manoel Dias e de Maria / Antunes e materna de Manoel Lopes e / de [...] Gonçalves [...] foram padrinhos [...] / e sua mulher Maria Dias todos natu-/rais deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «Luiza / [...] / D.os Dias / [...] / he / de parto / singelo». A criança é Luísa, filha de Domingos Dias e Maria Lopes, não Lourenço, filho de Domingos Luís Cardo e Maria Martins; a data confirma-se. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Lourenço, filho de Domingos Luís Cardo e Maria Martins, 29/01/1804.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0004-e-03",
@@ -3910,12 +3914,12 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria, quatro de fevereiro de 1804; reconferidos o fim da esquerda e o alto da direita, onde se lê Maria Gonçalves como mãe. O pai conserva Manuel e André, mas o segmento intermédio continua atravessado por tinta e manchas.",
+      "leitura_parcial": "Maria (margem «M.a / [...] / [...] / he de / p.to singe-/lo»). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Aos quatro dias do mes de Fevereiro de / mil e oito centos e quatro Batizei so-/lemnemente a Maria nascida de parto / singelo filha legitima de [...] [Car]-/valho e de Luiza Nunes neta pater-/na de Manoel Carvalho e de Anna / Antunes e materna de Domingos Nu-/nes e de Maria [...] foram padri-/nhos Manoel Fernandes e sua mulher / Maria Nunes todos naturais desta freg.a [...]». A mãe é Luísa Nunes e o apelido do pai Carvalho, como o do avô; o primeiro nome do pai, no fim da linha sob uma mancha, tanto parece Estêvão como José. Os avós coincidem com os de S8-B3-m0121-d-02 (Maria, filha de José Carvalho e Luísa Nunes, 1800), o que favorece José, mas aqui o nome não se lê (sem fusão). A leitura anterior (Manuel [...] André e Maria Gonçalves) não se encontra no corpo. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, 04/02/1804, com o pai Manuel [...] André e a mãe Maria Gonçalves.",
+      "leitura_anterior": "Maria, quatro de fevereiro de 1804; reconferidos o fim da esquerda e o alto da direita, onde se lê Maria Gonçalves como mãe. O pai conserva Manuel e André, mas o segmento intermédio continua atravessado por tinta e manchas.",
       "duvidas": [
-        "Leitura Esteves/Gonçalves do segmento paterno não resolvida; não confirmar nome truncado."
+        "Primeiro nome do pai sob mancha no fim da linha (José? Estêvão?)."
       ],
-      "leitura_anterior": "Maria, filho/a de Manuel Esteves André e Maria Gonçalves. Batismo em 04/02/1804. Conferir filiação. Avós paternos Luís Martins e Maria Gonçalves, maternos Manuel Carvalho e [...] Fernandes; leitura provisória.",
-      "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Maria, quatro de fevereiro de 1804; reconferidos o fim da esquerda e o alto da direita, onde se lê Maria Gonçalves como mãe. O pai conserva Manuel e André, mas o segmento intermédio continua atravessado por tinta e manchas."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0004-d-01",
@@ -3924,18 +3928,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 22/01/1804, filho(a) de Manuel Martins André e Joaquina Pereira.",
       "duvidas": [],
       "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
+        "nome": "Manuel",
+        "sexo": "M"
       },
       "pai": "Manuel Martins André",
-      "mae": "Joaquina Pereira",
-      "data_batismo": "22/01/1804",
-      "leitura_anterior": "Maria, filho/a de Manuel Martins André e Joaquina Pereira. Batismo em 22/01/1804. Avós paternos Manuel Martins e Catarina de Matos; maternos Manuel Pires e Maria Nunes, leitura provisória. Padrinhos Manuel Pires e sua mulher Maria Martins, provisório. Data fora de sequência, a conferir no escrito.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Martins André; mãe Joaquina Pereira; batismo 22/01/1804.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "mae": "Maria Nunes",
+      "data_batismo": "20/02/1804",
+      "excerto": "«Aos vinte dias do mes de Fe-/vereiro de mil e oito centos e / quatro Batizei so-/lemnemente a Manoel de / parto singelo filho legitimo / de Manoel Martins André e de / Maria Nunes neto paterno / de Manoel Martins André e de / Catharina Martins e materno de / Manoel Nunes e de Maria Martins / foram padrinhos Manoel [...] e sua / mulher Maria Martins todos na-/turais desta freguezia [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «M.el / [...] / M.iz André / [...] / he / de parto sin-/gelo». A criança é Manuel, não Maria, a mãe Maria Nunes, não Joaquina Pereira, e a data 20 de fevereiro, não 22 de janeiro, de 1804; o selo toca a primeira linha, mas «vinte dias do mes de Fe-/vereiro» lê-se. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de Manuel Martins André e Joaquina Pereira, 22/01/1804.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0004-d-02",
@@ -3943,13 +3947,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José, vinte e três de fevereiro de 1804, Manuel Lourenço Pires; na linha seguinte o nome materno começa Maria, mas o complemento não fica seguro. As linhas de avós não são parte desse nome.",
-      "duvidas": [
-        "Complemento materno entre Maria e a fórmula de ascendência por fixar no próprio corpo."
-      ],
-      "leitura_anterior": "José, filho/a de Manuel Lourenço Pires e Maria [...]. Batismo em 23/02/1804. Nome do pai e da mãe difíceis de fixar. Avó paterna Antónia Pereira, maternos João Garcia e Isabel Nunes, provisório. Padrinhos Paulo Luís e Maria Garcia, provisório.",
-      "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. José, vinte e três de fevereiro de 1804, Manuel Lourenço Pires; na linha seguinte o nome materno começa Maria, mas o complemento não fica seguro. As linhas de avós não são parte desse nome."
+      "estado": "confirmado",
+      "leitura_anterior": "José, vinte e três de fevereiro de 1804, Manuel Lourenço Pires; na linha seguinte o nome materno começa Maria, mas o complemento não fica seguro. As linhas de avós não são parte desse nome.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Pereira",
+      "mae": "Teresa Garcia",
+      "data_batismo": "23/02/1804",
+      "excerto": "«Aos vinte e tres dias do mes de Feverei-/ro de mil e oito centos e quatro Batizei / solemnemente a José nascido de par-/to singelo filho legitimo de Manoel / Pereira e de Thereza Garcia neto / paterno de Antonio Pereira e de Joa-/quina Nunes materno de João / Garcia e de Paula Nunes foram / padrinhos Paulo Lopes e sua mu-/lher Maria Pereira todos desta / freguezia [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. Margem «José / [...] / he de p.to / singelo». Os pais são Manuel Pereira e Teresa Garcia, não Manuel Lourenço Pires e Maria [...]; a data confirma-se. Os avós (António Pereira e Joaquina Nunes; João Garcia e Paula Nunes) repetem-se em S8-B4-m0047-d-01 e S8-B4-m0113-e-03 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como José, 23/02/1804, filho de Manuel Lourenço Pires e de Maria [...].",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0004-d-03",
@@ -3957,19 +3967,13 @@
       "lado": "direita",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "Manuel Martins José",
-      "mae": "Ana Maria Gonçalves",
-      "data_batismo": "26/02/1804",
-      "leitura_anterior": "Manuel, filho/a de Manuel Martins José e Ana Maria Gonçalves. Batismo em 26/02/1804. Avós paternos Manuel Martins e Maria [...] ; maternos Manuel [...] e Maria [...], provisório. Continua no topo da m0005.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Martins José; mãe Ana Maria Gonçalves; batismo 26/02/1804.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Manuel (margem «M.el / [...]», sob mancha). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Aos vinte e seis dias do mes de / Fevereiro de mil e oito centos e quatro / Bati[...] solemnemente [...] / [...] Manoel Martins Vaz [...] natural desta / [...] / [...] de parto singelo filho legitimo de [...]» e, no topo de m0005 esquerda, «foram padrinhos Pascoal Fernandes / e sua mulher [...] Gonçalves na-/turais desta mesma freguezia para / constar fiz este termo que assinei», com a assinatura do cura. O padre Manuel Martins Vaz é nomeado no corpo (talvez batizou com licença do cura), e a filiação, sob mancha, não se lê: a leitura publicada (Manuel Martins José e Ana Maria Gonçalves) não se confirma. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Manuel, filho de Manuel Martins José e Ana Maria Gonçalves, 26/02/1804.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 26/02/1804, filho(a) de Manuel Martins José e Ana Maria Gonçalves.",
+      "duvidas": [
+        "Filiação sob mancha; não se distingue o pai do padre Manuel Martins Vaz nomeado no corpo."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0005-e-01",
@@ -65234,6 +65238,326 @@
         }
       ],
       "observacoes": "17 alvos exatos, todos mantidos pendentes. Novas hipóteses junho em m0030-e-02 e Lourença em m0034-d-01, sem as converter em dados confirmados. Os 1218 confirmados anteriores e as 1833 entradas fora do lote ficaram intactos. Sem novas entradas, nascimentos ou identidades inferidas; inventário, catálogo e notas de página preservados. B4 mantém 1218 confirmados e 632 pendentes. Próximo caso desta passagem: S8-B4-m0040-e-01."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0002",
+        "m0003",
+        "m0004"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1803–1804 (m0002–m0004): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 1, corrigidos 7, despromovidos 3, reconfirmados 0, pendentes revistos 3, notas ajustadas 0, termos antes não inventariados acrescentados 1.",
+      "assentos_revistos": [
+        "S8-B4-m0002-e-01",
+        "S8-B4-m0002-e-02",
+        "S8-B4-m0002-e-03",
+        "S8-B4-m0003-e-01",
+        "S8-B4-m0003-e-02",
+        "S8-B4-m0003-e-03",
+        "S8-B4-m0003-d-01",
+        "S8-B4-m0003-d-02",
+        "S8-B4-m0004-e-01",
+        "S8-B4-m0004-e-02",
+        "S8-B4-m0004-e-03",
+        "S8-B4-m0004-d-01",
+        "S8-B4-m0004-d-02",
+        "S8-B4-m0004-d-03"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0002-e-01",
+        "S8-B4-m0002-e-02",
+        "S8-B4-m0002-e-03",
+        "S8-B4-m0003-e-01",
+        "S8-B4-m0003-e-02",
+        "S8-B4-m0003-e-03",
+        "S8-B4-m0003-d-01",
+        "S8-B4-m0003-d-02",
+        "S8-B4-m0004-e-01",
+        "S8-B4-m0004-e-02",
+        "S8-B4-m0004-e-03",
+        "S8-B4-m0004-d-01",
+        "S8-B4-m0004-d-02",
+        "S8-B4-m0004-d-03"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0004-d-02"
+      ],
+      "corrigidos": [
+        "S8-B4-m0003-e-02",
+        "S8-B4-m0003-e-03",
+        "S8-B4-m0003-d-01",
+        "S8-B4-m0003-d-02",
+        "S8-B4-m0004-e-01",
+        "S8-B4-m0004-e-02",
+        "S8-B4-m0004-d-01"
+      ],
+      "despromovidos": [
+        "S8-B4-m0002-e-02",
+        "S8-B4-m0002-e-03",
+        "S8-B4-m0004-d-03"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0002-e-01",
+          "imagem": "m0002",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Fragmento superior da página única reconferido no original e com ajuste de contraste: conserva fim de termo e assinatura, mas a abertura e a filiação não se recuperam com segurança. Os termos inferiores já inventariados não completam este fragmento.",
+          "duvidas": [
+            "Falta a abertura do próprio termo; não transportar nomes ou datas dos termos inferiores nem criar outra entrada."
+          ],
+          "leitura_anterior": "[nome por fixar], filho/a de [pai por fixar] e [mãe por fixar]. Fragmento inicial manchado e mutilado, com fecho do cura; parece um assento de 1803, início e campos essenciais por fixar. Não deduzidos nomes de avós nem padrinhos.",
+          "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Fragmento superior da página única reconferido no original e com ajuste de contraste: conserva fim de termo e assinatura, mas a abertura e a filiação não se recuperam com segurança. Os termos inferiores já inventariados não completam este fragmento."
+        },
+        {
+          "id": "S8-B4-m0002-e-02",
+          "imagem": "m0002",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "José Luís Gonçalves",
+          "mae": "Luísa Gonçalves",
+          "data_batismo": "12/06/1803",
+          "leitura_anterior": "Isabel, filho/a de José Luís Gonçalves e Luísa Gonçalves. Batismo em 12/06/1803. Avós e padrinhos parcialmente encobertos; leitura inicial menciona Miguel [...], Ana Garcia e João [...], provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai José Luís Gonçalves; mãe Luísa Gonçalves; batismo 12/06/1803.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0002-e-03",
+          "imagem": "m0002",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Gonçalves Cardo",
+          "mae": "Luísa Gonçalves",
+          "data_batismo": "30/06/1803",
+          "leitura_anterior": "Maria, filho/a de Manuel Gonçalves Cardo e Luísa Gonçalves. Batismo em 30/06/1803. Conferir filiação. Avós paternos Domingos [...]; maternos [...]; padrinhos Manuel [...] e [...], texto escurecido.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Gonçalves Cardo; mãe Luísa Gonçalves; batismo 30/06/1803.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0003-e-01",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; abertura parcialmente destruída, favorece trinta de julho de 1803. A perda de suporte atinge linhas da filiação; Manuel e Gonçalves não permitem recompor o nome paterno completo nem a mãe.",
+          "duvidas": [
+            "Texto materialmente perdido na filiação; os avós e os assentos vizinhos não preenchem a lacuna."
+          ],
+          "leitura_anterior": "Maria, filho/a de Manuel [...] Gonçalves e [ilegível]. Data inicial aparentemente 30/07/1803; rasgo remove parte esquerda do começo. Padrinho legível como Gaspar Fernandes, restantes menções provisórias.",
+          "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Maria; abertura parcialmente destruída, favorece trinta de julho de 1803. A perda de suporte atinge linhas da filiação; Manuel e Gonçalves não permitem recompor o nome paterno completo nem a mãe."
+        },
+        {
+          "id": "S8-B4-m0003-e-02",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Lourenço",
+            "sexo": "M"
+          },
+          "pai": "António Luís",
+          "mae": "Catarina Lopes",
+          "data_batismo": "05/08/1803",
+          "leitura_anterior": "Lourenço, filho/a de António Luís e Catarina Lopes. Batismo em 05/08/1803. Avós paternos Lourenço Luís e Isabel Martins, maternos Domingos Gonçalves e Isabel Gonçalves, leitura provisória. Padrinhos Manuel Luís e Maria José, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Lourenço; pai António Luís; mãe Catarina Lopes; batismo 05/08/1803.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0003-e-03",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "José Nunes de Carvalho",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "10/12/1803",
+          "leitura_anterior": "Isabel, filho/a de José Nunes de Carvalho e Maria Gonçalves. Batismo em 10/12/1803. Avós paternos António [...] e Juliana Rodrigues; maternos Manuel [...] e Luísa [...], provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai José Nunes de Carvalho; mãe Maria Gonçalves; batismo 10/12/1803.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0003-d-01",
+          "imagem": "m0003",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Vicente Cardo",
+          "mae": "Maria Martins",
+          "data_batismo": "27/12/1803",
+          "leitura_anterior": "Maria, filho/a de Vicente Cardo e Maria Martins. Batismo em 27/12/1803. Avós paternos Manuel Nunes e Catarina Nunes; maternos José Martins Juncal e Maria Martins, provisório. Padrinhos Bernardo Nunes e sua mulher Maria Martins, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Vicente Cardo; mãe Maria Martins; batismo 27/12/1803.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0003-d-02",
+          "imagem": "m0003",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel Esteves Dias",
+          "mae": "Isabel Carvalho",
+          "data_batismo": "05/01/1804",
+          "leitura_anterior": "José, filho/a de Manuel Esteves Dias e Isabel Carvalho. Batismo em 05/01/1804. Ano 1804 escrito na margem e no corpo. Avós paternos José Dias e [...]; maternos Manuel Carvalho e Vitória Lopes, leitura provisória.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Esteves Dias; mãe Isabel Carvalho; batismo 05/01/1804.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0004-e-01",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Bernardo Nunes",
+          "mae": "Maria Nunes",
+          "data_batismo": "24/01/1804",
+          "leitura_anterior": "Maria, filho/a de Bernardo Nunes e Maria Nunes. Batismo em 24/01/1804. Avós paternos Domingos Nunes e Maria Afonso; maternos Domingos Nunes e Maria [...], leitura provisória. Padrinhos José de António Lopes e Maria Gonçalves, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Bernardo Nunes; mãe Maria Nunes; batismo 24/01/1804.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0004-e-02",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Lourenço",
+            "sexo": "M"
+          },
+          "pai": "Domingos Luís Cardo",
+          "mae": "Maria Martins",
+          "data_batismo": "29/01/1804",
+          "leitura_anterior": "Lourenço, filho/a de Domingos Luís Cardo e Maria Martins. Batismo em 29/01/1804. Avós paternos António Luís e Maria Nunes, maternos Manuel Luís e Maria Gonçalves, provisório. Padrinhos Francisco Martins Luís e Luísa Lopes, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Lourenço; pai Domingos Luís Cardo; mãe Maria Martins; batismo 29/01/1804.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0004-e-03",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, quatro de fevereiro de 1804; reconferidos o fim da esquerda e o alto da direita, onde se lê Maria Gonçalves como mãe. O pai conserva Manuel e André, mas o segmento intermédio continua atravessado por tinta e manchas.",
+          "duvidas": [
+            "Leitura Esteves/Gonçalves do segmento paterno não resolvida; não confirmar nome truncado."
+          ],
+          "leitura_anterior": "Maria, filho/a de Manuel Esteves André e Maria Gonçalves. Batismo em 04/02/1804. Conferir filiação. Avós paternos Luís Martins e Maria Gonçalves, maternos Manuel Carvalho e [...] Fernandes; leitura provisória.",
+          "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. Maria, quatro de fevereiro de 1804; reconferidos o fim da esquerda e o alto da direita, onde se lê Maria Gonçalves como mãe. O pai conserva Manuel e André, mas o segmento intermédio continua atravessado por tinta e manchas."
+        },
+        {
+          "id": "S8-B4-m0004-d-01",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Martins André",
+          "mae": "Joaquina Pereira",
+          "data_batismo": "22/01/1804",
+          "leitura_anterior": "Maria, filho/a de Manuel Martins André e Joaquina Pereira. Batismo em 22/01/1804. Avós paternos Manuel Martins e Catarina de Matos; maternos Manuel Pires e Maria Nunes, leitura provisória. Padrinhos Manuel Pires e sua mulher Maria Martins, provisório. Data fora de sequência, a conferir no escrito.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Martins André; mãe Joaquina Pereira; batismo 22/01/1804.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0004-d-02",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, vinte e três de fevereiro de 1804, Manuel Lourenço Pires; na linha seguinte o nome materno começa Maria, mas o complemento não fica seguro. As linhas de avós não são parte desse nome.",
+          "duvidas": [
+            "Complemento materno entre Maria e a fórmula de ascendência por fixar no próprio corpo."
+          ],
+          "leitura_anterior": "José, filho/a de Manuel Lourenço Pires e Maria [...]. Batismo em 23/02/1804. Nome do pai e da mãe difíceis de fixar. Avó paterna Antónia Pereira, maternos João Garcia e Isabel Nunes, provisório. Padrinhos Paulo Luís e Maria Garcia, provisório.",
+          "nota_revisao": "27/11/2026: nova passagem dos casos difíceis, por leitura visual do original e recortes ampliados, sem OCR. José, vinte e três de fevereiro de 1804, Manuel Lourenço Pires; na linha seguinte o nome materno começa Maria, mas o complemento não fica seguro. As linhas de avós não são parte desse nome."
+        },
+        {
+          "id": "S8-B4-m0004-d-03",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Manuel Martins José",
+          "mae": "Ana Maria Gonçalves",
+          "data_batismo": "26/02/1804",
+          "leitura_anterior": "Manuel, filho/a de Manuel Martins José e Ana Maria Gonçalves. Batismo em 26/02/1804. Avós paternos Manuel Martins e Maria [...] ; maternos Manuel [...] e Maria [...], provisório. Continua no topo da m0005.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Martins José; mãe Ana Maria Gonçalves; batismo 26/02/1804.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        }
+      ],
+      "assentos_novos": [
+        "S8-B4-m0003-d-03"
+      ],
+      "observacoes": "Início da revisão integral do B4: batismos de 1803 a fevereiro de 1804 (m0002 a m0004 direita, 3), da letra do cura que assina «O Cura Alex.e Vaz», em páginas manchadas; m0002 é uma página isolada, escura e de pouca resolução. 14 assentos inventariados e 1 acrescentado. A leitura anterior destas imagens estava em grande parte errada (nomes, filiações e meses), apesar das confirmações. Corrigidos 7: Leonardo (não Lourenço), filho de Manuel Gonçalves e Joaquina Nunes, 05/11/1803 (não agosto); Isabel, filha de Pedro Antunes e Quitéria Rodrigues, 06/11/1803; Isabel, filha de Agostinho Manso e Maria Garcia, 08/11/1803 (termo próprio no topo de m0003 direita); Manuel, filho de Manuel Matias e Maria Martins, 27/12/1803; Luísa (não Maria), filha de Bernardo Nunes e Maria Nunes, 24/01/1804; Luísa (não Lourenço), filha de Domingos Dias e Maria Lopes, 29/01/1804; Manuel (não Maria), filho de Manuel Martins André e Maria Nunes, 20/02/1804. Promovido 1: José, filho de Manuel Pereira e Teresa Garcia, 23/02/1804. Despromovidos 3: Isabel, filha de Luís Gonçalves e Luísa [...] Gonçalves, 13 (não 12) de mês ilegível de 1803; Maria, 30 de mês ilegível de 1803, com o pai ilegível; Manuel, 26/02/1804, com a filiação sob mancha. Acrescentado, pendente: José, filho de Manuel Dias e Marta? Carvalha, 05/01/1804 (S8-B4-m0003-d-03). Pendentes com leitura nova 3: Maria? de m0002, sem data; Marta?, filha de Bernardo da Fonseca e Rosária Sequeira, 30/10/1803; Maria, filha de [José? Estêvão?] Carvalho e Luísa Nunes, 04/02/1804."
     }
   ],
   "imagens_duplicadas": [
@@ -65253,5 +65577,5 @@
       "motivo": "Repetição fotográfica com placa Correção, visualmente conferida; continuação de m0357-d-03 em m0359 esquerda."
     }
   ],
-  "revisto_em": "2026-11-28"
+  "revisto_em": "2026-12-06"
 }
