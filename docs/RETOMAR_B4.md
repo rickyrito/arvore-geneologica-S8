@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
+O B4 tem 1851 entradas: **1213 confirmadas e 638 pendentes**.
 
-Retomar em m0023 esquerda, depois da Maria de 02/06/1806 (m0022-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0026 esquerda, depois do Manuel de 27/10/1806 (m0025-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
@@ -21,6 +21,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1805 | m0014 e – m0016 d | 13 | 1 | 8 | 1 | 9/4 |
 | 1805–1806 | m0017 e – m0019 d | 12 | 3 | 7 (1 reconfirmado) | 1 | 11/1 |
 | 1806 | m0020 e – m0022 d | 13 | 1 | 8 | 3 | 9/4 |
+| 1806 | m0023 e – m0025 d | 12 | 0 | 9 | 3 | 9/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -222,6 +223,28 @@ São despromovidos 3:
 Continua pendente 1, com leitura nova:
 
 - Emídio (m0021-d-01), filho de Gabriel Nunes e Isabel? Martins, 23/04/1806. Estava pendente como Rosa, de 23 de março; o nome da mãe tem letras retocadas e um borrão na margem.
+
+### 1806 (m0023–m0025)
+
+12 assentos, de junho a outubro de 1806, de m0023 esquerda, 1 a m0025 direita, 2. Este cura escreve «Junho» com uma só haste antes do «o» e «Julho» com duas; a leitura anterior trocava os dois meses. Escreve «outo» por oito e «Cinco» com C alto. Um batismo foi feito com licença dele pelo reverendo Bernardo Dias.
+
+São corrigidos 9:
+
+- Margarida (m0023-e-01), filha de José Carvalho e Maria Gonçalves, 06/06/1806. Estava como filha de Catarina Gonçalves, de 06/07.
+- Maria (m0023-d-01), filha de António Martins e Ana Jorge, 12/07/1806 («doze»). Estava como filha de Manuel Martins Luís, de 10/07; o complemento do pai («Abelheira?») fica de fora.
+- Maria (m0023-d-02), filha de Paulo Pereira e Maria Nunes, 25/07/1806 («vinte e Cinco»). Estava como Manuel, de 29/07.
+- Manuel (m0024-e-01), filho de Sebastião de Amaral e Luísa Pereira, 28/07/1806 («Vinte e outo»). Estava como filho de Sebastião Manuel, de 22/07.
+- Maria (m0024-d-02), filha de Manuel Martins Fuziel e Maria Gonçalves, 03/09/1806. Estava como filha de Manuel Gonçalves e Isabel Martins.
+- Rita (m0025-e-01), filha de Manuel Martins André e Maria Nunes, 03/09/1806. Estava como Catarina, filha de Francisco Martins André e Catarina Lopes Nunes.
+- Tomásia (m0025-e-02), filha de José Fernandes Claro e Isabel Nabais, 06/09/1806. Estava como Ana, filha de José Fernandes Dias e Isabel Luís; o corpo diz «a Thomazia na-/cida».
+- Francisco (m0025-d-01), filho de Luís Gonçalves e Luísa Nunes, 19/10/1806. Estava como José, filho de Luís Gonçalves Lourenço; o complemento parece «Loureiro» e fica de fora.
+- Manuel (m0025-d-02), filho de Manuel Domingos e Isabel Gonçalves, 27/10/1806. Estava como filho de Isabel Nabais.
+
+São despromovidos 3:
+
+- Luísa (m0023-e-02), filha de Marcos «Piz» e Maria Martins, de Vila Boa, 08/06/1806. Estava como filha de Manuel Brás; o apelido do pai só aparece abreviado.
+- Isabel (m0024-e-02), filha de Agostinho «Monfo?» e Maria Garcia, 26/08/1806. Estava como filha de Lourenço Garcia e Luísa Nunes; o apelido do pai não se fixa.
+- Manuel (m0024-d-01), filho de Manuel José e Maria Martins, santos óleos no mesmo dia, sem o dia do batismo em casa. Estava como Maria, filha de José Martins e Maria José.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
