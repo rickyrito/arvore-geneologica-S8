@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 
 
 O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
 
-Retomar em m0014 esquerda, depois do José de 09/02/1805 (m0013-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0017 esquerda, depois da Maria de 17/08/1805 (m0016-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
@@ -18,6 +18,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1804 | m0005 e – m0007 d | 14 | 2 | 9 | 2 | 11/3 |
 | 1804 | m0008 e – m0010 d (m0009 repete m0008) | 10 | 0 | 8 (1 reconfirmado) | 1 | 9/1 |
 | 1804–1805 | m0011 e – m0013 d | 12 | 1 | 9 (1 reconfirmado) | 0 | 11/1 |
+| 1805 | m0014 e – m0016 d | 13 | 1 | 8 | 1 | 9/4 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -133,6 +134,35 @@ São corrigidos 9:
 Continua pendente, com leitura nova, 1:
 
 - Manuel (m0012-e-02), 06/01/1805, filho de [José? Félix?] Martins Ferrador e Isabel Gonçalves: o «digo» emenda o apelido do pai, como na margem, mas o primeiro nome não se fixa.
+
+### 1805 (m0014–m0016)
+
+13 assentos, de fevereiro a agosto de 1805, de m0014 esquerda, 1 a m0016 direita, 2. Os dois primeiros termos de m0015 são escritos e assinados pelo padre Manuel Martins Vaz, «com licença do Reverendo Parocho». Neste punho o «ç» parece um «l» («Calador» por Caçador). As famílias Caçador, Fuziel, Legrado, Nunes (de Gabriel Nunes) e Martins (de Luísa Roballa) repetem-se nos avós e padrinhos destas páginas e das de 1804, sempre sem fusão.
+
+São corrigidos 8:
+
+- Luísa (m0014-e-01), filha de Manuel Nunes e Maria Vaz, 17/02/1805. Estava como Juliana, filha de Manuel Pires e Luísa Pires.
+- Ana (m0014-e-02), filha de Bernardo Nunes e Isabel Gonçalves, 23/02/1805. Estava como filha de Manuel Nunes.
+- Joaquim (m0014-d-01), filho de José Antunes e Quitéria Nunes, 04/03/1805. Estava como filho de Catarina Nunes.
+- Manuel (m0014-d-02), filho de José Martins Caçador e Maria Martins, 16/03/1805. Estava como filho de Manuel Luís Cardo.
+- Maria (m0015-d-01), filha de António Martins Fuziel e Ana Lourença, 19/05/1805. Estava como filha de António Martins Fernandes e Rosa Lourença.
+- Manuel (m0015-d-02), filho de José Gonçalves de Ambrósio e Maria Martins, 14/07/1805. Estava como filho de João Gonçalves de Brás.
+- Ana (m0016-e-01), filha de José Nunes e Ana Dias, 10/08/1805. Estava como filha de José Esteves Nunes, de 02/08; a palavra incerta entre «José» e «Nunes» e o «do Lourenço» ficam de fora.
+- Maria (m0016-d-01), filha de Paulo Lopes e Maria Pereira, 17/08/1805. Estava como José, filho de António Lopes e Catarina Pereira, de 07/08. É o casal de m0006-e-02, outra Maria, de 1804 (sem fusão).
+
+É promovido 1:
+
+- Maria (m0015-e-03), filha de Manuel Martins Legrado e Ana Nabais, 18/05/1805. Estava pendente como filha de Manuel Martins [Laginha? Lagarto?] e Brízida Maria.
+
+É despromovido 1:
+
+- Domingos (m0016-e-02), filho de João Lopes, 15/08/1805. Estava como filho de João Luís e Ana Gonçalves; a mãe lê-se Ana Vaz no corpo e Ana G[onçalves?] na margem, sem emenda.
+
+Continuam pendentes, com leitura nova, 3:
+
+- Maria (m0015-e-01), filha de Manuel Lourenço e Maria das Neves: santos óleos a «vinte e oito?» de abril de 1805, depois de um batismo de necessidade sem dia.
+- Isabel (m0015-e-02), filha de Manuel Gonçalves Quaresma e Maria Lourença: batismo solene «em o mesmo dia» do termo anterior, cujo dia está por fixar.
+- Maria (m0016-d-02), filha de Isabel Gonçalves, solteira, e de «pai incognito», 17/08/1805 (não 07/08).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
