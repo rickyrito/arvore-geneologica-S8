@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **239 confirmadas e 726 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **242 confirmadas e 723 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1696, a partir de m0073 esquerda, 1.** Os óbitos de 1692 a agosto de 1696 (m0064 direita, 1 a m0072 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1697, a partir de m0075 esquerda, 2.** Os óbitos de 1692–1696 (m0064 direita, 1 a m0075 esquerda, 1) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -428,6 +428,7 @@ Regras próprias dos óbitos:
 | 1694 | m0067 e – m0069 d | 22 | 2 | 5 | 1 | 8/14 |
 | 1695 | m0069 d – m0071 e | 14 | 0 | 5 | 0 | 6/8 |
 | 1696 (1.º lote) | m0071 e – m0072 d | 17 | 6 | 1 | 0 | 8/9 |
+| 1696 (2.º lote) | m0073 e – m0075 e | 21 | 5 | 0 | 2 | 5/16 |
 
 ### 1692–1693
 
@@ -510,3 +511,24 @@ Primeiro lote de 1696, de m0071 esquerda, 3 a m0072 direita, 4 (17 assentos). No
 - **Correções de leitura dos pendentes:** m0071 d-04 morreu no dia em que nasceu, e não com cerca de um ano; m0071 e-03 é filha de Domingos … e Maria Gomes; m0072 e-04 é filha de Domingos Nunes Pinheiro?.
 
 Validação do lote: gerador e `--check` coerentes; 18 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9903 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, 1 corrigida, +6 −0 assentos, 8 amostras, reciprocidade e carregamento duplo OK. O aplicador dos óbitos passou a conferir as remissões dos batismos pela data do termo (os santos óleos, quando os há), como o gerador.
+
+### 1696 (m0073–m0075)
+
+Segundo lote de 1696, de m0073 esquerda, 1 a m0075 esquerda, 1 (21 assentos), até ao último óbito do ano (28/12/1696). Os 2 confirmados antes da revisão foram despromovidos; foram promovidos 5.
+
+- **Promovidos:**
+  - m0073 e-02: Domingos, 01/09/1696, filho de Miguel Vaz («Vas»), já defunto. A leitura anterior dava um filho de Miguel Dias, sem nome.
+  - m0073 d-01: Domingos, 22/09/1696, filho de Francisco Nabais, como a criança de m0073 e-04, morta seis dias antes (sem fusão). A leitura anterior não lia o nome.
+  - m0073 d-02: Maria, 06/10/1696, filha de Ana Fernandes. A leitura anterior não lia o nome.
+  - m0073 d-04: Manuel, 12/10/1696, de quase sete anos, morto em Navas Frias, no reino de Castela; o pai trouxe-o a enterrar ao Souto. A leitura anterior dava Maria, filha de João Luís Cortes.
+  - m0074 e-03: Francisco, 27/10/1696, filho de Francisco Afonso «Mizeria».
+- **Despromovidos:**
+  - m0073 d-03: estava publicada como Isabel, 10/10/1696. O corpo diz «M[ari]a? Coxa? solteira», filha de Brás Martins, com o M deste vigário e uma alcunha ou apelido inseguro.
+  - m0074 e-04: estava publicado como Manuel, 29/10/1696. O corpo diz «Ma…eus? solteiro», filho de António Nunes, viúvo (Marcos? Mateus?); o vigário escreve «Manoel».
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0073 e-01, e-03, e-04, e-05, d-05, m0074 e-01, d-04, m0075 e-01).
+  - Nome inseguro: m0074 e-02 (Gr[aci]a? Lopes, mulher de Jorge Afonso, morta de um acidente sem sacramentos), m0074 e-05 (Ma…us? Martins, filho do alferes António Martins), m0074 d-01 (mulher de … Borrego, sob tinta transpassada), m0074 d-02 (P[edr]o? Martins, viúvo) e m0074 d-05 (An[n]a? G…liz?, viúva).
+  - Data ambígua: m0074 d-03 (Manuel Gonçalves, «foi morto junto ao lugar de Aldea do Bispo» e trazido a enterrar ao Souto; a palavra depois do «foi» inicial está sob uma mancha).
+- **Leitura que se repete:** m0074 d-02 é outro «Veuvo» lido como «Duro» (a leitura anterior dava Francisco Martins Duro; Francisco é o genro).
+
+Validação do lote: gerador e `--check` coerentes; 18 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9909 pessoas S8 iguais por fonte, 2 de assentos despromovidos, +5 −2 assentos, 5 amostras, reciprocidade e carregamento duplo OK.
