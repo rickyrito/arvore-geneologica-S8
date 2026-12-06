@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **645 confirmadas e 285 pendentes**.
+O B2 tem 930 entradas: **643 confirmadas e 287 pendentes**.
 
-**Retomar nos batismos de 1745, a partir de m0119 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1745, a partir de m0122 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -46,6 +46,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1744 (4.ª parte) | m0110 e – m0112 d | 7 | 3 | 1 | 1 | 6/1 |
 | 1744–1745 | m0113 e – m0115 d | 8 | 0 | 4 | 3 | 5/3 |
 | 1745 | m0116 e – m0118 d | 6 | 2 | 3 | 1 | 5/1 |
+| 1745 | m0119 e – m0121 d | 7 | 0 | 1 | 2 | 3/4 |
 
 ### 1728–1729
 
@@ -205,7 +206,7 @@ Escreve todos os termos o cura Francisco Nabais. Em dois termos de agosto o nume
 
 ### 1744 (m0110–m0112)
 
-Escreve e assina todos os termos o cura Francisco Nabais. Maria (01/10) é batizada com licença pelo padre Manuel da Fonseca?, natural de Longroiva? e assistente no Souto; João (12/10), pelo padre Manuel Vaz, do Souto.
+Escreve e assina todos os termos o cura Francisco Nabais. Maria (01/10) é batizada com licença pelo padre Manuel da Fonseca Escobar, natural de Longroiva e assistente no Souto; João (12/10), pelo padre Manuel Vaz, do Souto.
 
 - Promovidos: Maria (m0111-e-01), 01/10, filha de Manuel Vaz e Catarina Gonçalves (lida filha de Manuel Lopes e Catarina Gonçalves Josefa, com santos óleos a 01/08; o termo é de batismo solene); Rita (m0111-d-01), 02/10, filha de Francisco Martins e Maria Martins (lida Luísa; o numeral tem a forma do «dois» de m0112-d-01); João (m0111-d-02), 12/10, filho do capitão João Martins Gaião e Maria Fernandes (lido filho de João Nogueira, a 13/10). O corpo escreve o apelido «Gua-am», com a mesma forma que o mesmo punho usa para o capitão padrinho de m0101-d-01, que assina «Joam M.z Gaiam de Amaral».
 - Corrigida: Catarina (m0110-e-01), 20/09, filha de André Martins e Maria Gonçalves (lida António, filho de Pedro Martins, a 21/09).
@@ -215,7 +216,7 @@ Escreve e assina todos os termos o cura Francisco Nabais. Maria (01/10) é batiz
 
 ### 1744–1745 (m0113–m0115, com o numeral de m0107)
 
-Escreve todos os termos o cura Francisco Nabais; Sebastião (21/01/1745) é batizado com licença pelo padre Manuel da Fonseca? e Cobos?, natural de Longroiva.
+Escreve todos os termos o cura Francisco Nabais; Sebastião (21/01/1745) é batizado com licença pelo padre Manuel da Fonseca Escobar, natural de Longroiva.
 
 - Numeral «vinte coutto»: em m0113-d-01 lê-se «vinte e outto» (28), com o «e» ligado, «tt» e sem o «a» e o «r» de «Coatro», que o mesmo punho escreve com C maiúsculo no ano da linha seguinte. A mesma forma está em m0107: Diogo (m0107-e-01), 28/08/1744, volta a confirmado e Catarina (m0107-d-01) continua pendente, com os santos óleos a 28/08 (a secção de m0107–m0109 e a tabela já refletem isto).
 - Corrigidos: Maria (m0113-e-01), 25/10, filha de Domingos Manso e Ana Afonso (lida filha de Ana Gonçalves, a 26/10); Maria (m0113-e-02), 25/10, filha de Manuel Pereira Claro, natural do Souto, termo dos Arcos, arcebispado de Braga, e Catarina Mansa (lido «Gram», a 26/10); Maria (m0114-d-01), 26/12, filha de Manuel Nunes Lopes e Luísa Nunes (lida filha de Manuel Nunes Jorge e Teresa Nunes); Maria (m0115-e-01), 07/01/1745, filha de José Nunes e Maria Afonso (lida filha de Francisco Nunes, a 17/01/1746).
@@ -225,12 +226,23 @@ Escreve todos os termos o cura Francisco Nabais; Sebastião (21/01/1745) é bati
 
 ### 1745 (m0116–m0118)
 
-Escreve todos os termos o cura Francisco Nabais; Maria (m0116-e-01, 21/01/1745) é batizada com licença pelo padre Manuel da Fonseca e Cobos?, natural de Longroiva. O ano destes termos é «quarenta e sinco» (1745); a leitura anterior dava 1746 em quatro deles.
+Escreve todos os termos o cura Francisco Nabais; Maria (m0116-e-01, 21/01/1745) é batizada com licença pelo padre Manuel da Fonseca Escobar, natural de Longroiva. O ano destes termos é «quarenta e sinco» (1745); a leitura anterior dava 1746 em quatro deles.
 
 - Promovidos: Manuel (m0116-d-01), 31/01, filho de Domingos Gonçalves Lucas e Catarina Martins, da Aldeia Velha (lido filho de Domingos Gonçalves Lopes e Catarina Rodrigues, com santos óleos a 21/01/1746); Maria (m0117-d-01), 02/02, filha de Manuel Gonçalves Balão e Ana Nabais (lida em 1746).
 - Corrigidos: Maria (m0116-e-01), 21/01, filha de José Luís e Brígida Lopes (lida filha de Francisco Luís); Isabel (m0117-e-01), 31/01, filha de Fabião Rodrigues e Catarina Alves (lida filha de Baltasar Rodrigues, a 21/01/1746); Teresa (m0118-e-01), 13/02, filha de Francisco Luís e Ana Gonçalves (lida Antónia, em 1746).
 - Despromovida: Ana (m0118-d-01), 18/02, filha de João Afonso «Jogo»? («Jorge»?) e Ana Martins (lida filha de João Afonso Jorge e Ana Nabais, em 1746); a margem não dá o complemento. O termo acaba em m0119 esquerda.
 - Ligações anotadas, sem fusão: os avós paternos de Maria (m0116-e-01) e de Teresa (m0118-e-01) são os mesmos, Francisco Luís e Maria Nabais; o avô paterno de Isabel (m0117-e-01) e o materno de Teresa são António Rodrigues, natural de Ponte de Lima; os pais e os avós paternos de Maria (m0117-d-01) são os de m0098-d-01.
+
+### 1745 (m0119–m0121)
+
+Escreve todos os termos o cura Francisco Nabais. Batiza ou põe os santos óleos com licença, em quatro termos, o padre Manuel da Fonseca Escobar, natural de Longroiva e assistente no Souto: é o antigo cura («P.e Cura M.el da Fon.ca EsCobar», m0058–m0082), que o cura Nabais escreve «Manoel da Fonsequa esCobar». O apelido tinha sido lido «e Cobos» em m0111-e-01, m0115-d-01 e m0116-e-01; as notas e excertos foram corrigidos neste lote (as secções acima também), e m0115-d-01 ganha os padrinhos lidos no alto de m0116 esquerda.
+
+- Reconfirmados: Maria (m0119-d-01), 07/03, filha de Francisco Rodrigues Rabelo e Teodora Nunes; João (m0121-d-01), 06/05, filho de Luís Carrilho e Isabel Nabais.
+- Corrigido: José (m0120-d-01), 27/03, filho de Manuel Gomes e «Lianor» (Leonor) Martins (lido Diogo, filho de Vicenta Martins).
+- Despromovidos: Ana (m0119-e-01), 28/02, filha de Francisco Lopes «da Flora»? («da Clara»?) e Domingas Monteira, natural de Navas Frias, bispado de Cidade Rodrigo (lido Lobato); Illena (m0121-e-02), 28/03, filha de Domingos Jorge e Maria Gonçalves, nome também da madrinha e da mãe de m0114-e-01 («Illina»?), sem normalização segura (Helena?; lida Ana, a 24/03). Nos dois, o numeral é «vinte e outto» (28).
+- Pendentes com leitura nova, por santos óleos depois de batismo em casa: Maria (m0120-e-01), 07/03/1745, filha natural de Manuel de Sousa e Maria de Andrade, de Longroiva; João (m0121-e-01), 27/03/1745, filho de António Martins e Maria Martins (ambos lidos em 1746).
+- Ana (m0118-d-01) ganha os padrinhos, no alto de m0119 esquerda: António Rodrigues Lima, solteiro, e sua irmã Ana.
+- Ligações anotadas, sem fusão: os avós maternos de Maria (m0119-d-01) são os paternos de m0058-d-03; os maternos de João (m0121-d-01) são os de m0109-e-01, e a madrinha, Ana Nunes, mulher de Domingos de Carvalho, é a de m0116-e-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
