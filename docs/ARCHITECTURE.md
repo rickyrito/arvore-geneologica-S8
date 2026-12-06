@@ -112,12 +112,15 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
 
 7. `tipo` distingue `batismo` (valor por omissão para as entradas anteriores), `obito`
    e `casamento`. Cada confirmação exige excerto e os campos essenciais do evento:
-   batismo com criança, sexo, pais e `data_batismo`; óbito com `falecido` (nome e sexo,
+   batismo com criança, sexo, pais e `data_batismo` ou, num termo de santos óleos,
+   `data_santos_oleos` (ponto 11); óbito com `falecido` (nome e sexo,
    que pode ser vazio quando não explícito) e pelo menos `data_obito` ou `data_sepultura`;
    casamento com `noivo`, `noiva` e `data_casamento`. Todas as datas são explícitas e
-   validadas no intervalo do livro, salvo o nascimento explícito descrito abaixo.
+   validadas no intervalo do livro, salvo o nascimento explícito e o batismo anterior aos
+   santos óleos, descritos abaixo.
    Uma remissão só pode usar um evento confirmado
-   do mesmo tipo e com a mesma data; no óbito, refere especificamente `data_obito`.
+   do mesmo tipo e com a mesma data; no óbito, refere especificamente `data_obito`; num termo de
+   santos óleos, a data do termo é a dos óleos.
 8. Um óbito cria uma pessoa independente: apenas `data_obito` ocupa a data de óbito
    da ficha. `data_sepultura` conserva-se na fonte, evidência e evento GEDCOM `BURI`,
    sem inferir a morte ou o nascimento. Um casamento cria dois nubentes e um núcleo
@@ -133,6 +136,15 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
 10. Os caminhos relativos das imagens nas evidências, relatório e GEDCOM usam sempre
     separadores `/` (POSIX), também quando o gerador corre em Windows. A geração
     deve produzir os mesmos ficheiros em ambos os sistemas.
+11. Regra dos santos óleos (06/12/2026). Um termo que só regista a imposição dos santos óleos
+    a uma criança batizada antes em casa, por necessidade ou perigo de vida, confirma-se com
+    `data_santos_oleos` quando essa data e os campos essenciais são legíveis. Sem `data_batismo`,
+    o batismo fica «antes de» essa data: na página, `~ antes de DD-MM-AAAA`; no GEDCOM, `BAPM`
+    com `DATE BEF` e um `EVEN` de tipo «Santos óleos» com a data exata. Se o termo também datar
+    o batismo, guarda-se `data_batismo`, que não pode ser posterior aos óleos e pode anteceder o
+    intervalo do livro, porque o termo se lança no dia dos óleos. O nascimento explícito não pode
+    ser posterior ao batismo, nem aos óleos quando o batismo não tem dia. A data dos óleos nunca
+    se copia para `data_batismo`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.

@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, que escreve z como r («Ambrorio», «onre», «dore», «quinre», «dezacete», «dezaceis») e faz o N maiúsculo semelhante a «et» ou «Ca» (Nunes, Nabeiro, Nicolau) e o F semelhante a T.",
-  "revisto_em": "2026-12-05",
+  "revisto_em": "2026-12-06",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -311,14 +311,23 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "N.º 4. Isabel da Piedade. Em 13/01/1877, na igreja do Soito, o vigário pôs os santos óleos a um indivíduo do sexo feminino a quem deu o nome de Isabel da Piedade, por já ter sido batizada pelo reverendo João Antunes no dia 29/12/1876; nascimento às quatro horas da tarde de 19/12/1876. Filha legítima de Manuel Garcia de Carvalho, lavrador, e de Maria Antónia Gomes («Gomes Luicha»?, a margem só «Maria Antónia Gomes»), fiadeira. Avós paternos José Garcia de Carvalho e Maria Rosa Nunes, maternos Manuel Gomes Luicho? e Maria Gonçalves. Levada aos santos óleos por Isabel Garcia de Carvalho, fiadeira.",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 4. Isabel da Piedade; nascimento 19/12/1876; batismo 29/12/1876; m0008. Santos óleos em 13/01/1877.",
-      "duvidas": [
-        "O batismo, pelo reverendo João Antunes em 29/12/1876, é anterior ao início do catálogo (04/01/1877); 13/01/1877 é a data dos santos óleos e não pode preencher a data de batismo."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel da Piedade",
+        "sexo": "F"
+      },
+      "pai": "Manuel Garcia de Carvalho",
+      "mae": "Maria Antónia Gomes",
+      "data_batismo": "29/12/1876",
+      "data_santos_oleos": "13/01/1877",
+      "data_nascimento": "19/12/1876",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 19/12/1876 (leitura normalizada; ver a nota).",
+      "excerto": "Leitura normalizada dos campos essenciais: Isabel da Piedade; batismo 29/12/1876; santos óleos 13/01/1877; nascimento expresso 19/12/1876; pai Manuel Garcia de Carvalho; mãe Maria Antónia Gomes.",
+      "nota": "Batismo pelo reverendo João Antunes a 29/12/1876, antes do início do livro, e santos óleos a 13/01/1877: pela regra de 06/12/2026, o termo lança-se no dia dos santos óleos, e o batismo, com data própria, pode ser anterior ao livro. Leitura revista anterior: N.º 4. Isabel da Piedade. Em 13/01/1877, na igreja do Soito, o vigário pôs os santos óleos a um indivíduo do sexo feminino a quem deu o nome de Isabel da Piedade, por já ter sido batizada pelo reverendo João Antunes no dia 29/12/1876; nascimento às quatro horas da tarde de 19/12/1876. Filha legítima de Manuel Garcia de Carvalho, lavrador, e de Maria Antónia Gomes («Gomes Luicha»?, a margem só «Maria Antónia Gomes»), fiadeira. Avós paternos José Garcia de Carvalho e Maria Rosa Nunes, maternos Manuel Gomes Luicho? e Maria Gonçalves. Levada aos santos óleos por Isabel Garcia de Carvalho, fiadeira.",
+      "nota_revisao": "06/12/2026: promovido pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 05/12/2026, descrita na nota."
     },
     {
       "id": "S8-N00004-m0008-e-03",
@@ -1612,6 +1621,25 @@
       "metodo": "Revisão integral do livro 00004 (batismos de 1877, n.os 1–62, m0007–m0034) a partir do inventário preliminar de 01/12/2026, guardado em leitura_anterior: leitura visual da página e de recortes ampliados, sem OCR, com comparação de letras do vigário Manuel Nunes Garcia. Variantes gráficas normalizadas pela forma corrente (Lianor → Leonor, Ambrozio → Ambrósio, Barbora → Bárbara, Forriel → Furriel, Piadade → Piedade, Affaiata → Alfaiata, Felipe → Filipe), com a forma escrita na nota; grafias raras mantidas (Caciano, Himídio, Fojeira). Confirmados 55, pendentes 7.",
       "assentos_anteriores": [],
       "observacoes": "Primeira transcrição do livro para o gerador. Pendentes: n.º 4 (santos óleos em 13/01/1877 a batizada em 29/12/1876, antes do catálogo); exposta Maria dos Anjos sem número (santos óleos em 20/01/1877, batismo no Sabugal em 03/09/1876, sem pais); n.º 6 (apelido da mãe «Jarus» com inicial emendada); n.º 9 (batismo de 1850 lançado em 05/02/1877); n.º 35 («de Meirinho» escrito sobre outras letras); n.º 45 (traço sobre «Garcia da Nabais» no nome da mãe); n.º 56 (dia do batismo «nove» escrito sobre outra palavra). O n.º 46 fica confirmado sem data de nascimento, porque a remissão «do dicto mez» poria o nascimento depois do batismo. Averbamentos marginais posteriores (casamentos, óbitos, cédulas) não criam eventos. m0034 traz o fim do n.º 62 e o visto do arcipreste; m0035 o termo de encerramento."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0008"
+      ],
+      "metodo": "Aplicação da regra de 06/12/2026 dos santos óleos: os termos de santos óleos a criança batizada antes em casa, sem o dia desse batismo, cuja única dúvida era essa data, passam a confirmados com data_santos_oleos; o batismo fica datado como anterior aos óleos (GEDCOM BEF). Confirmam-se também os termos cuja única dúvida era a remissão «no mesmo dia» a um desses termos. Sem nova leitura do original: campos essenciais da leitura revista anterior. Ficam pendentes os que têm outras dúvidas ou remetem para termos pendentes.",
+      "assentos_revistos": [
+        "S8-N00004-m0008-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-N00004-m0008-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-N00004-m0008-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": "[{\"id\": \"S8-N00004-m0008-e-02\", \"imagem\": \"m0008\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 4, \"leitura_parcial\": \"N.º 4. Isabel da Piedade. Em 13/01/1877, na igreja do Soito, o vigário pôs os santos óleos a um indivíduo do sexo feminino a quem deu o nome de Isabel da Piedade, por já ter sido batizada pelo reverendo João Antunes no dia 29/12/1876; nascimento às quatro horas da tarde de 19/12/1876. Filha legítima de Manuel Garcia de Carvalho, lavrador, e de Maria Antónia Gomes («Gomes Luicha»?, a margem só «Maria Antónia Gomes»), fiadeira. Avós paternos José Garcia de Carvalho e Maria Rosa Nunes, maternos Manuel Gomes Luicho? e Maria Gonçalves. Levada aos santos óleos por Isabel Garcia de Carvalho, fiadeira.\", \"leitura_anterior\": \"Inventário preliminar de 01/12/2026: N.º 4. Isabel da Piedade; nascimento 19/12/1876; batismo 29/12/1876; m0008. Santos óleos em 13/01/1877.\", \"duvidas\": [\"O batismo, pelo reverendo João Antunes em 29/12/1876, é anterior ao início do catálogo (04/01/1877); 13/01/1877 é a data dos santos óleos e não pode preencher a data de batismo.\"], \"nota_revisao\": \"05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
     }
   ]
 }

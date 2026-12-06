@@ -4,7 +4,9 @@ Atualizado em 03/12/2026. Comunicar em português. Livro `PT-ADGRD-PRQ-PSBG33-00
 
 ## Estado em 03/12/2026
 
-O livro tem **215 entradas, 178 confirmadas e 37 pendentes**. A nova leitura dos 48 pendentes confirmou 11 batismos. Por ano de batismo, há 47 confirmados em 1856, 38 em 1857, 40 em 1858, 50 em 1859 e 3 em 1860. O último termo está em m0095.
+O livro tem **215 entradas, 188 confirmadas e 27 pendentes** (178 e 37 antes da regra dos santos óleos). A nova leitura dos 48 pendentes confirmou 11 batismos. Por ano de batismo, há 47 confirmados em 1856, 38 em 1857, 40 em 1858, 50 em 1859 e 3 em 1860. O último termo está em m0095.
+
+**Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirmaram-se 10 termos: m0006-e-03, m0007-e-03, m0089-e-01 e m0090-e-02, por remissão «no mesmo dia» a termos confirmados, e m0043-e-02, m0044-e-01, m0048-e-02, m0051-e-02, m0066-e-02 e m0085-e-01. Continuam pendentes m0051-e-03 (complemento paterno Canhoto/Lanhoto) e m0087-e-02 (variante do nome na margem). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
 | Imagem | Batizado | Data lida | Evidência que resolveu a dúvida |
 |---|---|---|---|
@@ -40,7 +42,7 @@ A primeira passagem terminou com 167 confirmados e 48 pendentes. Promoveu 144 ba
 
 - Leitura visual da página e de recortes ampliados, **sem OCR**. Nomes conforme o corpo; a margem não prevalece (ex.: m0086-e-01 Bernardo Garcia Pereira).
 - Escrivão João António Monteiro: z escrito como r («onre», «doroito», «Dorembro», «Rora» = Rosa, «Jerus» = Jesus); «trez» = três, distinto de «trere» = treze.
-- «Batizei solenemente e pus os santos óleos» no mesmo ato conta como batismo regular; óleos após batismo em casa ficam pendentes.
+- «Batizei solenemente e pus os santos óleos» no mesmo ato conta como batismo regular; óleos após batismo em casa ficavam pendentes até 06/12/2026; desde então confirmam-se com a data dos óleos (regra dos santos óleos).
 - Filhos naturais confirmados só com os dois pais nomeados, sem inferir casamento (m0060-e-01). Idades em dias não são convertidas em nascimento.
 - Homónimos não fundidos: o pai do n.º 60 de 1859 e o do n.º 1 de 1860 chamam-se ambos Manuel Gonçalves Garrido, com mães diferentes.
 - Grafias fixadas por comparação no mesmo escrivão: Furriel (m0040, m0061–m0062), Foiqueiro/Foiqueira (m0050, m0088, m0095), Moirinho (m0032, m0058, m0073, m0078), Nicolau (Nicolao/Nicolão).

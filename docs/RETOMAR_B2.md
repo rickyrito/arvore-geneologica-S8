@@ -4,7 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **582 confirmadas e 348 pendentes**.
+O B2 tem 930 entradas: **607 confirmadas e 323 pendentes**.
+
+**Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. No B2 confirmaram-se 25 termos: m0006-e-03, m0028-e-02 (com nascimento expresso), m0034-d-02, m0041-e-01, m0071-d-02, m0083-d-01, m0088-d-01 (batismo não solene a 03/12/1742 e óleos no dia seguinte), m0092-d-01, m0092-d-02, m0097-d-01, m0109-e-01, m0121-e-01, m0180-e-01 e m0209-d-02, com data própria, e m0064-e-01, m0068-d-03, m0070-d-03, m0075-d-02, m0129-e-01, m0161-e-01, m0179-d-02, m0192-d-02, m0194-d-01, m0204-e-02 e m0230-d-01, por remissão «no mesmo dia» a termos confirmados. Continuam pendentes, com a dúvida reescrita quando era só a da data: m0060-e-03, m0065-e-01, m0075-e-02, m0155-d-03, m0156-d-01, m0169-e-01 e m0169-d-03 (os óleos remetem para termos pendentes), m0066-e-03 e m0094-e-01 (dia incerto), m0138-d-01 (numeral do dia dos óleos incerto), m0025-e-01 (data do batismo sob condição ilegível) e m0045-e-02 (só o nascimento datado). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
 **Revisão integral concluída em 06/12/2026, no último batismo (m0251 esquerda, 1); o verso de m0251 traz o termo de encerramento. Segue-se o B3 (`docs/RETOMAR_B3.md`).** As reposições e os pendentes sem data são revistos na imagem em que estão.
 

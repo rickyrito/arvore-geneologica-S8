@@ -133,6 +133,67 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_santos_oleos_datam_batismo_em_casa_como_anterior(self):
+        self.assentos[0].pop('data_batismo')
+        self.assentos[0].update(data_santos_oleos='05/01/1692', data_nascimento='01/01/1692',
+                                evidencia_nascimento='Nasceu no primeiro de janeiro.')
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        self.assertEqual(suplemento['p'][0][2:4], ['01/01/1692', 'antes de 05/01/1692'])
+        self.assertEqual([p[3] for p in suplemento['p'][1:3]], ['', ''])
+        self.assertIn('Batismo em casa sem dia indicado; santos óleos 05/01/1692', suplemento['p'][0][10][0])
+        ged = s8.gerar_gedcom(suplemento, aplicados)
+        crianca = ged.split('0 @I1@ INDI\n')[1].split('\n0 ')[0]
+        self.assertIn('1 BAPM\n2 DATE BEF 5 JAN 1692', crianca)
+        self.assertIn('1 EVEN\n2 TYPE Santos óleos\n2 DATE 5 JAN 1692', crianca)
+        self.assertEqual(ged.count('2 TYPE Santos óleos'), 1)
+        self.assertIn('santos óleos 05/01/1692.', ged)
+
+    def test_santos_oleos_depois_de_batismo_com_dia(self):
+        self.assentos[0].update(data_santos_oleos='05/01/1692')
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        self.assertEqual(suplemento['p'][0][3], '02/01/1692')
+        ged = s8.gerar_gedcom(suplemento, aplicados)
+        self.assertIn('1 BAPM\n2 DATE 2 JAN 1692', ged)
+        self.assertIn('1 EVEN\n2 TYPE Santos óleos\n2 DATE 5 JAN 1692', ged)
+
+    def test_batismo_em_casa_anterior_ao_livro_lancado_nos_santos_oleos(self):
+        self.assentos[0].update(data_batismo='29/12/1691', data_santos_oleos='05/01/1692')
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        self.assertEqual(suplemento['p'][0][3], '29/12/1691')
+        self.assentos[0].pop('data_santos_oleos')
+        with self.assertRaises(ValueError):
+            self.ler()
+
+    def test_santos_oleos_incoerentes_rejeitados(self):
+        original = copy.deepcopy(self.assentos[0])
+        sem_batismo = {k: v for k, v in original.items() if k != 'data_batismo'}
+        casos = [dict(original, data_santos_oleos='01/01/1692'),
+                 dict(sem_batismo, data_santos_oleos='05/01/1800'),
+                 dict(sem_batismo, data_santos_oleos='5/1/1692'),
+                 dict(sem_batismo, data_santos_oleos='05/01/1692', data_nascimento='06/01/1692',
+                      evidencia_nascimento='Texto explícito.'),
+                 sem_batismo]
+        for caso in casos:
+            with self.subTest(caso=caso):
+                self.assentos[0] = caso
+                with self.assertRaises(ValueError):
+                    self.ler()
+        self.assentos[0] = original
+        self.assentos[1].update(data_santos_oleos='03/01/1692')
+        with self.assertRaises(ValueError):
+            self.ler()
+
+    def test_remissao_ao_dia_dos_santos_oleos(self):
+        self.assentos[0].pop('data_batismo')
+        self.assentos[0]['data_santos_oleos'] = '05/01/1692'
+        self.assentos[4].update(tipo='batismo', estado='confirmado', duvidas=[],
+                                crianca=dict(nome='Outro', sexo='M'), pai='Pai Dois',
+                                mae='Mãe Dois', data_batismo='05/01/1692', data_por_remissao='T-1')
+        self.assertEqual(len(self.ler()), 5)
+        self.assentos[4]['data_batismo'] = '04/01/1692'
+        with self.assertRaises(ValueError):
+            self.ler()
+
     def test_datas_invalidas_e_tipo_desconhecido(self):
         casos = [dict(data_sepultura='03/01/1800'), dict(data_sepultura='31/02/1692'),
                  dict(data_sepultura='03/01/1692', data_obito='04/01/1692'),

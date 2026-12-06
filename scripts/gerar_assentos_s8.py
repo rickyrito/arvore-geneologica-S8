@@ -37,9 +37,25 @@ def tipo(assento):
 
 
 def datas_evento(assento):
-    campos = {'batismo': ('data_nascimento', 'data_batismo'), 'obito': ('data_obito', 'data_sepultura'),
+    campos = {'batismo': ('data_nascimento', 'data_batismo', 'data_santos_oleos'),
+              'obito': ('data_obito', 'data_sepultura'),
               'casamento': ('data_casamento',)}[tipo(assento)]
     return {campo: assento[campo] for campo in campos if assento.get(campo)}
+
+
+def data_do_termo(assento):
+    """Dia do ato lançado no termo: os santos óleos, quando os há, senão o evento."""
+    campo = {'batismo': 'data_batismo', 'obito': 'data_obito', 'casamento': 'data_casamento'}[tipo(assento)]
+    if tipo(assento) == 'batismo' and assento.get('data_santos_oleos'):
+        campo = 'data_santos_oleos'
+    return assento.get(campo)
+
+
+def data_batismo_apresentada(assento):
+    """Batismo em casa sem dia: só se sabe que antecede os santos óleos."""
+    if assento.get('data_batismo'):
+        return assento['data_batismo']
+    return 'antes de ' + assento['data_santos_oleos']
 
 
 def validar_confirmado(a, livro):
@@ -49,8 +65,11 @@ def validar_confirmado(a, livro):
     if evento == 'batismo':
         for valor in (a['crianca']['nome'], a['pai'], a['mae']):
             nome_legivel(valor)
-        if a['crianca']['sexo'] not in ('M', 'F') or not a.get('data_batismo'):
+        if a['crianca']['sexo'] not in ('M', 'F') or not (a.get('data_batismo') or a.get('data_santos_oleos')):
             raise ValueError('Batismo sem sexo/data válidos: ' + ident)
+        if (a.get('data_batismo') and a.get('data_santos_oleos') and
+                data(a['data_batismo']) > data(a['data_santos_oleos'])):
+            raise ValueError('Santos óleos anteriores ao batismo: ' + ident)
     elif evento == 'obito':
         nome_legivel(a['falecido']['nome'])
         if a['falecido']['sexo'] not in ('M', 'F', '') or not datas_evento(a):
@@ -63,17 +82,21 @@ def validar_confirmado(a, livro):
     if a.get('data_nascimento'):
         if not isinstance(a.get('evidencia_nascimento'), str) or not a['evidencia_nascimento'].strip():
             raise ValueError('Nascimento sem indicação explícita no original: ' + ident)
-        if evento == 'batismo' and data(a['data_nascimento']) > data(a['data_batismo']):
+        limite = a.get('data_batismo') or a.get('data_santos_oleos')
+        if evento == 'batismo' and data(a['data_nascimento']) > data(limite):
             raise ValueError('Nascimento posterior ao batismo: ' + ident)
-    permitidas = {'batismo': {'data_nascimento', 'data_batismo'}, 'obito': {'data_obito', 'data_sepultura'},
-                  'casamento': {'data_casamento'}}[evento]
-    for campo in ('data_nascimento', 'data_batismo', 'data_obito', 'data_sepultura', 'data_casamento'):
+    permitidas = {'batismo': {'data_nascimento', 'data_batismo', 'data_santos_oleos'},
+                  'obito': {'data_obito', 'data_sepultura'}, 'casamento': {'data_casamento'}}[evento]
+    for campo in ('data_nascimento', 'data_batismo', 'data_santos_oleos', 'data_obito', 'data_sepultura',
+                  'data_casamento'):
         if a.get(campo) and campo not in permitidas:
             raise ValueError('Data de outro tipo de evento: ' + ident)
     for campo, valor in datas_evento(a).items():
         dia = data(valor)
         if campo == 'data_nascimento':
             continue  # O nascimento explícito pode ser anterior ao intervalo do livro de batismos.
+        if campo == 'data_batismo' and a.get('data_santos_oleos'):
+            continue  # Lançado no dia dos santos óleos; o batismo em casa pode ser anterior ao livro.
         if not (datetime.fromisoformat(livro['data_inicial']).date() <= dia <=
                 datetime.fromisoformat(livro['data_final']).date()):
             raise ValueError('Data fora do livro: ' + ident)
@@ -135,11 +158,9 @@ def ler(raiz):
     for a, _, _ in registos:
         if a['estado'] == 'confirmado' and a.get('data_por_remissao'):
             anterior = por_id.get(a['data_por_remissao'])
-            campo = {'batismo': 'data_batismo', 'obito': 'data_obito',
-                     'casamento': 'data_casamento'}[tipo(a)]
             if (not anterior or anterior['estado'] != 'confirmado' or
-                    tipo(anterior) != tipo(a) or not a.get(campo) or
-                    anterior.get(campo) != a[campo]):
+                    tipo(anterior) != tipo(a) or not data_do_termo(a) or
+                    data_do_termo(anterior) != data_do_termo(a)):
                 raise ValueError('Remissão de data inconsistente: ' + a['id'])
     return registos
 
@@ -157,8 +178,12 @@ def construir(registos):
             data_fonte = a['data_obito'] if a.get('data_obito') else 'com data de óbito desconhecida'
             if a.get('data_sepultura'):
                 data_fonte += '; sepultura ' + a['data_sepultura']
+        elif evento == 'batismo':
+            data_fonte = a.get('data_batismo') or 'em casa sem dia indicado'
+            if a.get('data_santos_oleos'):
+                data_fonte += '; santos óleos ' + a['data_santos_oleos']
         else:
-            data_fonte = a['data_batismo' if evento == 'batismo' else 'data_casamento']
+            data_fonte = a['data_casamento']
         fonte = ('Fonte original S8 — ' + rotulo + ' ' + data_fonte + ' — ' +
                  livro['referencia'] + ', imagem ' + a['imagem'] + ', ' + a['lado'] +
                  ', assento ' + str(a['ordem']) + '. Leitura direta dos campos essenciais; '
@@ -172,7 +197,7 @@ def construir(registos):
                                       (a['pai'], 'M', 'pai'), (a['mae'], 'F', 'mãe')):
                 filho = papel == 'criança'
                 pessoas.append([nome, sexo, a.get('data_nascimento', '') if filho else '',
-                                a['data_batismo'] if filho else '', '', '',
+                                data_batismo_apresentada(a) if filho else '', '', '',
                                 fi if filho else -1, [] if filho else [fi],
                                 'Assentos paroquiais', [], [fonte + ' Papel: ' + papel + '.'],
                                 [dict(evidencia, papel=papel)]])
@@ -234,9 +259,15 @@ def gerar_gedcom(suplemento, aplicados):
     fontes = {a['id']: i + 1 for i, a in enumerate(aplicados)}
     por_id = {a['id']: a for a in aplicados}
 
-    def evento(tag, valor):
+    def evento(tag, valor, tipo_evento=None):
+        prefixo = ''
+        if valor.startswith('antes de '):
+            prefixo, valor = 'BEF ', valor[len('antes de '):]
         dia = data(valor)
-        linhas.extend(['1 ' + tag, f'2 DATE {dia.day} {MESES[dia.month-1]} {dia.year}'])
+        linhas.append('1 ' + tag)
+        if tipo_evento:
+            linhas.append('2 TYPE ' + tipo_evento)
+        linhas.append(f'2 DATE {prefixo}{dia.day} {MESES[dia.month-1]} {dia.year}')
 
     def nota(nivel, texto):
         for i, parte in enumerate(texto.splitlines()):
@@ -264,6 +295,8 @@ def gerar_gedcom(suplemento, aplicados):
             linhas.append(f"2 SOUR @S{fontes[a['id']]}@")
         if p[3]:
             evento('BAPM', p[3])
+        if evidencia['papel'] == 'criança' and a.get('data_santos_oleos'):
+            evento('EVEN', a['data_santos_oleos'], 'Santos óleos')
         if p[4]:
             evento('DEAT', p[4])
         if tipo(a) == 'obito' and a.get('data_sepultura'):
@@ -283,7 +316,8 @@ def gerar_gedcom(suplemento, aplicados):
         linhas.extend(f'1 CHIL @I{c+1}@' for c in f[4])
         nota(1, f[3])
     urls = {p[11][0]['id']: p[11][0]['url'] for p in suplemento['p']}
-    rotulos = {'data_nascimento': 'nascimento explícito', 'data_batismo': 'batismo', 'data_obito': 'óbito',
+    rotulos = {'data_nascimento': 'nascimento explícito', 'data_batismo': 'batismo',
+               'data_santos_oleos': 'santos óleos', 'data_obito': 'óbito',
                'data_sepultura': 'sepultura', 'data_casamento': 'casamento'}
     for i, a in enumerate(aplicados):
         datas = '; '.join(rotulos[c] + ' ' + v for c, v in datas_evento(a).items())

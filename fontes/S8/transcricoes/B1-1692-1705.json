@@ -384,7 +384,7 @@
       "leitura_parcial": "Francisco (margem «Fran.co», lido antes João). «No mesmo dia mes era ut supra» (12/10/1692) o vigário pôs os santos óleos a Francisco, filho de João Dias e de sua mulher Maria Fernandes, do primeiro matrimónio, que fora batizado em caso de necessidade por Catarina …, mulher de Domingos Afonso, examinada três vezes na forma do batismo.",
       "leitura_anterior": "João, filho aparentemente de João Dias e Maria Fernandes; «No mesmo dia mes era ut supra»; «pus os sanctos oleos»; «foi baptizado em caso de necessidade».",
       "duvidas": [
-        "Batismo de necessidade sem data; 12/10/1692 é a data dos santos óleos."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0005-e-03, que está pendente, e não se confirma por remissão."
       ],
       "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -686,7 +686,7 @@
       "leitura_parcial": "João. «No mesmo dia mes era ut supra» o vigário pôs os santos óleos a João, filho de Sebastião Ferreira?, natural da cidade de Lamego, e de sua mulher Isabel Afonso, do segundo matrimónio da parte dela, batizado em caso de necessidade por Manuel Nunes, sapateiro, que o vigário examinou na forma do ritual.",
       "leitura_anterior": "João; «No mesmo dia mes era ut supra»; pai aparentemente Sebastião Dias, natural da cidade de Lamego; mãe aparentemente Isabel, apelido por confirmar.",
       "duvidas": [
-        "Batismo de necessidade sem data; a data do assento é a dos santos óleos."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas o apelido do pai («Ferreira?») é incerto e a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0007-d-02, que está pendente."
       ],
       "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -791,13 +791,21 @@
       "imagem": "m0008",
       "lado": "direita",
       "ordem": 3,
-      "estado": "pendente",
-      "leitura_parcial": "António. «No mesmo dia mes era ut supra» (26/07/1693) o vigário pôs os santos óleos a António, filho de Pedro Domingues e de sua mulher Ana Martins, do primeiro matrimónio, «o qual baptizei em caso de necessidade».",
+      "tipo": "batismo",
+      "estado": "confirmado",
       "leitura_anterior": "António, filho de Pedro Domingues e Ana Martins; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caso de necessidade».",
-      "duvidas": [
-        "Batismo de necessidade pelo vigário sem data; a data do assento é a dos santos óleos."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "pai": "Pedro Domingues",
+      "mae": "Ana Martins",
+      "data_santos_oleos": "26/07/1693",
+      "data_por_remissao": "S8-B1-m0008-d-02",
+      "excerto": "«No mesmo dia mes era ut supra» o vigário pôs os santos óleos a António, filho de Pedro Domingues e de sua mulher Ana Martins, «o qual baptizei em caso de necessidade». Excerto parcial, com resumo editorial fora das aspas; nomes normalizados.",
+      "nota": "Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Leitura revista anterior: António. «No mesmo dia mes era ut supra» (26/07/1693) o vigário pôs os santos óleos a António, filho de Pedro Domingues e de sua mulher Ana Martins, do primeiro matrimónio, «o qual baptizei em caso de necessidade».",
+      "nota_revisao": "06/12/2026: promovido pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 05/12/2026, descrita na nota."
     },
     {
       "id": "S8-B1-m0008-d-04",
@@ -1044,13 +1052,21 @@
       "imagem": "m0010",
       "lado": "direita",
       "ordem": 3,
-      "estado": "pendente",
-      "leitura_parcial": "Domingos. «No mesmo dia mes era ut supra» (14/03/1694) o vigário pôs os santos óleos a Domingos, filho de D[omingo]s Dias e de sua mulher M[ari]a Antunes, «o qual baptizei em caza por necessid[ad]e»; do segundo matrimónio da parte dele; naturais e moradores no Souto. A leitura anterior dava o pai João Dias.",
+      "tipo": "batismo",
+      "estado": "confirmado",
       "leitura_anterior": "Domingos; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caza por necessidade»; pai aparentemente João Dias e mãe Isabel Nunes.",
-      "duvidas": [
-        "Batismo de necessidade em casa sem data; a data do assento é a dos santos óleos."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Domingos",
+        "sexo": "M"
+      },
+      "pai": "Domingos Dias",
+      "mae": "Maria Antunes",
+      "data_santos_oleos": "14/03/1694",
+      "data_por_remissao": "S8-B1-m0010-d-02",
+      "excerto": "«No mesmo dia mes era ut supra» o vigário pôs os santos óleos a Domingos, filho de D[omingo]s Dias e de sua mulher M[ari]a Antunes, «o qual baptizei em caza por necessid[ad]e». Excerto parcial, com resumo editorial fora das aspas; nomes normalizados.",
+      "nota": "Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Leitura revista anterior: Domingos. «No mesmo dia mes era ut supra» (14/03/1694) o vigário pôs os santos óleos a Domingos, filho de D[omingo]s Dias e de sua mulher M[ari]a Antunes, «o qual baptizei em caza por necessid[ad]e»; do segundo matrimónio da parte dele; naturais e moradores no Souto. A leitura anterior dava o pai João Dias.",
+      "nota_revisao": "06/12/2026: promovido pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 05/12/2026, descrita na nota."
     },
     {
       "id": "S8-B1-m0010-d-04",
@@ -1456,7 +1472,7 @@
       "leitura_parcial": "Brígida. «No mesmo dia mes era ut supra pus os S[an]tos oleos a Brizida que baptizei em caza por necessidade», filha de D[omingo]s Barbado e de sua mulher M[ari]a Gomes, naturais e moradores no Souto.",
       "leitura_anterior": "Brígida; «No mesmo dia mes era ut supra pus os s[antos] oleos»; «que baptizei em caza por necessidade»; pai Domingos Pais; mãe Margarida, sem apelido seguro.",
       "duvidas": [
-        "Batismo de necessidade em casa sem data; a remissão é a um assento de dia incerto."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0013-d-04, pendente e de dia incerto."
       ],
       "data_por_remissao": "S8-B1-m0013-d-04",
       "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
@@ -2813,7 +2829,7 @@
       "leitura_parcial": "Maria. «No mesmo dia mes era ut supra» (5 de janeiro de 1698) recebeu os santos óleos; tinha sido batizada em casa por necessidade; filha de Fran[cis]co Fernandes, natural deste lugar, e de sua mulher Domingas Lourença, natural do lugar da Cerdeira?, deste bispado; do primeiro matrimónio de ambos. A leitura anterior dava o pai Bento Fernandes.",
       "leitura_anterior": "Maria; «No mesmo dia mes era ut supra»; pai Bento Fernandes; mãe Domingas.",
       "duvidas": [
-        "Santos óleos após batismo de necessidade sem data."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0025-d-01, que está pendente."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -3019,7 +3035,7 @@
       "leitura_parcial": "Maria. «No mesmo dia mes era ut supra» (31 de julho de 1698) recebeu os santos óleos; fora batizada em casa por necessidade por Maria Vicente, mulher de Manuel Pires, que o vigário examinou na forma do batismo; filha de António Antunes e de sua mulher Luzia Jorge; do primeiro matrimónio de ambos.",
       "leitura_anterior": "Maria; «No mesmo dia mes era ut supra»; administração dos santos óleos após batismo em necessidade.",
       "duvidas": [
-        "Santos óleos após batismo de necessidade sem data."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0028-e-03, que está pendente."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -3946,7 +3962,7 @@
       "leitura_parcial": "Maria. «No mesmo dia mes era ut supra» (22 de maio de 1700) o vigário pôs os santos óleos a Maria, que ele próprio batizara em casa por necessidade; filha de Manuel? Marques, natural do lugar de Galos?, bispado de Coimbra, e de Catarina M[artin]z, sua mulher, natural e moradora neste lugar.",
       "leitura_anterior": "Maria; data por remissão ao assento anterior. Há referência a batismo em casa; filiação e circunstâncias por confirmar.",
       "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas o nome do pai («Manuel?» Marques) é incerto e a data dos óleos («No mesmo dia mes era ut supra») remete para S8-B1-m0037-e-01, que está pendente."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -5105,7 +5121,7 @@
       "leitura_parcial": "Marcos (margem «Marcus»). Agosto de 1702; santos óleos a Marcos, batizado em casa por necessidade; filho de Marcos Fernandes e de sua mulher Catarina Rodrigues. Publicado até 06/12/2026 como Mateus: o nome é Marcos.",
       "leitura_anterior": "Mateus; a data parece 10 de agosto de 1702. Filiação por confirmar.",
       "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas o dia dos óleos não está fixado (agosto de 1702; o termo anterior, S8-B1-m0049-d-01, de 10 de agosto, está pendente)."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -5146,7 +5162,7 @@
       "leitura_parcial": "Caetano (margem e corpo). Agosto de 1702; santos óleos a Caetano, batizado em casa pelo vigário; filho de Domingos de Carvalho e de sua mulher Isabel Nabais. Os nomes dos pais coincidem com S8-B1-m0007-e-03 (1693), S8-B1-m0015-d-01 (1695) e S8-B1-m0038-d-03 (1700); identidade por confirmar, sem fusão. A leitura anterior dava Francisco, filho de Domingos Coelho.",
       "leitura_anterior": "Francisco; agosto de 1702, dia por confirmar. A fórmula parece dizer que apenas foram dados os santos óleos; distinguir a data desta cerimónia da data de batismo.",
       "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas o dia dos óleos não está fixado (agosto de 1702; o termo anterior, S8-B1-m0050-e-01, de 22 de agosto, está pendente)."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -5525,13 +5541,20 @@
       "imagem": "m0054",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Maria (margem «M.ª»). «Aos dezoito dias do mes de Mayo de mil e setecentos e tres annos pos os santos oleos de minha licença o P[adr]e Joaõ Roiz … a Maria a qual baptizou em casa por necessidade filha de Gregorio Carvalho e de sua m[ulhe]r Anna Pereira», naturais e moradores neste lugar do Souto; do primeiro matrimónio de ambos. A leitura anterior dava a mãe Joana Baptista.",
+      "tipo": "batismo",
+      "estado": "confirmado",
       "leitura_anterior": "Maria; maio de 1703, dia e filiação por confirmar. Conferir aplicação de santos óleos e batismo em casa.",
-      "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
-      ],
-      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Gregório Carvalho",
+      "mae": "Ana Pereira",
+      "data_santos_oleos": "18/05/1703",
+      "excerto": "«Aos dezoito dias do mes de Mayo de mil e setecentos e tres annos pos os santos oleos de minha licença o P[adr]e Joaõ Roiz … a Maria a qual baptizou em casa por necessidade filha de Gregorio Carvalho e de sua m[ulhe]r Anna Pereira». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Leitura revista anterior: Maria (margem «M.ª»). «Aos dezoito dias do mes de Mayo de mil e setecentos e tres annos pos os santos oleos de minha licença o P[adr]e Joaõ Roiz … a Maria a qual baptizou em casa por necessidade filha de Gregorio Carvalho e de sua m[ulhe]r Anna Pereira», naturais e moradores neste lugar do Souto; do primeiro matrimónio de ambos. A leitura anterior dava a mãe Joana Baptista.",
+      "nota_revisao": "06/12/2026: promovido pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 06/12/2026, descrita na nota."
     },
     {
       "id": "S8-B1-m0054-e-02",
@@ -5581,13 +5604,20 @@
       "imagem": "m0054",
       "lado": "direita",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Luzia (margem «Luzia»). «Ao primeiro dia do mes de Julho de mil e setecentos e tres annos pus os santos oleos a Luzia filha de Marcos Nunes e de sua m[ulhe]r Maria Fernandes», do primeiro matrimónio de ambos, naturais e moradores neste lugar do Souto, «a qual baptizei em casa por necessidade». Os pais coincidem com S8-B1-m0004-d-04 (1692) e S8-B1-m0015-d-03 (1695); identidade por confirmar, sem fusão. Publicado até 06/12/2026 como Lúcia: o nome é Luzia.",
+      "tipo": "batismo",
+      "estado": "confirmado",
       "leitura_anterior": "Lúcia; julho de 1703, dia e filiação por confirmar.",
-      "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
-      ],
-      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Luzia",
+        "sexo": "F"
+      },
+      "pai": "Marcos Nunes",
+      "mae": "Maria Fernandes",
+      "data_santos_oleos": "01/07/1703",
+      "excerto": "«Ao primeiro dia do mes de Julho de mil e setecentos e tres annos pus os santos oleos a Luzia filha de Marcos Nunes e de sua m[ulhe]r Maria Fernandes» […] «a qual baptizei em casa por necessidade». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Leitura revista anterior: Luzia (margem «Luzia»). «Ao primeiro dia do mes de Julho de mil e setecentos e tres annos pus os santos oleos a Luzia filha de Marcos Nunes e de sua m[ulhe]r Maria Fernandes», do primeiro matrimónio de ambos, naturais e moradores neste lugar do Souto, «a qual baptizei em casa por necessidade». Os pais coincidem com S8-B1-m0004-d-04 (1692) e S8-B1-m0015-d-03 (1695); identidade por confirmar, sem fusão. Publicado até 06/12/2026 como Lúcia: o nome é Luzia.",
+      "nota_revisao": "06/12/2026: promovido pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 06/12/2026, descrita na nota."
     },
     {
       "id": "S8-B1-m0054-d-02",
@@ -6043,7 +6073,7 @@
       "leitura_parcial": "Lourenço (margem «Lourenço»). Agosto de 1704, santos óleos a Lourenço, filho de António Lourenço Velho e de sua mulher Ana Gonçalves, batizado em casa. O casal coincide com S8-B1-m0046-d-02 (1702, confirmado); identidade por confirmar, sem fusão.",
       "leitura_anterior": "Lourenço; agosto de 1704, dia e filiação por confirmar. Conferir aplicação de santos óleos.",
       "duvidas": [
-        "Santos óleos após batismo em casa por necessidade, sem data própria do batismo."
+        "Pela regra dos santos óleos de 06/12/2026, a falta do dia do batismo em casa já não impede a confirmação; mas o dia dos óleos não está fixado (agosto de 1704; o termo anterior, S8-B1-m0058-d-04, de 26 de agosto, está pendente)."
       ],
       "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
@@ -24764,6 +24794,36 @@
         }
       ],
       "observacoes": "Óbitos de 1695 (m0069 direita, 4 a m0071 esquerda, 2; 14 assentos; no fim de m0070 direita, visto de visitação de 04/11/1695, sem assento). Não houve promoções nem despromoções. Dos 6 confirmados, 1 mantém-se (Brás Martins, 06/01/1695) e 5 foram corrigidos: Catarina Pires e não Luís; Miguel Dias e Domingos Lourenço, viúvos, e não «Duro» (a palavra é «Veuvo»); Baltasar, solteiro, e não Baltasar Soleiro; Maria Gonçalves a 08/06 e não a 10/06/1695. Os 6 óbitos de crianças sem nome próprio ficam pendentes com esse motivo. Seguem-se os óbitos de 1696, a partir de m0071 esquerda, 3."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0008",
+        "m0010",
+        "m0054"
+      ],
+      "metodo": "Aplicação da regra de 06/12/2026 dos santos óleos: os termos de santos óleos a criança batizada antes em casa, sem o dia desse batismo, cuja única dúvida era essa data, passam a confirmados com data_santos_oleos; o batismo fica datado como anterior aos óleos (GEDCOM BEF). Confirmam-se também os termos cuja única dúvida era a remissão «no mesmo dia» a um desses termos. Sem nova leitura do original: campos essenciais da leitura revista anterior. Ficam pendentes os que têm outras dúvidas ou remetem para termos pendentes.",
+      "assentos_revistos": [
+        "S8-B1-m0008-d-03",
+        "S8-B1-m0010-d-03",
+        "S8-B1-m0054-e-01",
+        "S8-B1-m0054-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0008-d-03",
+        "S8-B1-m0010-d-03",
+        "S8-B1-m0054-e-01",
+        "S8-B1-m0054-d-01"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0008-d-03",
+        "S8-B1-m0010-d-03",
+        "S8-B1-m0054-e-01",
+        "S8-B1-m0054-d-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": "[{\"id\": \"S8-B1-m0008-d-03\", \"imagem\": \"m0008\", \"lado\": \"direita\", \"ordem\": 3, \"estado\": \"pendente\", \"leitura_parcial\": \"António. «No mesmo dia mes era ut supra» (26/07/1693) o vigário pôs os santos óleos a António, filho de Pedro Domingues e de sua mulher Ana Martins, do primeiro matrimónio, «o qual baptizei em caso de necessidade».\", \"leitura_anterior\": \"António, filho de Pedro Domingues e Ana Martins; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caso de necessidade».\", \"duvidas\": [\"Batismo de necessidade pelo vigário sem data; a data do assento é a dos santos óleos.\"], \"nota_revisao\": \"05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-B1-m0010-d-03\", \"imagem\": \"m0010\", \"lado\": \"direita\", \"ordem\": 3, \"estado\": \"pendente\", \"leitura_parcial\": \"Domingos. «No mesmo dia mes era ut supra» (14/03/1694) o vigário pôs os santos óleos a Domingos, filho de D[omingo]s Dias e de sua mulher M[ari]a Antunes, «o qual baptizei em caza por necessid[ad]e»; do segundo matrimónio da parte dele; naturais e moradores no Souto. A leitura anterior dava o pai João Dias.\", \"leitura_anterior\": \"Domingos; «No mesmo dia mes era ut supra pus os sanctos oleos»; «o qual baptizei em caza por necessidade»; pai aparentemente João Dias e mãe Isabel Nunes.\", \"duvidas\": [\"Batismo de necessidade em casa sem data; a data do assento é a dos santos óleos.\"], \"nota_revisao\": \"05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-B1-m0054-e-01\", \"imagem\": \"m0054\", \"lado\": \"esquerda\", \"ordem\": 1, \"estado\": \"pendente\", \"leitura_parcial\": \"Maria (margem «M.ª»). «Aos dezoito dias do mes de Mayo de mil e setecentos e tres annos pos os santos oleos de minha licença o P[adr]e Joaõ Roiz … a Maria a qual baptizou em casa por necessidade filha de Gregorio Carvalho e de sua m[ulhe]r Anna Pereira», naturais e moradores neste lugar do Souto; do primeiro matrimónio de ambos. A leitura anterior dava a mãe Joana Baptista.\", \"leitura_anterior\": \"Maria; maio de 1703, dia e filiação por confirmar. Conferir aplicação de santos óleos e batismo em casa.\", \"duvidas\": [\"Santos óleos após batismo em casa por necessidade, sem data própria do batismo.\"], \"nota_revisao\": \"06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-B1-m0054-d-01\", \"imagem\": \"m0054\", \"lado\": \"direita\", \"ordem\": 1, \"estado\": \"pendente\", \"leitura_parcial\": \"Luzia (margem «Luzia»). «Ao primeiro dia do mes de Julho de mil e setecentos e tres annos pus os santos oleos a Luzia filha de Marcos Nunes e de sua m[ulhe]r Maria Fernandes», do primeiro matrimónio de ambos, naturais e moradores neste lugar do Souto, «a qual baptizei em casa por necessidade». Os pais coincidem com S8-B1-m0004-d-04 (1692) e S8-B1-m0015-d-03 (1695); identidade por confirmar, sem fusão. Publicado até 06/12/2026 como Lúcia: o nome é Luzia.\", \"leitura_anterior\": \"Lúcia; julho de 1703, dia e filiação por confirmar.\", \"duvidas\": [\"Santos óleos após batismo em casa por necessidade, sem data própria do batismo.\"], \"nota_revisao\": \"06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
     }
   ]
 }

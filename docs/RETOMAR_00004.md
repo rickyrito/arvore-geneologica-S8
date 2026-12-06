@@ -4,7 +4,9 @@ Atualizado em 05/12/2026. Comunicar em português. Batismos do Soito de 1877, re
 
 ## Estado e retoma
 
-A revisão integral de 05/12/2026 releu no original os 62 assentos, com a página inteira e recortes ampliados, sem OCR. Resultado: **62 entradas, 55 batismos confirmados e 7 pendentes**. Dos confirmados, 54 têm nascimento expresso. A integração acrescentou **165 pessoas e 55 núcleos** ao suplemento S8.
+A revisão integral de 05/12/2026 releu no original os 62 assentos, com a página inteira e recortes ampliados, sem OCR. Resultado: **62 entradas, 55 batismos confirmados e 7 pendentes**. Dos confirmados, 54 têm nascimento expresso. Com a regra dos santos óleos de 06/12/2026, o livro fica com **56 confirmados (55 com nascimento expresso) e 6 pendentes**. A integração acrescentou **165 pessoas e 55 núcleos** ao suplemento S8.
+
+**Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirma-se o n.º 4 (m0008-e-02, Isabel da Piedade, filha de Manuel Garcia de Carvalho e Maria Antónia Gomes): os santos óleos (13/01/1877) caem no livro, e o batismo pelo reverendo João Antunes, a 29/12/1876, anterior ao catálogo, guarda-se com a data própria. A exposta Maria dos Anjos continua pendente, sem pais.
 
 As imagens `m0001`–`m0006` contêm a capa, o termo de abertura e páginas pautadas em branco. O primeiro assento começa em `m0007`. O último, n.º 62, começa em `m0033` e termina em `m0034`, onde está também o visto do arcipreste, de 1878. `m0035` contém o termo de encerramento e `m0036`–`m0038` não contêm assentos. Os termos repartidos entre imagens contam uma única vez.
 
