@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **602 confirmadas e 328 pendentes**.
+O B2 tem 930 entradas: **597 confirmadas e 333 pendentes**.
 
-**Retomar nos batismos de 1751, a partir de m0174 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1751, a partir de m0177 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -64,6 +64,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1750 | m0165 e – m0167 d | 14 | 0 | 1 | 6 | 6/8 |
 | 1750–1751 | m0168 e – m0170 d | 13 | 0 | 2 | 2 | 8/5 |
 | 1751 | m0171 e – m0173 d | 12 | 1 | 4 | 0 | 11/1 |
+| 1751 | m0174 e – m0176 d | 12 | 0 | 1 | 5 | 4/8 |
 
 ### 1728–1729
 
@@ -495,6 +496,22 @@ Dos 10 confirmados anteriores, 6 ficam reconfirmados: Manuel (22/03/1751), Manue
 É promovido Domingos (31/07/1751): «trinta e hum dias do mes de agosto digo do mes de Jullo». É filho de Domingos Gonçalves de Antão e de Quitéria Gonçalves, não de Catarina; «Quiteria» repete-se como reclamo no alto de m0174 esquerda.
 
 Continua pendente Maria, filha de João Rodrigues, das Casas do «Soeiro»?, e de Quitéria Jorge (santos óleos, sem data do batismo em casa; o mês está sob o carimbo, «Abril»?). Custódio, em m0174-e-01, remete agora para um termo confirmado.
+
+### 1751 (m0174–m0176)
+
+12 assentos, de m0174 esquerda, 1 a m0176 direita, 2, todos da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 9 confirmados anteriores, 3 ficam reconfirmados: Manuel, filho de Francisco Fernandes Claro e Maria Gonçalves Jacinta (08/08/1751); Manuel, filho de Manuel Pereira Claro, de Braga, e Catarina Mansa (10/09/1751, «des»); Ana, filha de João Fernandes Rico e Bárbara Gonçalves (19/09/1751). É corrigido 1: o «mesmo dia» de 10/09/1751 (m0175-d-02) é de Nicolau («Nicolao» no corpo e na margem), filho de Manuel Gonçalves e Catarina Pereira; não é Vicente.
+
+Voltam a pendentes 5:
+
+- Ana (m0174-d-02), filha de Domingos Nunes e Maria Martins, neta paterna de João Nunes Alferes: o dia lê-se «omze? e hum» e não se decide (lida 11/08). Não é o Domingos Nunes dos gémeos de m0174-e-02; sem fusão.
+- João (m0175-e-02), filho de João de Carvalho, natural de «Espeja»?, bispado de Cidade Rodrigo, e de Catarina Nabais: o «mesmo dia» remete para José (m0175-e-01), pendente; o corpo não diz «legítimo» nem «sua mulher».
+- Ana (m0176-e-02, 20/09/1751): a mãe está escrita «Igracia» (Engrácia?) Gonçalves e o pai «Manoel Fernandes dai gracia», designado pelo nome dela; lida filha de Manuel Fernandes Garcia e Grácia Gonçalves.
+- Brízida (m0176-d-01), filha de António Fernandes Rico e Ana Jorge: o «mesmo dia» remete para essa Ana, pendente. Os avós paternos são os de Ana (m0176-e-01); sem fusão.
+- Vitória (m0176-d-02): «Aos vinte e Sete dias do mes de Se?embro», com a terceira letra entre «t» e «z» (lida 23/12/1751); filha de Manuel Nunes «do Forte»? e de «Elena Antunes, digo Gonçalves» (lida Leonor), o casal de m0160-e-01, também pendente; sem fusão.
+
+Continuam pendentes Custódio (m0174-e-01), filho de António «Palos»? (ou «Galos», como em m0156-d-01) e Ana Pereira; os gémeos Domingos e Isabel (m0174-e-02), santos óleos, filhos de Domingos Nunes «Dacsteves»? (lido Cautão) e Maria Martins; e José (m0175-e-01), filho de António Vaz e Isabel «Vila»? («Vigia»?), apelido repetido na avó materna.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
