@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **360 confirmadas e 93 pendentes**.
+O B3 tem 453 entradas: **358 confirmadas e 95 pendentes**.
 
-**Retomar em m0014 esquerda, 1 (próximo lote: m0014–m0016).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0017 esquerda, 1 (próximo lote: m0017–m0019).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -18,6 +18,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1786 | m0005 e – m0007 d | 11 | 2 | 4 | 3 | 7/4 |
 | 1786 | m0008 e – m0010 d | 12 | 0 | 5 | 1 | 9/3 |
 | 1786–1787 | m0011 e – m0013 d | 12 | 0 | 2 | 3 | 8/4 |
+| 1787 | m0014 e – m0016 d | 12 | 0 | 3 | 2 | 7/5 |
 
 ### 1786 (m0002–m0004)
 
@@ -130,6 +131,36 @@ São despromovidos 3:
 Continua pendente 1:
 
 - Manuel (m0012-e-01), filho de Pascoal Pires (não Manuel Pires) e Ana Pereira: só os santos óleos (17/11/1786); o batismo de necessidade em casa não tem data.
+
+### 1787 (m0014–m0016)
+
+12 assentos, de m0014 esquerda, 1 a m0016 direita, 2, todos da letra do cura José Baptista Dias. O cura escreve às vezes «filho» e «neto» para uma menina (Maria em m0011-d-01 e m0016-d-02, Bárbara em m0014-d-01); a margem («f.a») e o nome decidem.
+
+Ficam reconfirmados 4:
+
+- José (m0014-e-01), filho de Manuel Manso e Rosária Jorge, 21/01/1787 («vinte, e hum»).
+- Manuel (m0014-d-02), filho de Domingos Dias e Lúcia Nunes, 07/02/1787: «Lucia», com o «i» pontuado e sem o «z» em forma de «r».
+- Manuel (m0016-e-02), filho de Domingos João e Florência Martins, 17/04/1787.
+- António (m0016-d-01), filho de António Garcia («Gracia») e Maria Nunes, 22/04/1787.
+
+São corrigidos 3:
+
+- Bárbara (m0014-d-01), filha de Nicolau Gonçalves e Ana Gonçalves, 04/02/1787. Estava como Bartolomeu, do sexo masculino.
+- José (m0015-e-01), filho de Paulo Martins e Luísa Nunes (não «Luísa Nunes de Cima»), 07/01/1787. A margem dá ao pai «da Lagrada»?, como o avô paterno; o corpo prevalece. O termo está fora de ordem, depois do de 07/02.
+- Maria (m0016-d-02), filha de José Robalo e Maria Gonçalves («Gon.ces»; por extenso na avó materna), 17/05/1787 («derasete»), não 19.
+
+São despromovidos 2:
+
+- Ana (m0014-e-02), filha de Manuel «Gon.ces» «Luceiro»? (não Luciano) e Isabel «Gon.ces», 22/01/1787 («vinte e dous»), não 23: complemento do pai sem leitura segura.
+- Manuel (m0015-d-02), filho de José Garcia «de Carv.o» (não «de João») e da sua segunda mulher, Maria Martins, de Quadrazais, 27/03/1787: «Carv.o» só vem abreviado.
+
+Continuam pendentes 3:
+
+- Joaquina (m0015-e-02), rascunho de 23/02/1787 (não janeiro), filha de Domingos Dias e «Lu…a» Nunes, interrompido depois dos avós paternos e anulado («Houve engano»).
+- José (m0015-d-01), filho de Manuel Nunes «Ambrozario»? (margem e avó «da Ambrozia») e Luísa Martins, 15/03/1787.
+- Angélica (m0016-e-01), filha de Luísa de Proença (não Luísa Sobrinha) e de pai incógnito, 28/03/1787; avós maternos Luís Francisco e Isabel Esteves, de Penamacor.
+
+Ligações anotadas, sem fusão: os avós maternos de m0014-d-02 (João Luís e Maria Nunes) têm os nomes dos de m0013-e-01; os padrinhos de m0016-d-01 e m0016-d-02 são os mesmos (António «M.iz» do Gurriel e Luísa Robala).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
