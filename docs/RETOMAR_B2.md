@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **587 confirmadas e 343 pendentes**.
+O B2 tem 930 entradas: **583 confirmadas e 347 pendentes**.
 
-**Retomar nos batismos de 1758, a partir de m0240 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1759, a partir de m0243 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -86,6 +86,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1757–1758 | m0231 e – m0233 d | 11 | 0 | 4 | 0 | 11/0 |
 | 1758 | m0234 e – m0236 d | 11 | 1 | 3 | 0 | 10/1 |
 | 1758 | m0237 e – m0239 d | 10 | 1 | 5 | 1 | 7/3 |
+| 1758–1759 | m0240 e – m0242 d | 10 | 0 | 2 | 4 | 6/4 |
 
 ### 1728–1729
 
@@ -1050,6 +1051,29 @@ Continuam pendentes 2:
 
 - José (m0237-d-01), filho de António «Vaz»? e Isabel «Vila»?, de «vinte e cinco»? de setembro de 1758: a tinta transpassada cruza o dia e os apelidos dos pais. Estava publicado com os pais António Luís e Isabel Luís, a 29/09.
 - Ana (m0239-e-02), filha de Francisco Manso e Maria Jorge, outubro de 1758: o dia («e cimo»?, entre «cinco» e «nove») está sob a tinta.
+
+### 1758–1759 (m0240–m0242)
+
+10 assentos, de m0240 esquerda, 1 a m0242 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. Há tinta transpassada e manchas de tinta.
+
+Os 10 estavam confirmados. Ficam reconfirmados 4:
+
+- João (m0240-e-01), filho de José Robalo e Isabel Gonçalves, 05/11/1758.
+- Maria (m0241-e-02), filha de Francisco Rodrigues e Maria Afonso, 19/11/1758 («dezanove»). O «da quintam»? só está na margem; o corpo prevalece e dá ao pai uma naturalidade da freguesia de Cadarais, que não é complemento.
+- Luísa (m0241-d-01), filha de Francisco Martins e Maria Martins, 19/11/1758, por remissão direta a m0241-e-02. É «Luiza»: o pingo do «i» vem antes do «z» de haste alta, no corpo e na margem.
+- Sebastião (m0242-d-02), filho de António Antunes e Maria Alves («Alvres»), 29/01/1759. O «digo» corrige só a naturalidade do pai.
+
+São corrigidos 2:
+
+- Maria (m0240-d-02), filha de Manuel Gonçalves Balão e Ana Nabais, é de 08/11/1758 («Aos outo dias do mes de novenbro»), não de 04/12. O dia tem a forma de «ou-/to» no ano e não começa por «coa-». O pai é homónimo do de m0236-e-01 (outra mãe); sem fusão.
+- António (m0241-d-02), 14/01/1759: os pais são Manuel Jorge de Páscoa e Isabel Gracia («gracia»), não «de Gasca» nem Garcia. «Pascoa» lê-se três vezes (margem, pai e avô), sempre com «-ascoa», e a inicial tem a forma do «P» descendente deste cura.
+
+São despromovidos 4:
+
+- Maria (m0240-d-01), filha de Sebastião «Palos»? ou «Galos»? e Ana Jorge, 05/11/1758, por remissão a m0240-e-01. A inicial do apelido, no corpo, no avô e na margem («Po-/los»), tem a forma do «P» de «Pires» (m0239-d-01) e de «Pereira» (m0237-d-02); critério da reemissão Galos/Palos.
+- Manuel (m0241-e-01), filho de Manuel Gomes e Mariana Martins, novembro de 1758: o dia não se lê («vinte e dous»?) e não tem a forma de «dezanove» do termo seguinte. Estava a 19/11.
+- Ana (m0242-e-01), filha de Manuel Lourenço Logrado e Ana Fernandes «Palos»? ou «Galos»?, 16/01/1759 («dezaseis»). A inicial do complemento da mãe, na margem, no corpo e na avó, tem a forma do «P» deste cura; mesmo critério.
+- Maria (m0242-d-01), filha de Francisco Gracia («gracia», não Garcia) e Maria Martins, janeiro de 1759: uma mancha de tinta tapa o princípio do dia; lê-se «vinte e …m», que aponta para «hum» (21) e não para «cinco». Estava a 25/01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
