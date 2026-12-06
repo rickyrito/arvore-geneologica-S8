@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1705, a partir de m0062 esquerda, 1.** O m0061 direita, 4 (Ana, com o ano sob um borrão) foi revisto no lote de 1704 e ficou pendente; não se inferiu 1705 pela posição.
+**Batismos concluídos (1692–1705). Retomar nos óbitos, a partir de m0064 direita, 1.** Rever os óbitos de pessoas com nome; nos de crianças sem nome próprio, conferir no original e registar o motivo «criança sem nome próprio no assento». O m0064 esquerda, 3 (Domingos, 01/08/1705) é o último batismo e já foi revisto.
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1704: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0061 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, em 1703 o padre João Rodrigues, e em 1704 os padres Manuel Fernandes e Manuel Rodrigues («Lima»?, de Aldeia Velha).
+- Escrivão de 1692–1705: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0064 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, em 1703 o padre João Rodrigues, e em 1704 os padres Manuel Fernandes e Manuel Rodrigues («Lima»?, de Aldeia Velha).
 
 ## Resultados por ano
 
@@ -44,6 +44,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1702 | m0045 d – m0052 e | 43 | 2 | 0 | 4 | 3/40 |
 | 1703 | m0052 d – m0055 d | 26 | 2 | 0 | 2 | 3/23 |
 | 1704 | m0056 e – m0061 d | 43 | 0 | 0 | 2 | 1/42 |
+| 1705 | m0062 e – m0064 e | 17 | 0 | 0 | 0 | 0/17 |
 
 ### 1692
 
@@ -394,3 +395,17 @@ Dos 3 confirmados antes da revisão, só 1 se manteve, e não houve promoções:
 - **Correções de leitura dos pendentes:** o padre licenciado tinha sido tomado por pai em m0056 d-02 (Isabel, filha de Francisco Nabais); a criança de m0059 d-02 é Maria (margem «M.ª») e não Ana; m0061 e-04 é José (margem «Josep.»), filho de António Antunes, e não Teresa; a mãe de m0061 e-02 é Domingas …, e não Isabel Gonçalves; o pai de m0061 d-02 (Jorge) é «…ran.co Nabais», com a inicial sob um borrão, e não António; o m0061 d-01 (Francisco) tem os padrinhos do corpo emendados por uma nota marginal.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +0 −2 assentos, 1 amostra, reciprocidade e carregamento duplo OK.
+
+### 1705
+
+Não havia confirmados e nenhum assento se pôde confirmar. No fim de m0064 esquerda há um visto de visitação, sem assento. Com este lote termina a revisão dos batismos do B1.
+
+- **Pendentes com motivo concreto:**
+  - Santos óleos após batismo em casa (m0063 e-02).
+  - Rosa (margem «Roza»), 14/04, «de pais incógnitos» (m0062 d-04).
+  - Maria, filha de João? Afonso, dos Fóios, e de Isabel Gonçalves, que «estão jurados per palavras de futuro», sem casamento; dia e mês sob borrão (m0062 e-03).
+  - Nome da criança atravessado por um traço, com a inicial da margem reescrita: Luzia, 15/02, filha de Pedro Gonçalves e Maria Miguel (m0062 d-01).
+  - Nomes ou numerais sob tinta transpassada, borrão ou traço (m0062 e-01, d-02, d-03, m0063 e-01, e-03, e-04, d-01, d-02, d-03, m0064 e-01, e-02, e-03), e apelido do pai de leitura insegura, «Paulos? Caulos?» (m0062 e-02).
+- **Correções de leitura dos pendentes:** m0062 d-02, d-03 e d-04 são Maria (13?/03), Maria (18/03) e Rosa (14/04), e não Maria de maio, António e João de junho; m0063 e-01 é Maria, de 19 de abril, e não de julho; o pai de m0063 d-03 é Francisco Rodrigues, alfaiate, e não António Pires; m0064 e-03 é Domingos (margem «D.os») e não José; m0063 e-04 é um batismo e não só santos óleos. Em m0062 e-01 batiza com licença o padre Marcos? Fernandes.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +0 −0 assentos, reciprocidade e carregamento duplo OK.
