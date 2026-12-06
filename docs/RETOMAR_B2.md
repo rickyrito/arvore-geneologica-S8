@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **616 confirmadas e 314 pendentes**.
+O B2 tem 930 entradas: **614 confirmadas e 316 pendentes**.
 
-**Retomar nos batismos de 1748, a partir de m0149 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1748, a partir de m0153 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -56,6 +56,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1747–1748 | m0140 e – m0142 d | 13 | 0 | 5 | 4 | 8/5 |
 | 1748 | m0143 e – m0145 d | 12 | 0 | 3 | 5 | 5/7 |
 | 1748 | m0146 e – m0148 d | 12 | 1 | 3 | 2 | 9/3 |
+| 1748 | m0149 e – m0152 d | 11 | 1 | 1 | 3 | 4/7 |
 
 ### 1728–1729
 
@@ -343,6 +344,26 @@ Voltam a pendentes 2:
 É promovido José (28/07/1748), filho de José de Carvalho e Maria Gonçalves. Tinha sido lido como filho de Maria Gonçalves Lucas, a 22 de julho de 1744?, mas «Lucas» era «e he», e o dia e o ano têm a mesma forma «couto». Os avós, Manuel Jorge e Feliciana de Carvalho (paternos) e Domingos Fernandes «Ruço»? e Maria Gonçalves (maternos), são os de Maria em S8-B2-m0144-d-01; sem fusão.
 
 Continua pendente Maria, filha de Francisco Gonçalves «de Xejas»? e Catarina Nunes. É de 8 de abril (antes lido 4) e não tem ano próprio; o «era ut supra» remete para 31/03/1748.
+
+### 1748 (m0149–m0152)
+
+11 assentos, de m0149 esquerda, 1 a m0152 direita, 2, todos sob o cura que assina «Hippolito Tavares»?, com os termos numerados na margem de 9 a 19. Os gémeos de m0151 direita foram batizados pelo padre Manuel Vaz com licença; o corpo é de outra mão.
+
+Dos 6 confirmados anteriores, 2 ficam reconfirmados: Rita (17/08/1748) e Ana (25/09/1748). Rita tem os mesmos nomes de pais que Bárbara (m0148 esquerda, 1), mas outros avós; sem fusão. Manuel, filho de José Nunes e Maria Afonso, é corrigido para 11/09/1748: o termo diz «onze» e «Setenbro», não 20/10.
+
+Voltam a pendentes 3:
+
+- José, filho de José Lopes «Robalo»? («Lobalo»?; lido José Luís Lobato). Os avós paternos, João Lopes «Robalo»? e Domingas Nunes, são os de Modesto (m0147 esquerda, 2); sem fusão.
+- Francisco, filho de António Antunes e Maria Vaz. O dia lê-se «vinte e duos»? (22?; lido 21).
+- «Luiza»?, filha de Francisco Nunes e de Isabel «Mabais»?, natural de Val de Espinho (lida Vicenta, filha de Isabel Martins, a 12/11). O dia lê-se «dezaseis»?.
+
+É promovido Francisco (26/10/1748), filho de Francisco Fernandes, natural da Nave, e de Isabel Francisca (lida «Jorgana»). Os avós paternos, Manuel Fernandes Farinha e Catarina Gonçalves, são os de António José (m0143 direita, 1); sem fusão.
+
+Continuam pendentes:
+
+- António, filho de Francisco Rodrigues e Maria Correia: santos óleos em agosto de 1748, depois de batismo em casa feito pelo próprio cura (não por João Nabais), com o dia incerto.
+- Maria, filha de António Gonçalves (não Marques) e Maria Martins: santos óleos «no mesmo dia, mes, era» que um termo pendente, depois de batismo em casa por Isabel Fernandes Alfaiata.
+- Dois termos de gémeos: Manuel e Ana (lidos Manuel e António), filhos de Fabião Rodrigues e Catarina Alves, a 26/08/1748; Isabel e Ana, filhas de Domingos Gonçalves Lucas e Catarina Martins, a 18/09/1748 (lidas a 14 de setembro de 1749?).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
