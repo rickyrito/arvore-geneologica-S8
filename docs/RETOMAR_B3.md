@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **288 confirmadas e 165 pendentes**.
+O B3 tem 453 entradas: **284 confirmadas e 169 pendentes**.
 
-**Retomar em m0083 esquerda (próximo lote: m0083–m0085).** O alto de m0083 esquerda é o fim da criança de m0082-d-02 (Maria no corpo, Ana na margem), filha de António Luís e Luzia Martins; o primeiro termo novo começa depois dessa assinatura (8 de junho de 1796). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua.
+**Retomar em m0086 esquerda (próximo lote: m0086–m0088).** O alto de m0086 esquerda é o fim de Maria, filha de Manuel Gonçalves (m0085-d-03), com a margem desse assento; o primeiro termo novo começa depois dessa assinatura (12 de agosto de 1796). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -41,6 +41,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1795 | m0074 e – m0076 d | 10 | 1 | 4 | 4 | 5/5 |
 | 1795 | m0077 e – m0079 d (e m0074-e-01) | 11 + 1 | 2 | 6 | 0 | 12/0 |
 | 1795–1796 | m0080 e – m0082 d | 10 | 1 | 6 | 3 | 7/3 |
+| 1796 | m0083 e – m0085 d | 11 | 0 | 5 | 4 | 5/6 |
 
 ### 1786 (m0002–m0004)
 
@@ -775,6 +776,30 @@ São despromovidos 3:
 - Domingos (m0081-e-02), filho de Manuel de «Oyra»? (Oliveira?; a margem parece dizer «Lopes de […]») e Maria Martins, 24/02/1796; não Manuel Gonçalves nem 28/02. O avô paterno é Francisco Lopes.
 - Bernardo (m0082-e-01), filho de João («Joaõ» no corpo, emendado com borrão na margem) Robalo e Maria Gonçalves, 11/04/1796; não Manuel, filho de José Robalo. O avô paterno é José Robalo, e a avó, emendada duas vezes («digo»), parece Ana Mendes, como em m0074-d-02; não se exclui que o pai seja José.
 - Maria no corpo, Ana na margem (m0082-d-02), filha de António Luís e Luzia («Lulia») Martins, natural de Quadrazais, 26/05/1796 por «No mesmo dia acima»; não Maria Martins.
+
+### 1796 (m0083–m0085)
+
+11 assentos, de m0083 esquerda, 1 a m0085 direita, 3, da letra do cura Alexandre Francisco Rodrigues. Dois termos são de santos óleos a crianças batizadas em casa por perigo de vida, sem data desse batismo (m0084-e-01 e m0085-e-01); o seguinte a este último (m0085-e-02) data-se por «No mesmo dia acima» e fica também pendente, pela regra das remissões. A margem de m0085-d-03 está no alto de m0086 esquerda.
+
+São corrigidos 5:
+
+- Isabel (m0083-e-01), filha de António Soares, natural de Vale de Espinho, e Rosária («Rozaria») Rodrigues, 08/06/1796; não José, filho de António Jorge e Rosa Rodrigues.
+- António (m0083-d-01), filho de Manuel Nunes de António (complemento no corpo e na margem) e Luísa Martins, 18/06/1796.
+- António (m0084-d-02), filho de Nicolau («Nicolao») Pereira e Ana Gonçalves, 13/07/1796 («trele»); não Vicente Jorge.
+- Manuel (m0085-d-01), filho de José Nunes (complemento «Af-/[…]ato»? de fora) e Luísa («Luila») Gonçalves, 31/07/1796; não Maria Gonçalves. Avós maternos Francisco Fernandes Claro e Maria Gonçalves, como em m0074-d-02.
+- Luísa (m0085-d-02), filha de Sebastião Vaz e Ana Garcia («guarlia»), 07/08/1796; não Sebastião Lucas e Ana Gonçalves Correia. Avós paternos José Vaz e Maria Gonçalves Correia, como em m0076-e-01.
+
+São despromovidos 4:
+
+- Manuel (m0083-d-02), filho de José «Paullos Rap…lo»? (Raposo?; a margem «Jolé / Rapo-[…]»?) e Maria da Fonseca, 18/06/1796 por remissão a m0083-d-01; não José António Robalo e Maria Martins.
+- Domingos (m0085-e-01), filho de Adrião Nunes (não António) e Maria Martins: santos óleos em 24/07/1796, batismo em casa sem data.
+- Gabriel («Guabriel», m0085-e-02), filho de Sebastião Gonçalves e Maria Martins; não João. «No mesmo dia acima» remete para m0085-e-01, que é pendente.
+- Maria (m0085-d-03), filha de Manuel Gonçalves («G.lz de Barbora» na margem) e de Maria «Go-/mez» na margem, «gom[…]ze»? no corpo, 10/08/1796; não Maria Gonçalves.
+
+Continuam pendentes 2, com leitura nova:
+
+- João (m0084-e-01), filho de Modesto Nunes e Maria Dias: santos óleos em 24/06/1796, batismo em casa sem data; não José, filho de Manuel Robalo Pires e Maria Pires Ferreira.
+- Luís (m0084-d-01), filho de José Lourenço «Lagrado» e Maria «Natais»? (como em m0076-d-01), 11/07/1796; não Maria Martins, que é a avó materna. Os avós paternos são os de m0081-e-01.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
