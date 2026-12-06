@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **278 confirmadas e 175 pendentes**.
+O B3 tem 453 entradas: **279 confirmadas e 174 pendentes**.
 
-**Retomar em m0092 esquerda (próximo lote: m0092–m0094).** O alto de m0092 esquerda é o fim da Isabel filha de Valente Nunes e Rita Martins (m0091-d-02), com a margem «Iza-/bel f.a / de Val.te / Nunes e / de Rita / Martins»; o primeiro termo novo começa depois dessa assinatura (março de 1797). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0095 esquerda (próximo lote: m0095–m0097).** m0095 esquerda começa com um termo novo (agosto de 1797), depois do fim do Manuel filho de Luís Lourenço e Luísa Martins (m0094-d-01), assinado em m0094 direita. A placa do arquivo assinala tinta transpassada. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -44,6 +44,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1796 | m0083 e – m0085 d | 11 | 0 | 5 | 4 | 5/6 |
 | 1796 | m0086 e – m0088 d | 10 | 0 | 2 | 5 | 3/7 |
 | 1796–1797 | m0089 e – m0091 d | 10 | 0 | 7 | 1 | 7/3 |
+| 1797 | m0092 e – m0094 d | 8 | 1 | 5 | 0 | 7/1 |
 
 ### 1786 (m0002–m0004)
 
@@ -851,6 +852,30 @@ Continuam pendentes 2, com leitura nova:
 
 - Bárbara? no corpo, Maria na margem (m0090-e-02), filha de António Gonçalves Lucas e Vitória Vaz (não Dias), 07/02/1797. Batismo solene, com licença do cura, pelo padre José Gonçalves Lages, das Naves; não santos óleos. A madrinha é Bárbara Gonçalves, mulher de João Gonçalves Luís.
 - Isabel (m0090-d-02), filha de José Nunes e Ana Dias (pela margem; no corpo o nome próprio não se lê), com o dia sob uma mancha de tinta e «Aos 14.» na margem. Os padrinhos Modesto Nunes e Maria Dias são os pais de m0084-e-01.
+
+### 1797 (m0092–m0094)
+
+8 assentos, de m0092 esquerda, 1 a m0094 direita, 1, da letra do cura Alexandre Francisco Rodrigues. Vários meses publicados estavam um mês adiantados (maio por março ou abril, junho por maio). Os avós paternos Manuel Lourenço e Rosa Luís repetem-se em m0092-e-01 e m0094-d-01 (irmãos, sem fusão).
+
+É reconfirmado 1:
+
+- Maria (m0094-e-02), filha de Matias Dias e Maria Jorge, 07/07/1797. Os padrinhos são Domingos Martins «do Souto»? e Catarina Esteves, não Francisco Martins Robalo e Maria Gonçalves.
+
+É promovido 1:
+
+- José (m0093-e-02), filho de Eusébio Monteiro, de Vale das Éguas, e Maria Nunes (complemento «Viegas» só no corpo, de fora), 07/05/1797 (não junho). A margem dá «M.a / Nunes».
+
+São corrigidos 5:
+
+- José (m0092-e-01), filho de José Lourenço e Luísa Jorge, 19/03/1797 («dezanove»; não 13).
+- Manuel (m0092-d-01), filho de Domingos de Matos (não Martins) e Isabel Gonçalves (sem «Cardo»), 20/03/1797 (não maio). Batizou, com licença do cura, o padre José Lages, das Naves.
+- Bernardo (m0093-e-01), filho de Manuel Lopes e Angélica (não Luísa) Martins, 30/04/1797 (não maio). Segundo matrimónio do pai.
+- Manuel (m0093-d-01; não Maria), filho de Agostinho Manso e Maria Garcia («garlia»), 15/06/1797; não António Martins Neto e Maria Gonçalves. O cura escreveu «Agostinho Rodrigues e de Maria» e emendou («digo») para «Manso e de Maria garlia», como na margem.
+- Manuel (m0094-d-01; não José), filho de Luís Lourenço e Luísa («Luila») Martins, 23/07/1797; não João Luís de Sousa e Isabel Martins. Batizou, com licença do cura, o padre José Lages, das Naves.
+
+Continua pendente 1, com leitura nova:
+
+- Maria (m0094-e-01), filha de José Martins André e Joaquina Pereira: santos óleos em 15/06/1797, batismo em casa por perigo de vida sem data nem ministro (não «pela parteira»).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
