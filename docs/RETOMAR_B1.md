@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **220 confirmadas e 745 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **226 confirmadas e 739 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1699, a partir de m0030 direita, 3.**
+**Retomar nos batismos de 1700, a partir de m0035 esquerda, 3.**
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1698: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0030 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
+- Escrivão de 1692–1699: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0035 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
 
 ## Resultados por ano
 
@@ -38,6 +38,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1696 | m0017 d – m0021 d | 34 | 4 | 8 | 5 | 14/20 |
 | 1697 | m0022 e – m0025 e | 23 | 3 | 3 | 4 | 6/17 |
 | 1698 | m0025 d – m0030 d | 28 | 2 | 9 | 4 | 14/14 |
+| 1699 | m0030 d – m0035 e | 35 | 8 | 4 | 2 | 13/22 |
 
 ### 1692
 
@@ -242,3 +243,34 @@ Dos 16 confirmados antes da revisão, 3 estavam certos (m0029 d-02, d-03, m0030 
   - Nome e sexo sob borrão, com margem divergente (m0028 e-03); tinta transpassada (m0030 d-01, d-02).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 033 pessoas S8 iguais por fonte, +2 −4 assentos, 14 amostras, reciprocidade e carregamento duplo OK.
+
+### 1699
+
+Dos 7 confirmados antes da revisão, 1 estava certo (m0033 d-02). As m0031–m0034 têm tinta transpassada densa. Há batismos feitos com licença do vigário pelo padre Pedro Dias?, cura de Ruivós?, por Manuel Rodrigues, de Lamego, e por um sobrinho do vigário.
+
+- **Promovidos:**
+  - m0031 d-02: Manuel, 18/04, filho de Manuel Rodrigues, de Aldeia da Ponte, e Isabel Gonçalves.
+  - m0032 e-01: Luzia, e não Lúcia, 28/04, filha de Matias Nunes e Maria Fernandes.
+  - m0032 e-03: Manuel, 16/05, filho de João Lopes e Maria Lourença.
+  - m0032 d-02: Domingos, 23/07 e não 28/07, filho de Domingos Jorge e Catarina Martins («Catª Miz»).
+  - m0032 d-03: Maria, 17/08 («dezasete») e não 27/08, filha de Gaspar Gonçalves e Domingas Gonçalves, do Sabugal.
+  - m0034 e-02: Domingos, 17/10, filho de António Segura e Maria Afonso, e não Maria Lopes.
+  - m0034 e-04: Catarina (margem «Cnª»), e não Maria, 24/10 («8bro»), filha de Francisco Nabais e Maria Lopes.
+  - m0035 e-01: Domingos, 08/12 («oito») e não 10/12, filho de Francisco Martins, e não Paulo Martins, e Maria Afonso.
+- **Corrigidos:**
+  - m0031 e-02: António, 10/02 («des») e não 02/02, filho de António Vaz («Vas») e Ana Rodrigues («Roiz»), e não de António Dias e Ana Luís.
+  - m0032 d-01: Ana, 03/07 («tres») e não 06/07.
+  - m0034 e-01: Maria, filha de Sebastião Pires, escrito por extenso, e não Francisco Pires.
+  - m0034 d-05: Ana (margem e corpo «Anna»), filha de António Leão («Leaõ») e Maria Martins («Miz»), e não Antónia, filha de António Leal e Maria Pires.
+- **Despromovidos:**
+  - m0031 e-01: o apelido do pai (Domingos D…rbant…?) não se fixa como Duarte.
+  - m0034 d-04: Manuel Rodrigues é o padre que batizou; os pais são Manuel Gonçalves e Cecília «Ioas»/«Vaas», com leitura dupla.
+- **Pendentes com motivo concreto:**
+  - Nomes de pais sob borrão (m0030 d-03, m0031 e-03, m0032 d-04, m0033 e-04) ou sob tinta transpassada densa (m0031 d-03, d-04, m0032 e-02, e-04, m0033 e-01, e-03, d-03).
+  - Remissão a assento pendente (m0033 e-02, d-01).
+  - Apelidos abreviados, atravessados por traço ou de leitura insegura (m0031 d-01, m0033 d-04, m0034 e-03, d-01, m0035 e-02).
+  - m0034 d-02 e d-03: o corpo do assento de 20/11/1699 omite a criança e os pais. A nota que se segue à assinatura («Esqueceo…?») parece completá-lo, com Joana, filha de Francisco Marcos? e Maria Martins. Ficam ambos pendentes, sem fusão.
+- **Homónimos:** três assentos dão o pai Francisco Nabais com mães diferentes (m0034 e-04, d-01 e m0035 e-02); o de m0034 d-01 está no terceiro matrimónio. Ficam separados, sem fusão.
+- **Correções de leitura dos pendentes:** Matias, e não Mateus (m0031 e-03); Francisco, e não Ana (m0033 e-01); António, e não Antónia (m0033 e-04); Domingos, e não João (m0031 d-04).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 048 pessoas S8 iguais por fonte, +8 −2 assentos, 13 amostras, reciprocidade e carregamento duplo OK.
