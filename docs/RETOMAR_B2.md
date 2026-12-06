@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **601 confirmadas e 329 pendentes**.
+O B2 tem 930 entradas: **602 confirmadas e 328 pendentes**.
 
-**Retomar nos batismos de 1751, a partir de m0171 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1751, a partir de m0174 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -63,6 +63,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1750 | m0162 e – m0164 d | 14 | 1 | 2 | 1 | 12/2 |
 | 1750 | m0165 e – m0167 d | 14 | 0 | 1 | 6 | 6/8 |
 | 1750–1751 | m0168 e – m0170 d | 13 | 0 | 2 | 2 | 8/5 |
+| 1751 | m0171 e – m0173 d | 12 | 1 | 4 | 0 | 11/1 |
 
 ### 1728–1729
 
@@ -479,6 +480,21 @@ Voltam a pendentes 2:
 - José: o dia é «trez» (03/02/1751), não 10. Depois do nome do pai, António Antunes, vem «Louza»? ou «Souza»?, repetido como naturalidade («natural da Louza Bispado de Miranda»).
 
 Continuam pendentes Ana, filha de João Gracia de Carvalho, e Catarina, filha de Manuel Gonçalves Balão (santos óleos, sem data do batismo em casa), e Afonso, filho de Manuel Gomes «Lagarito»?, como Páscoa da Ressurreição em m0154-d-03.
+
+### 1751 (m0171–m0173)
+
+12 assentos, de m0171 esquerda, 1 a m0173 direita, 2, todos da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. Manuel (03/04/1751) foi batizado pelo padre Domingos Luís, com licença do cura.
+
+Dos 10 confirmados anteriores, 6 ficam reconfirmados: Manuel (22/03/1751), Manuel (23/03/1751), Manuel (03/04/1751), Páscoa Maria (10/04/1751), José (15/04/1751) e Rosa (05/07/1751). São corrigidos 4:
+
+- Ana (16/03/1751) é filha de José Robolo, escrito com «o» no pai, no avô e na margem; não é Rebolo.
+- Isabel é de 21/03/1751 («vinte e hum»), não de 20, e filha de Manuel Martins Perdido, com dois «d» de laço, como em m0193-d-01; não é Perdigão. Em m0114-d-02 (pendente), o pai está lido «Pedrado»?; sem fusão.
+- Lúcia, filha de Domingos Manso e Ana Afonso, é do «mesmo dia» de Isabel: 21/03/1751.
+- Leonardo (01/04/1751, «março digo de abril») é filho de Francisco Gonçalves Seixas, no pai, no avô e na margem; não é Lerias.
+
+É promovido Domingos (31/07/1751): «trinta e hum dias do mes de agosto digo do mes de Jullo». É filho de Domingos Gonçalves de Antão e de Quitéria Gonçalves, não de Catarina; «Quiteria» repete-se como reclamo no alto de m0174 esquerda.
+
+Continua pendente Maria, filha de João Rodrigues, das Casas do «Soeiro»?, e de Quitéria Jorge (santos óleos, sem data do batismo em casa; o mês está sob o carimbo, «Abril»?). Custódio, em m0174-e-01, remete agora para um termo confirmado.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
