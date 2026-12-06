@@ -4,7 +4,7 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **588 confirmadas e 342 pendentes**.
+O B2 tem 930 entradas: **585 confirmadas e 345 pendentes**.
 
 **Retomar nos batismos de 1756, a partir de m0222 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
@@ -873,6 +873,16 @@ São promovidos 2:
 
 - Rosário Maria (m0221-e-02), filha de António Vaz Lavrador e Maria Nunes, 23/11/1756. O nome é «Rosario Maria» no corpo e na margem: a letra alta depois do «Ro» é um «ſ» que desce bem abaixo da linha, e não um «l»; a inicial é o «R» com o «o» preso de «Rodrigues», na mesma página, sem o bojo alto do «P» de «Pedro». Não é Pelácio nem Pelácia.
 - Luísa (m0221-d-02), filha de Francisco Fernandes Farinha, da Nave, e Isabel Francisca, 12/12/1756 («doze»). «Farinla» lê-se Farinha, porque neste punho «nl» é «nh» (cf. «Junlo» em m0216-e-02). Acaba no alto de m0222 esquerda, com os padrinhos Pedro Francisco e Domingas Martins, de Vila Boa.
+
+### Reemissão Galos/Palos (m0162-e-01, m0183-d-02, m0189-e-02)
+
+Revisão dirigida, pedida na nota de m0216–m0218. O cura que assina «Hippolito Tavares»? usa duas formas de «P» maiúsculo, o oval fechado e o de haste descendente com bojo no alto, e escreve com «g» minúsculo os nomes em G. A descida da inicial abaixo da linha não basta, por isso, para ler «G». Deixam de estar confirmados 3 termos:
+
+- Maria Teresa (m0162-e-01), filha de Domingos Gonçalves de Oliveira e Brízida «Gallos»?, 19/02/1750. Este corpo é de outra mão: a inicial tem o bojo fechado no alto, o traço para baixo e a base que volta para a direita do «P» de «Pires» no mesmo termo, letra a letra. O «g» desta mão é o «ʒ» sem bojo de «gonçalves», e não há outro «G» maiúsculo seu para comparar.
+- Custódia (m0183-d-02), filha de José «Galos»? e Maria Jorge, 31/08/1752. A inicial tem o bojo no alto e desce num laço: é a forma do «P» descendente do cura («Paula» em m0205-e-02, do mesmo casal). O «P» de «Pires» deste termo assenta na linha, mas o cura usa as duas formas, e a diferença não prova «G».
+- Doroteia (m0189-e-02), filha de Domingos Gonçalves de Oliveira e Brízida «Galos»?, 17/02/1753. A inicial, na mãe, no avô e na margem, desce num laço que volta para a esquerda, igual ao «P» de «Pires» no fim da linha do avô.
+
+Ficam pendentes, só com a frase que dava esses termos como prova de «G» corrigida, m0197-d-03, m0208-d-01 e m0218-e-01. Nos lotes seguintes, os casais de José e de António «Galos»? (m0225-e-01, m0229-d-01, m0237-d-02, m0240-d-01, m0242-e-01) leem-se com este critério: só se confirma se a inicial se distinguir de todas as formas de «P» do mesmo punho.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
