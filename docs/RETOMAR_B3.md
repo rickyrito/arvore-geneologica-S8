@@ -1,4 +1,49 @@
-# B3: revisão dirigida concluída até ao fim
+# B3: revisão integral por ano, em curso
+
+## Revisão integral de dezembro de 2026
+
+Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
+
+O B3 tem 453 entradas: **365 confirmadas e 88 pendentes**.
+
+**Retomar em m0005 esquerda, 1 (próximo lote: m0005–m0007).** Ler também o fecho de cada termo na página seguinte.
+
+Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
+
+Escrivão: o cura que assina «o Cura Hippolito Tavares», o mesmo do fim do B2, com o nome e a filiação na margem. Mantém-se a paleografia do B2: o «tt» parece «st» ou «ll» («Mathias» lê-se «Mostias»), «noue» é nove, «Seis» tem o «S» longo descendente, e «outenta» é oitenta.
+
+| Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
+|---|---|---:|---:|---:|---:|---|
+| 1786 | m0002 d – m0004 d | 10 | 0 | 1 | 3 | 2/8 |
+
+### 1786 (m0002–m0004)
+
+10 assentos, de m0002 direita, 1 a m0004 direita, 2. m0002 é a fotografia de uma só folha (26); a página esquerda de m0003 está muito desvanecida, com a tinta da página seguinte transpassada.
+
+Fica reconfirmado 1:
+
+- José (m0003-d-02), filho de Manuel Antunes e Maria Jorge, 15/03/1786 («quinze»).
+
+É corrigido 1:
+
+- Matias (m0004-d-02), filho de Matias Dias e Maria Jorge, 27/04/1786: margem «Mathias f.o de Mathi-/as Dias», e no alto de m0005 esquerda «a Mathias f.o legitimo de Mathias Dias». Estava como Rosália, filha de José Martins Dias.
+
+São despromovidos 3:
+
+- Maria (m0002-d-01), filha de Miguel Nunes e Ana Lopes, 29 de janeiro: as unidades do ano leem-se «noue» (1789?), sem o «S» longo de «Seis» do termo seguinte; a folha é de 1786 e não se harmoniza.
+- José (m0003-d-01), 07/03/1786: o pai é «Ant.o Soares» no corpo (a margem parece «B.to»), e a mãe é «Rozalia» na margem e «Rozaria»? no corpo. Estava com Bartolomeu Soares e Natália Rodrigues.
+- Luís (m0004-e-01), 09/04/1786: o pai é Adrião Nunes («Adriaõ»), não António; a mãe é «M.a M.iz», só abreviado.
+
+Continuam pendentes 5, três com a leitura corrigida:
+
+- Maria (m0002-d-02), 16/01/1786: complemento do pai «do pero Louro»? (antes «Dragolouco»); nome da mãe abreviado.
+- Manuel? (m0003-e-01): página desvanecida; o dia parece «vinte e cinco» (antes 28).
+- Maria (m0003-e-02), 27/02/1786: filha de José «L.co» Logrado e Maria Nabais, não de Manuel Lourenço Logrado e Maria Alves; «L.co» só abreviado.
+- Isabel (m0004-e-02), 10/04/1786: filha de António «M.iz» «do Ferreiro»? (antes «Jofares») e Lúcia Robala.
+- Maria (m0004-d-01), 25/04/1786: filha de Manuel «do Jon.va»?, natural dos Meios, e Luísa «Fr.z»; não de José Rodrigues dos Melões e Juliana Fernandes.
+
+## Revisão dirigida de novembro de 2026 (anterior)
+
 
 Resumo de 21/11/2026. Comunicar em português e poupar contexto. Revisão dirigida concluída até m0122. Continuar no B4 conforme `docs/RETOMAR_B4.md`; não repetir pendentes já revistos sem nova evidência.
 

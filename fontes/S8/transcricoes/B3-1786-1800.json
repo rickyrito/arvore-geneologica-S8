@@ -135,12 +135,12 @@
     {
       "imagem": "m0002",
       "lado": "direita",
-      "nota": "Fotografia de uma só página, numerada 26; ambas as entradas localizadas como direita, pela posição da folha no livro. Não dividir a página única em duas."
+      "nota": "Fotografia de uma só página, numerada 26; ambas as entradas localizadas como direita, pela posição da folha no livro. Não dividir a página única em duas. O primeiro termo (29 de janeiro) traz o ano «outenta e noue»?; o segundo (16 de janeiro), «outenta e Seis»."
     },
     {
       "imagem": "m0003",
       "lado": "esquerda",
-      "nota": "Placa erro de numeração; a numeração manuscrita da folha não é a numeração m das imagens. Datas não aparecem por ordem: 28 e 27 de fevereiro."
+      "nota": "Placa erro de numeração; a numeração manuscrita da folha não é a numeração m das imagens. Na releitura de 06/12/2026 o primeiro dia parece «vinte e cinco» (antes 28); o segundo é 27 de fevereiro."
     },
     {
       "imagem": "m0004",
@@ -150,12 +150,12 @@
     {
       "imagem": "m0004",
       "lado": "direita",
-      "nota": "No topo continua a Isabel de m0004 esquerda; sem duplicação. Rosália continua em m0005 esquerda."
+      "nota": "No topo continua a Isabel de m0004 esquerda; sem duplicação. Matias continua em m0005 esquerda."
     },
     {
       "imagem": "m0005",
       "lado": "esquerda",
-      "nota": "No topo conclui-se a Rosália iniciada em m0004 direita. Sem nova entrada."
+      "nota": "No topo conclui-se o Matias iniciado em m0004 direita. Sem nova entrada."
     },
     {
       "imagem": "m0005",
@@ -745,19 +745,13 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "Miguel Nunes",
-      "mae": "Ana Lopes",
-      "data_batismo": "29/01/1786",
-      "leitura_anterior": "Maria, filho/a de Miguel Nunes e Ana Lopes. Batismo em 29/01/1786. Leitura adicional provisória: avós paternos Francisco Nunes e Ana Nunes, digo Maria; maternos António Lopes de Chaves e Domingas Martins. Padrinhos Domingos [...] e Catarina Garcia, todos da freguesia do Souto. A correção digo Maria consta do texto.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Miguel Nunes; mãe Ana Lopes; batismo 29/01/1786.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «M.a f.a de Miguel / Nunes, e de Anna / Lopes»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos vinte e noue dias do mes de Ja-/neiro de mil sete centos outenta e noue? batizei solemnemente a M.a filha legitima de / Miguel Nunes e de sua m.er Anna Lopes»; avós paternos Domingos Nunes e Ana Nunes, «digo Nabais»; maternos António Lopes «de Claro»? e Domingas «Mont.ra»?; padrinhos Domingos «Nunes»? e Catarina Garcia («gar-/cia»), todos naturais desta freguesia do Souto. O nome, os pais, o dia e o mês são claros. A palavra das unidades do ano não tem o «S» longo de «outenta e Seis» do termo seguinte, na mesma página: lê-se «noue», com as letras de «vinte e noue» da primeira linha, o que daria 1789. A folha (26) e o termo seguinte são de 1786; não se harmoniza pela sequência. Publicado até 06/12/2026 como confirmado, a 29/01/1786.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 29/01/1786, filho(a) de Miguel Nunes e Ana Lopes.",
+      "duvidas": [
+        "Ano escrito «outenta e noue»? (1789?), não «Seis»; a folha e o termo seguinte são de 1786; não se harmoniza."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0002-d-02",
@@ -766,12 +760,13 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria, filha de Domingos Nunes Dragolouco e Inês Garcia; dezasseis de janeiro de 1786. Imagem de página única, consultada inteira. Qualificativo paterno também aparece na margem.",
+      "leitura_parcial": "Maria (margem «M.a f.a de Dom.os Nunes / do pero Louro?, e de In.es? gar-/cia»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos dezaseis dias do mes de / Janeiro de mil sete centos outenta e Seis / batizei solemnemente a M.a filha legitima / de Dom.os Nunes do per Louro? e de sua m.er / In.es? garcia»; avós paternos Domingos Nunes e Ana Nabais; maternos João Garcia de Carvalho e Maria «Antonio»?; padrinhos Pedro Garcia e Luísa? de Oliveira, todos naturais desta freguesia do Souto. O nome, o nome próprio do pai e a data são claros. O complemento do pai lê-se «do pero Louro»? na margem e «do per Louro»? no corpo (antes «Dragolouco»); o nome próprio da mãe vem abreviado. Publicado até 06/12/2026 como pendente (Domingos Nunes Dragolouco e Inês Garcia).",
+      "leitura_anterior": "Maria, filha de Domingos Nunes Dragolouco e Inês Garcia; dezasseis de janeiro de 1786. Imagem de página única, consultada inteira. Qualificativo paterno também aparece na margem.",
       "duvidas": [
-        "Qualificativo Dragolouco permanece de leitura pouco segura; repetição marginal não basta para normalização."
+        "Complemento do pai «do pero Louro»? ou «do per Louro»? (antes «Dragolouco»).",
+        "Nome próprio da mãe abreviado («In.es»?)."
       ],
-      "leitura_anterior": "Maria, filho/a de Domingos Nunes Dragolouco (?) e Inês Garcia. Batismo em 16/01/1786, segundo a abertura escrita. Complemento paterno por conferir. Avós paternos Domingos Nunes e Ana Nabais; maternos João Garcia de Carvalho e Maria Antunes; padrinhos Pedro Garcia e Lúcia de Oliveira, provisórios.",
-      "nota_revisao": "21/11/2026: Maria, filha de Domingos Nunes Dragolouco e Inês Garcia; dezasseis de janeiro de 1786. Imagem de página única, consultada inteira. Qualificativo paterno também aparece na margem."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0003-e-01",
@@ -780,12 +775,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Manuel provável, filho de António João e mãe com apelido Dias; vinte e oito de fevereiro de 1786 provável. Página esquerda muito desvanecida, consultada na imagem inteira para não cortar os finais de linha.",
+      "leitura_parcial": "Manuel? (margem «M.el f.o de Ant.o … / … e de Cr.a? Dias», desvanecida). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos vinte e cinco? dias do mes de Fev.ro / de mil sete centos outenta e Seis bati-/zei solemnemente a M.el f.o legitimo de Ant.o / J.o? e de sua m.er Cr.a? Dias»; avós paternos Manuel «J.o»? e …; maternos Domingos Dias e Maria Nunes; padrinhos José … e Maria «Miguel»?, todos naturais desta freguesia do Souto. A página está muito desvanecida e tem a tinta da página seguinte transpassada. O ano é 1786; o dia parece «vinte e cinco» (antes 28); o apelido do pai e o nome próprio da mãe não se leem. Publicado até 06/12/2026 como pendente (António João; 28/02/1786 provável).",
+      "leitura_anterior": "Manuel provável, filho de António João e mãe com apelido Dias; vinte e oito de fevereiro de 1786 provável. Página esquerda muito desvanecida, consultada na imagem inteira para não cortar os finais de linha.",
       "duvidas": [
-        "Nome materno e campos essenciais ainda insuficientemente legíveis; não completar pela ascendência."
+        "Página desvanecida: dia («vinte e cinco»?), apelido do pai («J.o»?) e nome próprio da mãe («Cr.a»?) ilegíveis."
       ],
-      "leitura_anterior": "Manuel (?), filho/a de António João (?) e [...] Dias. Abertura parece 28/02/1786. Página muito desvanecida, com placa erro de numeração. Nome da criança e filiação incompletamente legíveis; avós parecem Domingos Dias e Maria Nunes; padrinhos Pedro [...] e Catarina [...], provisórios.",
-      "nota_revisao": "21/11/2026: Manuel provável, filho de António João e mãe com apelido Dias; vinte e oito de fevereiro de 1786 provável. Página esquerda muito desvanecida, consultada na imagem inteira para não cortar os finais de linha."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0003-e-02",
@@ -794,12 +789,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria, filha de Manuel Lourenço Logrado e Maria Alves; vinte e sete de fevereiro de 1786. Corpo e margem apontam Logrado, mas a filiação está desvanecida.",
+      "leitura_parcial": "Maria (margem «M.a f.a de Joze L.co / Logrado, e de M.a Naba-/es»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos vinte e Sete dias do mes de / Fev.ro de mil sete centos outenta e Seis batizei / solemnemente a M.a f.a legitima de Joze L.co / Logrado, e de sua m.er M.a Nabais»; avós paternos Manuel «L.co» Logrado e Ana «Fr.z»?; maternos Manuel Jorge de «Pascoa»? e Maria Nabais «Meirinha»; padrinhos José «Carrilho»? e Quitéria Nabais Meirinha, todos naturais e moradores desta freguesia do Souto. A data é clara. O pai é José, não Manuel (Manuel é o avô), e a mãe é Maria Nabais («Nabaes» na margem), não Maria Alves. O apelido intermédio do pai vem só abreviado («L.co»), no corpo, na margem e no avô; sem forma por extenso no termo, não se desenvolve. Publicado até 06/12/2026 como pendente (Manuel Lourenço Logrado e Maria Alves).",
+      "leitura_anterior": "Maria, filha de Manuel Lourenço Logrado e Maria Alves; vinte e sete de fevereiro de 1786. Corpo e margem apontam Logrado, mas a filiação está desvanecida.",
       "duvidas": [
-        "Leitura do nome completo paterno ainda não suficientemente segura para confirmação."
+        "Apelido do pai abreviado «L.co» (Lourenço?), sem forma por extenso no termo."
       ],
-      "leitura_anterior": "Maria, filho/a de Manuel Lourenço Logrado (?) e Maria Alves. Batismo em 27/02/1786. Complemento paterno Logrado/Loprado a conferir. Avós paternos Manuel Lourenço Logrado e Ana Fernandes; maternos Manuel Jorge de Gasca e Maria Nabais; padrinhos José Carvalho Manco e Quitéria Catarina Martins, provisórios.",
-      "nota_revisao": "21/11/2026: Maria, filha de Manuel Lourenço Logrado e Maria Alves; vinte e sete de fevereiro de 1786. Corpo e margem apontam Logrado, mas a filiação está desvanecida."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0003-d-01",
@@ -807,19 +802,14 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "José",
-        "sexo": "M"
-      },
-      "pai": "Bartolomeu Soares",
-      "mae": "Natália Rodrigues",
-      "data_batismo": "07/03/1786",
-      "leitura_anterior": "José, filho/a de Bartolomeu Soares e Natália Rodrigues. Batismo em 07/03/1786. Pai natural de Espinhal; mãe do Souto, provisórios. Avós paternos António Gonçalves de Cr... e Maria Correia; maternos Bartolomeu Soares e Maria Josefa; padrinhos Domingos Martins Gonçalves (?) e Maria Lopes, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Bartolomeu Soares; mãe Natália Rodrigues; batismo 07/03/1786.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "José (margem «Joze f.o de B.to? So-/ares, e de Rozalia Ro-/drigues»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos Sete dias do mes de mar-/ço de mil sete centos outenta e Seis bati-/zei solemnemente a Joze f.o legitimo de / Ant.o Soares natural de vol de Espinho?, e de / sua m.er Rozaria? Rodrigues natural des-/ta freg.a do Souto»; avós paternos, depois de um «digo», Manuel Soares e Maria «Ign.a»?, de «vol de Espinho»?; maternos António? Rodrigues e Maria Correia; padrinhos Domingos Martins? «grenelo»? e Ana Lopes, desta freguesia. A data e o nome da criança são claros. O pai é «Ant.o» no corpo, mas a margem parece «B.to»; a mãe é «Rozalia» na margem e «Rozaria»? no corpo. Não é Bartolomeu nem Natália. Publicado até 06/12/2026 como confirmado, com os pais Bartolomeu Soares e Natália Rodrigues.",
+      "leitura_anterior": "Publicado até 06/12/2026 como José, batismo 07/03/1786, filho(a) de Bartolomeu Soares e Natália Rodrigues.",
+      "duvidas": [
+        "Pai «Ant.o» no corpo e «B.to»? na margem.",
+        "Nome próprio da mãe «Rozalia» (margem) ou «Rozaria»? (corpo)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0003-d-02",
@@ -828,6 +818,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "José, filho/a de Manuel Antunes e Maria Jorge. Batismo em 15/03/1786. Avós paternos António Antunes e Inês Nabais; maternos Manuel Nunes Alfaiate e Maria Jorge. Padrinhos José Nunes solteiro e Bárbara Antunes solteira, final em m0004 esquerda; leituras adicionais provisórias.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
@@ -836,10 +827,9 @@
       "pai": "Manuel Antunes",
       "mae": "Maria Jorge",
       "data_batismo": "15/03/1786",
-      "leitura_anterior": "José, filho/a de Manuel Antunes e Maria Jorge. Batismo em 15/03/1786. Avós paternos António Antunes e Inês Nabais; maternos Manuel Nunes Alfaiate e Maria Jorge. Padrinhos José Nunes solteiro e Bárbara Antunes solteira, final em m0004 esquerda; leituras adicionais provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Antunes; mãe Maria Jorge; batismo 15/03/1786.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos quinze dias do mes de mar-/ço de mil sete centos outenta e Seis batizei solem-/nemente a Joze f.o legitimo de M.el Antunes, e de / sua m.er M.a Jorge [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. Margem «Joze f.o de M.el An-/tunes, e de M.a Jorge». «Antunes» e «Jorge» estão por extenso no corpo e na margem. O dia é «quinze», com o «z» de haste alta. Avós paternos António Antunes e Inês («Ignes») Nabais; maternos Manuel Nunes Alfaiate («Alfayate») e Maria Jorge; padrinhos José Nunes, solteiro, e Bárbara «Ant.s»?, solteira; o termo acaba no alto de m0004 esquerda. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0004-e-01",
@@ -847,19 +837,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Luís, filho/a de António Nunes e Maria Martins. Batismo em 09/04/1786. Apelido materno está abreviado e precisa de conferência. Avós paternos Manuel Nunes e Maria Martins; maternos Francisco Martins e Maria Martins; padrinhos José António B... e Damásia Martins, provisórios.",
-      "nota_revisao": "21/11/2026: Nove de abril de 1786; Luís, filho de António Nunes e Maria Martins. Apelido materno abreviado Martins, com forma consistente na mesma oração, sem necessidade de completar pelos avós.",
-      "crianca": {
-        "nome": "Luís",
-        "sexo": "M"
-      },
-      "pai": "António Nunes",
-      "mae": "Maria Martins",
-      "data_batismo": "09/04/1786",
-      "excerto": "Leitura normalizada dos campos essenciais: Luís; pai António Nunes; mãe Maria Martins; batismo 09/04/1786.",
-      "nota": "Revisão visual dirigida do original, com reconferência ampliada dos campos essenciais, sem OCR. Não é transcrição diplomática integral. Sem apelidos inferidos para a criança nem ligações de identidade. Ver nota de revisão para a natureza da administração e divergências do original. 21/11/2026: Nove de abril de 1786; Luís, filho de António Nunes e Maria Martins. Apelido materno abreviado Martins, com forma consistente na mesma oração, sem necessidade de completar pelos avós."
+      "estado": "pendente",
+      "leitura_parcial": "Luís (margem «Luis f.o de Adriaõ / Nunes, e de M.a M.iz»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos nove dias do mes de abril de / mil sete centos outenta e Seis batizei solemne-/mente a Luis f.o legitimo de Adriaõ Nunes, e / de sua m.er M.a M.iz»; avós paternos Manuel Nunes e Maria «Fr.z»; maternos Francisco «M.iz» e Maria «M.iz»; padrinhos José «Ant.o Bolão»? e Rosa «Jorge M.iz»?, todos deste lugar do Souto. O nome, a data e o pai são claros: o pai é Adrião («Adriaõ», no corpo e na margem), não António. O apelido da mãe vem só abreviado («M.iz»), sem forma por extenso no termo. Publicado até 06/12/2026 como confirmado, com o pai António Nunes e a mãe Maria Martins.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Luís, batismo 09/04/1786, filho(a) de António Nunes e Maria Martins.",
+      "duvidas": [
+        "Apelido da mãe abreviado «M.iz», sem forma por extenso no termo."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0004-e-02",
@@ -868,12 +852,13 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Isabel, filha de António Martins Jofares e Lúcia Robala; dez de abril de 1786. Continuação direita fecha a filiação e padrinhos.",
+      "leitura_parcial": "Isabel (margem «Izabel f.a de Ant.o M.iz / do Ferreiro?, e de Lucia / Robala»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos dez dias do mes de abril / de mil sete centos outen[ta] outenta e / Seis batizei solemnemente a Izabel f.a le-/gitima de Ant.o M.iz do Ferreiro?, e de sua / m.er Lucia Robala»; avós paternos «B.to»? M.iz e Maria M.iz; maternos José Robalo, natural desta freguesia do Souto, e Rosa? …, natural do Adão?, bispado da Guarda (no alto de m0004 direita); padrinhos José Robalo e Maria «Fr.z», desta freguesia. O nome, a data e a mãe (Lúcia Robala) são claros. O complemento do pai («do Ferreiro»?; antes «Jofares») não se lê com segurança, e o apelido «M.iz» está só abreviado. Publicado até 06/12/2026 como pendente.",
+      "leitura_anterior": "Isabel, filha de António Martins Jofares e Lúcia Robala; dez de abril de 1786. Continuação direita fecha a filiação e padrinhos.",
       "duvidas": [
-        "Qualificativo paterno Jofares/Tofares ainda ambíguo."
+        "Complemento do pai «do Ferreiro»? (antes «Jofares»), de leitura insegura.",
+        "Apelido do pai abreviado «M.iz», sem forma por extenso no termo."
       ],
-      "leitura_anterior": "Isabel, filho/a de António Martins Jofares (?) e Lúcia Robala. Batismo em 10/04/1786. Complemento paterno por conferir. Avós paternos Bento Martins e Maria Martins; maternos José Robalo e [...], continuados à direita; padrinhos José Robalo e Maria [...], provisórios.",
-      "nota_revisao": "21/11/2026: Isabel, filha de António Martins Jofares e Lúcia Robala; dez de abril de 1786. Continuação direita fecha a filiação e padrinhos."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0004-d-01",
@@ -882,12 +867,13 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria, filha de José Rodrigues dos Melões e Juliana Fernandes; vinte e cinco de abril de 1786. Complemento paterno está ligado à naturalidade na mesma linha.",
+      "leitura_parcial": "Maria (margem «M.a f.a de M.el do / Jon.va? e de Luiza Fr.z»). Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. «Aos vinte e cinco dias do mes / de abril de mil sete centos outenta e Seis ba-/tizei solemnemente a M.a f.a legitima de / M.el do Jon.va? natural da freg.a dos Meios Bis-/pado da Guarda, e de sua m.er Luiza Fr.z na-/tural desta freg.a do Souto»; avós paternos Dionísio? do «Jon.va»? e Rita «Cerdado»?, naturais da freguesia dos Meios; maternos «Ant.o Fr.z Farinha»? e Isabel Jorge, desta freguesia; padrinhos Domingos Nunes e Catarina «Gracia Fonseca»?, desta freguesia. A data, o nome e os nomes próprios dos pais são claros. A leitura anterior («José Rodrigues dos Melões e Juliana Fernandes») não corresponde ao original: «dos Meios» é a naturalidade do pai. O complemento do pai («do Jon.va»?) não se lê, e o apelido da mãe vem só abreviado («Fr.z»). Publicado até 06/12/2026 como pendente.",
+      "leitura_anterior": "Maria, filha de José Rodrigues dos Melões e Juliana Fernandes; vinte e cinco de abril de 1786. Complemento paterno está ligado à naturalidade na mesma linha.",
       "duvidas": [
-        "Distinguir dos Melões como qualificativo e naturalidade; grafia e separação ainda incertas."
+        "Complemento do pai «do Jon.va»?, abreviado e de leitura insegura.",
+        "Apelido da mãe abreviado «Fr.z», sem forma por extenso no termo."
       ],
-      "leitura_anterior": "Maria, filho/a de José Rodrigues dos Melões (?) e Juliana Fernandes. Batismo em 25/04/1786. Complemento paterno e abreviaturas de apelidos ainda não seguros; pai natural de freguesia do bispado da Guarda, mãe do Souto. Avós paternos António [...] e Josefa [...]; maternos Manuel Fernandes e Isabel Jorge; padrinhos Domingos Nunes e Catarina [...], provisórios.",
-      "nota_revisao": "21/11/2026: Maria, filha de José Rodrigues dos Melões e Juliana Fernandes; vinte e cinco de abril de 1786. Complemento paterno está ligado à naturalidade na mesma linha."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0004-d-02",
@@ -896,18 +882,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Rosália, batismo 27/04/1786, filho(a) de José Martins Dias e Maria Jorge.",
       "duvidas": [],
       "crianca": {
-        "nome": "Rosália",
-        "sexo": "F"
+        "nome": "Matias",
+        "sexo": "M"
       },
-      "pai": "José Martins Dias",
+      "pai": "Matias Dias",
       "mae": "Maria Jorge",
       "data_batismo": "27/04/1786",
-      "leitura_anterior": "Rosália, filho/a de José Martins Dias e Maria Jorge. Batismo em 27/04/1786. Filiação no seguimento m0005 esquerda. Avós paternos Estêvão Dias e Maria Antunes; maternos Domingos Jorge e Inácia Jorge (?), padrinhos Manuel Nunes e Maria [...], provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Rosália; pai José Martins Dias; mãe Maria Jorge; batismo 27/04/1786.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte e Sete dias do / mes de abril de mil sete centos outenta / e Seis batizei solemnemente a Mathias» [m0005 esquerda] «a Mathias f.o legitimo de Mathias Dias, e de / sua m.er M.a Jorge [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Hippolito Tavares»; a margem traz o nome e a filiação, sem número. Margem «Mathias f.o de Mathi-/as Dias, e de M.a Jorge». O nome da criança e o do pai escrevem-se igual, «Mathias» (Matias), com o «tt» deste cura; o termo continua no alto de m0005 esquerda, onde se repete «a Mathias». «Dias» e «Jorge» estão por extenso. Avós paternos Manuel Dias e Maria Antunes; maternos Domingos Jorge e Inácia («Ign.a») Jorge; padrinhos «Modeste»? Nunes e Maria Dias, todos naturais desta freguesia do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como Rosália, filha de José Martins Dias e Maria Jorge.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0005-e-01",
@@ -11890,7 +11876,222 @@
         }
       ],
       "observacoes": "10 novos confirmados e 47 mantidos pendentes. Sem novas datas de nascimento nem ligações de identidade. Confirmados anteriores preservados. Notas individuais registam divergências, emendas, lacunas e distinções entre batismo e óleos."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0002",
+        "m0003",
+        "m0004"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1786 (m0002–m0004): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 0, corrigidos 1, despromovidos 3, reconfirmados 1, pendentes revistos 5, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B3-m0002-d-01",
+        "S8-B3-m0002-d-02",
+        "S8-B3-m0003-e-01",
+        "S8-B3-m0003-e-02",
+        "S8-B3-m0003-d-01",
+        "S8-B3-m0003-d-02",
+        "S8-B3-m0004-e-01",
+        "S8-B3-m0004-e-02",
+        "S8-B3-m0004-d-01",
+        "S8-B3-m0004-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B3-m0002-d-01",
+        "S8-B3-m0002-d-02",
+        "S8-B3-m0003-e-01",
+        "S8-B3-m0003-e-02",
+        "S8-B3-m0003-d-01",
+        "S8-B3-m0003-d-02",
+        "S8-B3-m0004-e-01",
+        "S8-B3-m0004-e-02",
+        "S8-B3-m0004-d-01",
+        "S8-B3-m0004-d-02"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [
+        "S8-B3-m0004-d-02"
+      ],
+      "despromovidos": [
+        "S8-B3-m0002-d-01",
+        "S8-B3-m0003-d-01",
+        "S8-B3-m0004-e-01"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B3-m0002-d-01",
+          "imagem": "m0002",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Miguel Nunes",
+          "mae": "Ana Lopes",
+          "data_batismo": "29/01/1786",
+          "leitura_anterior": "Maria, filho/a de Miguel Nunes e Ana Lopes. Batismo em 29/01/1786. Leitura adicional provisória: avós paternos Francisco Nunes e Ana Nunes, digo Maria; maternos António Lopes de Chaves e Domingas Martins. Padrinhos Domingos [...] e Catarina Garcia, todos da freguesia do Souto. A correção digo Maria consta do texto.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Miguel Nunes; mãe Ana Lopes; batismo 29/01/1786.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0002-d-02",
+          "imagem": "m0002",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, filha de Domingos Nunes Dragolouco e Inês Garcia; dezasseis de janeiro de 1786. Imagem de página única, consultada inteira. Qualificativo paterno também aparece na margem.",
+          "duvidas": [
+            "Qualificativo Dragolouco permanece de leitura pouco segura; repetição marginal não basta para normalização."
+          ],
+          "leitura_anterior": "Maria, filho/a de Domingos Nunes Dragolouco (?) e Inês Garcia. Batismo em 16/01/1786, segundo a abertura escrita. Complemento paterno por conferir. Avós paternos Domingos Nunes e Ana Nabais; maternos João Garcia de Carvalho e Maria Antunes; padrinhos Pedro Garcia e Lúcia de Oliveira, provisórios.",
+          "nota_revisao": "21/11/2026: Maria, filha de Domingos Nunes Dragolouco e Inês Garcia; dezasseis de janeiro de 1786. Imagem de página única, consultada inteira. Qualificativo paterno também aparece na margem."
+        },
+        {
+          "id": "S8-B3-m0003-e-01",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel provável, filho de António João e mãe com apelido Dias; vinte e oito de fevereiro de 1786 provável. Página esquerda muito desvanecida, consultada na imagem inteira para não cortar os finais de linha.",
+          "duvidas": [
+            "Nome materno e campos essenciais ainda insuficientemente legíveis; não completar pela ascendência."
+          ],
+          "leitura_anterior": "Manuel (?), filho/a de António João (?) e [...] Dias. Abertura parece 28/02/1786. Página muito desvanecida, com placa erro de numeração. Nome da criança e filiação incompletamente legíveis; avós parecem Domingos Dias e Maria Nunes; padrinhos Pedro [...] e Catarina [...], provisórios.",
+          "nota_revisao": "21/11/2026: Manuel provável, filho de António João e mãe com apelido Dias; vinte e oito de fevereiro de 1786 provável. Página esquerda muito desvanecida, consultada na imagem inteira para não cortar os finais de linha."
+        },
+        {
+          "id": "S8-B3-m0003-e-02",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, filha de Manuel Lourenço Logrado e Maria Alves; vinte e sete de fevereiro de 1786. Corpo e margem apontam Logrado, mas a filiação está desvanecida.",
+          "duvidas": [
+            "Leitura do nome completo paterno ainda não suficientemente segura para confirmação."
+          ],
+          "leitura_anterior": "Maria, filho/a de Manuel Lourenço Logrado (?) e Maria Alves. Batismo em 27/02/1786. Complemento paterno Logrado/Loprado a conferir. Avós paternos Manuel Lourenço Logrado e Ana Fernandes; maternos Manuel Jorge de Gasca e Maria Nabais; padrinhos José Carvalho Manco e Quitéria Catarina Martins, provisórios.",
+          "nota_revisao": "21/11/2026: Maria, filha de Manuel Lourenço Logrado e Maria Alves; vinte e sete de fevereiro de 1786. Corpo e margem apontam Logrado, mas a filiação está desvanecida."
+        },
+        {
+          "id": "S8-B3-m0003-d-01",
+          "imagem": "m0003",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Bartolomeu Soares",
+          "mae": "Natália Rodrigues",
+          "data_batismo": "07/03/1786",
+          "leitura_anterior": "José, filho/a de Bartolomeu Soares e Natália Rodrigues. Batismo em 07/03/1786. Pai natural de Espinhal; mãe do Souto, provisórios. Avós paternos António Gonçalves de Cr... e Maria Correia; maternos Bartolomeu Soares e Maria Josefa; padrinhos Domingos Martins Gonçalves (?) e Maria Lopes, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Bartolomeu Soares; mãe Natália Rodrigues; batismo 07/03/1786.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0003-d-02",
+          "imagem": "m0003",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel Antunes",
+          "mae": "Maria Jorge",
+          "data_batismo": "15/03/1786",
+          "leitura_anterior": "José, filho/a de Manuel Antunes e Maria Jorge. Batismo em 15/03/1786. Avós paternos António Antunes e Inês Nabais; maternos Manuel Nunes Alfaiate e Maria Jorge. Padrinhos José Nunes solteiro e Bárbara Antunes solteira, final em m0004 esquerda; leituras adicionais provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Antunes; mãe Maria Jorge; batismo 15/03/1786.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0004-e-01",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Luís, filho/a de António Nunes e Maria Martins. Batismo em 09/04/1786. Apelido materno está abreviado e precisa de conferência. Avós paternos Manuel Nunes e Maria Martins; maternos Francisco Martins e Maria Martins; padrinhos José António B... e Damásia Martins, provisórios.",
+          "nota_revisao": "21/11/2026: Nove de abril de 1786; Luís, filho de António Nunes e Maria Martins. Apelido materno abreviado Martins, com forma consistente na mesma oração, sem necessidade de completar pelos avós.",
+          "crianca": {
+            "nome": "Luís",
+            "sexo": "M"
+          },
+          "pai": "António Nunes",
+          "mae": "Maria Martins",
+          "data_batismo": "09/04/1786",
+          "excerto": "Leitura normalizada dos campos essenciais: Luís; pai António Nunes; mãe Maria Martins; batismo 09/04/1786.",
+          "nota": "Revisão visual dirigida do original, com reconferência ampliada dos campos essenciais, sem OCR. Não é transcrição diplomática integral. Sem apelidos inferidos para a criança nem ligações de identidade. Ver nota de revisão para a natureza da administração e divergências do original. 21/11/2026: Nove de abril de 1786; Luís, filho de António Nunes e Maria Martins. Apelido materno abreviado Martins, com forma consistente na mesma oração, sem necessidade de completar pelos avós."
+        },
+        {
+          "id": "S8-B3-m0004-e-02",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Isabel, filha de António Martins Jofares e Lúcia Robala; dez de abril de 1786. Continuação direita fecha a filiação e padrinhos.",
+          "duvidas": [
+            "Qualificativo paterno Jofares/Tofares ainda ambíguo."
+          ],
+          "leitura_anterior": "Isabel, filho/a de António Martins Jofares (?) e Lúcia Robala. Batismo em 10/04/1786. Complemento paterno por conferir. Avós paternos Bento Martins e Maria Martins; maternos José Robalo e [...], continuados à direita; padrinhos José Robalo e Maria [...], provisórios.",
+          "nota_revisao": "21/11/2026: Isabel, filha de António Martins Jofares e Lúcia Robala; dez de abril de 1786. Continuação direita fecha a filiação e padrinhos."
+        },
+        {
+          "id": "S8-B3-m0004-d-01",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, filha de José Rodrigues dos Melões e Juliana Fernandes; vinte e cinco de abril de 1786. Complemento paterno está ligado à naturalidade na mesma linha.",
+          "duvidas": [
+            "Distinguir dos Melões como qualificativo e naturalidade; grafia e separação ainda incertas."
+          ],
+          "leitura_anterior": "Maria, filho/a de José Rodrigues dos Melões (?) e Juliana Fernandes. Batismo em 25/04/1786. Complemento paterno e abreviaturas de apelidos ainda não seguros; pai natural de freguesia do bispado da Guarda, mãe do Souto. Avós paternos António [...] e Josefa [...]; maternos Manuel Fernandes e Isabel Jorge; padrinhos Domingos Nunes e Catarina [...], provisórios.",
+          "nota_revisao": "21/11/2026: Maria, filha de José Rodrigues dos Melões e Juliana Fernandes; vinte e cinco de abril de 1786. Complemento paterno está ligado à naturalidade na mesma linha."
+        },
+        {
+          "id": "S8-B3-m0004-d-02",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Rosália",
+            "sexo": "F"
+          },
+          "pai": "José Martins Dias",
+          "mae": "Maria Jorge",
+          "data_batismo": "27/04/1786",
+          "leitura_anterior": "Rosália, filho/a de José Martins Dias e Maria Jorge. Batismo em 27/04/1786. Filiação no seguimento m0005 esquerda. Avós paternos Estêvão Dias e Maria Antunes; maternos Domingos Jorge e Inácia Jorge (?), padrinhos Manuel Nunes e Maria [...], provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Rosália; pai José Martins Dias; mãe Maria Jorge; batismo 27/04/1786.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        }
+      ],
+      "observacoes": "Batismos de 1786 (m0002 direita, 1 a m0004 direita, 2; 10 assentos), da letra do cura que assina «o Cura Hippolito Tavares», com o nome e a filiação na margem. m0002 é a fotografia de uma só folha (26); a página esquerda de m0003 está muito desvanecida. Dos 5 confirmados, 1 foi reconfirmado, 1 corrigido e 3 despromovidos; os 5 pendentes continuam pendentes, três deles com a leitura corrigida. Corrigido: o batismo de 27/04/1786 é de Matias, filho de Matias Dias e Maria Jorge, e não de Rosália, filha de José Martins Dias. Despromovidos: Maria, filha de Miguel Nunes e Ana Lopes (o ano escrito parece «outenta e noue»); José, filho de António Soares (não Bartolomeu) e Rosália/Rosária (não Natália) Rodrigues; e Luís, filho de Adrião (não António) Nunes e Maria «M.iz», só abreviado. Leituras corrigidas dos pendentes: m0003-e-02 é filha de José «L.co» Logrado e Maria Nabais (não Manuel Lourenço Logrado e Maria Alves); m0004-d-01 é filha de Manuel «do Jon.va»?, natural dos Meios, e Luísa «Fr.z» (não José Rodrigues dos Melões e Juliana Fernandes). Seguem-se os batismos de 1786, a partir de m0005 esquerda, 1."
     }
   ],
-  "revisto_em": "2026-11-21"
+  "revisto_em": "2026-12-06"
 }
