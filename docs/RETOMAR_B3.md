@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **336 confirmadas e 117 pendentes**.
+O B3 tem 453 entradas: **326 confirmadas e 127 pendentes**.
 
-**Retomar em m0026 esquerda, 1 (próximo lote: m0026–m0028).** O alto de m0026 esquerda é o fecho de m0025 direita, 2; m0026 tem a placa «Êrro de numeração». Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0029 esquerda, 1 (próximo lote: m0029–m0031).** O alto de m0029 esquerda é o fecho de m0028 direita, 3. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -22,6 +22,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1787 | m0017 e – m0019 d | 12 | 0 | 5 | 4 | 7/5 |
 | 1787–1788 | m0020 e – m0022 d | 14 | 0 | 4 | 6 | 5/9 |
 | 1788 | m0023 e – m0025 d | 14 | 0 | 0 | 12 | 1/13 |
+| 1788 | m0026 e – m0028 d | 16 | 0 | 3 | 10 | 4/12 |
 
 ### 1786 (m0002–m0004)
 
@@ -253,6 +254,40 @@ Continua pendente 1:
 - António (m0025-d-01), filho de Manuel João, do lugar de Rendo, e «Pa…oa»? (Páscoa?) Gonçalves («Gon.ces», por extenso no avô materno), «No mesmo dia» de m0025-e-02.
 
 Releituras em lotes anteriores: o complemento lido «Gurriel» é «Furriel» (o «F» cortado deste punho, o de «Francisco» e «Foios»). Isso corrige o pai de m0019-d-02 (Manuel Martins Furriel, que continua confirmado) e as menções em m0013-e-01, m0015-d-01, m0016-d-01 e m0016-d-02. O «Br.o» de m0022-e-03 é «P.ro», que continua pendente. A nota de página de m0025 esquerda foi corrigida: avós Manuel «Gon.ces» «Delegado» e Maria Pires, de Caria; Manuel Antunes Ramos, de Quadrazais, e Eufrásia da Costa, de Caria; padrinhos Manuel Nunes e Luísa «Gracia».
+
+### 1788 (m0026–m0028)
+
+16 assentos, de m0026 esquerda, 1 a m0028 direita, 3 (o último acaba no alto de m0029 esquerda), todos da letra do cura José Baptista Dias. A fotografia de m0026 tem a placa «Êrro de numeração»; mantém-se a ordem das imagens. O apelido abreviado «P.ra»/«P.ro», com a inicial de «Paulo», volta em m0026-e-02 (António, filho de Manuel «P.ra» e «Ilena» «F.z», como Ana e Francisco), m0028-d-02 e m0028-d-03; em m0027-e-03 a madrinha é Maria Pereira, por extenso, mulher de Domingos «M.iz» do Reduto.
+
+Fica reconfirmado 1:
+
+- Manuel (m0028-e-02), filho de Adrião Nunes e Maria «M.iz» (Martins por extenso na avó materna), 05/10/1788.
+
+São corrigidos 3:
+
+- João (m0027-e-01), filho de João Luís e Isabel «Gon.ces» (Gonçalves por extenso nos avós maternos), 21/08/1788 («vinte e hum»), não 01/08.
+- Modesto (m0027-e-02), filho de Manuel Dias (não Pires) e Maria Neta, 02/09/1788.
+- Maria (m0027-d-02), filha de Domingos «Gon.ces» de Matos e Isabel «Gon.ces» (Gonçalves por extenso na avó materna e no padrinho), 21/09/1788, não 20.
+
+São despromovidos 10:
+
+- José (m0026-e-01), filho de José de Carvalho e Luísa «M.iz», 13/06/1788.
+- José (m0026-e-02), filho de António «P.ra» (não Pires) e Joaquina Nunes, 07/07/1788.
+- Maria (m0026-d-01), filha de Manuel Vaz Lavrador e de Luísa (corpo) ou Maria (margem) «Fr.z», não Leocádia Antunes; 27 de junho ou julho de 1788 (mês sob borrão).
+- Ana (m0026-d-02), filha de Domingos «Lour.so» (não Martins) e Maria Jorge, 09/07/1788.
+- Domingos (m0027-e-03), filho de Domingos «Fr.z» Claro e Luísa Nunes, 10/09/1788.
+- Manuel (m0027-d-01), filho de José Gonçalves «de Anrão»? (não de André) e Maria Gonçalves de Matos, 14/09/1788 (não 04/09).
+- Domingos (m0028-e-01), filho de Manuel Nunes Ambrósio (não António) e Luísa «M.iz», 05/10/1788; pais e avós os de m0015-d-01, sem fusão.
+- Luísa (m0028-e-03), filha de Domingos Lopes (não Nunes) e Maria «Gon.ces», 05/10/1788.
+- Bárbara (m0028-d-01), não Bartolomeu, filha de José Garcia («Gracia») e Maria «M.iz», 08/10/1788 (não 04/10).
+- Manuel (m0028-d-02), filho de Bartolomeu? Pires (não Manuel) e Ana «P.ra» (não Dias), 12/10/1788.
+
+Continuam pendentes 2:
+
+- Angélica (m0026-d-03), santos óleos a 21/08/1788 (não 25), filha de Luísa «Sobr.a» (solteira ou apelido) e de pai incógnito, batizada em casa sem data; os avós maternos são os da Angélica de m0016-e-01, sem fusão.
+- José (m0028-d-03), filho de Nicolau «P.ra» e Ana «Gon.ces», 20/10/1788.
+
+Nota de página de m0029 esquerda corrigida: padrinhos de m0028-d-03 Manuel «Gon.ces» de Luís e sua mulher Maria «Gon.ces» (não Maria José).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
