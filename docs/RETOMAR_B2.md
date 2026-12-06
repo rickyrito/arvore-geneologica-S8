@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **587 confirmadas e 343 pendentes**.
 
-**Retomar nos batismos de 1758, a partir de m0237 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1758, a partir de m0240 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -85,6 +85,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1757 | m0228 e – m0230 d | 11 | 1 | 2 | 1 | 9/2 |
 | 1757–1758 | m0231 e – m0233 d | 11 | 0 | 4 | 0 | 11/0 |
 | 1758 | m0234 e – m0236 d | 11 | 1 | 3 | 0 | 10/1 |
+| 1758 | m0237 e – m0239 d | 10 | 1 | 5 | 1 | 7/3 |
 
 ### 1728–1729
 
@@ -1020,6 +1021,35 @@ Dos 2 pendentes, é promovido 1:
 Continua pendente 1:
 
 - Maria (m0236-d-02), filha de Domingos Jorge «Barrolo»? e Catarina Gonçalves, 22/09/1758 («dois», com a forma do «dois» de m0235-d-01, e não 26). O complemento do pai lê-se «Barrolo» no corpo, «Barrelo»? no avô e «Barralo»? na margem; em m0229-d-01 o mesmo Domingos Jorge, padrinho, foi lido «Barrela»?. Não se pode tirar o complemento.
+
+### 1758 (m0237–m0239)
+
+10 assentos, de m0237 esquerda, 1 a m0239 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta transpassada é forte nestas imagens.
+
+Dos 7 confirmados, fica reconfirmado 1:
+
+- Manuel (m0238-d-01), filho de Manuel Antunes e Maria Fernandes, 05/10/1758; a tinta cruza o termo, mas o nome, os pais e a data leem-se.
+
+São corrigidos 5:
+
+- A filha de António Antunes e Inês Nabais (m0237-e-01) é Maria («a Maria filha», e «M.a f.a» na margem), não Isabel. É de 24/09/1758: o dia começa por «coa-», como «vinte e coatro» em m0229-e-02, e não é «outo» (28).
+- Manuel (m0238-e-01), 29/09/1758: o pai é Manuel Martins («Manoel» no corpo e «M.el» na margem), não Miguel.
+- Miguel (m0239-e-01), filho de Eusébio Manso, 07/10/1758: a mãe é Teodora («Theodora», com o «d» de haste alta; «-dora» na margem), não Teresa.
+- Maria (m0239-d-01), filha de José Pires, 26/10/1758: a mãe é Maria Gonçalves («Maria gonçalves» no corpo e «M.a g.lz» na margem), não Ana.
+- Leonardo José (m0239-d-02), 01/11/1758: o pai é João Fernandes Ruço («Ruco», com dois traços depois do «R» e sem pingo, no corpo, na margem e no avô), não Rico. É a forma lida em m0176-e-01 e m0220-e-02; sem fusão.
+
+É despromovido 1:
+
+- Isabel (m0237-d-02), filha de António «Palos»? ou «Galos»? e Ana Pereira. A inicial do apelido do pai, no corpo, no avô e na margem («Po-/los»), tem a forma do «P» de «Pereira» e «P.ra» no mesmo termo, e é diferente do «g» minúsculo de «gregorio» e «gonçalves». Além disso, o «mesmo dia» remete a m0237-d-01, que está pendente.
+
+Dos 3 pendentes, é promovido 1:
+
+- Rosária (m0238-e-02), filha de Francisco Fernandes Farinha («Farinla», com «nl» = «nh») e Isabel Francisca, 02/10/1758 («Aos dois dias do mes de outubro»). O nome tem a forma de «Rosaria» em m0229-e-01, no corpo e na margem; não é Pelácia, nem 07/10.
+
+Continuam pendentes 2:
+
+- José (m0237-d-01), filho de António «Vaz»? e Isabel «Vila»?, de «vinte e cinco»? de setembro de 1758: a tinta transpassada cruza o dia e os apelidos dos pais. Estava publicado com os pais António Luís e Isabel Luís, a 29/09.
+- Ana (m0239-e-02), filha de Francisco Manso e Maria Jorge, outubro de 1758: o dia («e cimo»?, entre «cinco» e «nove») está sob a tinta.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
