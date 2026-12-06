@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **226 confirmadas e 739 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **228 confirmadas e 737 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos, a partir de m0064 direita, 1.** Rever os óbitos de pessoas com nome; nos de crianças sem nome próprio, conferir no original e registar o motivo «criança sem nome próprio no assento». O m0064 esquerda, 3 (Domingos, 01/08/1705) é o último batismo e já foi revisto.
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1694, a partir de m0067 esquerda, 4.** Os óbitos de 1692–1693 (m0064 direita, 1 a m0067 esquerda, 3) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -409,3 +409,35 @@ Não havia confirmados e nenhum assento se pôde confirmar. No fim de m0064 esqu
 - **Correções de leitura dos pendentes:** m0062 d-02, d-03 e d-04 são Maria (13?/03), Maria (18/03) e Rosa (14/04), e não Maria de maio, António e João de junho; m0063 e-01 é Maria, de 19 de abril, e não de julho; o pai de m0063 d-03 é Francisco Rodrigues, alfaiate, e não António Pires; m0064 e-03 é Domingos (margem «D.os») e não José; m0063 e-04 é um batismo e não só santos óleos. Em m0062 e-01 batiza com licença o padre Marcos? Fernandes.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 084 pessoas S8 iguais por fonte, +0 −0 assentos, reciprocidade e carregamento duplo OK.
+
+## Óbitos: resultados por ano
+
+Regras próprias dos óbitos:
+
+- Confirmar só com nome, sexo e data do falecimento (ou da sepultura) legíveis no corpo. Basta o nome próprio quando o corpo só dá esse; o apelido parcial ou inseguro mantém o assento pendente.
+- Parentes citados (marido, pais, testamenteiro) ficam no excerto e não criam ligações genealógicas: cada óbito confirmado gera uma pessoa e nenhum núcleo.
+- Óbitos de crianças sem nome próprio («falleceo hũa criança de menor idade …») ficam pendentes com a dúvida «Criança sem nome próprio no assento.», depois de conferidos no original.
+- «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
+- As margens trazem «Fes testam.to» ou «Não fes testam.to» e valores (100, 200, 250 réis); não entram nos campos.
+
+| Anos | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
+|---|---|---:|---:|---:|---:|---|
+| 1692–1693 | m0064 d – m0067 e | 26 | 3 | 1 | 1 | 6/20 |
+
+### 1692–1693
+
+No alto de m0064 direita está o título «Livro dos Defuntos que começa deste anno de 1692». Dos 4 confirmados antes da revisão, 2 mantiveram-se, 1 foi corrigido e 1 despromovido.
+
+- **Promovidos:**
+  - m0065 e-01: Catarina, 18/10/1692, «de morte repentina», filha de Manuel … e Maria Martins (só o nome próprio).
+  - m0067 e-01: António Antunes, 21/11/1693, natural do Souto. A leitura anterior dava António Fernandes.
+  - m0067 e-02: António, solteiro, filho de Francisco Mendes, «No mesmo dia» (remissão para m0067 e-01).
+- **Reconfirmados:** m0065 d-03 (Catarina Gonçalves, 19/03/1693) e m0067 e-03 (Maria Gomes, mulher de Francisco Martins, 19/12/1693).
+- **Corrigido:** m0066 d-01: António Gonçalves morreu a 18/09/1693 («dezoito»), e não a 20/09; o testamenteiro é o filho Domingos, e não João.
+- **Despromovido:** m0065 d-04: «Catherina Ioaõ», 10/04/1693 («des»), mulher de Domingos Martins de Barbone?, e não Catarina Vaz, 06/04, mulher de António Martins de Barroco. O apelido de quatro letras tem leitura dupla (João? Vaz?).
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0064 d-02, d-03, d-04, m0065 e-02, d-01, d-02, d-05, m0066 e-02, e-03, e-04, e-05, d-02, d-03).
+  - Apelido, alcunha ou dia inseguros (m0064 d-01, Francisco …; m0065 e-03, Pedro …; m0065 e-04, Isabel …, mulher de Francisco Martins; m0066 e-01, Catarina …; m0066 d-04, Domingos Lopes do …; m0066 d-05, António «…quinteiro»).
+- **Correções de leitura dos pendentes:** muitos meses estavam errados na primeira leitura (por exemplo m0064 d-02, julho e não março; m0065 e-02, novembro de 1692 e não junho; m0066 e-02, maio e não julho). O m0066 d-04 não é um clérigo Gaspar de Almeida, e o m0066 d-05 não é Catarina, mas António. O pai da criança de m0065 d-01 é António Afonso, e não Sebastião.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos (uma pessoa por óbito, sem núcleos): base intacta, 10 080 pessoas S8 iguais por fonte, 2 reconfirmadas só com excerto novo, +3 −1 assentos, 6 amostras, reciprocidade e carregamento duplo OK.
