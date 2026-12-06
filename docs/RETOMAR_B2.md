@@ -4,13 +4,13 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **674 confirmadas e 256 pendentes**.
+O B2 tem 930 entradas: **672 confirmadas e 258 pendentes**.
 
-**Retomar nos batismos de 1732, a partir de m0027 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1733, a partir de m0032 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
-Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está por extenso em m0016 esquerda); o padre cura Francisco Nabais a partir de m0006. Neste último punho o V de «vinte» parece um f, e o N de «Nabais» tem um traço que o aproxima de um Ꞩ. A partir de m0023 direita escreve o padre cura Francisco Fernandes, que declara o nascimento («nasceo em os … foi baptizado …»); as datas de nascimento expressas guardam-se à parte. Os assentos são longos, com avós e padrinhos, que não criam ligações.
+Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está por extenso em m0016 esquerda); o padre cura Francisco Nabais a partir de m0006. Neste último punho o V de «vinte» parece um f, e o N de «Nabais» tem um traço que o aproxima de um Ꞩ. A partir de m0023 direita escreve o padre cura Francisco Fernandes, que declara o nascimento («nasceo em os … foi baptizado …»); as datas de nascimento expressas guardam-se à parte. A partir de m0030 direita (outubro de 1732) escreve o padre cura Manuel Pereira: o z tem a forma de l («onle», «quinle», «trele») e Nunes escreve-se «Nuny», com um laço inicial que a primeira leitura tomou por Esteves. Os assentos são longos, com avós e padrinhos, que não criam ligações.
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
@@ -20,6 +20,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1730, agosto a dezembro | m0016 d – m0020 e | 16 | 0 | 7 | 2 | 12/4 |
 | 1731, fevereiro a 1 de julho | m0020 d – m0023 d | 13 | 2 | 7 | 1 | 12/1 |
 | 1731, julho a novembro | m0024 e – m0027 e | 14 | 1 | 4 | 1 | 10/4 |
+| 1732 | m0027 d – m0032 e | 19 | 0 | 8 | 2 | 15/4 |
 
 ### 1728–1729
 
@@ -44,6 +45,10 @@ Dos 11 confirmados anteriores só 3 estavam certos. Crianças corrigidas: Luzia 
 ### Julho a novembro de 1731
 
 Dos 10 confirmados anteriores, 5 estavam certos. m0025-e-02 é Filipe («Felipe»), filho de Afonso Martins, batizado a 23/08, e não Isabel, filha de António Martins, a 25/08. m0027-e-01 (José, filho de Francisco Lourenço) nasceu a 03/11 e foi batizado em casa nesse dia por Domingos Gonçalves de Matos, batismo examinado pelo cura; os santos óleos são posteriores. Confirma-se com essa data (não 10/11). Nascimentos corrigidos: 04/08 («Coatro», m0024-d-02) e 16/10 («dezaseis», m0026-e-02). Promovido m0024-e-02 (Manuel, filho de Manuel Gonçalves Fortes, nascido a 07/07 e batizado a 15/07). Volta a pendente m0026-d-01 (Maria, pai Manuel Gonçalves «Barroso?», não João Fernandes Ramos). Continuam pendentes m0025-e-01 (pai «Balam», não Bolama; mãe corrigida por «digo» para Maria Pires; batismo em casa sem data e batismo sob condição em dia ilegível), m0025-d-02 (Brígida, 13/09 e 20/09, não fevereiro; pai Manuel Martins «Tisea?», o casal de m0010-e-01) e m0026-d-02 (dezena do nascimento e «no mesmo d[ia]» no rasgão). Os avós de m0026-d-02 (Francisco Vigário e Domingas Gonçalves Vigária) e a mãe Ana Nabais sugerem que o «Pegr.o?» das reposições m0013-d-02 e m0014-e-02 é «Vig.ro»; sem alteração, por serem anteriores ao catálogo. Já relidos m0027-d-01 e d-02 (Ana, 25/02/1732; Leonor, 30/03/1732), que se mantêm e entram no lote de 1732.
+
+### 1732
+
+Dos 17 confirmados anteriores, 7 estavam certos. Pais corrigidos: Francisco Vaz (m0028-d-01; António Vaz é o avô, o mesmo erro de m0011-e-02) e Domingos Gonçalves Alferes (m0031-e-01, «Alfers», não Alves, batismo a 22/09 e não 20/09). m0031-e-02 é António, filho de António Nunes («Nuny»), nascido a 15/09 e batizado a 25/09/1732, e não filho de António Esteves em dezembro. m0029-d-01 (Francisco, filho de Francisco Dias) é de junho («Jun-/ho»), não de janeiro, e vem depois do visto de visita de 25/05/1732. Batismos corrigidos: 03/08 (m0030-e-02), 09/10 (m0030-d-02, publicado com a data do nascimento) e 13/10 (m0031-d-02, «trele»); nascimento 23/03 (m0028-e-01). Voltam a pendentes os dois termos de m0032 esquerda: José, filho de Domingos Nunes (não Esteves) e Maria Gonçalves, com os mesmos avós e padrinhos, nascido a «du?» e batizado a 27/12, e nascido a 17/12 e batizado a 30/12/1732; não se distingue se é o mesmo batismo lançado duas vezes. Continuam pendentes m0028-e-02 (mãe Maria Segura, não «Pedra»; batismo em casa sem data) e m0030-e-01 (filiação refeita por «digo», com pai João Martins «Gaam? capitão?»; nascimento a 24/07 e batismo a 02/08/1732). Em m0028 direita a primeira linha está riscada («Risquei a pr.a regra»).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
