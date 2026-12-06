@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0065 esquerda, 1 (próximo lote: m0065–m0067).** m0064 direita acaba com a assinatura do termo de Isabel, filha de Domingos João (m0064-d-01), pelo que m0065 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0068 esquerda, 1 (próximo lote: m0068–m0070).** m0067 direita acaba com a assinatura do termo de Maria, filha de Pedro Garcia de Carvalho (m0067-d-02), pelo que m0068 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -35,6 +35,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1791–1792 | m0056 e – m0058 d | 11 | 1 | 4 | 2 | 9/2 |
 | 1792 | m0059 e – m0061 d (m0060 repetida) | 5 | 0 | 1 | 0 | 5/0 |
 | 1792 | m0062 e – m0064 d | 9 | 1 | 4 | 0 | 9/0 |
+| 1792 | m0065 e – m0067 d | 10 | 1 | 4 | 1 | 8/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -616,6 +617,35 @@ São corrigidos 4:
 É promovido 1:
 
 - José (m0062-e-02), filho de Manuel Martins Nunes (corpo e margem; não «de Pereira») e Maria Gonçalves Balona, 05/05/1792. «Maio» está carregado de tinta no corpo e na margem, mas lê-se.
+
+### 1792 (m0065–m0067)
+
+10 assentos, de m0065 esquerda, 1 a m0067 direita, 2, da letra do cura José Bernardo de Aguiar e Silva. Em três termos (m0066-e-02, m0066-d-01, m0067-e-01) batizou, com licença do cura, o padre Bernardo Dias, dos Fóios. Neste lote relê-se também o alto de m0047 esquerda: o avô paterno de m0046-d-02 é «Manoel Nunes Fogeiro natural dos Foios» (não «Sojuro»?), o mesmo nome do avô de m0066-e-02 (sem fusão); a nota de m0046-d-02 e a nota de página de m0047 esquerda ficam corrigidas.
+
+Ficam reconfirmados 3:
+
+- Modesto (m0065-e-02), filho de Modesto Nunes e Maria Dias, 18/08/1792.
+- Manuel (m0066-e-01), filho de Eusébio Monteiro, natural de Vale das Éguas?, e Maria Nunes, batizado em casa pelo próprio cura a 19/08/1792; morreu sem santos óleos, sem data de óbito.
+- Luísa (m0067-d-01), filha de Domingos de Matos e Isabel Gonçalves, 29/09/1792.
+
+São corrigidos 4:
+
+- Manuel (m0066-e-02), filho de Paulo Nunes «Fogeiro» (corpo e margem; não Joaquim) e Maria Afonso, 26/08/1792.
+- Ana (m0066-d-01), filha de José Robalo e Maria Gonçalves (não Luísa Fernandes), 26/08/1792: o corpo emenda «… Fernandes Nepta paterna digo e de Sua mulher Maria Gonçalves», como a margem.
+- Maria (m0067-e-01), filha de José Fernandes (complemento incerto, «Ruço»?; não Nico) e Maria Luísa («Luiza», não Lúcia), 25/09/1792.
+- Maria (m0067-d-02), filha de Pedro Garcia («Gracia») de Carvalho e Luísa de Oliveira (não Pedro Garcia de Oliveira e Luísa Catarina), 06/10/1792.
+
+É despromovida 1:
+
+- Isabel (m0065-e-01), filha de José de Carvalho, 25/07/1792: o nome da mãe, «Lu…a» Martins, não se distingue entre Lúcia e Luzia.
+
+É promovido 1:
+
+- Miguel (m0067-e-02), filho de Manuel Vaz («Vas Fazenda» no corpo, «Vas» na margem) e Maria Ramos, 29/09/1792. A leitura antiga «Manuel Gonçalves de Maria Francisca» vinha de «Vas, de Maria» na margem.
+
+Continua pendente 1:
+
+- Manuel (m0065-d-01), filho de António Gonçalves Lucas e Vitória Vaz (não Santos), batizado em casa pela parteira Maria Martins (não Maria Santos), sem data; só os santos óleos têm data (18/08/1792).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
