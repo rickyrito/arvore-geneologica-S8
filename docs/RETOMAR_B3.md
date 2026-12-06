@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0068 esquerda, 1 (próximo lote: m0068–m0070).** m0067 direita acaba com a assinatura do termo de Maria, filha de Pedro Garcia de Carvalho (m0067-d-02), pelo que m0068 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0071 esquerda (próximo lote: m0071–m0073).** O alto de m0071 esquerda é o fim do termo de Maria, filha de Maria Martins, viúva, e de pai incógnito (m0070-d-02, de 02/10/1793); o primeiro termo novo começa depois dessa assinatura. Desde m0070 direita a letra é a do novo cura António Lopes […] (a margem dá só o nome e a filiação, sem data); os batismos de fevereiro a setembro de 1793 e o fim de m0070-e-02 não estão nestas imagens (placa «erro de numeração» em m0070). Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -36,6 +36,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1792 | m0059 e – m0061 d (m0060 repetida) | 5 | 0 | 1 | 0 | 5/0 |
 | 1792 | m0062 e – m0064 d | 9 | 1 | 4 | 0 | 9/0 |
 | 1792 | m0065 e – m0067 d | 10 | 1 | 4 | 1 | 8/2 |
+| 1792–1793 | m0068 e – m0070 d | 10 | 1 | 4 | 1 | 8/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -646,6 +647,35 @@ São corrigidos 4:
 Continua pendente 1:
 
 - Manuel (m0065-d-01), filho de António Gonçalves Lucas e Vitória Vaz (não Santos), batizado em casa pela parteira Maria Martins (não Maria Santos), sem data; só os santos óleos têm data (18/08/1792).
+
+### 1792–1793 (m0068–m0070)
+
+10 assentos, de m0068 esquerda, 1 a m0070 direita, 2. Até m0070 esquerda (outubro de 1792 a fevereiro de 1793), letra do cura José Bernardo de Aguiar e Silva; m0070 esquerda traz a placa do arquivo «erro de numeração». m0070 direita é de outro punho e de outubro de 1793, do novo cura António Lopes […]: o alto da página é o fecho de um termo que não está nestas imagens, e não a continuação de Maria, filha de José Antunes (m0070-e-02), cujo fim (avós e padrinhos) também falta. A nota de página de m0070 direita fica corrigida. Em m0068-d-01 batizou, com licença do cura, o padre Bernardo Dias, dos Fóios; em m0070-d-01, o padre José Bernardo de Aguiar e Silva, já cura de São Miguel Arcanjo da Aldeia do Bispo.
+
+Ficam reconfirmados 3:
+
+- Maria (m0069-e-01), filha de João Gonçalves Lucas e Bárbara («Barbora») Gonçalves, 31/12/1792. O cura começou a escrever a fórmula de óbito e emendou no próprio corpo («digo»).
+- Manuel (m0069-d-01), filho de José Lourenço de Inês e Luísa Jorge, 20/01/1793.
+- Maria (m0070-e-02), filha de José Antunes e Quitéria Garcia («Gracia»), 17/02/1793.
+
+São corrigidos 4:
+
+- Domingos (m0068-e-01), filho de Manuel Nunes «Alfaiata» e Maria Gonçalves (não Maria Alfaiata), 14/10/1792; filho do segundo matrimónio do pai.
+- Luísa (m0069-e-02), filha de António Luís (complemento incerto, «Valda»?; não Valada) e Luzia (não Luísa) Martins, 10/01/1793.
+- Manuel (m0070-e-01), filho de Manuel Pires, natural de Vila Boa, e Paula (não Rosa) Afonso, 21/01/1793.
+- Maria (m0070-d-01), filha de Manuel Lourenço e Águeda Jorge (não Manuel Germano e Ricardina Jorge), 02/10/1793; os mesmos nomes dos pais de m0057-d-01 (sem fusão).
+
+É despromovida 1:
+
+- Isabel (m0068-d-01), filha de Miguel Martins (não «de Lúcia») e «Lu…a» Pereira (não Cecília), 17/10/1792: não se distingue Luiza de Luzia. É o mesmo casal de m0052-e-02, pendente pela mesma dúvida (sem fusão).
+
+É promovido 1:
+
+- Luís (m0068-d-02), filho de Manuel Gonçalves Garrido (não «Alferes») e Maria Afonso, 30/12/1792. Os avós paternos, Francisco Gonçalves Garrido e Maria Jorge, voltam a aparecer como avós maternos em m0070-d-01; o avô materno «Gallido»? de m0057-d-01 deve ser também Garrido (fica por corrigir na passagem seguinte por esse termo).
+
+Continua pendente 1:
+
+- Maria (m0070-d-02), filha de Maria Martins, viúva, natural das Casas do Rendo (Quadrazais), e de pai incógnito, 02/10/1793; o termo acaba em m0071 esquerda.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
