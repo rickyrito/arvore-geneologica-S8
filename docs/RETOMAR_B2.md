@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **671 confirmadas e 259 pendentes**.
+O B2 tem 930 entradas: **663 confirmadas e 267 pendentes**.
 
-**Retomar nos batismos de 1738, a partir de m0057 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1739, a partir de m0062 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -26,6 +26,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1735 | m0043 e – m0047 d | 17 | 3 | 2 | 2 | 7/10 |
 | 1736 | m0048 e – m0051 d | 14 | 3 | 3 | 2 | 7/7 |
 | 1737 | m0052 e – m0056 d | 16 | 2 | 4 | 3 | 9/7 |
+| 1738 | m0057 e – m0061 d | 24 | 1 | 5 | 9 | 8/16 |
 
 ### 1728–1729
 
@@ -74,6 +75,10 @@ No alto de m0048 direita está o visto de visita de 25/04/1736; m0050 e m0051 s�
 ### 1737
 
 m0052–m0054 são páginas rasgadas; m0054 esquerda está em branco (vê-se m0053 direita por transparência). Em m0053 direita está o visto de visita de 28/05/1737 (Garcez) e começa o cura Francisco Barbosa; Manuel Pereira de Almeida passa a batizar «com licença do padre Cura», e de agosto em diante muitos termos são escritos pelo padre Francisco Alves. Dos 10 confirmados anteriores, 3 estavam certos (m0052-e-01, m0053-d-01, m0055-d-01). Corrigidos: Francisco, filho de Manuel Gonçalves Balam (lido Galhano) e Maria Lourença, a 10/02 («dey … Fevereiro») e não a 02/03 (m0052-d-01; o casal de m0034-e-02 e m0040-e-01); Maria, filha de Francisco Martins, a 14/09 e não a 14/12 (m0054-d-01); Maria, filha de João Fernandes e Ana Vaz, e não Catarina Vaz (m0056-e-01); Manuel, filho de João Gralha, e não Galhano (m0056-d-01). Promovidos: Ana, filha de Domingos Nunes e Ana Martins, a 17/09/1737 («delasete», m0054-d-02; lido Domingos Antunes); Francisco, filho de Francisco Gonçalves de Antão e Maria Nunes, a 24/08/1737 (m0055-e-01; a leitura anterior tomava o nome do padre Francisco Alves pelo do pai). Voltam a pendente: Ana, filha de Francisco Martins «Pardeteira?» (m0053-e-01; a data é 04/03 e não 04/05, e o complemento não é Moleiro); Maria, filha de José Martins e Maria Mendes (m0055-e-02; «Aos treze dias do mes de Agosto» sem ano, a seguir a um termo de 24/08/1737); Maria, filha de António Gralha? e Maria Gonçalves (m0055-d-02; emenda sobre «vinte»; lido André Gracia; o casal de m0044-d-02). Ficam ainda pendentes: m0052-e-02 (Maria, filha de Francisco Nunes Sapateiro e Isabel Nabais; data perdida no rasgão), m0053-e-02 (Júlia? ou Lúcia?, filha de Domingos Jorge, 22/03/1737), m0056-e-02 (Manuel, filho de José Pires e Josefa Fernandes «e C…eira?», 06/12/1737) e m0056-d-02 (Manuel, filho de Manuel Gonçalves «Peinheiro?» e Maria Afonso, 06/10/1737).
+
+### 1738
+
+Até maio escrevem o padre Francisco Alves (termos com licença do cura) e o cura Francisco Barbosa. A partir de m0058 direita, 2 (18/07/1738) escreve o novo cura, que assina «P.e Cura M.el … Esteves» (apelido do meio abreviado, Ribeiro?), chama a Barbosa «meu antecessor» e lança termos tardios de batismos do tempo dele (m0059 esquerda, 1; m0062 esquerda, 1). Escreve o dia de forma ambígua («dese», «dis», «deis», entre dez, dois e dezasseis; «dezouto» é 18), José «Jozeph» com o J aberto (lido Sebastião em m0060-d-02) e Martins «Mrz»/«Mz». Dos 16 confirmados anteriores, 2 estavam certos (m0058-e-02, batismo particular em necessidade a 10/01/1738, e m0060-e-01). Corrigidos: Manuel, filho de Manuel Gonçalves Correia e Isabel Gonçalves Matos (m0057-e-01, com «digo» que só acrescenta «solemnemente e pos os santos oleos»); Maria, filha de Francisco Rodrigues Rebelo («Roiz Rebello», lido Doze) e Teodora Nunes (m0058-e-01) — o «de Belo?» de m0044-e-02 é este Rebelo; Isabel, filha de Pedro Nunes e Isabel Nabais, a 25/08 e não 25/07 (m0058-d-03; os quatro avós são os de m0052-e-02, pai Francisco Nunes Sapateiro, sem fusão); Manuel, filho de José Nunes e Isabel Lourença, a 06/10 e não 06/11 (m0060-d-02); Manuel, filho de António Fernandes e Maria Nabais, a 06/10 por remissão (m0060-d-03). Promovida Ana, filha do capitão João Martins Guaiam e Maria Fernandes, 10/05/1738 (m0057-d-01): a filiação é refeita por «digo», o complemento repete-se três vezes e o mesmo homem assina «Joam Mrz Guayam» em m0061-d-01. Voltam a pendentes: m0057-e-02 (mãe Isabel «gralia»?, batismo a 03/05 e não 10/05), m0058-d-01 (mãe Josefa «Pin…eira»?; lida filha de António Antunes e Águeda Luís), m0058-d-02 (pai «M.el Mrz»?, mãe Maria Jorge?; lida filha de Manuel Afonso e Maria Jesus), m0059-e-01 (termo tardio de 07/09/1738 de um batismo de 24/09/173«7?», declarado pelo pai), m0059-d-01 (dia «dese», pai Sebastião «Pa…s»?), m0059-d-02 (Catarina, filha de Domingos Nabais, por remissão a m0059-d-01), m0061-d-01 (Manuel, filho de Francisco Luís e Ana Gonçalves, dia «outo?»; lido filho de João Luís e Brites Gonçalves a 24/11), m0061-d-02 (dia «dis») e m0061-d-03 (dia «deis»). Continuam pendentes os termos por remissão com nome incerto (m0059-e-02, m0060-e-02), os santos óleos sem data do batismo (m0059-d-03, m0060-e-03, m0060-d-01), m0061-e-01 («trinta» reescrito, pai «Ant.o Mrz») e m0061-e-02 (José, batizado em março de 1732, termo por licença de 07/11/1738). m0062 esquerda, 1 é o termo tardio de um batismo de 08/03/1738 e fica no lote de 1739.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
