@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **587 confirmadas e 343 pendentes**.
+O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
 
-**Retomar nos batismos de 1757, a partir de m0225 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1757, a partir de m0228 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -81,6 +81,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1756 | m0216 e – m0218 d | 12 | 0 | 4 | 3 | 8/4 |
 | 1756 | m0219 e – m0221 d | 13 | 2 | 3 | 0 | 13/0 |
 | 1756–1757 | m0222 e – m0224 d | 11 | 2 | 2 | 0 | 10/1 |
+| 1757 | m0225 e – m0227 d | 13 | 1 | 2 | 2 | 10/3 |
 
 ### 1728–1729
 
@@ -909,6 +910,36 @@ São promovidos 2:
 - José (m0224-e-01), filho de Manuel Martins e Luzia Martins, 15/05/1757. A margem diz «Joze f.o», com o «o» sobrescrito de m0222-e-02, e não «Inês, filha»: não há divergência com o corpo («filho legitimo», «nepto paterno»). A mãe é «Luzia», com o «z» curto deste cura, não Lúcia.
 
 Continua pendente m0224-d-02, Manuel, filho de António Luís e Ana Jorge, de 19 de um mês escrito junto ao rasgão («Desembro»? «Setembro»?), de 1757; a primeira palavra da margem («Ro?se»?) não coincide com o corpo. O termo acaba no alto de m0225 esquerda.
+
+### 1757 (m0225–m0227)
+
+13 assentos, de m0225 esquerda, 1 a m0227 direita, 3, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada e há rasgões nas margens.
+
+Dos 11 confirmados anteriores, 7 ficam reconfirmados:
+
+- Paulo (m0225-d-01), filho de Manuel Nunes e Maria Lopes, 17/07/1757; o pai é natural dos Fojos (naturalidade, não complemento).
+- Isabel (m0225-d-02), filha de Manuel João e Maria Gonçalves, 17/07/1757, por remissão direta a m0225-d-01.
+- João (m0226-e-01), filho de Manuel Martins Roim e Isabel Martins, 20/07/1757; «Roim» repete-se no avô.
+- Manuel (m0226-d-01), filho de Joaquim Gonçalves e Maria Nunes, 25/07/1757.
+- Domingos Afonso (m0226-d-02), filho de Domingos Fernandes Claro e Maria Lopes, 30/07/1757 («Jullo»).
+- Maria (m0227-d-01), filha de Manuel Alves e Maria Lopes, 17/09/1757. O pai é «Alvres» no corpo, na margem e no avô, normalizado Alves como em m0029-d-01.
+- João (m0227-d-03), filho de José Nunes e Maria Afonso, 19/09/1757. Acaba no alto de m0228 esquerda; as palavras antes do nome da mãe caíram no rasgão, mas «Maria Afonso» está inteira no corpo e na margem.
+
+São corrigidos 2:
+
+- José (m0227-e-02), filho de Paulino Gonçalves e Maria Nunes, é de 23/08/1757 («vinte e tres», com o «t» em forma de «b»), não de dia 28.
+- Brízida (m0227-d-02), 17/09/1757, por remissão direta a m0227-d-01: o pai é «gracia» no corpo e na margem, normalizado Gracia, não Garcia.
+
+São despromovidos 2:
+
+- José António (m0225-e-01), filho de Domingos Gonçalves de Oliveira, de Alfaiates, 12/07/1757. A inicial do apelido da mãe («Brizida Galos?»), no corpo, na margem e no avô André, tem a forma do «P» de «Pires» do mesmo termo. Com o critério da reemissão Galos/Palos, fica entre «Galos» e «Palos».
+- João (m0226-e-02), filho de António Antunes, 20/07/1757. No corpo, o meio do apelido da mãe está tapado pelas hastes da linha de cima («Al…es»); só a margem dá «Alvres», e o corpo prevalece.
+
+É promovido 1:
+
+- Sebastião (m0227-e-01), filho de Manuel Gonçalves Ambrósio e Maria Esteves, 20/08/1757. O nome é «Sebas-/tião», partido entre duas linhas, não Santiago; o complemento é «Ambrozio», também no avô, não «Andrias». A margem está rasgada, mas o corpo está inteiro.
+
+Continua pendente m0227-e-03, António, filho de Francisco Gracia (não Garcia) e Maria Martins, de 13 de um mês corrigido com «digo»: agosto fica anulado, e o mês que o substitui perdeu o princípio no rasgão («…tembro»). Os avós paternos são João Gracia e Maria João, não Maria Lopes.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
