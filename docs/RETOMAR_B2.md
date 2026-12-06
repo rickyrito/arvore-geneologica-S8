@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **658 confirmadas e 272 pendentes**.
+O B2 tem 930 entradas: **656 confirmadas e 274 pendentes**.
 
-**Retomar nos batismos de 1742, a partir de m0079 direita, 2.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1742, a partir de m0083 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -33,6 +33,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1740 (2.ª parte) | m0071 e – m0073 d | 16 | 0 | 4 | 2 | 8/8 |
 | 1741 (1.ª parte) | m0074 e – m0076 d | 16 | 1 | 2 | 5 | 7/9 |
 | 1741 (2.ª parte) | m0077 e – m0079 d | 13 | 0 | 5 | 1 | 7/6 |
+| 1742 (1.ª parte) | m0079 d – m0082 d | 15 | 1 | 5 | 3 | 7/8 |
 
 ### 1728–1729
 
@@ -109,6 +110,10 @@ O cura é Manuel da Fonseca Escobar. O padre Francisco Nabais, que escreve m0076
 ### 1741 (m0077–m0079)
 
 Escrevem o padre Francisco Nabais, com licença do cura, em m0077 esquerda, e o cura Manuel da Fonseca Escobar no resto. Dos 8 confirmados anteriores, 5 foram corrigidos: Maria, 09/07, filha de José da Paiva, do Teixoso, bispado da Guarda, e Isabel Marques, segundo matrimónio da mãe (m0077-e-01; lida filha de António Esteves e Maria Dias, que é a avó paterna); Maria, filha de Manuel Gonçalves Ambrósio e Maria Nunes, 16/08 («delasejs»; lido 08/08; m0077-d-01); Ana, filha de Manuel Afonso e Maria Jorge, 17/08 («dezasete»; lido 18/08; m0077-d-02), e Manuel, filho de Manuel Fernandes e Maria Sanches, no mesmo dia (m0077-d-03); António, filho de António Gralha (lido Garcia) e Maria Gonçalves, 21/08, neto paterno de Francisco Gralha e Catarina Fernandes (m0078-e-01; o casal «António Garcia» de m0044-d-02, pendente, pode ser este; sem fusão). Reconfirmados: João, filho de Francisco Antunes e Ana Afonso, 01/09 (m0078-e-02; os avós paternos são os de m0076-d-02); Catarina, filha de João Esteves e Catarina Nabais, 24/12 (m0079-d-01). Volta a pendente Manuel, filho de Manuel «Lornaço»? (Lourenço? Fernandes?) e Catarina Afonso, com o dia «vinte e seis»? (lido 22/09) (m0078-d-01). Continuam pendentes, com leituras novas: José, filho de José Gonçalves «Balão»? (lido Galhano) e Maria Afonso, com o dia incerto (m0078-e-03); José, filho de Francisco Nunes e Maria Martins (lido António e Ana), «dez e nove» de um mês esbatido (m0078-d-02); Ana, santos óleos após batismo em casa, filha de Isabel Gonçalves e de José? Luís?, solteiros (m0079-e-01); Manuel, 21/11 (lido 25/11), filho de Manuel «Mento»? e Catarina Gonçalves, cujos padrinhos são Francisco Nunes e Isabel Nabais (m0079-e-02; lida Catarina Gonçalves Nabais); Clara Maria, santos óleos após batismo em casa, com a filiação emendada (m0079-e-03).
+
+### 1742 (m0079–m0082)
+
+Escreve o cura, salvo m0081 esquerda, 2, do padre Francisco Nabais «em auzencia do Reverendo Padre Cura». O cura escreve «t» por «s» em alguns apelidos («Afonto», «Manto»). Promovida Teresa de Jesus, filha de João Martins «Gaam» (Gaião) e Maria Fernandes, 06/01 (m0079-d-03; o nome completo está na margem e no corpo). Dos 9 confirmados anteriores, 5 foram corrigidos: José, filho de Lourenço Nabais (lido Vicente Dias) e Maria Nabais, 01/01 (m0079-d-02; o casal tem os nomes do de m0047-d-02, com outros avós paternos; sem fusão); Manuel, filho de Francisco Domingos (lido Lourenço) e Maria Nunes, 06/01, por remissão e com a data repetida no fecho (m0080-e-01); Manuel, filho de José Lopes (lido Luís) e Catarina Pereira, 05/06 (m0082-e-02); Maria, filha de Manuel Mendes (lido Nunes) e Ana Marques, 05/06 (m0082-e-03); Domingos, filho de Domingos Jorge e Guiomar Nunes (lida Lopes), 16/06 (lido 16/07) (m0082-d-01). Reconfirmado Domingos, filho de Luís Carrilho e Isabel Nabais, 20/04 (m0081-e-02; o casal de m0072-d-02). Voltam a pendentes Paulo, de fevereiro, filho de Francisco «Lopes da Costa»? e Maria Martins, com o dia «noue»? «tres»? (m0080-e-02); Manuel, filho de Domingos «Manto» (Manso) e Ana Afonso, com o dia ilegível (m0080-d-01); Manuel, filho de Domingos Nunes e Maria Martins, «em o mesmo dia atras» de um termo pendente (m0082-e-01; o casal de m0075-d-02). Continuam pendentes, com leituras novas: «Dom.gs»?, filho de Domingos Martins Carpinteiro e Maria Lopes (lida Maria Fernandes), março (m0080-d-02); Francisco (lido António), com a abertura ilegível (m0080-d-03); João, filho de Manuel Lopes «Rebalo» e Catarina Nunes (lida Catarina Esteves), com os avós trocados (m0081-e-01); António, com o nome da mãe sob uma mancha (m0081-d-01); Maria (lida Manuel), 22/07, termo lançado depois «por ter esquecido», com tinta repassada (m0082-d-02).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
