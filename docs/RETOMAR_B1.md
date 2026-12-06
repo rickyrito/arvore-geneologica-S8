@@ -1,10 +1,10 @@
 # B1: revisão dirigida por ano, em curso
 
-Atualizado em 05/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
+Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
 
 ## Estado
 
-O B1 tem 965 entradas: **222 confirmadas e 743 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **220 confirmadas e 745 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1698, a partir de m0025 direita, 1.**
+**Retomar nos batismos de 1699, a partir de m0030 direita, 3.**
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1697: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0025 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
+- Escrivão de 1692–1698: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0030 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
 
 ## Resultados por ano
 
@@ -37,6 +37,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1695 | m0014 e – m0017 d | 27 | 2 | 8 | 2 | 14/13 |
 | 1696 | m0017 d – m0021 d | 34 | 4 | 8 | 5 | 14/20 |
 | 1697 | m0022 e – m0025 e | 23 | 3 | 3 | 4 | 6/17 |
+| 1698 | m0025 d – m0030 d | 28 | 2 | 9 | 4 | 14/14 |
 
 ### 1692
 
@@ -212,3 +213,32 @@ Nenhum dos 7 confirmados antes da revisão estava certo.
   - Apelido abreviado ou de leitura insegura (m0022 e-03, m0023 d-02, m0024 e-02).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 051 pessoas S8 iguais por fonte, +3 −5 assentos, 7 amostras, reciprocidade e carregamento duplo OK.
+\n
+### 1698
+
+Dos 16 confirmados antes da revisão, 3 estavam certos (m0029 d-02, d-03, m0030 e-02). A m0027 repete a m0026. Vários batismos foram feitos com licença do vigário pelos padres Manuel de Baeça, seu sobrinho, e Manuel Rodrigues, de Lamego; têm data própria e confirmam-se.
+
+- **Promovidos:**
+  - m0026 e-03: Francisco, 14/03/1698, filho de Domingos Jorge e Isabel Martins; a leitura anterior dava maio e «noventa e três».
+  - m0029 d-04: Maria, 03/10, filha de Luís Carrilho, de Alfaiates, e Ana Gonçalves («Glz»).
+- **Corrigidos:**
+  - m0025 d-04: Ana, 12/01 («doze») e não 06/01.
+  - m0026 e-01: Catarina, mãe Maria Nabais, e não Isabel Nabais.
+  - m0026 e-02: Domingos, 13/03 («treze») e não 15/03.
+  - m0026 d-01: José, 31 de março e não de maio; pai Domingos Carvalho, e não Domingos Gonçalves.
+  - m0026 d-02: Gabriel, filho de Gabriel Álvares e Helena Antunes, e não de Gabriel Nunes e Helena Marques.
+  - m0026 d-03: Ana, 07/07 e não 06/07; mãe Isabel Vaz («Vas»), e não Isabel Dias.
+  - m0028 e-01: Manuel, 26/07 e não 22/07; pai João Francisco, de Manteigas, e não João Santiago.
+  - m0028 d-01: Manuel, 22/08 («vinte e dois») e não 15/08; pai «Manoel de Carvalho».
+  - m0029 e-01: Luzia, 04/09 («coato») e não 08/09, filha de Bento da Costa e Maria Gomes, do Fundão, e não de Manuel da Costa e Maria Lopes.
+- **Despromovidos:**
+  - m0025 d-01: a mãe é Domingas Dias («Diz»), e não Domingas Pires; o nome próprio do pai (Estêvão?) não se fixa.
+  - m0028 e-02: é Maria, 30/07, filha de Manuel P… e Ana Gonçalves, e não Manuel, 07/04, filho de Manuel Pires e Francisca Gonçalves; apelido do pai sob borrão.
+  - m0029 d-01: Maria, 22/09, mãe Ana Lourença; apelido do pai sob traço.
+  - m0030 e-03: numeral «uinse» (quinze? vinte?) de novembro, e não 28/12; nome próprio da mãe abreviado sob tinta.
+- **Pendentes com motivo concreto:**
+  - Santos óleos após batismo de necessidade (m0025 d-02, m0028 e-04) e remissão a assento pendente (m0025 d-03, m0028 d-03).
+  - Apelido «Ioaõ»/«Vaas» (m0028 d-02); apelido do pai inseguro (m0029 e-02, m0030 e-01).
+  - Nome e sexo sob borrão, com margem divergente (m0028 e-03); tinta transpassada (m0030 d-01, d-02).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 033 pessoas S8 iguais por fonte, +2 −4 assentos, 14 amostras, reciprocidade e carregamento duplo OK.
