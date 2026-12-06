@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **675 confirmadas e 255 pendentes**.
+O B2 tem 930 entradas: **673 confirmadas e 257 pendentes**.
 
-**Retomar nos batismos de agosto de 1730, a partir de m0016 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1731, a partir de m0020 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila») conservam-se como estão.
 
@@ -17,6 +17,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1728–1729 | m0003 e – m0008 d | 25 | 3 | 11 | 3 | 18/7 |
 | 1730, janeiro a maio | m0008 d – m0012 e | 14 | 1 | 6 | 1 | 11/3 |
 | Reposições de 1730 | m0013 e – m0016 e | 11 | 1 | 0 | 0 | 1/10 |
+| 1730, agosto a dezembro | m0016 d – m0020 e | 16 | 0 | 7 | 2 | 12/4 |
 
 ### 1728–1729
 
@@ -29,6 +30,10 @@ Neste punho o J de «Joam» tem a forma de um S alto: três mães publicadas com
 ### Reposições de 1730
 
 A visitação manda lançar os batismos que o padre Silvério, cura colado, deixou sem assento. O cura Francisco Nabais lançou-os em 24–30/06/1730, por informação dos padrinhos e testemunhas («Foi baptizado …»). O termo de m0016 esquerda foi feito em dezembro de 1733 pelo cura Manuel Pereira?. Só m0015-d-01 é do catálogo: Manuel, filho de António Martins e Maria Nunes, a 15/11/1728 («vinte e outo», lido antes 1724), agora confirmado. Os outros são de 1714–1726 e ficam pendentes, por serem anteriores ao catálogo. As hipóteses de 1729 em m0013 eram erradas (1719, 1715 e 1721). m0013-d-02 é Gaspar e não José; m0014-d-01 é Paulino e não Inácio; as mães «Ana Tabais» são Ana Nabais.
+
+### Agosto a dezembro de 1730
+
+Dos 14 confirmados anteriores só 5 estavam certos. Crianças corrigidas: Brígida (m0018-d-02, «Brizida», não «Antónida») e Bárbara (m0020-e-01, não Antónia, a 17/12 e não 13/12). Pais corrigidos: Manuel Martins Vila (m0016-d-01, não Galo, como em 1729), Manuel Gonçalves «de Cezilia» (m0018-e-01, designado pelo nome da mãe, Cecília Martins; não Rebelo) e António Nunes (m0018-d-01; Sebastião é o avô materno). Mães corrigidas: Isabel Mansa (m0017-d-02, não Isabel Maria) e Ana Martins (m0019-e-02, não Inês). Dias: 03/09 em m0017-d-02 e m0018-e-01, 03/11 em m0019-e-02. Voltam a pendentes m0017-e-01 (pai Manuel Gonçalves «Salas?», já defunto) e m0019-e-01 (mãe «Maria Palos? Galos?», a mesma dúvida de m0008-e-01). m0017-e-02 é um termo conjunto de gémeas (Ana e Maria), com santos óleos. Os batismos em casa feitos por um padre ou pela parteira com data própria (m0016-d-01, m0017-d-01, m0019-e-02) confirmam-se com essa data.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
