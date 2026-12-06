@@ -16451,13 +16451,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Teresa, filha de Manuel Fernandes Farinla/Farinha e Isabel Francisca; nove de fevereiro de 1759. O mesmo qualificativo aparece na ascendência, sem resolver a grafia.",
-      "duvidas": [
-        "Qualificativo paterno Farinla/Farinha continua incerto."
-      ],
-      "leitura_anterior": "Teresa, filho/a de Manuel Fernandes Farinla? e Isabel Francisca. Batismo em 09/02/1759. Elemento Farinla no nome paterno incerto. Menções provisórias: pai natural de Naves, mãe do Souto; avós paternos Manuel Fernandes Farinla? e Catarina Gonçalves de Naves; maternos António Martins Correia e Maria Francisca de Alfaiates; padrinhos padre Francisco solteiro? e Teresa Fernandes.",
-      "nota_revisao": "21/11/2026: Teresa, filha de Manuel Fernandes Farinla/Farinha e Isabel Francisca; nove de fevereiro de 1759. O mesmo qualificativo aparece na ascendência, sem resolver a grafia."
+      "estado": "confirmado",
+      "leitura_anterior": "Teresa, filha de Manuel Fernandes Farinla/Farinha e Isabel Francisca; nove de fevereiro de 1759. O mesmo qualificativo aparece na ascendência, sem resolver a grafia.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Teresa",
+        "sexo": "F"
+      },
+      "pai": "Manuel Fernandes Farinha",
+      "mae": "Isabel Cordeira",
+      "data_batismo": "05/02/1759",
+      "excerto": "«Aos cinco dias do mes de feve-/reiro de mil sete centos cincoenta e nove ba-/tizei solemnemente a Theresa filha legi-/tima de Manoel Fernandes Farinla natural / da Nave, e de Izabel Cordeira natural desta / freg.a do Souto [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «Theresa f.a de M.el … / Farinla, e de Izabel Cor-/deira». A mãe é Isabel Cordeira, no corpo e na margem, filha de António Martins Cordeiro; não é Isabel Francisca. O dia é «cinco», com as mesmas letras de «cincoenta» na linha seguinte; não é «nove», que é o ano. O complemento do pai é «Farinla» no corpo, na margem e no avô paterno; neste cura, «nl» é «nh»: Farinha, como em S8-B2-m0238-e-02. O pai é natural da Nave, e a naturalidade não é complemento. Avós paternos Manuel Fernandes Farinha e Catarina Gonçalves, naturais da freguesia da Nave; maternos António Martins Cordeiro e Maria Gonçalves, naturais da vila de Alfaiates; padrinhos … Fernandes «Albarte»? e Teresa Fernandes, naturais desta freguesia do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com a mãe Isabel Francisca, a 09/02/1759.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0243-e-02",
@@ -16466,12 +16472,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Ana, filha de Domingos Martins da Quimma/Quinta e Ana Martins; dezassete de fevereiro de 1759. Nome e dia legíveis, qualificativo paterno também na margem.",
+      "leitura_parcial": "Ana (margem «Anna f.a de D.os M.iz / do quimar?, e de Anna / M.iz»). Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. «Aos dezasete dias do mes de Feve-/reiro de mil sete centos cincoenta e nove batizei so-/lemnemente a Anna filla legitima de Domin-/gos Martins do quimar?, e de sua molher Anna / Martins»; avós paternos Francisco Martins e Maria Nunes; maternos Estêvão Martins e Maria Fernandes; o termo acaba no alto de m0243 direita: padrinhos Sebastião Martins e Isabel Rodrigues, todos naturais e moradores deste lugar do Souto. O nome, a mãe e a data são claros. O complemento do pai, igual no corpo e na margem, lê-se «do quimar»? ou «do guimar»?: a primeira letra pode ser «q» ou o «g» minúsculo deste cura, e não se normaliza. Publicado até 06/12/2026 como pendente («da Quimma»? ou «da Quinta»?).",
+      "leitura_anterior": "Ana, filha de Domingos Martins da Quimma/Quinta e Ana Martins; dezassete de fevereiro de 1759. Nome e dia legíveis, qualificativo paterno também na margem.",
       "duvidas": [
-        "Qualificativo paterno da Quimma/Quinta não resolvido; não normalizar pela forma usual."
+        "Complemento do pai «do quimar»? ou «do guimar»? (antes «da Quinta»?); não se normaliza."
       ],
-      "leitura_anterior": "Ana, filho/a de Domingos Martins da Quinta? e Ana Martins. Batismo em 17/02/1759. Elemento após Martins no nome paterno não seguro (da Quinta/da Quimma?). Menções provisórias: avós paternos Francisco Martins e Maria Nunes; maternos Estevão Martins e Maria Posuende?; padrinhos Sebastião Martins e Isabel Rodrigues, casados.",
-      "nota_revisao": "21/11/2026: Ana, filha de Domingos Martins da Quimma/Quinta e Ana Martins; dezassete de fevereiro de 1759. Nome e dia legíveis, qualificativo paterno também na margem."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0243-d-01",
@@ -16480,6 +16486,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria dos Ramos, batismo 15/04/1759, filho(a) de Lourenço Nunes e Ana Alves.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria dos Ramos",
@@ -16487,11 +16494,10 @@
       },
       "pai": "Lourenço Nunes",
       "mae": "Ana Alves",
-      "data_batismo": "15/04/1759",
-      "leitura_anterior": "Maria dos Ramos, filho/a de Lourenço Nunes e Ana Alves. Batismo em 15/04/1759. Menções provisórias: avós paternos Domingos Nunes e Maria Gonçalves; maternos Domingos Alves e Luísa Esteves; padrinhos Bartolomeu Martins e sua mulher Maria Nunes.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria dos Ramos; pai Lourenço Nunes; mãe Ana Alves; batismo 15/04/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "data_batismo": "14/04/1759",
+      "excerto": "«Aos catorze dias do mes de abril de / mil sete centos cincoenta e nove batizei so-/lemnemente a Maria dos Ramos filla / legitima de Lourenço Nunes, e de sua mo-/lher Anna Alvres [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «M.a dos Ramos f.a / de L.co Nunes e de / Anna Alvrez». «Alvres» é Alves. O dia é «catorze», com o «z» de haste alta deste cura («calorze»), como em S8-B2-m0241-d-02; não é «quinze». Avós paternos Domingos Nunes e Maria Gonçalves; maternos Domingos Alves («Alvres») e Luzia Esteves; padrinhos Baltasar («Baltesar») Martins e sua mulher Maria Nunes, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 a 15/04/1759.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0243-d-02",
@@ -16500,6 +16506,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "José, filho/a de Manuel Nunes e Maria Lopes. Batismo em 22/04/1759. Menções provisórias: avós paternos Afonso Vaz e Maria Nunes; maternos João Lopes e Ana Lourença; padrinhos Manuel Jorge de Gasca e Isabel Garcia, estes na continuação m0244.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
@@ -16508,10 +16515,9 @@
       "pai": "Manuel Nunes",
       "mae": "Maria Lopes",
       "data_batismo": "22/04/1759",
-      "leitura_anterior": "José, filho/a de Manuel Nunes e Maria Lopes. Batismo em 22/04/1759. Menções provisórias: avós paternos Afonso Vaz e Maria Nunes; maternos João Lopes e Ana Lourença; padrinhos Manuel Jorge de Gasca e Isabel Garcia, estes na continuação m0244.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Nunes; mãe Maria Lopes; batismo 22/04/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos vinte e dois dias do mes de abril de mil sete centos / cincoenta e nove batizei solemnemente a Joze filho le-/gitimo de Manoel Nunes, e de sua molher Maria Lopes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «Joze f.o de M.el / Nunes, e de M.a Lopes». O dia é «dois», com o «d» de laço. O termo acaba no alto de m0244 esquerda: avós paternos «… Afonso»? e Maria Nunes; maternos João Lopes e Ana Lourença; padrinhos Manuel Jorge de Páscoa («de Pascoa») e Isabel Gracia («gracia»), todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0244-e-01",
@@ -16520,6 +16526,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 06/05/1759, filho(a) de Manuel Lopes Marques e Isabel Nunes.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -16527,11 +16534,10 @@
       },
       "pai": "Manuel Lopes Marques",
       "mae": "Isabel Nunes",
-      "data_batismo": "06/05/1759",
-      "leitura_anterior": "Manuel, filho/a de Manuel Lopes Marques e Isabel Nunes. Batismo em 06/05/1759. Menções provisórias: avós paternos Manuel Lopes e Isabel Marques; maternos Manuel Nunes e Maria Antunes; padrinhos Manuel Nunes e Isabel Pires.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lopes Marques; mãe Isabel Nunes; batismo 06/05/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "data_batismo": "02/05/1759",
+      "excerto": "«Aos dois dias do mes de maio de mil / sete centos cincoenta e nove batizei solemne-/mente a Manoel filho legitimo de Ma-/noel Lopes Marques, e de sua molher Iza-/bel Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «M.el f.o de M.el Lopes / Marques, e de Izabel / Nunes». O dia é «dois», com o «d» de laço; não é «Seis», que tem o «S» longo descendente. Avós paternos Manuel Lopes e Isabel Marques; maternos Manuel Nunes e Maria Nunes; padrinhos Manuel Nunes e Isabel «Dias»?, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 a 06/05/1759.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0244-e-02",
@@ -16540,18 +16546,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Pedro, batismo 09/05/1759, filho(a) de João Garcia de Carvalho e Maria Afonso.",
       "duvidas": [],
       "crianca": {
         "nome": "Pedro",
         "sexo": "M"
       },
-      "pai": "João Garcia de Carvalho",
-      "mae": "Maria Afonso",
+      "pai": "João Gracia de Carvalho",
+      "mae": "Maria André",
       "data_batismo": "09/05/1759",
-      "leitura_anterior": "Pedro, filho/a de João Garcia de Carvalho e Maria Afonso. Batismo em 09/05/1759. Menções provisórias: avós paternos Bernardo de Carvalho e Catarina Garcia; maternos André Afonso e Catarina Mansa; padrinhos Manuel Pereira e Helena Fernandes, à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Pedro; pai João Garcia de Carvalho; mãe Maria Afonso; batismo 09/05/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos nove dias do mes de maio de mil / sete centos cincoenta e nove batizei solem-/nemente a Pedro filho legitimo de João gra-/cia de Carvalho, e de sua molher Maria An-/dre [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «Pedro f.o de João gracia / de Carv.o e de M.a An-/dre». A mãe é Maria André, no corpo e na margem («An-/dre»), filha de André Afonso; não é Maria Afonso. O pai é João Gracia de Carvalho («gracia», com o «g» minúsculo deste cura), não Garcia. O termo acaba no alto de m0244 direita: avós paternos Bernardo de Carvalho e Catarina Gracia; maternos André Afonso e Catarina Mansa; padrinhos Manuel Pereira e Helena Fernandes, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com os pais João Garcia de Carvalho e Maria Afonso.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0244-d-01",
@@ -16560,6 +16566,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 20/06/1759, filho(a) de José Gonçalves e Maria Nabais.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
@@ -16567,11 +16574,10 @@
       },
       "pai": "José Gonçalves",
       "mae": "Maria Nabais",
-      "data_batismo": "20/06/1759",
-      "leitura_anterior": "Maria, filho/a de José Gonçalves e Maria Nabais. Batismo em 20/06/1759. Menções provisórias: avós paternos Manuel Gonçalves e Maria Martins; maternos Manuel Nabais e Maria Nabais; padrinhos Domingos Pereira e Ana Nabais.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves; mãe Maria Nabais; batismo 20/06/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "data_batismo": "20/05/1759",
+      "excerto": "«Aos vinte dias do mes de maio de mil sete centos / cincoenta e nove batizei solemnemente a / Maria fil… legitim… de Joze gonçalves, e de sua / molher Maria Nabais, nepta paterna [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «M.a f.a de Joze / g.lz e de M.a Na-/bais»; «gonçalves» está por extenso no corpo. O mês é «maio», escrito por extenso («de maio»), não junho. A terminação de «fil… legitim…» é ambígua, mas o nome é Maria e o corpo diz «nepta paterna», como a margem diz «f.a». Avós paternos Manuel Gonçalves e Maria Mendes; maternos Manuel Nabais e Maria Nabais; padrinhos Domingos Nunes e Ana Nabais, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 a 20/06/1759.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0244-d-02",
@@ -16580,12 +16586,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Quinze de julho de 1759; a continuação m0245 esquerda diz Maria, filha de João Luís e Maria Nunes, enquanto a margem diz Luísa.",
+      "leitura_parcial": "Luísa ou Maria (margem «Luiza f.a de João Luis / e de M.a Nunes»). Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. «Aos quinze dias do mes de Jullo / de mil sete centos cincoenta e no-/ve batizei solemnemente a» [m0245 esquerda] «Maria filha legitima de João Luis, e de sua mo-/lher Maria Nunes»; avós paternos António Luís e Maria Jorge; maternos Francisco Gonçalves «de Antam»? e Maria Nunes; padrinhos José de Páscoa Esteves e Isabel Marques, todos naturais e moradores deste lugar do Souto. Os pais e a data (15/07/1759) são claros. A margem chama-lhe «Luiza» e o corpo, na continuação de m0245 esquerda, «Maria», sem emenda nem «digo» que resolva. Publicado até 06/12/2026 como pendente pela mesma divergência.",
+      "leitura_anterior": "Quinze de julho de 1759; a continuação m0245 esquerda diz Maria, filha de João Luís e Maria Nunes, enquanto a margem diz Luísa.",
       "duvidas": [
-        "Divergência de nome entre margem e corpo, sem emenda que resolva; manter uma entrada pendente."
+        "Nome da criança: «Luiza» na margem e «Maria» no corpo, sem emenda."
       ],
-      "leitura_anterior": "Luísa, filho/a de João Luís e Maria Nunes. Batismo em 15/07/1759. Abertura no rodapé, corpo por conferir na continuação m0245; nomes parentais lidos na margem.",
-      "nota_revisao": "21/11/2026: Quinze de julho de 1759; a continuação m0245 esquerda diz Maria, filha de João Luís e Maria Nunes, enquanto a margem diz Luísa."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0245-e-01",
@@ -16594,6 +16600,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Luís, filho/a de António Gonçalves e Maria Martins. Batismo em 25/07/1759. Leitura adicional provisória: avós paternos Manuel Gonçalves e Catarina Mendes; maternos António Martins e Josefa Ferreira; padrinhos Manuel Martins solteiro e Mariana Martins solteira, naturais e moradores do Souto.",
       "duvidas": [],
       "crianca": {
         "nome": "Luís",
@@ -16602,10 +16609,9 @@
       "pai": "António Gonçalves",
       "mae": "Maria Martins",
       "data_batismo": "25/07/1759",
-      "leitura_anterior": "Luís, filho/a de António Gonçalves e Maria Martins. Batismo em 25/07/1759. Leitura adicional provisória: avós paternos Manuel Gonçalves e Catarina Mendes; maternos António Martins e Josefa Ferreira; padrinhos Manuel Martins solteiro e Mariana Martins solteira, naturais e moradores do Souto.",
-      "excerto": "Leitura normalizada dos campos essenciais: Luís; pai António Gonçalves; mãe Maria Martins; batismo 25/07/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos vinte e cinco dias do mes de Ju-/lho de mil sete centos cincoenta e nove / batizei solemnemente a Luis filho / legitimo de Antonio gonçalves, e de / sua molher Maria Martins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «Luis f.o de Ant.o g.lz / e de M.a M.iz»; «gonçalves» e «Martins» estão por extenso no corpo. O mês é «Ju-/lho»: a linha seguinte começa pelo «l» alto, sem o «n» de «Junlo». Avós paternos Manuel Gonçalves e Catarina Mendes; maternos António Martins e Josefa «Pinteira»?; padrinhos Manuel Martins, solteiro, e Mariana Martins, solteira, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0245-d-01",
@@ -16614,6 +16620,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Maria, filho/a de Martinho Martins e Isabel Nunes. Batismo em 26/07/1759. Leitura adicional provisória: avós paternos Domingos Martins Grala (?) e Mariana Lopes; maternos João Nunes Alfaiate e Catarina Nunes; padrinhos João Fernandes Rico e Bárbara Gonçalves.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
@@ -16622,10 +16629,9 @@
       "pai": "Martinho Martins",
       "mae": "Isabel Nunes",
       "data_batismo": "26/07/1759",
-      "leitura_anterior": "Maria, filho/a de Martinho Martins e Isabel Nunes. Batismo em 26/07/1759. Leitura adicional provisória: avós paternos Domingos Martins Grala (?) e Mariana Lopes; maternos João Nunes Alfaiate e Catarina Nunes; padrinhos João Fernandes Rico e Bárbara Gonçalves.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Martinho Martins; mãe Isabel Nunes; batismo 26/07/1759.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos vinte e Seis dias do mes de Jullo / de mil sete centos cincoenta e nove batizei / solemnemente a Maria filla legitima de / Martinho Martins, e de sua molher Izabel / Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. Margem «M.a f.a de Martinho / Martins, e de Izabel / Nunes». O dia é «Seis», com o «S» longo descendente. Avós paternos Domingos Martins «gra-/clo»? e Mariana Lopes; maternos João Nunes «Alferes»? e Catarina Nunes; padrinhos João Fernandes Ruço («Ruço») e Bárbara Gonçalves, todos naturais e moradores deste lugar do Souto. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0245-d-02",
@@ -16634,12 +16640,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "José, filho de Manuel Fernandes com qualificativo que parece da Igreja, antes lido da Várzea/Guarda, e Inácia Gonçalves; cinco de agosto de 1759. Pai e qualificativo repetidos na ascendência.",
+      "leitura_parcial": "José (margem «Joze f.o de M.el Fr.z da Igra-/cia? e de Ignacia g.lz»). Punho do cura que assina «Cura Hippolito Tavares»?; a margem traz o nome e a filiação, sem número. «Aos cinco dias do mes de Julho digo de agosto / de mil sete centos cincoenta e nove batizei solemne-/mente a Joze filho legitimo de Manoel Fernan-/des da Igracia?, e de sua molher Ignacia gonçal-/ves»; avós paternos Manuel Fernandes «da Cal-/va»? e Maria Nabais; maternos Manuel Gonçalves e Ana Gonçalves; padrinhos Nicolau Martins e Maria Nunes, todos naturais e moradores deste lugar do Souto. O nome, a mãe e a data são claros: o «digo» corrige o mês para agosto (05/08/1759). O complemento do pai, no corpo e na margem, lê-se «da Igracia»? ou «da Igreja»?, e não se repete no avô paterno, que tem outro («da Cal-/va»?). Publicado até 06/12/2026 como pendente pelo mesmo complemento.",
+      "leitura_anterior": "José, filho de Manuel Fernandes com qualificativo que parece da Igreja, antes lido da Várzea/Guarda, e Inácia Gonçalves; cinco de agosto de 1759. Pai e qualificativo repetidos na ascendência.",
       "duvidas": [
-        "Qualificativo paterno ainda inseguro: nova alternativa da Igreja, sem escolher pela repetição ou pela base."
+        "Complemento do pai «da Igracia»? ou «da Igreja»? (antes «da Várzea»?); o avô paterno tem outro complemento."
       ],
-      "leitura_anterior": "José, filho/a de Manuel Fernandes da Várzea (?) e Inácia Gonçalves. Batismo em 05/08/1759. O apelido/complemento paterno não está seguro: hipótese inicial da Várzea, parece também da Guarda; conservar pendente. Avós paternos Manuel Fernandes da Cal... (?) e Maria Nabais; maternos Manuel Gonçalves e Ana Gonçalves; padrinhos Nicolau Martins e Maria Nunes, provisórios.",
-      "nota_revisao": "21/11/2026: José, filho de Manuel Fernandes com qualificativo que parece da Igreja, antes lido da Várzea/Guarda, e Inácia Gonçalves; cinco de agosto de 1759. Pai e qualificativo repetidos na ascendência."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0246-e-01",
@@ -46152,6 +46158,250 @@
         }
       ],
       "observacoes": "Batismos de 1758–1759 (m0240 esquerda, 1 a m0242 direita, 2; 10 assentos), da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem; tinta transpassada e manchas. Os 10 estavam confirmados: 4 foram reconfirmados, 2 corrigidos e 4 despromovidos. Corrigidos: Maria, filha de Manuel Gonçalves Balão e Ana Nabais, é de 08/11/1758 («outo»), não de 04/12; os pais de António (14/01/1759) são Manuel Jorge de Páscoa e Isabel Gracia, não «de Gasca» nem Garcia. Despromovidos: Maria, filha de Sebastião «Palos»? ou «Galos»? e Ana Jorge (05/11/1758), e Ana, filha de Manuel Lourenço Logrado e Ana Fernandes «Palos»? ou «Galos»? (16/01/1759), pelo critério da reemissão Galos/Palos; Manuel, filho de Manuel Gomes e Mariana Martins, porque o dia de novembro não se lê e não é «dezanove»; Maria, filha de Francisco Gracia e Maria Martins, porque o dia de janeiro está sob uma mancha («vinte e hum»?). Seguem-se os batismos de 1759, a partir de m0243 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0243",
+        "m0244",
+        "m0245"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1759 (m0243–m0245): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 1, corrigidos 4, despromovidos 0, reconfirmados 3, pendentes revistos 3, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0243-e-01",
+        "S8-B2-m0243-e-02",
+        "S8-B2-m0243-d-01",
+        "S8-B2-m0243-d-02",
+        "S8-B2-m0244-e-01",
+        "S8-B2-m0244-e-02",
+        "S8-B2-m0244-d-01",
+        "S8-B2-m0244-d-02",
+        "S8-B2-m0245-e-01",
+        "S8-B2-m0245-d-01",
+        "S8-B2-m0245-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0243-e-01",
+        "S8-B2-m0243-e-02",
+        "S8-B2-m0243-d-01",
+        "S8-B2-m0243-d-02",
+        "S8-B2-m0244-e-01",
+        "S8-B2-m0244-e-02",
+        "S8-B2-m0244-d-01",
+        "S8-B2-m0244-d-02",
+        "S8-B2-m0245-e-01",
+        "S8-B2-m0245-d-01",
+        "S8-B2-m0245-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B2-m0243-e-01"
+      ],
+      "corrigidos": [
+        "S8-B2-m0243-d-01",
+        "S8-B2-m0244-e-01",
+        "S8-B2-m0244-e-02",
+        "S8-B2-m0244-d-01"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0243-e-01",
+          "imagem": "m0243",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Teresa, filha de Manuel Fernandes Farinla/Farinha e Isabel Francisca; nove de fevereiro de 1759. O mesmo qualificativo aparece na ascendência, sem resolver a grafia.",
+          "duvidas": [
+            "Qualificativo paterno Farinla/Farinha continua incerto."
+          ],
+          "leitura_anterior": "Teresa, filho/a de Manuel Fernandes Farinla? e Isabel Francisca. Batismo em 09/02/1759. Elemento Farinla no nome paterno incerto. Menções provisórias: pai natural de Naves, mãe do Souto; avós paternos Manuel Fernandes Farinla? e Catarina Gonçalves de Naves; maternos António Martins Correia e Maria Francisca de Alfaiates; padrinhos padre Francisco solteiro? e Teresa Fernandes.",
+          "nota_revisao": "21/11/2026: Teresa, filha de Manuel Fernandes Farinla/Farinha e Isabel Francisca; nove de fevereiro de 1759. O mesmo qualificativo aparece na ascendência, sem resolver a grafia."
+        },
+        {
+          "id": "S8-B2-m0243-e-02",
+          "imagem": "m0243",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Ana, filha de Domingos Martins da Quimma/Quinta e Ana Martins; dezassete de fevereiro de 1759. Nome e dia legíveis, qualificativo paterno também na margem.",
+          "duvidas": [
+            "Qualificativo paterno da Quimma/Quinta não resolvido; não normalizar pela forma usual."
+          ],
+          "leitura_anterior": "Ana, filho/a de Domingos Martins da Quinta? e Ana Martins. Batismo em 17/02/1759. Elemento após Martins no nome paterno não seguro (da Quinta/da Quimma?). Menções provisórias: avós paternos Francisco Martins e Maria Nunes; maternos Estevão Martins e Maria Posuende?; padrinhos Sebastião Martins e Isabel Rodrigues, casados.",
+          "nota_revisao": "21/11/2026: Ana, filha de Domingos Martins da Quimma/Quinta e Ana Martins; dezassete de fevereiro de 1759. Nome e dia legíveis, qualificativo paterno também na margem."
+        },
+        {
+          "id": "S8-B2-m0243-d-01",
+          "imagem": "m0243",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria dos Ramos",
+            "sexo": "F"
+          },
+          "pai": "Lourenço Nunes",
+          "mae": "Ana Alves",
+          "data_batismo": "15/04/1759",
+          "leitura_anterior": "Maria dos Ramos, filho/a de Lourenço Nunes e Ana Alves. Batismo em 15/04/1759. Menções provisórias: avós paternos Domingos Nunes e Maria Gonçalves; maternos Domingos Alves e Luísa Esteves; padrinhos Bartolomeu Martins e sua mulher Maria Nunes.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria dos Ramos; pai Lourenço Nunes; mãe Ana Alves; batismo 15/04/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0243-d-02",
+          "imagem": "m0243",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel Nunes",
+          "mae": "Maria Lopes",
+          "data_batismo": "22/04/1759",
+          "leitura_anterior": "José, filho/a de Manuel Nunes e Maria Lopes. Batismo em 22/04/1759. Menções provisórias: avós paternos Afonso Vaz e Maria Nunes; maternos João Lopes e Ana Lourença; padrinhos Manuel Jorge de Gasca e Isabel Garcia, estes na continuação m0244.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Nunes; mãe Maria Lopes; batismo 22/04/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0244-e-01",
+          "imagem": "m0244",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Manuel Lopes Marques",
+          "mae": "Isabel Nunes",
+          "data_batismo": "06/05/1759",
+          "leitura_anterior": "Manuel, filho/a de Manuel Lopes Marques e Isabel Nunes. Batismo em 06/05/1759. Menções provisórias: avós paternos Manuel Lopes e Isabel Marques; maternos Manuel Nunes e Maria Antunes; padrinhos Manuel Nunes e Isabel Pires.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lopes Marques; mãe Isabel Nunes; batismo 06/05/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0244-e-02",
+          "imagem": "m0244",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Pedro",
+            "sexo": "M"
+          },
+          "pai": "João Garcia de Carvalho",
+          "mae": "Maria Afonso",
+          "data_batismo": "09/05/1759",
+          "leitura_anterior": "Pedro, filho/a de João Garcia de Carvalho e Maria Afonso. Batismo em 09/05/1759. Menções provisórias: avós paternos Bernardo de Carvalho e Catarina Garcia; maternos André Afonso e Catarina Mansa; padrinhos Manuel Pereira e Helena Fernandes, à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Pedro; pai João Garcia de Carvalho; mãe Maria Afonso; batismo 09/05/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0244-d-01",
+          "imagem": "m0244",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "José Gonçalves",
+          "mae": "Maria Nabais",
+          "data_batismo": "20/06/1759",
+          "leitura_anterior": "Maria, filho/a de José Gonçalves e Maria Nabais. Batismo em 20/06/1759. Menções provisórias: avós paternos Manuel Gonçalves e Maria Martins; maternos Manuel Nabais e Maria Nabais; padrinhos Domingos Pereira e Ana Nabais.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves; mãe Maria Nabais; batismo 20/06/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0244-d-02",
+          "imagem": "m0244",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Quinze de julho de 1759; a continuação m0245 esquerda diz Maria, filha de João Luís e Maria Nunes, enquanto a margem diz Luísa.",
+          "duvidas": [
+            "Divergência de nome entre margem e corpo, sem emenda que resolva; manter uma entrada pendente."
+          ],
+          "leitura_anterior": "Luísa, filho/a de João Luís e Maria Nunes. Batismo em 15/07/1759. Abertura no rodapé, corpo por conferir na continuação m0245; nomes parentais lidos na margem.",
+          "nota_revisao": "21/11/2026: Quinze de julho de 1759; a continuação m0245 esquerda diz Maria, filha de João Luís e Maria Nunes, enquanto a margem diz Luísa."
+        },
+        {
+          "id": "S8-B2-m0245-e-01",
+          "imagem": "m0245",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Luís",
+            "sexo": "M"
+          },
+          "pai": "António Gonçalves",
+          "mae": "Maria Martins",
+          "data_batismo": "25/07/1759",
+          "leitura_anterior": "Luís, filho/a de António Gonçalves e Maria Martins. Batismo em 25/07/1759. Leitura adicional provisória: avós paternos Manuel Gonçalves e Catarina Mendes; maternos António Martins e Josefa Ferreira; padrinhos Manuel Martins solteiro e Mariana Martins solteira, naturais e moradores do Souto.",
+          "excerto": "Leitura normalizada dos campos essenciais: Luís; pai António Gonçalves; mãe Maria Martins; batismo 25/07/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0245-d-01",
+          "imagem": "m0245",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Martinho Martins",
+          "mae": "Isabel Nunes",
+          "data_batismo": "26/07/1759",
+          "leitura_anterior": "Maria, filho/a de Martinho Martins e Isabel Nunes. Batismo em 26/07/1759. Leitura adicional provisória: avós paternos Domingos Martins Grala (?) e Mariana Lopes; maternos João Nunes Alfaiate e Catarina Nunes; padrinhos João Fernandes Rico e Bárbara Gonçalves.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Martinho Martins; mãe Isabel Nunes; batismo 26/07/1759.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0245-d-02",
+          "imagem": "m0245",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, filho de Manuel Fernandes com qualificativo que parece da Igreja, antes lido da Várzea/Guarda, e Inácia Gonçalves; cinco de agosto de 1759. Pai e qualificativo repetidos na ascendência.",
+          "duvidas": [
+            "Qualificativo paterno ainda inseguro: nova alternativa da Igreja, sem escolher pela repetição ou pela base."
+          ],
+          "leitura_anterior": "José, filho/a de Manuel Fernandes da Várzea (?) e Inácia Gonçalves. Batismo em 05/08/1759. O apelido/complemento paterno não está seguro: hipótese inicial da Várzea, parece também da Guarda; conservar pendente. Avós paternos Manuel Fernandes da Cal... (?) e Maria Nabais; maternos Manuel Gonçalves e Ana Gonçalves; padrinhos Nicolau Martins e Maria Nunes, provisórios.",
+          "nota_revisao": "21/11/2026: José, filho de Manuel Fernandes com qualificativo que parece da Igreja, antes lido da Várzea/Guarda, e Inácia Gonçalves; cinco de agosto de 1759. Pai e qualificativo repetidos na ascendência."
+        }
+      ],
+      "observacoes": "Batismos de 1759 (m0243 esquerda, 1 a m0245 direita, 2; 11 assentos), da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem; tinta transpassada. Dos 7 confirmados, 3 foram reconfirmados e 4 corrigidos; dos 4 pendentes, 1 foi promovido e 3 continuam pendentes. Corrigidos: Maria dos Ramos é de 14/04/1759 («catorze»), não de dia 15; Manuel, filho de Manuel Lopes Marques, é de 02/05/1759 («dois»), não de dia 6; os pais de Pedro (09/05/1759) são João Gracia de Carvalho e Maria André, não João Garcia de Carvalho e Maria Afonso; Maria, filha de José Gonçalves e Maria Nabais, é de 20/05/1759 («de maio»), não de junho. Promovida: Teresa, filha de Manuel Fernandes Farinha («Farinla») e Isabel Cordeira, 05/02/1759 («cinco»), e não filha de Isabel Francisca, a 09/02. Continuam pendentes m0243-e-02 (complemento do pai «do quimar»?), m0244-d-02 (Luísa na margem e Maria no corpo) e m0245-d-02 (complemento do pai «da Igracia»?). Seguem-se os batismos de 1759, a partir de m0246 esquerda, 1."
     }
   ]
 }

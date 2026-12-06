@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **583 confirmadas e 347 pendentes**.
+O B2 tem 930 entradas: **584 confirmadas e 346 pendentes**.
 
-**Retomar nos batismos de 1759, a partir de m0243 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1759, a partir de m0246 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -87,6 +87,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1758 | m0234 e – m0236 d | 11 | 1 | 3 | 0 | 10/1 |
 | 1758 | m0237 e – m0239 d | 10 | 1 | 5 | 1 | 7/3 |
 | 1758–1759 | m0240 e – m0242 d | 10 | 0 | 2 | 4 | 6/4 |
+| 1759 | m0243 e – m0245 d | 11 | 1 | 4 | 0 | 8/3 |
 
 ### 1728–1729
 
@@ -1074,6 +1075,33 @@ São despromovidos 4:
 - Manuel (m0241-e-01), filho de Manuel Gomes e Mariana Martins, novembro de 1758: o dia não se lê («vinte e dous»?) e não tem a forma de «dezanove» do termo seguinte. Estava a 19/11.
 - Ana (m0242-e-01), filha de Manuel Lourenço Logrado e Ana Fernandes «Palos»? ou «Galos»?, 16/01/1759 («dezaseis»). A inicial do complemento da mãe, na margem, no corpo e na avó, tem a forma do «P» deste cura; mesmo critério.
 - Maria (m0242-d-01), filha de Francisco Gracia («gracia», não Garcia) e Maria Martins, janeiro de 1759: uma mancha de tinta tapa o princípio do dia; lê-se «vinte e …m», que aponta para «hum» (21) e não para «cinco». Estava a 25/01.
+
+### 1759 (m0243–m0245)
+
+11 assentos, de m0243 esquerda, 1 a m0245 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 7 confirmados, ficam reconfirmados 3:
+
+- José (m0243-d-02), filho de Manuel Nunes e Maria Lopes, 22/04/1759 («dois»). Os padrinhos, no alto de m0244 esquerda, são Manuel Jorge de Páscoa e Isabel Gracia.
+- Luís (m0245-e-01), filho de António Gonçalves e Maria Martins, 25/07/1759. O mês é «Ju-/lho»: a linha seguinte começa pelo «l» alto, sem o «n» de «Junlo».
+- Maria (m0245-d-01), filha de Martinho Martins e Isabel Nunes, 26/07/1759 («Seis», com o «S» longo).
+
+São corrigidos 4:
+
+- Maria dos Ramos (m0243-d-01), filha de Lourenço Nunes e Ana Alves («Alvres»), é de 14/04/1759 («catorze», com o «z» de haste alta), não de dia 15.
+- Manuel (m0244-e-01), filho de Manuel Lopes Marques e Isabel Nunes, é de 02/05/1759 («dois», com o «d» de laço), não de dia 6.
+- Pedro (m0244-e-02), 09/05/1759: os pais são João Gracia de Carvalho («gracia») e Maria André («An-/dre» no corpo e na margem, filha de André Afonso), não João Garcia de Carvalho e Maria Afonso.
+- Maria (m0244-d-01), filha de José Gonçalves e Maria Nabais, é de 20/05/1759 («de maio», por extenso), não de junho. A terminação de «fil… legitim…» é ambígua, mas o corpo diz «nepta paterna» e a margem «f.a».
+
+Dos 4 pendentes, é promovido 1:
+
+- Teresa (m0243-e-01), filha de Manuel Fernandes Farinha («Farinla», com «nl» = «nh», no corpo, na margem e no avô) e Isabel Cordeira (no corpo e na margem, filha de António Martins Cordeiro), 05/02/1759. O dia é «cinco», com as letras de «cincoenta» na linha seguinte; o «nove» é o ano. Estava como filha de Isabel Francisca, a 09/02.
+
+Continuam pendentes 3:
+
+- Ana (m0243-e-02), filha de Domingos Martins «do quimar»? ou «do guimar»? e Ana Martins, 17/02/1759: o complemento do pai, igual no corpo e na margem, não se normaliza.
+- m0244-d-02, filha de João Luís e Maria Nunes, 15/07/1759 («Jullo»): «Luiza» na margem e «Maria» no corpo, na continuação de m0245 esquerda, sem emenda.
+- José (m0245-d-02), filho de Manuel Fernandes «da Igracia»? ou «da Igreja»? e Inácia Gonçalves, 05/08/1759 («Julho digo de agosto»). O avô paterno tem outro complemento («da Cal-/va»?).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
