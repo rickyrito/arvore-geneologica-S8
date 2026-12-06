@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1752, a partir de m0186 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1753, a partir de m0189 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -68,6 +68,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1751–1752 | m0177 e – m0179 d | 12 | 2 | 3 | 2 | 8/4 |
 | 1752 | m0180 e – m0182 d | 11 | 0 | 5 | 2 | 7/4 |
 | 1752 | m0183 e – m0185 d | 9 | 0 | 4 | 0 | 7/2 |
+| 1752–1753 | m0186 e – m0188 d | 9 | 0 | 1 | 0 | 8/1 |
 
 ### 1728–1729
 
@@ -569,6 +570,23 @@ Dos 7 confirmados anteriores, 3 ficam reconfirmados: Ana, filha de João Fernand
 Continuam pendentes Luísa (m0184-e-02, 17/09/1752), filha de José Manso e Rosa Martins, com «digo» que emenda Rosa para Luísa e o complemento do pai entre «dapoçeiro» e «dapoçeira» (o mesmo da avó materna); Isabel (m0185-d-01), filha de Francisco Lopes e Domingas Monteira, de Navas Frias, no «mesmo dia» de 08/10/1752, com o complemento do pai sem leitura segura («Doclara»?; lido da Chapa ou da Chana).
 
 O cura escreve o dez como «des» (também em m0147-d-02).
+
+### 1752–1753 (m0186–m0188)
+
+9 assentos, de m0186 esquerda, 1 a m0188 direita, 1, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 8 confirmados anteriores, 7 ficam reconfirmados:
+
+- José (m0186-e-01), filho de Nicolau Martins e Maria Alves, 11/11/1752: «onze» acaba em «e» e o «z» tem a haste alta deste cura, como em «dezasete»; Domingos (m0186-e-02), filho de Baltasar Martins e Maria Nunes, é do «mesmo dia».
+- Silvestre José (m0186-d-01), filho de José Martins Pais e Ana Nunes, 15/11/1752; padrinhos de Alfaiates.
+- Francisco (m0187-e-01), filho de Francisco Gonçalves Vigário e Guiomar Martins, 05/12/1752: o mês está escrito («Dezem-/bro») por cima de uma palavra riscada.
+- Rosa Antónia (m0187-d-01), filha de António Gonçalves e Maria Martins, 12/12/1752.
+- Isabel (m0187-d-02), filha de Manuel Gonçalves Ambrósio e Maria Martins, 25/12/1752: a margem diz «M.a esteves», o apelido da avó materna; o corpo prevalece.
+- Maria (m0188-d-01), filha de Domingos Gonçalves e Quitéria Gonçalves, 03/02/1753.
+
+É corrigida 1: Maria (m0187-e-02, 06/12/1752) é filha de António Lopes e Ana Gracia («Graçia» no corpo e na margem, como o avô materno João Gracia), não Ana Garcia.
+
+Continua pendente Maria (m0188-e-01), filha de Francisco Fernandes «Jarrela»? e Isabel Francisca, santos óleos a 25/12/1752 sem data do batismo em casa.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
