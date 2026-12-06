@@ -1,12 +1,12 @@
-# B2: revisão integral por ano, em curso
+# B2: revisão integral por ano, concluída
 
 ## Revisão integral de dezembro de 2026
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **583 confirmadas e 347 pendentes**.
+O B2 tem 930 entradas: **582 confirmadas e 348 pendentes**.
 
-**Retomar nos batismos de 1759, a partir de m0249 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Revisão integral concluída em 06/12/2026, no último batismo (m0251 esquerda, 1); o verso de m0251 traz o termo de encerramento. Segue-se o B3 (`docs/RETOMAR_B3.md`).** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -89,6 +89,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1758–1759 | m0240 e – m0242 d | 10 | 0 | 2 | 4 | 6/4 |
 | 1759 | m0243 e – m0245 d | 11 | 1 | 4 | 0 | 8/3 |
 | 1759 | m0246 e – m0248 d | 11 | 0 | 1 | 1 | 9/2 |
+| 1759 | m0249 e – m0251 e | 8 | 0 | 2 | 1 | 4/4 |
 
 ### 1728–1729
 
@@ -1130,6 +1131,30 @@ Dos 10 confirmados, ficam reconfirmados 8:
 Continua pendente 1:
 
 - José (m0248-d-02), filho de José Martins «Pois»?, «Bois»? ou «Gois»? e Ana Nunes, setembro de 1759 («doze»?): o complemento do pai, igual no corpo, na margem e no avô, tem uma inicial de laço ambígua; não se lê «Barris» e não se infere por outros termos. O termo acaba no alto de m0249 esquerda.
+
+### 1759 (m0249–m0251)
+
+8 assentos, de m0249 esquerda, 1 a m0251 esquerda, 1, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. As últimas folhas estão rasgadas. Em m0251 direita está o termo de encerramento do livro («Tem este Livro duzentas e sincoenta meyas folhas…»).
+
+Dos 5 confirmados, ficam reconfirmados 2:
+
+- Vitória (m0249-d-02), filha de Brás Luís e Catarina Martins, 05/10/1759 («cinco»).
+- Isabel (m0251-e-01), filha de Domingos Dias e Maria Nunes, 05/11/1759 («noven-/bro»). É o último batismo do livro.
+
+São corrigidos 2:
+
+- Maria (m0249-d-01), filha de Manuel Martins e Luzia Martins («Luzia», com o «z» antes do «i»; não Lúcia), é de 21/09/1759 («vinte e hum», com o «h» de laço), não de dia 22.
+- Afonso (m0250-e-02), filho de João Luís Nabais e Guiomar («guimar») Martins, 20/10/1759: o nome é Afonso no corpo («a Afon-/so») e na margem, não António.
+
+É despromovido 1:
+
+- Miguel José (m0250-d-01), filho de Francisco Fernandes Claro («Claro» no corpo e na margem, não Chaves) e Maria Gonçalves, outubro de 1759: a tinta transpassada cruza o dia, que não tem as letras de «cinco» nem as de «hum» dos termos vizinhos. Estava a 25/10.
+
+Continuam pendentes 3:
+
+- José (m0249-e-01), filho de Estêvão Carvalho e Isabel Afonso, setembro de 1759: uma mancha tapa as letras antes de «nove»; não se exclui «dezanove».
+- Maria Teresa (m0250-e-01), filha de Domingos Gonçalves de Oliveira («de oliveira», no corpo, na margem e no avô; natural de Alfaiates) e Brízida «Palos»? ou «Galos»?, 07/10/1759: critério da reemissão Galos/Palos.
+- Simão Luís? (m0250-d-02), filho de Domingos Gonçalves «Lucas»? e Maria Martins (na continuação de m0251 esquerda; não Maria Lourença), batizado pelo padre Francisco Nabais a 29 de um mês rasgado de 1759.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
