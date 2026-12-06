@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **358 confirmadas e 95 pendentes**.
+O B3 tem 453 entradas: **354 confirmadas e 99 pendentes**.
 
-**Retomar em m0017 esquerda, 1 (próximo lote: m0017–m0019).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0020 esquerda, 1 (próximo lote: m0020–m0022).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -19,6 +19,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1786 | m0008 e – m0010 d | 12 | 0 | 5 | 1 | 9/3 |
 | 1786–1787 | m0011 e – m0013 d | 12 | 0 | 2 | 3 | 8/4 |
 | 1787 | m0014 e – m0016 d | 12 | 0 | 3 | 2 | 7/5 |
+| 1787 | m0017 e – m0019 d | 12 | 0 | 5 | 4 | 7/5 |
 
 ### 1786 (m0002–m0004)
 
@@ -161,6 +162,36 @@ Continuam pendentes 3:
 - Angélica (m0016-e-01), filha de Luísa de Proença (não Luísa Sobrinha) e de pai incógnito, 28/03/1787; avós maternos Luís Francisco e Isabel Esteves, de Penamacor.
 
 Ligações anotadas, sem fusão: os avós maternos de m0014-d-02 (João Luís e Maria Nunes) têm os nomes dos de m0013-e-01; os padrinhos de m0016-d-01 e m0016-d-02 são os mesmos (António «M.iz» do Gurriel e Luísa Robala).
+
+### 1787 (m0017–m0019)
+
+12 assentos, de m0017 esquerda, 1 a m0019 direita, 2, todos da letra do cura José Baptista Dias. Dois termos estão fora de ordem ou com o ano trocado: a Maria de 12/06 vem depois dos de 27 e 29/07; o Manuel de 21/07 tem o ano escrito «oitenta e hum».
+
+Ficam reconfirmados 2:
+
+- Manuel (m0018-e-02), filho de Manuel Lopes de Amaral e Maria Garcia («Gracia»), 29/07/1787.
+- Manuel (m0019-d-01), filho de José Lourenço («Lourenso») Logrado e Maria Nabais, 02/09/1787.
+
+São corrigidos 5:
+
+- Antónia (m0017-e-02), filha de António Soares, de Vale de Espinho, e Rosária Correia (margem «Rozaria / Correia»), não Rosária Gonçalves Correia, 20/06/1787.
+- Ana (m0017-d-01), filha de Modesto (não «Maduro») Nunes, no segundo casamento, e Maria Dias, 17/07/1787 («Julho»), não 17/06.
+- Alexandre (m0018-e-01), filho de Manuel Garcia e Maria «Gon.ces» (por extenso na avó materna), 27/07/1787 («vinte e Sete … Julho»), não 23/06.
+- Maria (m0018-d-01), filha de Manuel Martins e Doroteia («Dorothea») Pires, não Ana Pires, 12/06/1787 («dore» = doze), não 11; termo fora de ordem.
+- José (m0019-d-02), filho de Manuel Martins Gurriel (não Daniel) e Isabel Lopes (não Pires), 02/09/1787, «No mesmo dia» de m0019-d-01.
+
+São despromovidos 4, todos com «Gonçalves» só abreviado («Gon.ces»):
+
+- José (m0017-e-01), filho de Manuel Luís Nabais e Maria «Gon.ces», 11/06/1787; a margem parece dar à mãe «Nabais».
+- Manuel (m0017-d-02), filho de Manuel Vaz «Brito»? e Isabel «Gon.ces», 21/07: o ano escrito é «oitenta e hum» (1781). Estava a 21/06/1789.
+- José (m0018-d-02), filho de José Luís, já defunto, e Catarina «Gon.ces», 10/08/1787.
+- Isabel (m0019-e-02), filha de José Dias e Maria «Gon.ces», 22/08/1787.
+
+Continua pendente 1:
+
+- Bernarda (m0019-e-01), filha de Manuel «F.z» de Marcos (não Manuel Gonçalves de Marcos) e Ana Nunes, 21/08, com o ano escrito «oitenta, e quatro» (1784).
+
+Ligações anotadas, sem fusão: os avós paternos de m0019-d-02 (Manuel Martins Gurriel e Luzia Martins) têm os nomes dos de m0013-e-01; o padrinho de m0018-d-02 é um José Martins «da Lu…ia», com a mulher Maria Nunes.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
