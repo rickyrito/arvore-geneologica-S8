@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **671 confirmadas e 259 pendentes**.
+O B2 tem 930 entradas: **672 confirmadas e 258 pendentes**.
 
-**Retomar nos batismos de 1736, a partir de m0048 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1737, a partir de m0052 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -24,6 +24,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1733 | m0032 d – m0038 d | 22 | 1 | 11 | 2 | 17/5 |
 | 1734 | m0039 e – m0043 e | 12 | 0 | 8 | 1 | 10/2 |
 | 1735 | m0043 e – m0047 d | 17 | 3 | 2 | 2 | 7/10 |
+| 1736 | m0048 e – m0051 d | 14 | 3 | 3 | 2 | 7/7 |
 
 ### 1728–1729
 
@@ -64,6 +65,10 @@ Todos os termos vêm depois do visto de visita de 31/05/1734. Dos 11 confirmados
 ### 1735
 
 Dos 6 confirmados anteriores, 2 estavam certos (m0046-e-01 e m0047-d-02). Corrigidos: Manuel, filho de André Martins e Maria Nunes, e não de Pedro Martins e Maria Antunes (m0045-e-01, «delouto», 18/08); Manuel, filho de Manuel Nunes («Nuny», lido Antunes) e Ana Martins (m0047-e-02), com os avós de m0041-e-02, onde a mãe se chama Ana Gonçalves; sem fusão. Promovidos: José, filho de José Vaz e Helena Antunes, a 10/09/1735 (m0046-d-01; lido 1725, com o pai José Antunes e a mãe Inês Antunes); Manuel, filho de Domingos Nunes e Ana Martins, batizado em casa pelo cura a 06/09/1735 (m0047-e-01; lido Domingos Antunes, 03/09); Francisco, filho de Francisco Nunes Sapateiro e Catarina Antunes, batizado em casa pelo cura a 10/09/1735 (m0047-d-01; lido Francisco Antunes). Nos dois batismos em casa a data vem logo a seguir ao batismo, antes de «e lhe pus os santos oleos». Voltam a pendente Manuel, filho de Francisco Rodrigues «de Belo?» e Teodora Nunes (m0044-e-02; lido Manuel Rodrigues Belo e Páscoa Antunes), e Francisco, filho de João Martins Pais (m0045-d-01), com a palavra do ano sobrescrita. Isabel, filha de Manuel Gonçalves Seixas e Maria Teixeira (m0045-d-02), tem o ano escrito 1736 entre termos de agosto de 1735 e fica pendente. Ficam ainda pendentes: m0043-e-02 e m0046-e-02 (filhas de Francisco Martins Sarzeiro?; em m0046-e-02 só o nascimento, 02/09/1735, está datado), m0043-d-01 (tinta esbatida), m0044-e-01 e m0044-d-01 (apelido da mãe), m0044-d-02 (dia emendado, abril fora de sequência) e m0045-e-02 (batismo em casa sem data; nascimento a 23/08/1735).
+
+### 1736
+
+No alto de m0048 direita está o visto de visita de 25/04/1736; m0050 e m0051 são páginas rasgadas. Dos 6 confirmados anteriores, só m0048-d-01 estava certo (o avô materno lê-se Lourenço, não Carvalho). Corrigidos: Maria, filha de Manuel Marques e Ana Lopes, batizada em casa pelo cura a 28/07 («vinte outo») e não a 24/07 (m0051-e-01); Cecília, filha de Francisco Domingues e Maria Nunes («Nuny»), a 27/10 e não a 27/01, com a mãe lida Maria Antunes (m0051-d-01); e em m0050-d-01 (Manuel, filho de Francisco Dias, batizado em casa a 20/07) e m0051-e-01 retiraram-se as datas de nascimento 10/07 e 05/07/1736, que os assentos não têm: só há a data do batismo em casa e a dos santos óleos (05/08/1736). Promovidos: Francisco, filho de António Martins e Maria Martins, a 28/04/1736 (m0048-d-02; o dia lê-se no fundo da página); Maria, filha de Manuel Martins e Isabel Gonçalves, a 04/05/1736 («coatro», m0049-e-02); Cecília («Cecila»), filha de Manuel Nunes Sapateiro e Maria Paulos, a 27/10/1736 (m0051-d-02; lida Isabel, filha de Manuel Antunes Sapateiro e Maria Quelhas). Voltam a pendente Maria, filha de Manuel de Figueira? e Ana Gonçalves (m0048-e-01; o batismo é de 20/01 e não de 20/03, mas o apelido do pai não se lê com segurança) e João, filho de Manuel Martins «Boim?» (m0051-e-02; lido Boina). Ficam ainda pendentes: m0048-e-02 (filha de Sebastião Afonso e Maria Esteves, 20/01/1736; nome coberto por mancha), m0049-e-01 (nome próprio do pai abreviado), m0049-d-01 (dia «dele?» e mãe Maria Martins «de Amaral?»), m0050-e-01 (Ângela?, filha de Manuel Gonçalves Seixas e Maria Teixeira, 05/08/1736: o casal de m0045-d-02, cujo ano escrito 1736 fica assim em dúvida) e m0050-e-02 (Maria, filha de João Rodrigues «Penela?», 05/08/1736; o casal de m0034-d-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
