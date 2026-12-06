@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **363 confirmadas e 90 pendentes**.
+O B3 tem 453 entradas: **360 confirmadas e 93 pendentes**.
 
-**Retomar em m0011 esquerda, 1 (próximo lote: m0011–m0013).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0014 esquerda, 1 (próximo lote: m0014–m0016).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -17,6 +17,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1786 | m0002 d – m0004 d | 10 | 0 | 1 | 3 | 2/8 |
 | 1786 | m0005 e – m0007 d | 11 | 2 | 4 | 3 | 7/4 |
 | 1786 | m0008 e – m0010 d | 12 | 0 | 5 | 1 | 9/3 |
+| 1786–1787 | m0011 e – m0013 d | 12 | 0 | 2 | 3 | 8/4 |
 
 ### 1786 (m0002–m0004)
 
@@ -101,6 +102,34 @@ Continuam pendentes 2:
 
 - Bernarda (m0008-d-02), filha de Eusébio Monteiro e Maria Nunes Viegas: só os santos óleos (10/09/1786); o batismo de necessidade em casa não tem data.
 - Isabel (m0009-d-02), filha de Manuel João «da Con.ce»?, dos Colimos, e Maria «Gon.ces», 23/09/1786 («vinte e tres»), não 21.
+
+### 1786–1787 (m0011–m0013)
+
+12 assentos, de m0011 esquerda, 1 a m0013 direita, 2, todos da letra do cura José Baptista Dias.
+
+Ficam reconfirmados 6:
+
+- Joaquim (m0011-e-02), filho de Estêvão Gonçalves Delgado («Gon-/calves Delegado» no corpo) e Feliciana Antunes, naturais de Caria, bispado da Guarda, 29/10/1786. O padrinho é o padre Bernardo Martins, não Lourenço.
+- José (m0011-d-02), filho de Manuel Nunes e Rita Martins, 17/11/1786.
+- Manuel (m0012-e-02), filho de Pedro Garcia («Gracia») e Luísa Jorge («Luira»), 20/11/1786.
+- Bárbara (m0012-d-01), filha de António Fernandes e Vitória Luís, 07/12/1786.
+- Maria (m0012-d-02), filha de Manuel Robalo e Maria Fernandes, 19/12/1786.
+- Gabriel (m0013-d-01), filho de José Gonçalves de Matos e Catarina Lourença, 07/12/1786: «Gon.ces» no pai, mas «Gon-/calves» por extenso na avó materna; o termo está fora de ordem, depois dos de 23 e 27/12.
+
+São corrigidos 2:
+
+- José (m0011-e-01), filho de Manuel Vaz (não Manuel Dias) e Maria Ramos, 25/10/1786 («vinte e cinco»), não 26.
+- José (m0013-d-02), filho de José Nunes de Marcos e Maria Fernandes, 14/01/1787 («quatorze»), não 15. A margem dá ao pai «F.rz»; o corpo e o avô paterno dizem «Nunes de Marcos».
+
+São despromovidos 3:
+
+- Maria (m0011-d-01), filha de Manuel Nunes e Luísa («Luiza» no corpo; não Lúcia) Garcia, 01/11/1786: a margem tem uma palavra riscada antes de «M.a» e outro traçado para o nome da mãe.
+- José (m0013-e-01), filho de José Martins «da Lu…ia» e «Lu…ia» Nunes, 23/12/1786: «neto paterno de digo filho de M.el Nunes» não deixa leitura final; Luzia ou Lúcia por decidir.
+- Luísa? (m0013-e-02), filha de Manuel Nabais e Catarina Nunes, 27/12/1786: o nome acaba em «-za», mas um traço como «c» entre «Lu» e o «z» não exclui «Lucia». Estava como Lúcia.
+
+Continua pendente 1:
+
+- Manuel (m0012-e-01), filho de Pascoal Pires (não Manuel Pires) e Ana Pereira: só os santos óleos (17/11/1786); o batismo de necessidade em casa não tem data.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
