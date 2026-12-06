@@ -4,18 +4,19 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **674 confirmadas e 256 pendentes**.
+O B2 tem 930 entradas: **675 confirmadas e 255 pendentes**.
 
-**Retomar nas reposições de m0013 esquerda, 1 a m0016 esquerda, 1** (batismos de 1714–1727 lançados depois da visitação de 23/07/1730), e depois nos batismos de agosto de 1730, a partir de m0016 direita, 1. Os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de agosto de 1730, a partir de m0016 direita, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila») conservam-se como estão.
 
-Escrivães: o vigário Silvestre Pereira de Carvalho até m0005; o padre cura Francisco Nabais a partir de m0006. Neste último punho o V de «vinte» parece um f, e o N de «Nabais» tem um traço que o aproxima de um Ꞩ. Os assentos são longos, com avós e padrinhos, que não criam ligações.
+Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está por extenso em m0016 esquerda); o padre cura Francisco Nabais a partir de m0006. Neste último punho o V de «vinte» parece um f, e o N de «Nabais» tem um traço que o aproxima de um Ꞩ. Os assentos são longos, com avós e padrinhos, que não criam ligações.
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1728–1729 | m0003 e – m0008 d | 25 | 3 | 11 | 3 | 18/7 |
 | 1730, janeiro a maio | m0008 d – m0012 e | 14 | 1 | 6 | 1 | 11/3 |
+| Reposições de 1730 | m0013 e – m0016 e | 11 | 1 | 0 | 0 | 1/10 |
 
 ### 1728–1729
 
@@ -24,6 +25,10 @@ Dos 18 confirmados anteriores só 4 estavam certos. Corrigidos: pais (João Pais
 ### Janeiro a maio de 1730
 
 Neste punho o J de «Joam» tem a forma de um S alto: três mães publicadas como «Simão» são Maria João (m0008-d-02 e m0011-e-01) e Catarina João (m0009-e-01). Em m0009-e-02 a mãe é Catarina João, não Vaz, que é o padre que batizou. Pais corrigidos: António Lourenço (m0009-e-01, não Francisco), Francisco Vaz (m0011-e-02, «Fran.co», não o avô António Vaz) e João Martins Caçador (m0010-d-01, não «Cacabo», e a 26/03, não 06/03). Promovido m0009-d-02 (Manuel Martins Pais, como o avô; não «Gago»). Volta a pendente m0010-e-01: a mãe é Isabel Nabais e o pai Manuel Martins com um complemento inseguro («Zobra?»). Continuam pendentes m0010-e-02 (mãe «Maria Martins de Amaral?») e m0012-e-01 (25/05/1730, não 23/05; pai João Gonçalves «Viguário?», mãe «Maria Fran.ca»). Em m0011-d-01 o corpo corrige a mãe por «digo» para Maria Gracia. A visitação de 23/07/1730 ocupa o resto de m0012.
+
+### Reposições de 1730
+
+A visitação manda lançar os batismos que o padre Silvério, cura colado, deixou sem assento. O cura Francisco Nabais lançou-os em 24–30/06/1730, por informação dos padrinhos e testemunhas («Foi baptizado …»). O termo de m0016 esquerda foi feito em dezembro de 1733 pelo cura Manuel Pereira?. Só m0015-d-01 é do catálogo: Manuel, filho de António Martins e Maria Nunes, a 15/11/1728 («vinte e outo», lido antes 1724), agora confirmado. Os outros são de 1714–1726 e ficam pendentes, por serem anteriores ao catálogo. As hipóteses de 1729 em m0013 eram erradas (1719, 1715 e 1721). m0013-d-02 é Gaspar e não José; m0014-d-01 é Paulino e não Inácio; as mães «Ana Tabais» são Ana Nabais.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
