@@ -7171,19 +7171,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Diogo",
-        "sexo": "M"
-      },
-      "pai": "André Martins",
-      "mae": "Maria Mendes",
-      "data_batismo": "28/08/1744",
-      "leitura_anterior": "Diogo, filho de André Martins e Maria Mendes, segundo matrimónio de ambos. Batismo aparentemente em 28 de agosto de 1744. Avós paternos Domingos Martins e Isabel Gonçalves; maternos António Mendes e Maria Nunes. Padrinhos Domingos Martins e Isabel Martins, provisórios; continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Diogo; pai André Martins; mãe Maria Mendes; batismo 28/08/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Diogo (margem «Diogo f.o de Diogo martins e Maria mendes»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos vinte coutto dias do mes de agosto da era de mil e septe centos e quarenta e quatro annos em esta Igreja de Nossa Senhora da Conceiçam do lugar do Souto Sima Coa Bispado de Lamego Eu o Padre Francisco Nabais Cura deste mesmo lugar baptizei solemnemente e pus os santos oleos a Diogo filho de» (o termo acaba em m0107 direita) «Diogo martins e de sua molher Maria mendes ambos deste lugar do Souto e he do primeiro matrimonio de entre ambos»; avós paternos Domingos Martins e Isabel Gonçalves; maternos António Mendes e Maria Nunes, todos do Souto; padrinhos Domingos Martins, do lugar …?, que assina de cruz, e sua filha Isabel Martins. «coutto» (quatro? oito?), sem leitura segura: «Coatro» é 4 noutros termos deste punho (S8-B2-m0108-d-01, S8-B2-m0109-e-01). Publicado até 06/12/2026 como confirmado, filho de André Martins, a 28/08/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Diogo, batismo 28/08/1744, filho(a) de André Martins e Maria Mendes.",
+      "duvidas": [
+        "Numeral do dia sem leitura segura («vinte coutto»: 24? 28?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0107-d-01",
@@ -7191,19 +7185,15 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Catarina",
-        "sexo": "F"
-      },
-      "pai": "Francisco Antunes",
-      "mae": "Isabel Nabais",
-      "data_batismo": "24/08/1744",
-      "leitura_anterior": "Catarina, filha de Francisco Antunes e Isabel Nabais, natural de Vale de Espinho. Batismo aparentemente em 24 de agosto de 1744. Avós paternos Domingos Antunes e Ana Martins; avós maternos na continuação em m0108 esquerda.",
-      "excerto": "Leitura normalizada dos campos essenciais: Catarina; pai Francisco Antunes; mãe Isabel Nabais; batismo 24/08/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Catarina (margem «Cat.na f.a de Fran.co Antunes e Izabel Nabais»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos vinte coutto dias do mes de Agosto da era de mil e septe centos e quarenta e quatro annos em esta Freguezia de Nossa Senhora da Conceiçam do lugar do Souto Sima Coa Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto fiz os exorcismos e pus os santos oleos por ser baptizada em caza a Catherina filha de Fr.co? Nunes» (assim no corpo; a margem dá Antunes) «e de sua molher Izabel Nabais natural do lugar de Valdespinho»; avós paternos Domingos Nunes e Ana Martins, naturais do Souto; o termo acaba em m0108 esquerda: maternos Francisco Dias e Maria Nabais, do lugar de Valdespinho; estava presente o padre Manuel …? Esteves?, que a batizou e assina; «he do segundo matrimonio da parte delle». «coutto» (quatro? oito?), sem leitura segura: «Coatro» é 4 noutros termos deste punho (S8-B2-m0108-d-01, S8-B2-m0109-e-01). Publicado até 06/12/2026 como confirmado, filha de Francisco Antunes, a 24/08/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Catarina, batismo 24/08/1744, filho(a) de Francisco Antunes e Isabel Nabais.",
+      "duvidas": [
+        "Santos óleos depois de batismo em casa, sem a data deste.",
+        "Numeral do dia sem leitura segura («vinte coutto»: 24? 28?).",
+        "Apelido do pai: o corpo dá Nunes e a margem Antunes."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0108-e-01",
@@ -7212,18 +7202,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Isabel, batismo 31/08/1744, filho(a) de João Pires e Brígida Fernandes.",
       "duvidas": [],
       "crianca": {
         "nome": "Isabel",
         "sexo": "F"
       },
-      "pai": "João Pires",
-      "mae": "Brígida Fernandes",
+      "pai": "Diogo Pires",
+      "mae": "Josefa Fernandes",
       "data_batismo": "31/08/1744",
-      "leitura_anterior": "Isabel, filha de João Pires e Brígida Fernandes, quarto matrimónio da mãe. Batismo aparentemente em 31 de agosto de 1744. Avós paternos José Pires e Isabel Antunes; maternos Manuel Fernandes Rodrigues e Isabel Catarina, leituras provisórias. Continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai João Pires; mãe Brígida Fernandes; batismo 31/08/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos trinta e hum dias do mes de Agosto de mil e septe centos e quarenta e coatro annos em esta Igreja de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais Cura deste mesmo lugar baptizei solemnemente e pus os santos oleos a Izabel filha de Diogo Pires e de sua molher Jozepha Fernandes ambos deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «Izabel f.a de Diogo Pires e de Jozepha F.z». «He do segundo matrimonio da parte delle». Avós paternos Diogo Pires e Isabel Antunes, deste lugar; maternos Manuel Fernandes …? e Isabel …?, todos do Souto; padrinhos Manuel Martins, do lugar da Nave, que assina, e sua mulher Isabel Gonçalves; o termo acaba em m0108 direita. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como filha de João Pires e Brígida Fernandes: o corpo e a margem dão Diogo Pires e Josefa Fernandes.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0108-d-01",
@@ -7232,6 +7222,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Domingos, batismo 08/09/1744, filho(a) de Francisco Lopes e Maria Mansa.",
       "duvidas": [],
       "crianca": {
         "nome": "Domingos",
@@ -7239,11 +7230,10 @@
       },
       "pai": "Francisco Lopes",
       "mae": "Maria Mansa",
-      "data_batismo": "08/09/1744",
-      "leitura_anterior": "Domingos, filho de Francisco Lopes e Maria Mansa, terceiro matrimónio de ambos. Batismo aparentemente em 8 de setembro de 1744. Avós paternos Francisco Lopes e Juliana Rodrigues; maternos Francisco Martins e Isabel Lopes. Padrinhos Domingos Gonçalves Bexiga e Maria Martins, leituras provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Francisco Lopes; mãe Maria Mansa; batismo 08/09/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "data_batismo": "04/09/1744",
+      "excerto": "«Aos coatro dias do mes de Septembro de mil e septe centos e quarenta e coatro annos em esta Igreja de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto baptizei solemnemente e pus os santos oleos a Domingos filho de Francisco Lopes e de sua molher Maria Mansa naturaes deste mesmo lugar e do primeiro matrimonio de entre ambos [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «Dom.os f.o de Fran.co Lopes e de Maria Mansa». Avós paternos Francisco Lopes e Maria Martins; maternos Francisco Martins e Isabel Jorge, todos naturais e moradores no Souto (os paternos de S8-B2-m0096-d-01, sem fusão); padrinhos Domingos Gonçalves …?, que assina «D.os G.lz Louceiro»?, e sua mulher Maria Martins, deste lugar. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o batismo a 08/09/1744: o numeral é «coatro».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0109-e-01",
@@ -7252,12 +7242,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "António, filho de Domingos Luís e Catarina Nabais; em 05/09/1744 foram postos os santos óleos por ter sido batizado em casa.",
+      "leitura_parcial": "António (margem «Ant.o f.o de Dom.os Dias e C.na Nabais»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos Coatro dias do mes de Septembro de mil e septe centos e quarenta e quatro annos em esta Igreja de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego eu o Padre Francisco Nabais fiz os exorcismos e pus os santos oleos a Antonio por ser baptizado em caza» […] «filho de Domingos Dias e de sua molher Catherina Nabais ambos deste lugar e do primeiro matrimonio de entre ambos»; avós paternos Domingos Dias, natural de …?, e Catarina Martins, natural deste; maternos Domingos de Carvalho? e Isabel Nabais, deste mesmo lugar; estava presente quem o batizou, com nome sem leitura segura; assina João Nunes?. Os pais são os padrinhos de S8-B2-m0098-d-01. Publicado até 06/12/2026 como pendente, filho de Domingos Luís, com os santos óleos a 05/09/1744.",
+      "leitura_anterior": "António, filho de Domingos Luís e Catarina Nabais; em 05/09/1744 foram postos os santos óleos por ter sido batizado em casa.",
       "duvidas": [
-        "Não localizada data explícita do batismo em casa; nome integral do batizante também incerto."
+        "Santos óleos depois de batismo em casa, sem a data deste."
       ],
-      "leitura_anterior": "António, filho de Domingos Luís e Catarina Nabais. Santos óleos aparentemente em 5 de setembro de 1744; anteriormente batizado em casa por Silvestre, apelido por conferir, autorizado para o efeito. Avós paternos Domingos Luís e Catarina Nunes; maternos Domingos de Carvalho e Isabel Nabais, provisórios.",
-      "nota_revisao": "20/11/2026: António, filho de Domingos Luís e Catarina Nabais; em 05/09/1744 foram postos os santos óleos por ter sido batizado em casa."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0109-e-02",
@@ -7265,19 +7255,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Antónia",
-        "sexo": "F"
-      },
-      "pai": "José Lopes Lobato",
-      "mae": "Ana Fernandes",
-      "data_batismo": "02/09/1744",
-      "leitura_anterior": "Antónia, filha de José Lopes Lobato e Ana Fernandes. Batismo aparentemente em 2 de setembro de 1744. Avós paternos João Lopes Lobato e Domingas Nunes; maternos Domingos Fernandes, designação por conferir, e Isabel Marques. Padrinhos João Nunes e Maria Gonçalves, provisórios. Continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: Antónia; pai José Lopes Lobato; mãe Ana Fernandes; batismo 02/09/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "estado": "pendente",
+      "leitura_parcial": "Vitória (margem «Victoria f.a de Jozeph Lopez e Anna F.z»). Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». «Aos des dias do mes de Septembro da era de mil e septe centos e quarenta e coatro annos em esta Igreja de Nossa Senhora da Conceiçam do lugar do Souto Bispado de Lamego baptizei solemnemente e pus os santos oleos a Victoria filha de Jozeph Lopez Lobalo?» («Robalo»?) «e de sua molher Anna» (o termo acaba em m0109 direita) «Fernandes e do primeiro matrimonio de entre ambos»; avós paternos João Lopes «Lobalo»?, natural do lugar de …?, bispado da Guarda, e Domingas Nunes, deste; maternos Domingos Fernandes «Caro»? e Isabel Mar…?; padrinhos João Nunes, que assina, e sua mulher Maria Gonçalves, deste mesmo lugar. Os avós paternos são os de S8-B2-m0102-d-01 (Luísa, pendente); sem fusão. Publicado até 06/12/2026 como confirmado, com a criança lida Antónia, filha de José Lopes Lobato, a 02/09/1744.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Antónia, batismo 02/09/1744, filho(a) de José Lopes Lobato e Ana Fernandes.",
+      "duvidas": [
+        "Complemento do apelido do pai sem leitura segura («Lobalo»? «Robalo»? «Lobato»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0109-d-01",
@@ -7286,18 +7270,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Gabriel, batismo 07/09/1744, filho(a) de Domingos Nunes e Maria Martins.",
       "duvidas": [],
       "crianca": {
-        "nome": "Gabriel",
+        "nome": "José",
         "sexo": "M"
       },
       "pai": "Domingos Nunes",
       "mae": "Maria Martins",
-      "data_batismo": "07/09/1744",
-      "leitura_anterior": "Gabriel, filho de Domingos Nunes e Maria Martins, primeiro matrimónio de ambos. Batismo aparentemente em 7 de setembro de 1744. Avós e padrinhos na continuação em m0110 esquerda; padrinhos António Nunes e Luísa Antónia, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Gabriel; pai Domingos Nunes; mãe Maria Martins; batismo 07/09/1744.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "data_batismo": "20/09/1744",
+      "excerto": "«Aos vinte dias do mes de Septembro da era de mil e septe centos e quarenta e quatro annos em esta Igreja de Nossa Senhora da Conceiçam deste lugar do Souto Sima Coa Bispado de Lamego eu o Padre Francisco Nabais Cura deste lugar do Souto baptizei solemnemente e pus os santos oleos a Jozeph filho de Domingos Nunes e de sua molher Maria martins ambos deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, cura do Souto, que assina «Cura Fran.co Nabais». Margem «Jozeph f.o de Domingos Nunes e Maria M.iz». «He do primeiro matrimonio de entre ambos»; o termo acaba em m0110 esquerda: avós paternos Manuel Nunes e Isabel Esteves (os maternos de S8-B2-m0101-d-02); maternos Estêvão Martins e Maria Fernandes, todos deste lugar; padrinhos António Nunes, que assina, e Luzia Martins?, filha de Estêvão Martins. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com a criança lida Gabriel e o batismo a 07/09/1744.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0110-e-01",
@@ -34281,6 +34265,181 @@
         }
       ],
       "observacoes": "Batismos de 1744 (m0104 esquerda, 1 a m0106 direita, 2, com o fim em m0107 esquerda; 9 assentos). Escreve todos os termos o cura Francisco Nabais; um padre Manuel …? Esteves?, morador no Souto, batiza com licença dele a 01/06 e a 17/06. Há dois termos fora de ordem (17/05 depois de 20/05; um de maio depois de 01/06). Dos 6 confirmados anteriores, 1 foi reconfirmado (Manuel, 17/06, filho de Domingos Manso), 2 corrigidos (José, 14/05, filho de Maria Lourença, lida Maria Antónia; Maria, 17/05, filha de Helena «Ilena» Gonçalves, lida Isabel) e 3 deixam de estar confirmados: Manuel, 20/05, filho de Manuel Lopes «da Clara»? (lido Manuel Luís Horta); um filho de Francisco Martins e Maria Nunes, de maio, com o nome (André? António?) e o dia incertos; António, 25/08, filho de Manuel Martins «Zibra»? (lido Horta, a 26/08). Promovido: João, 25/07, filho de José Gonçalves Balão e Maria Afonso (lido filho de Francisco Gonçalves e Maria Isabel, a 26/07). Continuam pendentes: Ana, 01/06, filha de Maria Martins «Moiteira»?; Maria, de junho, filha de Francisco Gonçalves «Seixas»?. Seguem-se os batismos de 1744, a partir de m0107 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0107",
+        "m0108",
+        "m0109"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1744 (m0107–m0109): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 0, corrigidos 3, despromovidos 3, reconfirmados 0, pendentes revistos 1, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0107-e-01",
+        "S8-B2-m0107-d-01",
+        "S8-B2-m0108-e-01",
+        "S8-B2-m0108-d-01",
+        "S8-B2-m0109-e-01",
+        "S8-B2-m0109-e-02",
+        "S8-B2-m0109-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0107-e-01",
+        "S8-B2-m0107-d-01",
+        "S8-B2-m0108-e-01",
+        "S8-B2-m0108-d-01",
+        "S8-B2-m0109-e-01",
+        "S8-B2-m0109-e-02",
+        "S8-B2-m0109-d-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [
+        "S8-B2-m0108-e-01",
+        "S8-B2-m0108-d-01",
+        "S8-B2-m0109-d-01"
+      ],
+      "despromovidos": [
+        "S8-B2-m0107-e-01",
+        "S8-B2-m0107-d-01",
+        "S8-B2-m0109-e-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0107-e-01",
+          "imagem": "m0107",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Diogo",
+            "sexo": "M"
+          },
+          "pai": "André Martins",
+          "mae": "Maria Mendes",
+          "data_batismo": "28/08/1744",
+          "leitura_anterior": "Diogo, filho de André Martins e Maria Mendes, segundo matrimónio de ambos. Batismo aparentemente em 28 de agosto de 1744. Avós paternos Domingos Martins e Isabel Gonçalves; maternos António Mendes e Maria Nunes. Padrinhos Domingos Martins e Isabel Martins, provisórios; continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Diogo; pai André Martins; mãe Maria Mendes; batismo 28/08/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0107-d-01",
+          "imagem": "m0107",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Catarina",
+            "sexo": "F"
+          },
+          "pai": "Francisco Antunes",
+          "mae": "Isabel Nabais",
+          "data_batismo": "24/08/1744",
+          "leitura_anterior": "Catarina, filha de Francisco Antunes e Isabel Nabais, natural de Vale de Espinho. Batismo aparentemente em 24 de agosto de 1744. Avós paternos Domingos Antunes e Ana Martins; avós maternos na continuação em m0108 esquerda.",
+          "excerto": "Leitura normalizada dos campos essenciais: Catarina; pai Francisco Antunes; mãe Isabel Nabais; batismo 24/08/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0108-e-01",
+          "imagem": "m0108",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "João Pires",
+          "mae": "Brígida Fernandes",
+          "data_batismo": "31/08/1744",
+          "leitura_anterior": "Isabel, filha de João Pires e Brígida Fernandes, quarto matrimónio da mãe. Batismo aparentemente em 31 de agosto de 1744. Avós paternos José Pires e Isabel Antunes; maternos Manuel Fernandes Rodrigues e Isabel Catarina, leituras provisórias. Continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai João Pires; mãe Brígida Fernandes; batismo 31/08/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0108-d-01",
+          "imagem": "m0108",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Domingos",
+            "sexo": "M"
+          },
+          "pai": "Francisco Lopes",
+          "mae": "Maria Mansa",
+          "data_batismo": "08/09/1744",
+          "leitura_anterior": "Domingos, filho de Francisco Lopes e Maria Mansa, terceiro matrimónio de ambos. Batismo aparentemente em 8 de setembro de 1744. Avós paternos Francisco Lopes e Juliana Rodrigues; maternos Francisco Martins e Isabel Lopes. Padrinhos Domingos Gonçalves Bexiga e Maria Martins, leituras provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Francisco Lopes; mãe Maria Mansa; batismo 08/09/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0109-e-01",
+          "imagem": "m0109",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "António, filho de Domingos Luís e Catarina Nabais; em 05/09/1744 foram postos os santos óleos por ter sido batizado em casa.",
+          "duvidas": [
+            "Não localizada data explícita do batismo em casa; nome integral do batizante também incerto."
+          ],
+          "leitura_anterior": "António, filho de Domingos Luís e Catarina Nabais. Santos óleos aparentemente em 5 de setembro de 1744; anteriormente batizado em casa por Silvestre, apelido por conferir, autorizado para o efeito. Avós paternos Domingos Luís e Catarina Nunes; maternos Domingos de Carvalho e Isabel Nabais, provisórios.",
+          "nota_revisao": "20/11/2026: António, filho de Domingos Luís e Catarina Nabais; em 05/09/1744 foram postos os santos óleos por ter sido batizado em casa."
+        },
+        {
+          "id": "S8-B2-m0109-e-02",
+          "imagem": "m0109",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Antónia",
+            "sexo": "F"
+          },
+          "pai": "José Lopes Lobato",
+          "mae": "Ana Fernandes",
+          "data_batismo": "02/09/1744",
+          "leitura_anterior": "Antónia, filha de José Lopes Lobato e Ana Fernandes. Batismo aparentemente em 2 de setembro de 1744. Avós paternos João Lopes Lobato e Domingas Nunes; maternos Domingos Fernandes, designação por conferir, e Isabel Marques. Padrinhos João Nunes e Maria Gonçalves, provisórios. Continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: Antónia; pai José Lopes Lobato; mãe Ana Fernandes; batismo 02/09/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0109-d-01",
+          "imagem": "m0109",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Gabriel",
+            "sexo": "M"
+          },
+          "pai": "Domingos Nunes",
+          "mae": "Maria Martins",
+          "data_batismo": "07/09/1744",
+          "leitura_anterior": "Gabriel, filho de Domingos Nunes e Maria Martins, primeiro matrimónio de ambos. Batismo aparentemente em 7 de setembro de 1744. Avós e padrinhos na continuação em m0110 esquerda; padrinhos António Nunes e Luísa Antónia, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Gabriel; pai Domingos Nunes; mãe Maria Martins; batismo 07/09/1744.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        }
+      ],
+      "observacoes": "Batismos de 1744 (m0107 esquerda, 1 a m0109 direita, 1, com o fim em m0110 esquerda; 7 assentos). Escreve e assina todos os termos o padre Francisco Nabais, cura do Souto; em dois termos de agosto o numeral do dia é «vinte coutto», sem leitura segura. Dos 6 confirmados anteriores, 3 foram corrigidos (Isabel, 31/08, filha de Diogo Pires e Josefa Fernandes, lida filha de João Pires e Brígida Fernandes; Domingos, 04/09, filho de Francisco Lopes e Maria Mansa, lido 08/09; José, 20/09, filho de Domingos Nunes e Maria Martins, lido Gabriel, a 07/09) e 3 deixam de estar confirmados: Diogo, de agosto, filho de Diogo Martins e Maria Mendes, com o dia incerto (lido filho de André Martins, a 28/08); Catarina, santos óleos em agosto depois de batismo em casa, com o pai Nunes no corpo e Antunes na margem (lida 24/08, filha de Francisco Antunes); Vitória, 10/09, filha de José Lopes com o complemento incerto (lida Antónia, filha de José Lopes Lobato, a 02/09). O pendente continua pendente, com leitura nova: António, santos óleos a 04/09 depois de batismo em casa, filho de Domingos Dias e Catarina Nabais (lido filho de Domingos Luís, a 05/09). Seguem-se os batismos de 1744, a partir de m0110 esquerda, 1."
     }
   ]
 }

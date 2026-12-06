@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **647 confirmadas e 283 pendentes**.
+O B2 tem 930 entradas: **644 confirmadas e 286 pendentes**.
 
-**Retomar nos batismos de 1744, a partir de m0107 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1744, a partir de m0110 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -42,6 +42,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1743–1744 | m0098 e – m0100 d | 8 | 0 | 3 | 1 | 6/2 |
 | 1744 | m0101 e – m0103 d | 8 | 0 | 3 | 4 | 3/5 |
 | 1744 (2.ª parte) | m0104 e – m0106 d | 9 | 1 | 2 | 3 | 4/5 |
+| 1744 (3.ª parte) | m0107 e – m0109 d | 7 | 0 | 3 | 3 | 3/4 |
 
 ### 1728–1729
 
@@ -189,6 +190,15 @@ Escreve todos os termos o cura Francisco Nabais; um padre Manuel …? Esteves?, 
 - Despromovidos: Manuel (m0104-e-02), 20/05, filho de Manuel Lopes «da Clara»? e Maria Gonçalves (lido filho de Manuel Luís Horta); um filho de Francisco Martins e Maria Nunes (m0105-d-01), de maio, com o nome (André? António?) e o dia («tres»?) incertos (lido André, a 10/05); António (m0106-d-02), 25/08, filho de Manuel Martins «Zibra»? e Isabel Fernandes (lido Horta, a 26/08).
 - Continuam pendentes: Ana (m0105-e-01), 01/06, filha de Francisco Martins e Maria Martins «Moiteira»?; Maria (m0105-d-02), de junho, filha de Francisco Gonçalves «Seixas»? e Catarina Nunes.
 - Ligações anotadas, sem fusão: os avós paternos de Manuel (m0104-e-02), José Lopes e Maria Lourença, são os de Maria (m0101-d-01), e o complemento do pai pode ser o mesmo («da Clara»? / «da Barr…»?); os avós paternos de João (m0106-d-01) são os de José (m0098-d-01); os pais de António (m0106-d-02) são os de Isabel (m0086-d-01).
+
+### 1744 (m0107–m0109)
+
+Escreve todos os termos o cura Francisco Nabais. Em dois termos de agosto o numeral do dia é «vinte coutto», sem leitura segura (24? 28?); «Coatro» é 4 noutros termos do mesmo punho (m0108-d-01, m0109-e-01). O padre Manuel …? Esteves? assina o termo de Catarina, que batizou em casa.
+
+- Corrigidos: Isabel (m0108-e-01), 31/08, filha de Diogo Pires e Josefa Fernandes (lida filha de João Pires e Brígida Fernandes); Domingos (m0108-d-01), 04/09, filho de Francisco Lopes e Maria Mansa (lido 08/09; o numeral é «coatro»); José (m0109-d-01), 20/09, filho de Domingos Nunes e Maria Martins (lido Gabriel, a 07/09).
+- Despromovidos: Diogo (m0107-e-01), de agosto, filho de Diogo Martins e Maria Mendes, com o dia incerto (lido filho de André Martins, a 28/08); Catarina (m0107-d-01), santos óleos em agosto depois de batismo em casa, com o pai Nunes no corpo e Antunes na margem (lida 24/08, filha de Francisco Antunes); Vitória (m0109-e-02), 10/09, filha de José Lopes «Lobalo»? («Robalo»?) e Ana Fernandes (lida Antónia, filha de José Lopes Lobato, a 02/09).
+- Continua pendente: António (m0109-e-01), santos óleos a 04/09 depois de batismo em casa, filho de Domingos Dias e Catarina Nabais (lido filho de Domingos Luís, a 05/09).
+- Ligações anotadas, sem fusão: os avós paternos de Vitória (m0109-e-02), João Lopes «Lobalo»? e Domingas Nunes, são os de Luísa (m0102-d-01), cujo pai tem o mesmo complemento incerto; os avós paternos de José (m0109-d-01), Manuel Nunes e Isabel Esteves, são os maternos de Manuel (m0101-d-02); os avós maternos de Domingos (m0108-d-01) são os paternos de Manuel (m0096-d-01); os pais de António (m0109-e-01) são os padrinhos de José (m0098-d-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
