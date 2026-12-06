@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **609 confirmadas e 321 pendentes**.
+O B2 tem 930 entradas: **603 confirmadas e 327 pendentes**.
 
-**Retomar nos batismos de 1750, a partir de m0165 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1750, a partir de m0168 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -61,6 +61,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1749 | m0156 e – m0158 d | 11 | 1 | 2 | 3 | 5/6 |
 | 1749–1750 | m0159 e – m0161 d | 14 | 0 | 3 | 2 | 6/8 |
 | 1750 | m0162 e – m0164 d | 14 | 1 | 2 | 1 | 12/2 |
+| 1750 | m0165 e – m0167 d | 14 | 0 | 1 | 6 | 6/8 |
 
 ### 1728–1729
 
@@ -442,6 +443,25 @@ Volta a pendente Ana, filha de Manuel Pereira e Helena Fernandes: o dia está es
 É promovido Estanislau (14/06/1750), filho de Francisco Domingues e Maria Nunes, que tinha sido lido Francisco. O nome «Stanislao» está na margem e no corpo, e o ano é «çinco enta» (cincoenta), partido em dois.
 
 Continua pendente Domingos (santos óleos), filho de Rosa Gonçalves, solteira, e de João Fernandes Ferreiro, «casado com Anna Vaz». A filiação fica por decidir. Tinha sido lida como mãe Joana Fernandes Ferreira, «também chamada Ana Vaz».
+
+### 1750 (m0165–m0167)
+
+14 assentos, de m0165 esquerda, 1 a m0167 direita, 1, numerados na margem de 70 a 83 (Catarina, a 26/09/1750, sem número legível). São todos da letra do cura que assina «Hippolito Tavares»? («fis este termo»). m0167 direita acaba em José; os batismos seguem em m0168 esquerda.
+
+Dos 12 confirmados anteriores, 5 ficam reconfirmados: António (26/07/1750), Catarina, filha de António Luís (13/09/1750), Paulo (20/09/1750), Catarina, filha de António Gonçalves Ambrósio (26/09/1750), e José (17/11/1750). Na segunda Catarina, a mãe está escrita «Maria G.lz», com «Gonçalves» por extenso no pai e nos avós do mesmo termo. É corrigido 1:
+
+- Luísa (17/11/1750) é filha de Manuel Martins e de Maria Fernandes, não de Maria Cardosa. A mãe está escrita por extenso no alto de m0167 direita.
+
+Voltam a pendentes 6, por complementos de apelido ou nomes de pai sem leitura segura:
+
+- Perpétua Maria (29/07/1750): o pai é Manuel Fernandes «Car-/tilla»?, partido entre linhas (estava Cortelha).
+- Bartolomeu (24/08/1750): o pai e o avô paterno têm o mesmo apelido «grenelo»? (estava Grande). A mãe é «Caterina Martins, digo Nunes»: a leitura final é Catarina Nunes.
+- João (06/09/1750): o pai é Sebastião «Palos»? ou «Galos»?, a forma de m0159-d-01. A avó paterna é Isabel Fernandes, não Maria Nunes, de Trancoso.
+- Isabel (25/09/1750): o pai é Francisco Lopes «Da-/clara»? ou «da Chana»?, e a mãe está escrita «Domingos»? Monteira.
+- Catarina («mesmo dia», 26/09/1750): o pai é «Fabiam»? ou «Tobiam»? Rodrigues, não Joaquim. Em m0117-e-01, de outra mão, o mesmo casal tem os mesmos avós; sem fusão.
+- Manuel (29/10/1750): o pai é Francisco Fernandes «Farinla»? (estava Jarrela). A inicial não tem o traço do «F» de «Fernandes».
+
+Continuam pendentes Manuel, filho de Francisco Martins «Damaceira»? e Maria Martins, com uma emenda antes do nome da mãe, e Manuel, filho de Manuel Martins «Roimomoço»? (Roim, o moço?) e Isabel Martins.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
