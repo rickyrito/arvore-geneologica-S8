@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **626 confirmadas e 304 pendentes**.
+O B2 tem 930 entradas: **622 confirmadas e 308 pendentes**.
 
-**Retomar nos batismos de 1747, a partir de m0140 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1748, a partir de m0143 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -53,6 +53,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1746 (2.ª parte) | m0131 e – m0133 d | 14 | 0 | 1 | 6 | 6/8 |
 | 1746–1747 | m0134 e – m0136 d | 15 | 0 | 5 | 4 | 11/4 |
 | 1747 | m0137 e – m0139 d | 13 | 1 | 1 | 1 | 7/6 |
+| 1747–1748 | m0140 e – m0142 d | 13 | 0 | 5 | 4 | 8/5 |
 
 ### 1728–1729
 
@@ -305,6 +306,14 @@ Escreve todos os termos o cura Domingos Luís. Abreviaturas correntes como «G.l
 Ficam pendentes: Ágata, mãe «Anavas»? (Ana Vaz?); Manuel, filho de Domingos Gonçalves e Quitéria Gonçalves, batizado em casa pelo cura a 27/07 e com os óleos num dia de numeral incerto («…? e hum»); Isabel e Ana, filhas de João Jorge e Maria «Caellos»/«Gallos», com óleos a 30/08 depois de batismo em casa sem data, por Isabel Nunes, viúva (termos separados, que não se dizem gémeas nas linhas lidas); e Francisco? ou Francisca?, filho de Manuel Monteiro e Josefa «Fonseca»? (antes lida Gonçalves), a 29/09.
 
 Notas sem fusão: Luísa (S8-B2-m0138-d-02) tem pais e avós com os nomes de S8-B2-m0116-e-01 («Brizida» modernizada ali Brígida, aqui Brízida); os avós maternos de José António (S8-B2-m0138-e-03) têm os nomes dos de Quitéria (S8-B2-m0136-d-03); João Nunes e Catarina Nunes são avós maternos em S8-B2-m0138-e-01 e S8-B2-m0139-e-03; em S8-B2-m0139-d-02, o avô materno e o padrinho chamam-se ambos Domingos de Carvalho, com mulheres diferentes.
+
+### 1747–1748 (m0140–m0142)
+
+13 assentos, de m0140 esquerda, 1 a m0142 direita, 2 (o último acaba em m0143 esquerda), todos do cura Domingos Luís. O primeiro é o traslado, a 14/10/1747, da sentença de justificação do batismo de Catarina, solteira, filha de António Martins e Maria Lourença: batizada em dezembro de 1722 (antes lido 1702), sem dia, pelo pároco Silvério «Preyra» (Pereira) de Carvalho; continua pendente.
+
+Dos 12 confirmados anteriores, 3 ficam reconfirmados e 5 são corrigidos: Manuel (09/11/1747), filho de Francisco Lopes da Clara, lido Francisco Gonçalves Lima; José (09/11), filho de Manuel Gonçalves Correia, lido sem o complemento; Teresa (20/11), filha de Manuel Manso, lida em 1746; José (26/11), filho de Manuel «Preyra» (Pereira), lido Manuel Gomes Reja; Brízida (15/12), filha de Josefa Pinheira, lida Pinteira. Voltam a pendentes 4: Paulo, filho de Francisco Martins «da Zogrda»? (lido da Ponte); Manuel, filho de José Manso e de «Rora»? Martins (lido filho de José Nunes e Ana Martins); Maria, filha de Domingos Gonçalves Ambrósio, com o ano escrito «corenta e seis» entre termos de novembro de 1747, sem menção de termo tardio; Ana, filha de António Gonçalves «Abrocio»? (lido Broco), com o mês «documbro»? (Outubro? Dezembro?), escrita depois do termo de 15/12.
+
+Notas sem fusão: os avós paternos de Teresa (S8-B2-m0141-e-01) e de Manuel (S8-B2-m0141-e-02) são Domingos Manso e Maria Gonçalves; os avós paternos de Manuel (S8-B2-m0140-d-02) são Francisco Lopes da Clara e Maria Lourença, enquanto em S8-B2-m0135-e-01 e S8-B2-m0137-e-02 se lê João Lopes da Clara e Maria Lourença; Francisco Lourenço e Maria Nabais voltam como avós paternos de Domingos (S8-B2-m0142-d-02).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
