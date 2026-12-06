@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **617 confirmadas e 313 pendentes**.
+O B2 tem 930 entradas: **616 confirmadas e 314 pendentes**.
 
-**Retomar nos batismos de 1748, a partir de m0146 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1748, a partir de m0149 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -55,6 +55,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1747 | m0137 e – m0139 d | 13 | 1 | 1 | 1 | 7/6 |
 | 1747–1748 | m0140 e – m0142 d | 13 | 0 | 5 | 4 | 8/5 |
 | 1748 | m0143 e – m0145 d | 12 | 0 | 3 | 5 | 5/7 |
+| 1748 | m0146 e – m0148 d | 12 | 1 | 3 | 2 | 9/3 |
 
 ### 1728–1729
 
@@ -323,6 +324,25 @@ Notas sem fusão: os avós paternos de Teresa (S8-B2-m0141-e-01) e de Manuel (S8
 Dos 10 confirmados anteriores, 2 ficam reconfirmados (em Ana, 31/03/1748, o corpo diz «filho» e «neto», mas o nome e a margem são de menina) e 3 são corrigidos: António José (10/12/1748), filho de Manuel Fernandes Farinha, lido Lavinha; Manuel (02/02/1748), lido 06/02; Maria (11/02/1748), filha de António Lourenço, lida em 1744. Voltam a pendentes 5: Domingos, filho de Manuel Gomes «Caganiz»? e de «Mianor»? Martins (lido Cagano e Vicenta; em S8-B2-m0120-d-01 há um José, filho de Manuel Gomes e Leonor Martins); Maria, filha de Manuel Martins da Nave, com o mês «Serembro»? sob um borrão (lido Novembro); Paulo, filho de João Rodrigues «Penha»? (no avô «Rotta»?); Maria, filha de António Fernandes «Rueo»? e de Ana Jorge (lida filha de António Fernandes Moço e Feliciana Jorge, que é a avó); Marcelino, filho de José Gonçalves «da Carrilha»? e Isabel «Ventura G.lz»? (lido de Lima e Ventura Pires).
 
 Continuam pendentes Domingos, filho de Jerónimo João e Maria Antunes, de 18/02/1748 (antes lido 1749), com os avós aparentemente trocados, e Ana, filha de António Luís e Domingas Gonçalves, a 14 de março sem ano, cujo «era ut supra» remete para esse termo pendente.
+
+### 1748 (m0146–m0148)
+
+12 assentos, de m0146 esquerda, 1 a m0148 direita, 2. O cura Domingos Luís escreve até 23/06/1748 (m0147 direita, 1). Desde 10/07/1748 (m0147 direita, 2) escreve um novo cura, que assina «Cura Hippolito Tavares»? e numera os termos na margem. Este cura escreve «e outo» como «couto», no dia e no ano. No alto de m0147 esquerda há uma nota de visita («Souto 24 de Mayo de 1748»).
+
+Dos 10 confirmados anteriores, 5 ficam reconfirmados. Em Marcos (01/05/1748), o padre Manuel Vaz batizou e pôs os santos óleos com licença do cura; o termo foi assinado a 5 de maio. São corrigidos 3:
+
+- Isabel, filha de José Galos e Maria Jorge, lida em 1744, é de 10/07/1748.
+- Manuel, filho de Joaquim Gonçalves e Maria Nunes, lido em 1750, é de 14/07/1748.
+- Maria (26/07/1748) é filha de Nicolau Martins, não de Matias.
+
+Voltam a pendentes 2:
+
+- Modesto, filho de Manuel «Roballo»? («Loballo»?; lido Lobato). Os avós paternos, João Lopes e Domingas Nunes, são os de José em S8-B2-m0149-d-02; sem fusão.
+- Bárbara, filha de Domingos Nunes e Maria Martins. O dia lê-se «vinte ctres»? (lido 20).
+
+É promovido José (28/07/1748), filho de José de Carvalho e Maria Gonçalves. Tinha sido lido como filho de Maria Gonçalves Lucas, a 22 de julho de 1744?, mas «Lucas» era «e he», e o dia e o ano têm a mesma forma «couto». Os avós, Manuel Jorge e Feliciana de Carvalho (paternos) e Domingos Fernandes «Ruço»? e Maria Gonçalves (maternos), são os de Maria em S8-B2-m0144-d-01; sem fusão.
+
+Continua pendente Maria, filha de Francisco Gonçalves «de Xejas»? e Catarina Nunes. É de 8 de abril (antes lido 4) e não tem ano próprio; o «era ut supra» remete para 31/03/1748.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
