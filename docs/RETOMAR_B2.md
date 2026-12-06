@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1752, a partir de m0183 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1752, a partir de m0186 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -67,6 +67,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1751 | m0174 e – m0176 d | 12 | 0 | 1 | 5 | 4/8 |
 | 1751–1752 | m0177 e – m0179 d | 12 | 2 | 3 | 2 | 8/4 |
 | 1752 | m0180 e – m0182 d | 11 | 0 | 5 | 2 | 7/4 |
+| 1752 | m0183 e – m0185 d | 9 | 0 | 4 | 0 | 7/2 |
 
 ### 1728–1729
 
@@ -553,6 +554,21 @@ Voltam a pendentes 2: Paulo (m0180-d-01), filho de Manuel Gonçalves de Matos e 
 Continuam pendentes Manuel (m0180-e-01), filho de Sebastião Lopes, do bispado de Coria, e Maria Afonso, das Casas do «Soeiro»?, santos óleos a 27/02/1752 sem data do batismo em casa, e Manuel (m0180-d-02), filho de Manuel Lourenço «Lagrado»? e Ana «Palos»?, de 20 de março (lido 9) com o ano escrito 1751.
 
 O cura escreve «junho» como «Ju-/nlo» e «julho» como «Jullo»/«Ju-/llo»: o «n» fica curto e o «l» sobe; é o mesmo «nl» de «padrinlos».
+
+### 1752 (m0183–m0185)
+
+9 assentos, de m0183 esquerda, 1 a m0185 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 7 confirmados anteriores, 3 ficam reconfirmados: Ana, filha de João Fernandes e Bárbara Gonçalves (26/08/1752; «a Bar digo a Anna»); Manuel, filho de Francisco Manso, de Navas Frias, e Maria Gonçalves (08/10/1752); Maria, filha de António Vaz Lavrador e Maria Martins (20/10/1752; o termo acaba em m0186). São corrigidos 4:
+
+- Manuel (m0183-e-01), filho de Francisco Lourenço e Isabel Gonçalves, de Penamacor, é do «mesmo dia» de António Afonso (m0182-d-02), 30/07/1752; estava a 30/09/1752 pela leitura anterior desse termo. A fórmula é «fillo de», sem «legítimo».
+- Custódia (m0183-d-02), filha de José Galos e Maria Jorge, é de 31/08/1752: «trin e hum», com «ta» entrelinhado, não 21. O inicial de «Galos» desce num laço abaixo da linha; o «P» de «Pires», no mesmo termo, assenta na linha com o bojo em cima. Na margem há um averbamento posterior de leitura incerta («… Crisma 1771»?). O casal e os avós repetem-se em m0147-d-02 (sem fusão).
+- Bárbara (m0184-e-01), filha de Manuel de Carvalho e Maria João, é de 10/09/1752: «Aos des dias», com o «d» de laço de «dias»; não é «seis».
+- Manuel (m0184-d-01) é filho natural de João Alves, natural de Vila Boa, bispado de Lamego, e Maria Jorge, deste lugar: «solteiro» e «solteira» estão entrelinhados sobre os nomes; o pai não tem o apelido «Pequeno».
+
+Continuam pendentes Luísa (m0184-e-02, 17/09/1752), filha de José Manso e Rosa Martins, com «digo» que emenda Rosa para Luísa e o complemento do pai entre «dapoçeiro» e «dapoçeira» (o mesmo da avó materna); Isabel (m0185-d-01), filha de Francisco Lopes e Domingas Monteira, de Navas Frias, no «mesmo dia» de 08/10/1752, com o complemento do pai sem leitura segura («Doclara»?; lido da Chapa ou da Chana).
+
+O cura escreve o dez como «des» (também em m0147-d-02).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
