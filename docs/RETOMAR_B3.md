@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0050 esquerda, 1 (próximo lote: m0050–m0052).** O alto de m0050 esquerda é o fim de m0049-d-02 (Maria, filha de José Lourenço Logrado). Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0053 esquerda, 1 (próximo lote: m0053–m0055).** O alto de m0053 esquerda é o fim de m0052-d-02 (Maria, filha de Manuel Pires Santo e Ana Jorge); o termo seguinte começa por «No mesmo dia». Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -30,6 +30,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1790 | m0041 e – m0043 d | 9 | 1 | 5 | 0 | 7/2 |
 | 1790–1791 | m0044 e – m0046 d | 11 | 1 | 3 | 2 | 9/2 |
 | 1791 | m0047 e – m0049 d | 10 | 0 | 5 | 2 | 8/2 |
+| 1791 | m0050 e – m0052 d | 10 | 1 | 5 | 1 | 9/1 |
 
 ### 1786 (m0002–m0004)
 
@@ -495,6 +496,32 @@ São despromovidos 2:
 - José (m0049-e-02), batizado em casa por perigo de vida a 15/08/1791, com os santos óleos a 20; filho de Manuel João, natural de Rendo (não do Porto), e de «P…oa» (Páscoa?; não Rita) Gonçalves.
 
 Corrigidas as notas de m0047 esquerda (avós e padrinhos do fecho de m0046-d-02) e direita.
+
+### 1791 (m0050–m0052)
+
+10 assentos, de m0050 esquerda, 1 a m0052 direita, 2, com o fim em m0053 esquerda, da letra do cura José Bernardo de Aguiar e Silva. Há três batismos em casa por perigo de vida, dois deles feitos por Maria Martins, do lugar, e dois batismos feitos com licença do cura por outros padres: Bernardo Dias, dos Fóios, e o reverendo Bernardo de Carvalho, do Souto. Três apelidos lidos antes «de António» são «de Ambrósio» e «de Antão».
+
+Ficam reconfirmados 3:
+
+- Maria (m0050-d-02), filha de Manuel Vaz e Maria Ramos, batizada em casa por Maria Martins a 01/09/1791; o termo vem depois do de 11/09 e a margem diz que «vai este asento fora da ordem».
+- Manuel (m0051-e-01), filho de Manuel Gonçalves Lucas e Isabel Garcia («Gracia»), batizado em casa por Maria Martins a 23/09/1791; «Mortuus est» na margem, sem data.
+- Manuel (m0051-e-02), filho de Manuel Fernandes Claro e Maria Nunes, batizado em casa pelo cura a 22/09/1791, com os santos óleos a 02/10.
+
+São corrigidos 5:
+
+- Bernardo (m0050-d-01), filho de Manuel Nunes Mirinho (não Merino) e Luísa Martins, 11/09/1791 («onze»; não 09). Padrinhos o padre Bernardo Dias e Maria, solteira, prima do batizado.
+- Gabriel (m0051-d-01), filho de José Gonçalves de Ambrósio (não de António) e Isabel Martins, 02/10/1791.
+- José (m0052-e-01), filho de Manuel Gonçalves de Antão (não de António) e Joaquina Nunes, 09/10/1791.
+- Maria (m0052-d-01), filha de Manuel Luís («Moço», não Mestre) e Maria Nabais, 16/10/1791.
+- Maria (m0052-d-02), filha de Manuel Pires Santo e Ana Jorge (não Lopes), 23/10/1791 («vinte e tres»; não 15).
+
+É despromovida 1:
+
+- Maria (m0052-e-02), filha de Miguel Martins, 13/10/1791: a mãe é Pereira (não Correia; «P.ra» na margem), mas Luiza no corpo e Luzia? na margem.
+
+É promovida 1:
+
+- Maria (m0050-e-01), filha de João Martins («da Luzia») e Luísa Gonçalves, batizada em casa por Maria Martins a 29/08/1791; «não lhe puzeram os Santos oleos [...] por falecer no mesmo dia que naceu».
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
