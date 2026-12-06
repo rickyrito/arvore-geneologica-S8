@@ -44,8 +44,11 @@ def datas_evento(assento):
 
 
 def data_do_termo(assento):
-    """Dia do ato lançado no termo: os santos óleos, quando os há, senão o evento."""
-    campo = {'batismo': 'data_batismo', 'obito': 'data_obito', 'casamento': 'data_casamento'}[tipo(assento)]
+    """Dia do ato lançado no termo: os santos óleos, quando os há, senão o evento.
+    No óbito é o falecimento ou, num termo só com sepultura, a sepultura."""
+    if tipo(assento) == 'obito':
+        return assento.get('data_obito') or assento.get('data_sepultura')
+    campo = {'batismo': 'data_batismo', 'casamento': 'data_casamento'}[tipo(assento)]
     if tipo(assento) == 'batismo' and assento.get('data_santos_oleos'):
         campo = 'data_santos_oleos'
     return assento.get(campo)
@@ -163,7 +166,9 @@ def ler(raiz):
             anterior = por_id.get(a['data_por_remissao'])
             if (not anterior or anterior['estado'] != 'confirmado' or
                     tipo(anterior) != tipo(a) or not data_do_termo(a) or
-                    data_do_termo(anterior) != data_do_termo(a)):
+                    data_do_termo(anterior) != data_do_termo(a) or
+                    # Uma data de óbito só vem de outro óbito, nunca de uma sepultura.
+                    (a.get('data_obito') and anterior.get('data_obito') != a['data_obito'])):
                 raise ValueError('Remissão de data inconsistente: ' + a['id'])
     return registos
 

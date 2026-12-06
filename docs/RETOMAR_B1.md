@@ -420,6 +420,7 @@ Regras próprias dos óbitos:
 - Parentes citados (marido, pais, testamenteiro) ficam no excerto e não criam ligações genealógicas: cada óbito confirmado gera uma pessoa e nenhum núcleo.
 - Óbitos de crianças sem nome próprio («falleceo hũa criança de menor idade …») ficam pendentes com a dúvida «Criança sem nome próprio no assento.», depois de conferidos no original.
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
+- «No mesmo dia foi sepultado» dá a data da sepultura no dia do termo de referência, mesmo que esse termo seja de falecimento (regra de 06/12/2026); uma sepultura nunca dá a data de um falecimento.
 - As margens trazem «Fes testam.to» ou «Não fes testam.to» e valores (100, 200, 250 réis); não entram nos campos.
 
 | Anos | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |

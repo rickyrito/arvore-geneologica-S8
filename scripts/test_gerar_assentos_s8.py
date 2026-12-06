@@ -255,6 +255,23 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_sepultura_no_mesmo_dia_de_um_termo_de_obito(self):
+        # «No mesmo dia foi sepultada»: só sepultura, no dia do termo de referência.
+        self.assentos[4].update(tipo='obito', estado='confirmado', duvidas=[],
+                                falecido=dict(nome='Sepultada no Mesmo Dia', sexo='F'),
+                                data_sepultura='05/01/1692', data_por_remissao='T-4')
+        _, aplicados, _ = s8.construir(self.ler())
+        self.assertIn('T-5', [a['id'] for a in aplicados])
+        self.assentos[4]['data_por_remissao'] = 'T-2'  # termo só com sepultura, a 03/01
+        with self.assertRaises(ValueError):
+            self.ler()
+        self.assentos[4]['data_sepultura'] = '03/01/1692'
+        self.assertEqual(len(self.ler()), 5)
+        self.assentos[4]['data_sepultura'] = '06/01/1692'  # sepultura de T-4, não o dia do termo
+        self.assentos[4]['data_por_remissao'] = 'T-4'
+        with self.assertRaises(ValueError):
+            self.ler()
+
     def test_fotografia_repetida_nao_gera_assentos(self):
         self.lote['imagens_duplicadas'] = [dict(imagem='m0006', repete='m0001', motivo='Teste')]
         self.assertEqual(len(self.ler()), 5)

@@ -119,8 +119,11 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
    validadas no intervalo do livro, salvo o nascimento explícito e o batismo anterior aos
    santos óleos, descritos abaixo.
    Uma remissão só pode usar um evento confirmado
-   do mesmo tipo e com a mesma data; no óbito, refere especificamente `data_obito`; num termo de
-   santos óleos, a data do termo é a dos óleos.
+   do mesmo tipo e com a mesma data; no óbito, a data do termo é a do falecimento ou, num termo
+   só com sepultura, a da sepultura, e uma `data_obito` só se obtém de outro `data_obito` (regra
+   de 06/12/2026: «no mesmo dia foi sepultado» remete para o dia do termo anterior, mas uma
+   sepultura nunca dá a data de um falecimento); num termo de santos óleos, a data do termo é a
+   dos óleos.
 8. Um óbito cria uma pessoa independente: apenas `data_obito` ocupa a data de óbito
    da ficha. `data_sepultura` conserva-se na fonte, evidência e evento GEDCOM `BURI`,
    sem inferir a morte ou o nascimento. Um casamento cria dois nubentes e um núcleo
