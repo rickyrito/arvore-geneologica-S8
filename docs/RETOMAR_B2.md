@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **597 confirmadas e 333 pendentes**.
 
-**Retomar nos batismos de 1751, a partir de m0177 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1752, a partir de m0180 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -65,6 +65,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1750–1751 | m0168 e – m0170 d | 13 | 0 | 2 | 2 | 8/5 |
 | 1751 | m0171 e – m0173 d | 12 | 1 | 4 | 0 | 11/1 |
 | 1751 | m0174 e – m0176 d | 12 | 0 | 1 | 5 | 4/8 |
+| 1751–1752 | m0177 e – m0179 d | 12 | 2 | 3 | 2 | 8/4 |
 
 ### 1728–1729
 
@@ -513,6 +514,27 @@ Voltam a pendentes 5:
 
 Continuam pendentes Custódio (m0174-e-01), filho de António «Palos»? (ou «Galos», como em m0156-d-01) e Ana Pereira; os gémeos Domingos e Isabel (m0174-e-02), santos óleos, filhos de Domingos Nunes «Dacsteves»? (lido Cautão) e Maria Martins; e José (m0175-e-01), filho de António Vaz e Isabel «Vila»? («Vigia»?), apelido repetido na avó materna.
 
+### 1751–1752 (m0177–m0179)
+
+12 assentos, de m0177 esquerda, 1 a m0179 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. Maria Bárbara (m0178-d-02) é de outra mão: batizou-a, com licença, o pároco da matriz da «Vane»?; Francisco (m0177-d-01) foi batizado com licença por um padre de Vila Boa.
+
+Dos 8 confirmados anteriores, 3 ficam reconfirmados: Francisco, filho de Manuel Nunes e Maria Lopes (03/10/1751); Domingos, filho de António Nunes e Maria Nabais, no «mesmo dia» de Manuel (08/11/1751), neto paterno de Manuel Nunes e Isabel Esteves, como os gémeos de m0174-e-02 (sem fusão); Nicolau, filho de Domingos Martins e Ana Martins (15/12/1751). São corrigidos 3:
+
+- José (m0177-d-02, 12/10/1751) é filho de José Gonçalves Balão e Maria Afonso Barrosa («Barrosa» no corpo, «Barro-/sa» na margem); não é Barreta.
+- Manuel (m0178-e-01, 08/11/1751) é filho de João Esteves e Maria Jorge de Páscoa, com «de» no corpo, na margem e no avô materno.
+- Paulo (m0179-d-01), filho de Manuel Nunes e Luísa Nunes, é de 06/02/1752 («Feuereiro»), não de 06/12/1752.
+
+São promovidas 2:
+
+- Maria Bárbara (m0178-d-02), 04/12/1751: «Maria Barbora» no corpo e na margem, filha de José («Joze») Gonçalves e Ana Afonso; estava lida Maria Faustina, filha de Bento Gonçalves, com a mãe Ana Nunes ou Ana Afonso.
+- Maria (m0179-e-02), filha de Manuel Gonçalves e Luzia Martins (lida Maria Martins), no «mesmo dia» de Nicolau (15/12/1751).
+
+Voltam a pendentes 2: Vitória (m0177-e-01), filha de Luís Carrilho e Isabel Nabais, cujo «mesmo dia» remete para a Vitória pendente de m0176-d-02; Vitória (m0178-d-01), filha de Manuel João das Fortes, de 20/11/1751 (lida 15/11), com o apelido da mãe só abreviado («Fer…es», «Fr.»; lida Maria João).
+
+Continuam pendentes Vitória (m0177-e-02), filha de José Luís e Brízida Martins, batismo solene (não santos óleos) por remissão a um termo pendente, e Maria (m0179-d-02), filha de Manuel Lourenço e Rosa Luís, santos óleos sem data do batismo em casa.
+
+O cura escreve «Setembro» com um «S» alto de gancho («Seten-»), e «dezembro» com o «d» de «de» (m0179-e-01). O mês de Vitória em m0176-d-02 começa pelo «S» alto, mas a terceira letra desce como um «z»: continua por decidir.
+
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
 Resumo atualizado em 21/11/2026. Revisão dirigida dos pendentes concluída até m0251. Continuar no B3 conforme `docs/RETOMAR_B3.md`. Não repetir os pendentes anteriores sem nova evidência. Atualizar as transcrições e a aplicação; validar, fazer commit e push no final do lote. Comunicar em português, com respostas curtas.
@@ -529,7 +551,7 @@ Estado anterior (lote até m0180, base `d904cdd`): B2: 930 entradas inventariada
 
 Lote de 21/11/2026, base `e947d40`: revistos os 48 pendentes de m0181 ao fim; sete confirmados e 41 mantidos pendentes. B2 atual: 930 entradas, 674 confirmadas, 256 pendentes, 39 datas explícitas de nascimento. Confirmados anteriores preservados; sem identidades inferidas. A revisão chegou ao fim do livro, sem resolver todos os pendentes. Retoma no B3: `S8-B3-m0065-d-01`. Não repetir os lotes anteriores sem nova evidência. O intervalo até m0180 foi revisto integralmente quanto aos 93 pendentes, incluindo continuações necessárias até m0180 direita; m0181 esquerda foi consultada para verificar a transição. m0114-d-02: Maria, filha de Manuel Martins Pedrado e Teresa Fernandes, 26/12/1744 (vinte e seis, em vez de vinte e cinco). m0176-d-02: Vitória, filha de Manuel Nunes da Torre e Leonor Gonçalves, 23/12/1751; o corpo corrige expressamente Leonor Fernandes para Gonçalves. Conservados os anos individuais 1744 (m0144-d-02 e m0147-d-02), 1746 (m0115-e-01, m0117-e-01, m0118-e-01/d-01, m0136-e-01, m0141-e-01/e-03) e 1750 em m0147-d-03, sem harmonizar pela sequência.
 
-Atenção futura: m0150-e-01 (Manuel e António), m0151-d-01 (Isabel e Ana) e m0174-e-02 (Domingos e Isabel) são termos conjuntos de gémeos, conservados pendentes até representação individual segura; não fundir crianças nem duplicar termos. m0158-e-01 contém José de Carvalho e depois dito João de Carvalho; m0157-d-02 tem filiação corrigida que diverge da ascendência. m0178-d-02 admite mãe Ana Afonso em vez de Ana Nunes, ainda pendente. m0138-d-01 tem possível inversão dos dias do batismo particular e óleos; m0173-d-02 emenda agosto para último de julho, condicionando a remissão de m0174-e-01. m0123-e-01 é justificação de adulto, sem calcular data pela idade; m0140-e-01 é certidão de batismo antigo, sem usar 1747 da justificação. Muitos óleos permanecem sem data do batismo particular.
+Atenção futura: m0150-e-01 (Manuel e António), m0151-d-01 (Isabel e Ana) e m0174-e-02 (Domingos e Isabel) são termos conjuntos de gémeos, conservados pendentes até representação individual segura; não fundir crianças nem duplicar termos. m0158-e-01 contém José de Carvalho e depois dito João de Carvalho; m0157-d-02 tem filiação corrigida que diverge da ascendência. m0178-d-02 é Maria Bárbara, filha de José Gonçalves e Ana Afonso, confirmada na revisão de m0177–m0179. m0138-d-01 tem possível inversão dos dias do batismo particular e óleos; m0173-d-02 emenda agosto para último de julho, condicionando a remissão de m0174-e-01. m0123-e-01 é justificação de adulto, sem calcular data pela idade; m0140-e-01 é certidão de batismo antigo, sem usar 1747 da justificação. Muitos óleos permanecem sem data do batismo particular.
 
 Aviso anterior preservado: m0087-d-01 e d-02 parecem sobrepor-se ao único assento autónomo de Manuel na página direita; ambas pendentes, sem exclusões nem dois batismos confirmados. m0095-e-01 tem fórmula e filiação materna incertas; m0094-e-01 admite Eustácia/Eustáquia. Tinta transpassada limita muitos campos. Não inferir datas do batismo particular pelos óleos, nem nomes pelos avós/margens. Sem ligações de identidade nem nascimentos inferidos.
 
