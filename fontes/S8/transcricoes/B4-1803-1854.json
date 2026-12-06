@@ -4896,13 +4896,20 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria (margem «M.a de / Isabel / gon.es sol-/teira / he de / p.to sim-/plez»). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Em o mesmo dia mez e anno a / cima Batizei solemnemente / a Maria nascida de parto simples / filha de Isabel Gonçalves sol-/teira e pai incognito neta / materna de Francisco E[...]? Nunes / e de Escolastica? Gonçalves forão / padrinhos Francisco E[...]? Lopes e Ber-/narda Fernandes viuva? todos na-/turais desta freguezia e para / constar fiz este termo que a-/ssino». O termo declara «pai incognito»; não se cria pai. A data remete para o termo anterior, S8-B4-m0016-d-01, de 17/08/1805, e não 07/08. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, filha de Isabel Gonçalves, solteira, 07/08/1805.",
+      "estado": "confirmado",
       "leitura_anterior": "Maria, filha de Isabel Gonçalves solteira, no mesmo dia, mês e ano do termo imediatamente anterior, que abre por sete de agosto de 1805. O texto passa à ascendência materna sem declarar pai.",
-      "duvidas": [
-        "Pai incógnito: o modelo atual não integra a filiação só materna."
-      ],
-      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai_incognito": true,
+      "mae": "Isabel Gonçalves",
+      "data_batismo": "17/08/1805",
+      "data_por_remissao": "S8-B4-m0016-d-01",
+      "excerto": "«M.a de / Isabel / gon.es sol-/teira / he de / p.to sim-/plez» […] «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…» […] «Em o mesmo dia mez e anno a / cima Batizei solemnemente / a Maria nascida de parto simples / filha de Isabel Gonçalves sol-/teira e pai incognito neta / materna de Francisco E[...]? Nunes / e de Escolastica? Gonçalves forão / padrinhos Francisco E[...]? Lopes e Ber-/narda Fernandes viuva? todos na-/turais desta freguezia e para / constar fiz este termo que a-/ssino». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Pai declarado incógnito (ou não declarado) no assento: pela regra de 06/12/2026, confirma-se só com a mãe, sem criar pessoa paterna. Leitura anterior: Maria (margem «M.a de / Isabel / gon.es sol-/teira / he de / p.to sim-/plez»). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Em o mesmo dia mez e anno a / cima Batizei solemnemente / a Maria nascida de parto simples / filha de Isabel Gonçalves sol-/teira e pai incognito neta / materna de Francisco E[...]? Nunes / e de Escolastica? Gonçalves forão / padrinhos Francisco E[...]? Lopes e Ber-/narda Fernandes viuva? todos na-/turais desta freguezia e para / constar fiz este termo que a-/ssino». O termo declara «pai incognito»; não se cria pai. A data remete para o termo anterior, S8-B4-m0016-d-01, de 17/08/1805, e não 07/08. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, filha de Isabel Gonçalves, solteira, 07/08/1805.",
+      "nota_revisao": "06/12/2026: promovido pela regra do pai incógnito, sem nova leitura do original; campos essenciais da leitura revista de 06/12/2026, descrita na nota."
     },
     {
       "id": "S8-B4-m0017-e-01",
@@ -67621,6 +67628,25 @@
       "corrigidos": [],
       "despromovidos": [],
       "assentos_anteriores": "[{\"id\": \"S8-B4-m0020-e-02\", \"imagem\": \"m0020\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"leitura_parcial\": \"Luísa (margem «Luiza / de M.el / Jorge / de Pascoal / e de Luiza / Carvalha / he de p.to / simplez»). Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Em o mesmo dia mez anno acima o / mesmo Reverendo Manoel Martins Vaz pos / os Santos oleos a Luiza nacida de par-/to simples filha legitima de Manoel / Jorge de Pascoal e de Luiza Carvalha / neta paterna de Domingos Jorge de / Pascoal e de Maria [...] materna / de Miguel Carvalho e de Maria Gonçal-/ves todos naturais desta freguezia / Batizada em caza por estar em perigo / de vida e para constar faço este ter-/mo que assino». É um termo de santos óleos, no dia do termo anterior (S8-B4-m0020-e-01, 27/01/1806), a uma criança batizada antes em casa por perigo de vida, sem o dia desse batismo. Os pais são Manuel Jorge de Pascoal e Luísa Carvalha, não Manuel Jorge e Isabel Gonçalves. Os avós maternos, Miguel Carvalho e Maria Gonçalves, são homónimos dos de S8-B4-m0017-d-02 e S8-B4-m0019-e-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Luísa, filha de Manuel Jorge e Isabel Gonçalves, 27/01/1806.\", \"leitura_anterior\": \"Publicado até 06/12/2026 como Luísa, batismo 27/01/1806, filho(a) de Manuel Jorge e Isabel Gonçalves.\", \"duvidas\": [\"Santos óleos a uma criança batizada em casa por perigo de vida, sem o dia desse batismo.\"], \"nota_revisao\": \"06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas.\"}, {\"id\": \"S8-B4-m0021-e-02\", \"imagem\": \"m0021\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"leitura_parcial\": \"Maria (margem «M.a de D.os / L.co de / Izabel / Nunes / he de p.to / simplez»). Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Em o mesmo dia mez anno acima puz os San-/tos Oleos a Maria nacida de parto simples / filha legitima de Domingos Lourenço e de / Izabel Nunes neta paterna de Manoel / Lourenço e de Barbara Nunes naturais des-/ta freguezia a qual Batizei em caza por / estar em perigo de vida e para constar fiz / este termo que assino»; mais abaixo, na margem, acrescenta «e he neta / materna / de Domingos Nunes e / de M[aria] [...]». É um termo de santos óleos, no dia do termo anterior (S8-B4-m0021-e-01, 22/03/1806), a uma criança que o cura diz ter batizado em casa por perigo de vida, sem o dia desse batismo. Os pais confirmam-se. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como confirmado: Maria, filha de Domingos Lourenço e Isabel Nunes, 22/03/1806.\", \"leitura_anterior\": \"Publicado até 06/12/2026 como Maria, batismo 22/03/1806, filho(a) de Domingos Lourenço e Isabel Nunes.\", \"duvidas\": [\"Santos óleos a uma criança batizada em casa por perigo de vida, sem o dia desse batismo.\"], \"nota_revisao\": \"06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas.\"}]"
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0016"
+      ],
+      "metodo": "Aplicação da regra de 06/12/2026 do pai incógnito: os batismos com pai declarado incógnito (ou não declarado), cuja única dúvida era essa (ou essa e a dos santos óleos, já resolvida pela regra própria), passam a confirmados só com a mãe (pai_incognito), sem criar pessoa paterna. Campos essenciais da leitura revista anterior; no 00001, m0009-e-02 e m0089-e-03 foram relidos no original. Ficam pendentes os que têm outras dúvidas.",
+      "assentos_revistos": [
+        "S8-B4-m0016-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0016-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0016-d-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": "[{\"id\": \"S8-B4-m0016-d-02\", \"imagem\": \"m0016\", \"lado\": \"direita\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"leitura_parcial\": \"Maria (margem «M.a de / Isabel / gon.es sol-/teira / he de / p.to sim-/plez»). Punho do cura que assina «O Cura Alex.e Vaz» e um apelido abreviado, com a fórmula «Batizei solemnemente a N. nascido de parto singelo filho legitimo de…»; a margem dá o nome, a filiação e «he de parto singelo», sem data. A placa do arquivo assinala páginas manchadas. «Em o mesmo dia mez e anno a / cima Batizei solemnemente / a Maria nascida de parto simples / filha de Isabel Gonçalves sol-/teira e pai incognito neta / materna de Francisco E[...]? Nunes / e de Escolastica? Gonçalves forão / padrinhos Francisco E[...]? Lopes e Ber-/narda Fernandes viuva? todos na-/turais desta freguezia e para / constar fiz este termo que a-/ssino». O termo declara «pai incognito»; não se cria pai. A data remete para o termo anterior, S8-B4-m0016-d-01, de 17/08/1805, e não 07/08. Avós e padrinhos não criam ligações genealógicas. Pendente até 06/12/2026 como Maria, filha de Isabel Gonçalves, solteira, 07/08/1805.\", \"leitura_anterior\": \"Maria, filha de Isabel Gonçalves solteira, no mesmo dia, mês e ano do termo imediatamente anterior, que abre por sete de agosto de 1805. O texto passa à ascendência materna sem declarar pai.\", \"duvidas\": [\"Pai incógnito: o modelo atual não integra a filiação só materna.\"], \"nota_revisao\": \"06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
     }
   ],
   "imagens_duplicadas": [

@@ -194,6 +194,36 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_pai_incognito_so_com_mae(self):
+        self.assentos[0].pop('pai')
+        self.assentos[0]['pai_incognito'] = True
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        self.assertEqual([p[0] for p in suplemento['p'][:2]], ['Bebé', 'Mãe Teste'])
+        self.assertEqual(suplemento['f'][0][:2], [-1, 1])
+        self.assertEqual(suplemento['f'][0][4], [0])
+        self.assertIn('pai declarado incógnito', suplemento['f'][0][3])
+        self.assertIn('Pai declarado incógnito no assento', suplemento['p'][0][10][0])
+        ged = s8.gerar_gedcom(suplemento, aplicados)
+        familia = ged.split('0 @F1@ FAM\n')[1].split('\n0 ')[0]
+        self.assertNotIn('HUSB', familia)
+        self.assertIn('1 WIFE @I2@\n1 CHIL @I1@', familia)
+        resultados, relatorio = s8.gerar(self.raiz)
+        self.assertEqual(relatorio['coincidencias_nao_fundidas'], [])
+
+    def test_pai_incognito_incoerente_rejeitado(self):
+        original = copy.deepcopy(self.assentos[0])
+        sem_pai = {k: v for k, v in original.items() if k != 'pai'}
+        for caso in [dict(original, pai_incognito=True), dict(sem_pai, pai_incognito=False),
+                     dict(sem_pai, pai_incognito='sim'), sem_pai]:
+            with self.subTest(caso=caso):
+                self.assentos[0] = caso
+                with self.assertRaises(ValueError):
+                    self.ler()
+        self.assentos[0] = original
+        self.assentos[1]['pai_incognito'] = True
+        with self.assertRaises(ValueError):
+            self.ler()
+
     def test_datas_invalidas_e_tipo_desconhecido(self):
         casos = [dict(data_sepultura='03/01/1800'), dict(data_sepultura='31/02/1692'),
                  dict(data_sepultura='03/01/1692', data_obito='04/01/1692'),
@@ -263,7 +293,7 @@ D.p.slice(1).forEach((p,j) => {
 });
 D.f.slice(1).forEach((f,j) => {
   const fi=j+1;
-  [f[0], f[1]].forEach(i => assert.ok(D.p[i][7].includes(fi)));
+  [f[0], f[1]].filter(i => i >= 0).forEach(i => assert.ok(D.p[i][7].includes(fi)));
   f[4].forEach(i => assert.equal(D.p[i][6], fi));
 });
 const antes = JSON.stringify(D); eval(js); assert.equal(JSON.stringify(D), antes);

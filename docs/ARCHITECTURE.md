@@ -112,8 +112,8 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
 
 7. `tipo` distingue `batismo` (valor por omissão para as entradas anteriores), `obito`
    e `casamento`. Cada confirmação exige excerto e os campos essenciais do evento:
-   batismo com criança, sexo, pais e `data_batismo` ou, num termo de santos óleos,
-   `data_santos_oleos` (ponto 11); óbito com `falecido` (nome e sexo,
+   batismo com criança, sexo, pais (ou só a mãe, com pai incógnito; ponto 12) e `data_batismo`
+   ou, num termo de santos óleos, `data_santos_oleos` (ponto 11); óbito com `falecido` (nome e sexo,
    que pode ser vazio quando não explícito) e pelo menos `data_obito` ou `data_sepultura`;
    casamento com `noivo`, `noiva` e `data_casamento`. Todas as datas são explícitas e
    validadas no intervalo do livro, salvo o nascimento explícito e o batismo anterior aos
@@ -145,6 +145,11 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     intervalo do livro, porque o termo se lança no dia dos óleos. O nascimento explícito não pode
     ser posterior ao batismo, nem aos óleos quando o batismo não tem dia. A data dos óleos nunca
     se copia para `data_batismo`.
+12. Regra do pai incógnito (06/12/2026). Um batismo com pai declarado incógnito, ou não
+    declarado num filho natural, confirma-se com `pai_incognito: true` e sem `pai`, quando a
+    criança, o sexo, a mãe e a data são legíveis. Não se cria pessoa paterna: o núcleo tem só a
+    mãe (marido `-1` na página, `FAM` sem `HUSB` no GEDCOM) e não entra nas coincidências de
+    casais com a base. Os expostos sem pais continuam pendentes.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.

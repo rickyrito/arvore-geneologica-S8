@@ -62,8 +62,11 @@ def validar_confirmado(a, livro):
     ident, evento = a['id'], tipo(a)
     if a.get('duvidas') or not isinstance(a.get('excerto'), str) or not a['excerto'].strip():
         raise ValueError('Assento confirmado com dúvidas ou sem excerto: ' + ident)
+    incognito = a.get('pai_incognito')
+    if incognito not in (None, True) or (incognito and (evento != 'batismo' or 'pai' in a)):
+        raise ValueError('Pai incógnito só num batismo e sem nome de pai: ' + ident)
     if evento == 'batismo':
-        for valor in (a['crianca']['nome'], a['pai'], a['mae']):
+        for valor in (a['crianca']['nome'], a['mae']) + (() if incognito else (a.get('pai'),)):
             nome_legivel(valor)
         if a['crianca']['sexo'] not in ('M', 'F') or not (a.get('data_batismo') or a.get('data_santos_oleos')):
             raise ValueError('Batismo sem sexo/data válidos: ' + ident)
@@ -193,17 +196,27 @@ def construir(registos):
         if evento == 'batismo':
             if a.get('data_nascimento'):
                 fonte += ' Nascimento explicitamente indicado: ' + a['data_nascimento'] + '.'
-            for nome, sexo, papel in ((a['crianca']['nome'], a['crianca']['sexo'], 'criança'),
-                                      (a['pai'], 'M', 'pai'), (a['mae'], 'F', 'mãe')):
+            incognito = a.get('pai_incognito')
+            if incognito:
+                fonte += ' Pai declarado incógnito no assento; não se cria pessoa paterna.'
+            papeis = [(a['crianca']['nome'], a['crianca']['sexo'], 'criança')]
+            papeis += [] if incognito else [(a['pai'], 'M', 'pai')]
+            papeis.append((a['mae'], 'F', 'mãe'))
+            for nome, sexo, papel in papeis:
                 filho = papel == 'criança'
                 pessoas.append([nome, sexo, a.get('data_nascimento', '') if filho else '',
                                 data_batismo_apresentada(a) if filho else '', '', '',
                                 fi if filho else -1, [] if filho else [fi],
                                 'Assentos paroquiais', [], [fonte + ' Papel: ' + papel + '.'],
                                 [dict(evidencia, papel=papel)]])
-            familias.append([i + 1, i + 2, '',
-                             'Casal identificado no batismo; data de casamento não indicada. '
-                             'Ligação às famílias da base por confirmar.', [i]])
+            if incognito:
+                familias.append([-1, i + 1, '',
+                                 'Mãe identificada no batismo; pai declarado incógnito no assento, sem '
+                                 'pessoa criada. Ligação às famílias da base por confirmar.', [i]])
+            else:
+                familias.append([i + 1, i + 2, '',
+                                 'Casal identificado no batismo; data de casamento não indicada. '
+                                 'Ligação às famílias da base por confirmar.', [i]])
         else:
             evidencia.update(tipo=evento, excerto=a['excerto'])
             if a.get('data_sepultura'):
@@ -308,10 +321,11 @@ def gerar_gedcom(suplemento, aplicados):
         linhas.extend([f"1 SOUR @S{fontes[a['id']]}@", '2 NOTE Papel: ' + evidencia['papel'],
                        '1 NOTE Identidade com as genealogias do blogue por confirmar.'])
     for i, f in enumerate(suplemento['f']):
-        linhas.extend([f'0 @F{i+1}@ FAM', f'1 HUSB @I{f[0]+1}@', f'1 WIFE @I{f[1]+1}@'])
+        linhas.append(f'0 @F{i+1}@ FAM')
+        linhas.extend(f'1 {tag} @I{c+1}@' for tag, c in (('HUSB', f[0]), ('WIFE', f[1])) if c >= 0)
         if f[2]:
             evento('MARR', f[2])
-            ident = suplemento['p'][f[0]][11][0]['id']
+            ident = suplemento['p'][f[0] if f[0] >= 0 else f[1]][11][0]['id']
             linhas.append(f'2 SOUR @S{fontes[ident]}@')
         linhas.extend(f'1 CHIL @I{c+1}@' for c in f[4])
         nota(1, f[3])
@@ -341,7 +355,7 @@ def gerar(raiz):
     base = json.loads(base_js[base_js.index('{'):].strip().rstrip(';'))
     coincidencias = []
     for a in aplicados:
-        if tipo(a) != 'batismo':
+        if tipo(a) != 'batismo' or a.get('pai_incognito'):
             continue
         for fi, f in enumerate(base['f']):
             if f[0] < 0 or f[1] < 0:

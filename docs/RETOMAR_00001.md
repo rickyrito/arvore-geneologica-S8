@@ -4,9 +4,11 @@ Atualizado em 03/12/2026. Comunicar em português. Livro `PT-ADGRD-PRQ-PSBG33-00
 
 ## Estado em 03/12/2026
 
-O livro tem **215 entradas, 188 confirmadas e 27 pendentes** (178 e 37 antes da regra dos santos óleos). A nova leitura dos 48 pendentes confirmou 11 batismos. Por ano de batismo, há 47 confirmados em 1856, 38 em 1857, 40 em 1858, 50 em 1859 e 3 em 1860. O último termo está em m0095.
+O livro tem **215 entradas, 191 confirmadas e 24 pendentes** (178 e 37 antes das regras dos santos óleos e do pai incógnito). A nova leitura dos 48 pendentes confirmou 11 batismos. Por ano de batismo, há 47 confirmados em 1856, 38 em 1857, 40 em 1858, 50 em 1859 e 3 em 1860. O último termo está em m0095.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirmaram-se 10 termos: m0006-e-03, m0007-e-03, m0089-e-01 e m0090-e-02, por remissão «no mesmo dia» a termos confirmados, e m0043-e-02, m0044-e-01, m0048-e-02, m0051-e-02, m0066-e-02 e m0085-e-01. Continuam pendentes m0051-e-03 (complemento paterno Canhoto/Lanhoto) e m0087-e-02 (variante do nome na margem). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
+
+**Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Confirmaram-se m0009-e-02 (Efigénia, filha de Maria Moreira, santos óleos a 31/03/1856) e m0089-e-03 (Isabel Maria, filha de Isabel Pereira, 09/10/1859), ambos relidos no original, e m0091-e-02 (Vicente, filho de Maria Martins, santos óleos a 06/11/1859). Em m0009-e-02 o ano está por extenso, e em m0089-e-03 a data é explícita, não hipótese.
 
 | Imagem | Batizado | Data lida | Evidência que resolveu a dúvida |
 |---|---|---|---|

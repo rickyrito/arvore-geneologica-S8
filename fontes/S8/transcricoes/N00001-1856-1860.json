@@ -931,14 +931,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 17,
-      "leitura_parcial": "Efigénia, filha de Maria Moreira, solteira. O n.º 17 regista «pus os santos oleos» em 31/03/1856. Indica pai incógnito e nomeia os avós maternos. O texto passa dos óleos à filiação.",
-      "duvidas": [
-        "O assento só data a administração dos óleos. O lugar e a data do batismo anterior não estão indicados. O pai é declarado incógnito."
-      ],
       "leitura_anterior": "Efigénia, no mesmo dia trinta e um de março de 1856, santos óleos; filha de Maria Moreira solteira e pai incógnito. Mãe filha de Manuel Moreira e Maria Vaz, provisório.",
-      "nota_revisao": "03/12/2026. Nova leitura visual do original e de recortes ampliados. O histórico conserva a leitura anterior."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Efigénia",
+        "sexo": "F"
+      },
+      "pai_incognito": true,
+      "mae": "Maria Moreira",
+      "data_santos_oleos": "31/03/1856",
+      "excerto": "«No mesmo dia trinta e hum do mes de Março de mil oito centos e cincoenta e seis pus os Santos Oleos a Efigenia filha de Maria Moreira solteira [...] Paij incognito e materna de Manoel Moreira e Maria Sagas». Margem «Efigenia f.a de M.a Moreira Solteira Paij incognito». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Pai declarado incógnito (ou não declarado) no assento: pela regra de 06/12/2026, confirma-se só com a mãe, sem criar pessoa paterna. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Relido no original em 06/12/2026: o ano está por extenso («cincoenta e seis»), sem depender do termo anterior; avós maternos Manuel Moreira e Maria Sagas (a leitura provisória dava Maria Vaz). Leitura anterior: Efigénia, filha de Maria Moreira, solteira. O n.º 17 regista «pus os santos oleos» em 31/03/1856. Indica pai incógnito e nomeia os avós maternos. O texto passa dos óleos à filiação.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados relidos visualmente, sem OCR; promovido pela regra do pai incógnito e pela regra dos santos óleos; campos essenciais fixados conforme o excerto."
     },
     {
       "id": "S8-N00001-m0009-e-03",
@@ -4730,13 +4736,21 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 54,
-      "leitura_parcial": "Isabel Maria; hipótese de data 1859-10-09; pai incógnito; mãe Isabel Pereira. Filha de mãe solteira; continua m0090.",
       "leitura_anterior": "Isabel Maria; hipótese de data 1859-10-09; pai incógnito; mãe Isabel Pereira. Filha de mãe solteira; continua m0090.",
-      "duvidas": [
-        "Pai explicitamente incógnito: não inventar filiação para satisfazer o modelo."
-      ]
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai_incognito": true,
+      "mae": "Isabel Pereira",
+      "data_batismo": "09/10/1859",
+      "data_por_remissao": "S8-N00001-m0089-e-02",
+      "excerto": "«No mesmo dia nove do mes de outubro de mil oito centos e cincoenta e nove baptisei solemnemente» [m0090] «a Izabel Maria filha de Izabel Pereira solteira e de Paij incognito neta materna de Domingos Pereira e Maria Nunes». Margem «Izabel M.a f.a de Izabel P.ra e Paij incognito». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Pai declarado incógnito (ou não declarado) no assento: pela regra de 06/12/2026, confirma-se só com a mãe, sem criar pessoa paterna. Relido no original em 06/12/2026: a data está por extenso no início do termo (n.º 54, fundo de m0089), e não é hipótese; padrinhos José Vaz, solteiro, e Joaquina Pereira, tia da batizada. Leitura anterior: Isabel Maria; hipótese de data 1859-10-09; pai incógnito; mãe Isabel Pereira. Filha de mãe solteira; continua m0090.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados relidos visualmente, sem OCR; promovido pela regra do pai incógnito; campos essenciais fixados conforme o excerto."
     },
     {
       "id": "S8-N00001-m0090-e-01",
@@ -4802,15 +4816,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 57,
-      "leitura_parcial": "Vicente (corpo e margem no masculino: «baptisado», «filho»; leitura anterior Vicenta corrigida); santos óleos em 06/11/1859, batizado antes em casa por perigo de vida; filho de Maria Martins, solteira, e pai incógnito; avós maternos Domingos Martins e Maria Pereira. N.º 57 repetido.",
       "leitura_anterior": "Vicenta; hipótese de data 1859-11-06; pai incógnito; mãe Maria Martins. Óleos após batismo particular; mãe solteira.",
-      "duvidas": [
-        "Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.",
-        "Pai explicitamente incógnito: não inventar filiação para satisfazer o modelo."
-      ],
-      "nota_revisao": "03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Vicente",
+        "sexo": "M"
+      },
+      "pai_incognito": true,
+      "mae": "Maria Martins",
+      "data_santos_oleos": "06/11/1859",
+      "excerto": "Leitura normalizada dos campos essenciais: Vicente; santos óleos 06/11/1859, depois de batismo em casa sem dia indicado; pai incógnito; mãe Maria Martins.",
+      "nota": "Pai declarado incógnito (ou não declarado) no assento: pela regra de 06/12/2026, confirma-se só com a mãe, sem criar pessoa paterna. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. Leitura anterior: Vicente (corpo e margem no masculino: «baptisado», «filho»; leitura anterior Vicenta corrigida); santos óleos em 06/11/1859, batizado antes em casa por perigo de vida; filho de Maria Martins, solteira, e pai incógnito; avós maternos Domingos Martins e Maria Pereira. N.º 57 repetido.",
+      "nota_revisao": "06/12/2026: promovido pela regra do pai incógnito e pela regra dos santos óleos, sem nova leitura do original; campos essenciais da leitura revista de 03/12/2026, descrita na nota."
     },
     {
       "id": "S8-N00001-m0092-e-01",
@@ -11448,6 +11467,33 @@
       "corrigidos": [],
       "despromovidos": [],
       "assentos_anteriores": "[{\"id\": \"S8-N00001-m0006-e-03\", \"imagem\": \"m0006\", \"lado\": \"esquerda\", \"ordem\": 3, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 10, \"leitura_parcial\": \"Maria, no mesmo dia dezoito de fevereiro de 1856, santos óleos após batismo em casa por perigo de vida. José Robalo e Maria Garcia. Continua em m0007. Continuação no alto de m0007 consultada; ascendência e fecho do mesmo termo.\", \"duvidas\": [\"Não há dia próprio seguro do batismo em casa. Não integrar 18/02/1856 como data do batismo.\"], \"leitura_anterior\": \"Maria, no mesmo dia dezoito de fevereiro de 1856, santos óleos após batismo em casa por perigo de vida. José Robalo e Maria Garcia. Continua em m0007.\", \"nota_revisao\": \"28/11/2026: reconferência visual ampliada; Não há dia próprio seguro do batismo em casa. Não integrar 18/02/1856 como data do batismo.\"}, {\"id\": \"S8-N00001-m0007-e-03\", \"imagem\": \"m0007\", \"lado\": \"esquerda\", \"ordem\": 3, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 13, \"leitura_parcial\": \"Maria, filha de Lourenço Soares e Ana Nunes. No n.º 13 lê-se «no mesmo dia vinte e nove do mes de Março» de 1856. O pároco corrige «baptisei» para «pus os Santos oleos». O batismo em casa já tinha ocorrido. A filiação continua em m0008.\", \"duvidas\": [\"Os óleos datam de 29/03/1856. Falta a data do batismo em casa.\"], \"leitura_anterior\": \"Maria, 24/03/1856; batizei digo pus os santos óleos, batizada em casa por perigo de vida; Lourenço Gomes [?] e Ana Nunes, filiação na continuação m0008.\", \"nota_revisao\": \"03/12/2026. Nova leitura visual do original e de recortes ampliados. O histórico conserva a leitura anterior.\"}, {\"id\": \"S8-N00001-m0043-e-02\", \"imagem\": \"m0043\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 47, \"leitura_parcial\": \"Maria da Felicidade; santos óleos em 29/11/1857, batizada antes em casa por perigo de vida; pai Félix Martinho; mãe Ana Garcia; avós paternos Manuel Martinho e Maria Caetana?, maternos António Garcia e Maria Nunes Balosa?. Margem concordante. Leitura anterior (João Pedro Malhado) corrigida.\", \"leitura_anterior\": \"Maria Felicidade; hipótese de data 1857-11-29; pai João Pedro Malhado; mãe Ana Garcia. Santos óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0044-e-01\", \"imagem\": \"m0044\", \"lado\": \"esquerda\", \"ordem\": 1, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 48, \"leitura_parcial\": \"Felicidade; santos óleos em 29/11/1857, batizada antes em casa pelo pároco por perigo de vida; pai Domingos Antunes; mãe Bárbara Mansa; avós paternos José Antunes e Maria Lourença, maternos Manuel Manso e Luísa Dias. Margem concordante. Leitura anterior da mãe (Rosária Alves Pereira) corrigida.\", \"leitura_anterior\": \"Felicidade; hipótese de data 1857-11-29; pai Domingos Antunes; mãe Rosária Alves Pereira. Santos óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0048-e-02\", \"imagem\": \"m0048\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 9, \"leitura_parcial\": \"Manuel; santos óleos em 24/02/1858, batizado antes em casa pelo pároco por perigo de vida; pai Bernardo Pereira (leitura anterior Ferido? corrigida); mãe Isabel Garcia; avós paternos Bernardo Pereira e Isabel Luís, maternos Bernardo Garcia e Bárbara Marques. Margem concordante.\", \"leitura_anterior\": \"Manuel; hipótese de data 1858-02-24; pai Bernardo Ferido?; mãe Isabel Garcia. Óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0051-e-02\", \"imagem\": \"m0051\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 15, \"leitura_parcial\": \"António José; santos óleos em 19/05/1858, batizado antes pelo pároco por perigo de vida (não por mulher, como na leitura anterior); parto simples e primeiro matrimónio; pai Domingos Carrilho; mãe Ana Fernandes Monteiro (leitura anterior Ana Teresa de Monteiro corrigida); avós paternos José Carrilho e Maria Nunes, maternos Joaquim Fernandes Monteiro e Rosa Lourença Soldado?.\", \"leitura_anterior\": \"António José; hipótese de data 1858-05-19; pai Domingos Carrilho; mãe Ana Teresa de Monteiro. Batismo particular por mulher; óleos posteriores.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0066-e-02\", \"imagem\": \"m0066\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 3, \"leitura_parcial\": \"João; santos óleos em 17/01/1859, batizado antes em casa pelo pároco por perigo de vida; pai Lourenço Gomes; mãe Luísa Fernandes; avós paternos Manuel Gomes e Maria Lourença, maternos José Fernandes Ruço e Bárbara Gonçalves. Margem concordante.\", \"leitura_anterior\": \"João; hipótese de data 1859-01-17; pai Lourenço Gomes; mãe Luísa Fernandes. Óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0085-e-01\", \"imagem\": \"m0085\", \"lado\": \"esquerda\", \"ordem\": 1, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 42, \"leitura_parcial\": \"Maria; santos óleos em 07/08/1859, batizada antes em casa por perigo de vida; pai José Alves; mãe Maria Luísa Carrilha; avós paternos José Alves, natural de Alfaiates, e Luísa Jorge; maternos Manuel Carrilho e Ana Jorge. Margem concordante.\", \"leitura_anterior\": \"Maria; hipótese de data 1859-08-07; pai José Alves; mãe Maria Luísa Carrilho. Óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0089-e-01\", \"imagem\": \"m0089\", \"lado\": \"esquerda\", \"ordem\": 1, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 52, \"leitura_parcial\": \"Isabel; santos óleos em 11/09/1859 («no mesmo dia onze»), batizada antes em casa por perigo de vida; pai Lourenço Soares; mãe Ana Nunes (corpo e margem; leitura anterior Ana Martins corrigida); avós paternos Manuel Soares e Quitéria Gonçalves, maternos José Nunes Dias e Maria Garcia.\", \"leitura_anterior\": \"Isabel; hipótese de data 1859-09-11; pai Lourenço Soares; mãe Ana Martins. Óleos após batismo em casa.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}, {\"id\": \"S8-N00001-m0090-e-02\", \"imagem\": \"m0090\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 56, \"leitura_parcial\": \"Manuel; santos óleos em 01/11/1859 («no mesmo dia primeiro»), batizado antes em casa por perigo de vida; pai Manuel de Oliveira; mãe Luísa Luís (continuação em m0091 e margem); avós paternos Sebastião de Oliveira e Joaquina Gonçalves, maternos António Luís e Bárbara Mansa.\", \"leitura_anterior\": \"Manuel; hipótese de data 1859-11-01; pai Manuel de Oliveira; mãe [continuação]. Óleos após batismo em casa; continua m0091.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0009",
+        "m0089",
+        "m0091"
+      ],
+      "metodo": "Aplicação da regra de 06/12/2026 do pai incógnito: os batismos com pai declarado incógnito (ou não declarado), cuja única dúvida era essa (ou essa e a dos santos óleos, já resolvida pela regra própria), passam a confirmados só com a mãe (pai_incognito), sem criar pessoa paterna. Campos essenciais da leitura revista anterior; no 00001, m0009-e-02 e m0089-e-03 foram relidos no original. Ficam pendentes os que têm outras dúvidas.",
+      "assentos_revistos": [
+        "S8-N00001-m0009-e-02",
+        "S8-N00001-m0089-e-03",
+        "S8-N00001-m0091-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-N00001-m0009-e-02",
+        "S8-N00001-m0089-e-03",
+        "S8-N00001-m0091-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-N00001-m0009-e-02",
+        "S8-N00001-m0089-e-03",
+        "S8-N00001-m0091-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": "[{\"id\": \"S8-N00001-m0009-e-02\", \"imagem\": \"m0009\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 17, \"leitura_parcial\": \"Efigénia, filha de Maria Moreira, solteira. O n.º 17 regista «pus os santos oleos» em 31/03/1856. Indica pai incógnito e nomeia os avós maternos. O texto passa dos óleos à filiação.\", \"duvidas\": [\"O assento só data a administração dos óleos. O lugar e a data do batismo anterior não estão indicados. O pai é declarado incógnito.\"], \"leitura_anterior\": \"Efigénia, no mesmo dia trinta e um de março de 1856, santos óleos; filha de Maria Moreira solteira e pai incógnito. Mãe filha de Manuel Moreira e Maria Vaz, provisório.\", \"nota_revisao\": \"03/12/2026. Nova leitura visual do original e de recortes ampliados. O histórico conserva a leitura anterior.\"}, {\"id\": \"S8-N00001-m0089-e-03\", \"imagem\": \"m0089\", \"lado\": \"esquerda\", \"ordem\": 3, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 54, \"leitura_parcial\": \"Isabel Maria; hipótese de data 1859-10-09; pai incógnito; mãe Isabel Pereira. Filha de mãe solteira; continua m0090.\", \"leitura_anterior\": \"Isabel Maria; hipótese de data 1859-10-09; pai incógnito; mãe Isabel Pereira. Filha de mãe solteira; continua m0090.\", \"duvidas\": [\"Pai explicitamente incógnito: não inventar filiação para satisfazer o modelo.\"]}, {\"id\": \"S8-N00001-m0091-e-02\", \"imagem\": \"m0091\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 57, \"leitura_parcial\": \"Vicente (corpo e margem no masculino: «baptisado», «filho»; leitura anterior Vicenta corrigida); santos óleos em 06/11/1859, batizado antes em casa por perigo de vida; filho de Maria Martins, solteira, e pai incógnito; avós maternos Domingos Martins e Maria Pereira. N.º 57 repetido.\", \"leitura_anterior\": \"Vicenta; hipótese de data 1859-11-06; pai incógnito; mãe Maria Martins. Óleos após batismo particular; mãe solteira.\", \"duvidas\": [\"Santos óleos: falta a data do batismo doméstico; não equivale à data de batismo.\", \"Pai explicitamente incógnito: não inventar filiação para satisfazer o modelo.\"], \"nota_revisao\": \"03/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
     }
   ],
   "revisto_em": "2026-12-06"
