@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
 
-**Retomar nos batismos de 1757, a partir de m0228 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1757, a partir de m0231 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -82,6 +82,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1756 | m0219 e – m0221 d | 13 | 2 | 3 | 0 | 13/0 |
 | 1756–1757 | m0222 e – m0224 d | 11 | 2 | 2 | 0 | 10/1 |
 | 1757 | m0225 e – m0227 d | 13 | 1 | 2 | 2 | 10/3 |
+| 1757 | m0228 e – m0230 d | 11 | 1 | 2 | 1 | 9/2 |
 
 ### 1728–1729
 
@@ -940,6 +941,34 @@ São despromovidos 2:
 - Sebastião (m0227-e-01), filho de Manuel Gonçalves Ambrósio e Maria Esteves, 20/08/1757. O nome é «Sebas-/tião», partido entre duas linhas, não Santiago; o complemento é «Ambrozio», também no avô, não «Andrias». A margem está rasgada, mas o corpo está inteiro.
 
 Continua pendente m0227-e-03, António, filho de Francisco Gracia (não Garcia) e Maria Martins, de 13 de um mês corrigido com «digo»: agosto fica anulado, e o mês que o substitui perdeu o princípio no rasgão («…tembro»). Os avós paternos são João Gracia e Maria João, não Maria Lopes.
+
+### 1757 (m0228–m0230)
+
+11 assentos, de m0228 esquerda, 1 a m0230 direita, 1, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada e as margens estão rasgadas.
+
+Dos 9 confirmados anteriores, 6 ficam reconfirmados:
+
+- Maria (m0228-e-01), filha de João Esteves e Maria Jorge, 26/09/1757; a margem está rasgada, mas o corpo está inteiro.
+- Ana (m0228-e-02), filha de Gonçalo Martins e Maria Lopes, 03/10/1757 («tres», com o «t» em forma de «b»).
+- Rosária (m0229-e-01), filha de Francisco Martins e Maria Martins, 17/10/1757.
+- Manuel (m0229-d-02), filho de Manuel Afonso e Maria Esteves, 10/11/1757; acaba no alto de m0230 esquerda.
+- Catarina (m0230-e-01), filha de Nicolau Martins e Maria Alves («Alvres»), 10/11/1757, por remissão direta a m0229-d-02.
+- Jerónimo (m0230-e-02), filho de Manuel Pires e Maria Martins, 10/12/1757 (margem «Hieronimo»); um «digo» explícito corrige só o avô materno.
+
+São corrigidos 2:
+
+- Manuel (m0228-d-02), 12/10/1757: o pai é Domingos Gonçalves de Antão. O corpo diz «Antam», a margem «de Antão», e o avô, no alto de m0229 esquerda, também é «de Antam»; não «Ventura».
+- Luísa (m0229-e-02), filha de José Gonçalves e Brízida Nabais, é de 24/10/1757. O dia é «vinte e coatro», com a mesma grafia de m0190-e-01; não 28.
+
+É despromovida 1:
+
+- Paula (m0229-d-01), filha de José «Galos»? ou «Palos»? e Maria Jorge. A inicial do apelido, na margem, no pai e no avô André, tem a forma descendente do «P» de «Paula» no mesmo termo: pelo critério da reemissão Galos/Palos, fica entre os dois. O mês é outubro («outu-/bro»), não novembro: 25/10/1757.
+
+É promovida 1:
+
+- Isabel (m0228-d-01), filha de António Fernandes e Maria Diega, 05/10/1757. O corpo parte o apelido no fim da linha («Die-/ga») e a margem escreve-o inteiro («diega»): as duas escritas concordam.
+
+Continua pendente m0230-d-01, Isabel, filha de Domingos Nunes e Maria Martins. O termo regista os santos óleos a 10/12/1757 e diz que não teve padrinhos por ter sido batizada em casa, por necessidade, mas não dá a data desse batismo. O padrinho por procuração da leitura anterior não está neste termo.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
