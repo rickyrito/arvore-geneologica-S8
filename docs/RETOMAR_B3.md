@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **295 confirmadas e 158 pendentes**.
+O B3 tem 453 entradas: **296 confirmadas e 157 pendentes**.
 
-**Retomar em m0041 esquerda, 1 (próximo lote: m0041–m0043).** O alto de m0041 esquerda é o fim de m0040-d-02 (Bernarda). Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0044 esquerda, 1 (próximo lote: m0044–m0046).** O alto de m0044 esquerda pode ser o fim de m0043-d-02 (Isabel). Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -27,6 +27,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1789 | m0032 e – m0034 d | 16 | 0 | 1 | 11 | 4/12 |
 | 1789–1790 | m0035 e – m0037 d | 17 | 0 | 0 | 11 | 2/15 |
 | 1790 | m0038 e – m0040 d | 13 | 1 | 5 | 2 | 11/2 |
+| 1790 | m0041 e – m0043 d | 9 | 1 | 5 | 0 | 7/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -415,6 +416,31 @@ São despromovidos 2:
 É promovido 1:
 
 - Bernarda (m0040-d-02), filha de Domingos Gonçalves Lucas e Ana Nunes, 27/08/1790; acaba no alto de m0041 esquerda, legível apesar da tinta transpassada. Corrigida a nota dessa página.
+
+### 1790 (m0041–m0043)
+
+9 assentos, de m0041 esquerda, 1 a m0043 direita, 2, todos da letra do cura José Bernardo de Aguiar e Silva, em páginas com a etiqueta do arquivo «tinta transpassada». A margem repete a data com os meses em numeral («7.bro» = setembro, «8.bro» = outubro, «9.bro» = novembro).
+
+Fica reconfirmado 1:
+
+- Luísa (m0041-d-02), filha de Domingos Fernandes e Luísa Gonçalves, 01/10/1790; acaba no alto de m0042 esquerda.
+
+São corrigidos 5:
+
+- Maria (m0041-e-01), filha de Manuel Martins Nunes e Maria Martins Valona (não só Maria Martins), 12/09/1790 («doze»; não 10). Avós paternos os maternos de m0034-e-01; sem fusão.
+- Manuel (m0041-d-01), filho de Manuel Dias e Maria Lopes, 26/09/1790 (não 26/10; «Setembro» no corpo, «7.bro» na margem). Batizou o padre Bernardo Dias, dos Fóios, com licença do cura.
+- Manuel (m0042-e-01), filho de António Luís e Luzia (não Lúcia) Martins, 15/10/1790. O complemento «Valda» do pai (também no padrinho) fica só na nota; a mãe é de Quadrazais.
+- Maria (m0043-d-01), filha de Manuel João e Bernarda Fernandes, 02/11/1790, fora de ordem (depois dos termos de 21/11). O complemento do pai («da Porta»? no corpo, «do Porto» na margem) fica só na nota.
+- Isabel (m0043-d-02), filha de José Gonçalves de Antão (não de António) e Maria (não Antónia) Gonçalves de Matos, 21/12/1790.
+
+É promovido 1:
+
+- Maria (m0042-d-01), filha de Jacinto Nunes e Rosália Martins, «no mesmo dia, e mes» de m0042-e-01 (15/10/1790), data repetida na margem.
+
+Continuam pendentes 2:
+
+- Manuel (m0042-d-02), 21/11/1790 (não 21/10). O cura escreve «de Manoel Gonçalves Sagas e de sua mulher digo filho de Joze Gonçalves Sagas», mas a margem diz Manuel; mãe Luísa? Luzia? Martins. Corrigida a nota do alto de m0043 esquerda (Sagas, não Sago; padrinho Manuel, não Miguel).
+- Sebastião (m0043-e-01), filho de Manuel de Oliveira e Ana Rebela, «no mesmo dia e mes» desse termo pendente.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
