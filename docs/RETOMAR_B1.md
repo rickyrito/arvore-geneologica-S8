@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **233 confirmadas e 732 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **239 confirmadas e 726 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,14 +18,14 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1696, a partir de m0071 esquerda, 3.** Os óbitos de 1692–1695 (m0064 direita, 1 a m0071 esquerda, 2) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1696, a partir de m0073 esquerda, 1.** Os óbitos de 1692 a agosto de 1696 (m0064 direita, 1 a m0072 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
 - Leitura visual da página e de recortes ampliados com contraste, sem OCR. O corpo prevalece sobre a margem.
 - Confirmar só com nome, sexo, pai, mãe e data de batismo legíveis no corpo. Apelido parcialmente ilegível, numeral sob tinta transpassada ou mancha e nome abreviado de leitura dupla mantêm o assento pendente, com a dúvida concreta.
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
-- Santos óleos após batismo de necessidade sem data ficam pendentes.
+- Santos óleos após batismo de necessidade sem data: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis (ver «Regra dos santos óleos»). Os que remetem para termos pendentes ou têm o dia dos óleos por fixar continuam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
 - Escrivão de 1692–1705: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0064 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»). O nome do padre licenciado vem antes do da criança e já foi tomado por pai (m0048 e-02 e m0052 e-01, em 1702); em 1702 são os padres António Fernandes e Manuel Fernandes, em 1703 o padre João Rodrigues, e em 1704 os padres Manuel Fernandes e Manuel Rodrigues («Lima»?, de Aldeia Velha).
 
@@ -427,6 +427,7 @@ Regras próprias dos óbitos:
 | 1692–1693 | m0064 d – m0067 e | 26 | 3 | 1 | 1 | 6/20 |
 | 1694 | m0067 e – m0069 d | 22 | 2 | 5 | 1 | 8/14 |
 | 1695 | m0069 d – m0071 e | 14 | 0 | 5 | 0 | 6/8 |
+| 1696 (1.º lote) | m0071 e – m0072 d | 17 | 6 | 1 | 0 | 8/9 |
 
 ### 1692–1693
 
@@ -487,3 +488,25 @@ No fim de m0070 direita está um visto de visitação («Visto em vizitação So
 - **Correções de leitura dos pendentes:** m0070 e-05 é filha de Domingos Miguel, de três anos, e não de Brás Martins; m0070 e-06 é de abril? e filha de João Duarte; m0070 d-04 é filha de António Segura e Maria Afonso, morta logo depois do batismo, e não de três anos.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 10 081 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, 5 corrigidas, +0 −0 assentos, 6 amostras, reciprocidade e carregamento duplo OK.
+
+### 1696 (m0071–m0072)
+
+Primeiro lote de 1696, de m0071 esquerda, 3 a m0072 direita, 4 (17 assentos). No alto de m0072 direita está a conclusão de m0072 e-05. Dos 2 confirmados antes da revisão, 1 manteve-se e 1 foi corrigido; foram promovidos 6.
+
+- **Promovidos:**
+  - m0071 e-04: Domingos, solteiro, 18/02/1696, filho de Bastião Pires, já defunto (só o nome próprio). A leitura anterior dava João, filho de Basílio Pires.
+  - m0071 d-02: Filipe de Baeça («Phelippe de Baeça meu pay»), 29/05/1696, natural da cidade de Lamego, pai do vigário António Baeça de Azevedo, que escreve o termo. A leitura anterior dava Maria, mulher de João Gonçalves.
+  - m0071 d-03: Maria Domingues, 23/06/1696, mulher de António … (apelido inseguro). A leitura anterior dava Sebastião, marido de Maria Domingues.
+  - m0072 d-02: Maria Martins, viúva, 15/08/1696. A leitura anterior tomava «Veuva» por um apelido.
+  - m0072 d-03: Domingos, 19/08/1696, filho de André Lourenço e Ana Dias («Diz»). A leitura anterior dava Francisco, filho de Francisco e de Ana Luís.
+  - m0072 d-04: Maria, solteira, de oito ou nove anos, 25/08/1696, filha de Francisco Gomes. A leitura anterior dava João Soleiro, filho de António Gomes.
+- **Reconfirmado:** m0071 e-05 (Leonor Domingues, viúva, 25/03/1696).
+- **Corrigido:** m0072 e-01: Domingos, solteiro, filho de Diogo Martins, morreu a 28/07/1696 («vinte e oito»); estava publicado como Domingos Esteves, a 26/07.
+- **Leitura que se repete:** «solteiro» e «solteira» foram lidos como apelidos (Esteves, Soleiro), como em 1695 (Baltasar Soleiro). O estado não entra no nome.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0071 e-03, d-01, d-04, d-05, m0072 e-04, d-01).
+  - Nome próprio inseguro: m0072 e-02 (rapariga de oito anos, 31/07/1696, «Ann[a]?» sob tinta transpassada) e m0072 e-05 (… Luís, mulher de Manuel …, 10/08/1696; Inês? Catarina?).
+  - Remissão a termo pendente: m0072 e-03 (Maria, filha de Francisco Lourenço, «no mesmo dia» de m0072 e-02).
+- **Correções de leitura dos pendentes:** m0071 d-04 morreu no dia em que nasceu, e não com cerca de um ano; m0071 e-03 é filha de Domingos … e Maria Gomes; m0072 e-04 é filha de Domingos Nunes Pinheiro?.
+
+Validação do lote: gerador e `--check` coerentes; 18 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9903 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, 1 corrigida, +6 −0 assentos, 8 amostras, reciprocidade e carregamento duplo OK. O aplicador dos óbitos passou a conferir as remissões dos batismos pela data do termo (os santos óleos, quando os há), como o gerador.
