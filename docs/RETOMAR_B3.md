@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **296 confirmadas e 157 pendentes**.
+O B3 tem 453 entradas: **295 confirmadas e 158 pendentes**.
 
-**Retomar em m0038 esquerda, 1 (próximo lote: m0038–m0040).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0041 esquerda, 1 (próximo lote: m0041–m0043).** O alto de m0041 esquerda é o fim de m0040-d-02 (Bernarda). Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -26,6 +26,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1788–1789 | m0029 e – m0031 d | 14 | 0 | 2 | 8 | 4/10 |
 | 1789 | m0032 e – m0034 d | 16 | 0 | 1 | 11 | 4/12 |
 | 1789–1790 | m0035 e – m0037 d | 17 | 0 | 0 | 11 | 2/15 |
+| 1790 | m0038 e – m0040 d | 13 | 1 | 5 | 2 | 11/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -385,6 +386,35 @@ Continuam pendentes 4:
 - Isabel (m0037-e-01), filha de Francisco de Carvalho? (não Lopes) e Maria «M.iz», 04/01/1790.
 
 Corrigida a nota de m0036 esquerda (Domingas, não José, e sem batismo sob condição).
+
+### 1790 (m0038–m0040)
+
+13 assentos, de m0038 esquerda, 1 a m0040 direita, 2, com o fim em m0041 esquerda. Até m0038 esquerda escreve o cura José Baptista Dias. A partir de m0038 direita escreve o cura José Bernardo de Aguiar e Silva («de Ag.ar e S.a»), que escreve os apelidos por extenso, põe na margem, com a sua rubrica, o nome, a filiação e a data do batismo, e situa a freguesia «Cima Coa, Bispado de Pinhel».
+
+Ficam reconfirmados 5:
+
+- Manuel (m0039-e-02), filho de Gabriel Vaz e Maria Martins, 30/07/1790.
+- Maria (m0039-d-02), filha de Manuel Nunes e Luísa Martins, 02/08/1790.
+- Isabel (m0040-e-01), filha de Modesto Nunes e Maria Dias, 06/08/1790 («filha de segundo matrimonio da parte delle»).
+- Manuel (m0040-e-02), filho de Manuel Lopes e Vitória Martins, 24/08/1790.
+- Manuel (m0040-d-01), filho de José Nunes e Ana Antunes, batizado em casa pelo cura a 26/08/1790, com os santos óleos e as cerimónias a 27.
+
+São corrigidos 5:
+
+- Bárbara (m0038-e-02; não Antónia), filha de Manuel Manso («da Roceira»?; não «de Lúcia») e Rosária Jorge, 09/05/1790. Pais os de m0030-e-01; sem fusão.
+- Maria (m0038-e-03), filha de Pedro Garcia de Carvalho (não de João) e Luísa de Oliveira, 19/05/1790; «Carvalho» por extenso no avô, «Oliveira» na margem.
+- Vitória (m0038-d-01), filha de Manuel Garrido e Maria Afonso, 10/07/1790 (não 02/06).
+- Alexandre (m0039-e-01), filho de António Martins de Furriel (não Daniel) e Luísa Robala, 18/07/1790 (não 14).
+- Maria (m0039-d-01), filha de Manuel Nunes de Marcos (não dos Lopes) e Luísa Garcia, 30/07/1790.
+
+São despromovidos 2:
+
+- Luísa (m0038-e-01), filha de José de Carvalho (não Gonçalves) e Luísa «M.iz», 12/04/1790 («doze»; não 10). Avós os de m0037-e-01; sem fusão.
+- Manuel (m0038-d-02), filho de António Lourenço e de Catarina, de apelido ilegível (não Catarina Isabel Gonçalves), 11/07/1790.
+
+É promovido 1:
+
+- Bernarda (m0040-d-02), filha de Domingos Gonçalves Lucas e Ana Nunes, 27/08/1790; acaba no alto de m0041 esquerda, legível apesar da tinta transpassada. Corrigida a nota dessa página.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 

@@ -310,7 +310,7 @@
     {
       "imagem": "m0041",
       "lado": "esquerda",
-      "nota": "Topo: continuação de Bernarda, m0040 direita, já inventariada; leitura provisória e forte tinta transpassada, sem novo assento."
+      "nota": "Topo: continuação de Bernarda, m0040 direita, já inventariada; tinta transpassada (etiqueta do arquivo), mas legível: avós paternos Domingos Gonçalves Lucas e Catarina Martins; padrinhos o capitão Manuel Alves e sua mulher Maria «Tacheira»?, sem novo assento."
     },
     {
       "imagem": "m0041",
@@ -3385,19 +3385,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Luísa",
-        "sexo": "F"
-      },
-      "pai": "José Gonçalves",
-      "mae": "Luísa Martins",
-      "data_batismo": "10/04/1790",
-      "leitura_anterior": "Luísa, filho/a de José Gonçalves e Luísa Martins. Batismo em 10/04/1790. Avós paternos Manuel Gonçalves e Maria João; maternos Nicolau Martins e Maria Alves. Padrinhos Domingos João e Francisca Martins, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai José Gonçalves; mãe Luísa Martins; batismo 10/04/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Luísa (margem «Luira de Joze / de Carv.o de Luira / M.iz»). Punho do cura que assina «o Cura Joze Bapt.a Dias», que escreve o «z» como um «r»; a margem traz o nome e a filiação. «Aos doze dias do mez de Abril de mil, e se-/te centos, e noventa baptizei Solemne-/m.te e puz os santos oleos a Luira filha / legitima de Joze de Carvalho, e de sua / m.er Luira M.iz»; avós paternos Manuel de Carvalho e Maria João; maternos Nicolau («Nicolao») «M.iz» e Maria Alves, todos naturais deste lugar; padrinhos Domingos João e sua mulher Florência «M.iz» (os pais de S8-B3-m0034-d-03). O nome, o pai e a data são claros: «doze» («dore», com o «z» como «r»), 12/04/1790, não 10. O pai é José de Carvalho, não José Gonçalves. O apelido da mãe, «M.iz», só vem abreviado, na mãe, no avô e na madrinha. Os quatro avós são os de S8-B3-m0037-e-01 (Isabel, filha de Francisco de Carvalho? e Maria «M.iz»); sem fusão. Publicado até 06/12/2026 como confirmado, com o pai José Gonçalves, a 10/04/1790.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Luísa, batismo 10/04/1790, filho(a) de José Gonçalves e Luísa Martins.",
+      "duvidas": [
+        "Apelido «M.iz» (Martins?) só abreviado, sem forma por extenso no termo."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0038-e-02",
@@ -3406,18 +3400,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Antónia, batismo 09/05/1790, filho(a) de Manuel Manso de Lúcia e Rosária Jorge.",
       "duvidas": [],
       "crianca": {
-        "nome": "Antónia",
+        "nome": "Bárbara",
         "sexo": "F"
       },
-      "pai": "Manuel Manso de Lúcia",
+      "pai": "Manuel Manso",
       "mae": "Rosária Jorge",
       "data_batismo": "09/05/1790",
-      "leitura_anterior": "Antónia, filho/a de Manuel Manso de Lúcia e Rosária Jorge. Batismo em 09/05/1790. Avós paternos José Manso de Lúcia e Rosa Martins; maternos Francisco Fernandes e Isabel Jorge. Padrinhos Manuel Fernandes da Ermida e Luísa Gonçalves, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Antónia; pai Manuel Manso de Lúcia; mãe Rosária Jorge; batismo 09/05/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos nove dias do mez de Maio de mil, e se-/te centos, e noventa baptizei Solemnem.te / e puz os santos oleos a Barbara filha le-/gitima de Manoel Manso da Roceira / e de sua m.er Rozaria Jorge [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Joze Bapt.a Dias», que escreve o «z» como um «r»; a margem traz o nome e a filiação. Margem «Barbara de / M.el Manso de / Rozaria Jorge». A criança é Bárbara, não Antónia. O pai é Manuel Manso, com um complemento que parece «da Roceira» (o mesmo do avô José Manso; o «R» pode ser o «P» deste cura), não «de Lúcia»; fixa-se só Manuel Manso. Avós paternos José Manso «da Roceira»? e Rosa Martins; maternos Francisco «Fr.z» Farinha e Isabel Jorge, todos naturais deste lugar; padrinhos Manuel Fernandes Farinha e sua mulher Luísa «Gon.ces». Os pais são os de S8-B3-m0030-e-01 (Isabel, 1788); sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como Antónia, filha de Manuel Manso de Lúcia.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0038-e-03",
@@ -3426,18 +3420,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 19/05/1790, filho(a) de Pedro Garcia de João e Luísa de Oliveira.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "Pedro Garcia de João",
+      "pai": "Pedro Garcia de Carvalho",
       "mae": "Luísa de Oliveira",
       "data_batismo": "19/05/1790",
-      "leitura_anterior": "Maria, filho/a de Pedro Garcia de João e Luísa de Oliveira. Batismo em 19/05/1790. Avós paternos João Garcia [...] e Maria André; maternos Manuel de Oliveira do Freixo, bispado da Guarda, e Ana Jorge. Padrinhos Manuel Martins, médico do Souto, e Maria de Oliveira, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Pedro Garcia de João; mãe Luísa de Oliveira; batismo 19/05/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos dezanove dias do mez de Maio de / mil, e sete centos, e noventa baptizei / Solemnem.te e puz os santos oleos a Ma-/ria filha legitima de Pedro Gracia de / Carv.o e de sua m.er Luiza de Oliv.ra neta / paterna de João Gracia de Carvalho [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «o Cura Joze Bapt.a Dias», que escreve o «z» como um «r»; a margem traz o nome e a filiação. Margem «M.a de Pedro Gra-/cia, e de Luiza de / Oliveira». O pai é Pedro Garcia («Gracia») de Carvalho, não Pedro Garcia de João: «Carv.o» vem por extenso no avô João Garcia de Carvalho. O apelido da mãe, «Oliv.ra», vem por extenso na margem. Avó paterna Maria André, desta freguesia; avós maternos Manuel «de Oliv.ra», natural do Teixoso, bispado da Guarda, e Ana Jorge, desta freguesia; padrinhos Manuel «M.iz», médico do Sabugal, e Maria «de Oliv.ra». Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Pedro Garcia de João.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0038-d-01",
@@ -3446,6 +3440,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Vitória, batismo 02/06/1790, filho(a) de Manuel Garrido e Maria Afonso.",
       "duvidas": [],
       "crianca": {
         "nome": "Vitória",
@@ -3453,11 +3448,10 @@
       },
       "pai": "Manuel Garrido",
       "mae": "Maria Afonso",
-      "data_batismo": "02/06/1790",
-      "leitura_anterior": "Vitória, filho/a de Manuel Garrido e Maria Afonso. Batismo em 02/06/1790. Avós paternos Francisco Garrido e Maria Gonçalves; maternos Estêvão Carrilho e Isabel Afonso. Padrinhos Manuel João Carrilho e Isabel Gonçalves, provisórios. Nota marginal posterior, de 23/07/1805, a transcrever separadamente; sem inferir o respetivo evento.",
-      "excerto": "Leitura normalizada dos campos essenciais: Vitória; pai Manuel Garrido; mãe Maria Afonso; batismo 02/06/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 23/07/1805 ainda por transcrever; não cria evento genealógico confirmado."
+      "data_batismo": "10/07/1790",
+      "excerto": "«Aos dez dias do mes de Julho da era de mil / e sete centos, noventa baptizei Solemne-/mente e puz os santos oleos a Victoria / filha legitima de Manoel Garrido e / de sua m.er Maria Affonso [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Vit.a de / Manoel Gar-/rido e de sua / m.er Maria Af-/fonso foi ba-/ptizada [...] de Julho de / 1790». A data é 10/07/1790, não 02/06. Avós paternos Francisco Garrido e Maria Jorge; maternos Estêvão («Estevam») «Gabriel»? e Isabel Afonso, todos naturais desta freguesia do Souto, Cima Côa, bispado de Pinhel; padrinhos Manuel José Carrilho e sua mulher «Izabel digo Maria» «Jacinta»?. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 a 02/06/1790.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0038-d-02",
@@ -3465,19 +3459,13 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "António Lourenço",
-      "mae": "Catarina Isabel Gonçalves",
-      "data_batismo": "11/07/1790",
-      "leitura_anterior": "Manuel, filho/a de António Lourenço e Catarina Isabel Gonçalves. Batismo em 11/07/1790. Avós paternos Manuel Lourenço de Inês e Maria Isabel Luís; maternos Domingos Dias e Maria Nunes de Marcos. Padrinhos José João Nabais do Pinhel e Luísa Nunes de Aldeia da Ponte, provisórios. Nota marginal posterior, de 18/11/1805, a transcrever separadamente.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai António Lourenço; mãe Catarina Isabel Gonçalves; batismo 11/07/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 18/11/1805 ainda por transcrever; não cria evento genealógico confirmado."
+      "estado": "pendente",
+      "leitura_parcial": "Manuel (margem «Manoel / filho de Ant.o / Lourenço e de / Catarina Ma…/…es foi bapt. / em onze de Jul.o de / 1790»). Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. «Aos onze dias do mes de Julho da / era de mil, e sete centos, e noventa / annos, baptizei Solemnemente / e puz os santos oleos a Manoel / filho legitimo de Antonio Louren-/ço, e de sua mulher Catarina [...]»; avós paternos Manuel Lourenço «de Ignes»? e Rosa Luís; maternos Domingos Dias e Maria Nunes de Marcos, todos desta freguesia do Souto, orago de Nossa Senhora da Conceição, Cima Côa, bispado de Pinhel; padrinhos Manuel, solteiro, «do Ferreirinha»?, e Luísa Nunes, solteira. O nome, o pai (António Lourenço) e a data (11/07/1790) são claros. O apelido da mãe, Catarina, não se lê no corpo nem na margem («da B…ras»?, «Ma…/…es»?); não é Catarina Isabel Gonçalves. Publicado até 06/12/2026 como confirmado, com a mãe Catarina Isabel Gonçalves.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 11/07/1790, filho(a) de António Lourenço e Catarina Isabel Gonçalves.",
+      "duvidas": [
+        "Apelido da mãe ilegível no corpo e na margem."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B3-m0039-e-01",
@@ -3486,18 +3474,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Alexandre, batismo 14/07/1790, filho(a) de António Martins Daniel e Luísa Robala.",
       "duvidas": [],
       "crianca": {
         "nome": "Alexandre",
         "sexo": "M"
       },
-      "pai": "António Martins Daniel",
+      "pai": "António Martins de Furriel",
       "mae": "Luísa Robala",
-      "data_batismo": "14/07/1790",
-      "leitura_anterior": "Alexandre, filho/a de António Martins Daniel e Luísa Robala. Batismo em 14/07/1790. Pai natural do Souto e mãe da Sé, cidade da Guarda. Avós paternos António Martins e Maria Martins; maternos José Robalo e Isabel Gonçalves de Vilar Maior. Padrinhos José Robalo e Maria Fernandes do Souto, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Alexandre; pai António Martins Daniel; mãe Luísa Robala; batismo 14/07/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "data_batismo": "18/07/1790",
+      "excerto": "«Aos dezoito dias do mes de Julho da / era de mil e sete centos noventa a-/nos baptizei Solemne, e puz os san-/tos oleos Alexandre filho legiti[mo] / de Antonio Martins de Furriel, e de sua / mulher Luiza Roballa [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Alexandre / f.o de Antonio / Martins de / Furriel e Luiza / Robala foi / bapt. em 18 de / Julho de 1790». A data é 18/07/1790, não 14; o pai é António Martins de Furriel, não António Martins Daniel. Avós paternos António Martins e Maria Martins; maternos José Robalo («Roballo»), desta freguesia, e Isabel Gonçalves, natural do lugar dos «Fóios»?, bispado da Guarda; padrinhos José Robalo e Maria Fernandes, deste lugar. Os pais são os padrinhos de S8-B3-m0036-d-03 («Ant.o M.iz Furr.el» e Luísa Robala); sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai António Martins Daniel, a 14/07/1790.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0039-e-02",
@@ -3506,6 +3494,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Manuel, filho/a de Gabriel Vaz e Maria Martins. Batismo em 30/07/1790. Avós paternos José Vaz e Maria Ferreira; maternos Manuel Martins Daniel e Luísa Martins. Padrinhos João Martins Garcia e Ana Garcia. Todos do Souto, provisórios.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -3514,10 +3503,9 @@
       "pai": "Gabriel Vaz",
       "mae": "Maria Martins",
       "data_batismo": "30/07/1790",
-      "leitura_anterior": "Manuel, filho/a de Gabriel Vaz e Maria Martins. Batismo em 30/07/1790. Avós paternos José Vaz e Maria Ferreira; maternos Manuel Martins Daniel e Luísa Martins. Padrinhos João Martins Garcia e Ana Garcia. Todos do Souto, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Gabriel Vaz; mãe Maria Martins; batismo 30/07/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos trinta dias do mes de Julho da / era de mil e sete centos noventa annos / baptizei Solemne, e puz os santos oleos / a Manoel filho legitimo de Gabriel / Vaz e de sua mulher Maria Martins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Manoel / filho legitimo / de Gabriel Vas / e de Maria Mar-/tins foi bapt. / em 30 de Julho / de 1790». Avós paternos José Vaz e Maria Correia; maternos Manuel Martins Furriel e Luzia Martins, todos deste lugar do Souto; padrinhos João Martins «Gaam»? e sua mulher Ana Garcia («Gracia»). Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0039-d-01",
@@ -3526,18 +3514,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 30/07/1790, filho(a) de Manuel Nunes dos Lopes e Luísa Garcia.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "Manuel Nunes dos Lopes",
+      "pai": "Manuel Nunes de Marcos",
       "mae": "Luísa Garcia",
       "data_batismo": "30/07/1790",
-      "leitura_anterior": "Maria, filho/a de Manuel Nunes dos Lopes e Luísa Garcia. Batismo em 30/07/1790. Avós paternos Manuel Nunes e Maria João dos Pires; maternos João Garcia e Ana Lopes. Padrinhos o cura e Ana Jorge. Nota marginal posterior datada de 22/04/1805, ainda por transcrever; menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Nunes dos Lopes; mãe Luísa Garcia; batismo 30/07/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 22/04/1805 ainda por transcrever; não cria evento genealógico confirmado."
+      "excerto": "«Aos trinta dias do mez de Julho da / era de mil e sete centos, e noventa annos / baptizei Solemnemente e puz os san-/tos oleos a Maria filha legitima / de Manoel Nunes de Marcos e de sua / mulher Luiza Gracia [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Maria fi-/lha legitima / de Manoel Nu-/nes e de Luiza / Gracia foi / bapt.a em 30 / de Julho de / 1790». O pai é Manuel Nunes de Marcos, não Manuel Nunes dos Lopes. Avós paternos Manuel Nunes e Isabel Vaz; maternos João Garcia («Gracia») e Ana Jorge, todos deste lugar do Souto; padrinhos Sebastião Vaz e sua mulher Ana «Jorge»?. Os avós maternos são os de S8-B3-m0035-d-02 (filho de Sebastião Vaz e Ana Garcia); sem fusão. Do mesmo dia que S8-B3-m0039-e-02. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Manuel Nunes dos Lopes.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0039-d-02",
@@ -3546,6 +3534,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Maria, filho/a de Manuel Nunes e Luísa Martins. Batismo em 02/08/1790. Avós paternos Manuel Nunes e Ana Gonçalves; maternos Francisco Martins Garcia e Maria Martins do Casal. Padrinhos Manuel Nabais e Catarina Gonçalves. Nota marginal posterior datada de 02/08/1805, ainda por transcrever; menções provisórias.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
@@ -3554,10 +3543,9 @@
       "pai": "Manuel Nunes",
       "mae": "Luísa Martins",
       "data_batismo": "02/08/1790",
-      "leitura_anterior": "Maria, filho/a de Manuel Nunes e Luísa Martins. Batismo em 02/08/1790. Avós paternos Manuel Nunes e Ana Gonçalves; maternos Francisco Martins Garcia e Maria Martins do Casal. Padrinhos Manuel Nabais e Catarina Gonçalves. Nota marginal posterior datada de 02/08/1805, ainda por transcrever; menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Nunes; mãe Luísa Martins; batismo 02/08/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 02/08/1805 ainda por transcrever; não cria evento genealógico confirmado."
+      "excerto": "«Aos dois dias do mes de Agosto da / era de mil, sete centos, e noventa / baptizei Solemnemente e puz os / santos oleos a Maria filha le-/gitima de Manoel Nunes, e de sua / mulher Luiza Martins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Maria f.a / legitima de / M.el Nunes, e de / Luiza Martins / foi bapt.a em / 2 de Ag.to de 1790». Avós paternos Manuel Nunes e Ana Gonçalves; maternos Francisco Martins «Ventura»? e Maria Martins, todos deste lugar do Souto; padrinhos Manuel? Nabais e sua mulher Catarina Gonçalves. Homónimo do pai de S8-B3-m0039-d-01; sem fusão. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0040-e-01",
@@ -3566,6 +3554,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Isabel, filho/a de Modesto Nunes e Maria Dias. Batismo em 06/08/1790. Pai e avô materno segundo matrimónio. Avós paternos Manuel Robalo e Francisca Nunes; maternos Manuel Dias e Maria Antunes. Padrinhos João Martins, Domingos Dias, Luísa Gonçalves e Antão João, provisórios.",
       "duvidas": [],
       "crianca": {
         "nome": "Isabel",
@@ -3574,10 +3563,9 @@
       "pai": "Modesto Nunes",
       "mae": "Maria Dias",
       "data_batismo": "06/08/1790",
-      "leitura_anterior": "Isabel, filho/a de Modesto Nunes e Maria Dias. Batismo em 06/08/1790. Pai e avô materno segundo matrimónio. Avós paternos Manuel Robalo e Francisca Nunes; maternos Manuel Dias e Maria Antunes. Padrinhos João Martins, Domingos Dias, Luísa Gonçalves e Antão João, provisórios.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Modesto Nunes; mãe Maria Dias; batismo 06/08/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos seis dias do mes de Agosto da era de mil / sete centos noventa annos baptizei Sole-/mnemente e puz os santos oleos a Iza-/bel filha legitima de Modesto Nunes / e de sua mulher Maria Dias [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Izabel / filha / de Modes-/to Nunes / e Maria / Dias foi bap-/tizada em 6 de / Ag.to de 90». O cura acrescenta que é «filha de segundo matrimonio da parte delle». Avós paternos Manuel Robalo e Catarina Nunes; maternos Manuel Dias e Maria Antunes, todos naturais deste lugar do Souto; padrinhos Domingos Dias e Luísa Gonçalves «Antam». Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0040-e-02",
@@ -3586,6 +3574,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Manuel, filho/a de Manuel Lopes e Vitória Martins. Batismo em 24/08/1790. Avós paternos Francisco Lopes e Domingas Martins; maternos Brás Luís e Catarina Martins. Padrinhos José Lopes e Maria Antunes, esta freguesia; termina na m0040 direita, menções provisórias.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -3594,10 +3583,9 @@
       "pai": "Manuel Lopes",
       "mae": "Vitória Martins",
       "data_batismo": "24/08/1790",
-      "leitura_anterior": "Manuel, filho/a de Manuel Lopes e Vitória Martins. Batismo em 24/08/1790. Avós paternos Francisco Lopes e Domingas Martins; maternos Brás Luís e Catarina Martins. Padrinhos José Lopes e Maria Antunes, esta freguesia; termina na m0040 direita, menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lopes; mãe Vitória Martins; batismo 24/08/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte e quatro dias do mes de / Agosto da era de mil, sete centos / e noventa annos baptizei Solemne-/mente e puz os santos oleos a Ma-/noel filho legitimo de Manoel Lo-/pes, e de sua mulher Victoria Mar-/tins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Manoel / filho de / Manoel / Lopes e de / Victoria / Martins / bapt.o / aos 24 / de Ag.to de / 1790». O termo acaba no alto de m0040 direita. Avós paternos Francisco Lopes e Domingas Monteira; maternos Brás Luís e Catarina Martins, todos deste lugar do Souto; padrinhos José Lopes e sua mulher Maria Antunes. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0040-d-01",
@@ -3606,6 +3594,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Manuel, filho/a de José Nunes e Ana Antunes. Batismo em 26/08/1790. Em 27/08/1790, o cura corrige baptizei sub conditione digo pus os santos óleos e fiz mais cerimónias; diz expressamente batizado em casa por necessidade em 26/08/1790. Conservar separadas as duas datas. Avós paternos Francisco Nunes e Ana Alves; maternos Afonso Dias e Ana Antunes da Covilhã, bispado de Pinhel. Sem padrinhos legíveis nesta primeira leitura.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -3614,10 +3603,9 @@
       "pai": "José Nunes",
       "mae": "Ana Antunes",
       "data_batismo": "26/08/1790",
-      "leitura_anterior": "Manuel, filho/a de José Nunes e Ana Antunes. Batismo em 26/08/1790. Em 27/08/1790, o cura corrige baptizei sub conditione digo pus os santos óleos e fiz mais cerimónias; diz expressamente batizado em casa por necessidade em 26/08/1790. Conservar separadas as duas datas. Avós paternos Francisco Nunes e Ana Alves; maternos Afonso Dias e Ana Antunes da Covilhã, bispado de Pinhel. Sem padrinhos legíveis nesta primeira leitura.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes; mãe Ana Antunes; batismo 26/08/1790.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Conferida a data expressa do batismo em casa: 26/08/1790. Cerimónias posteriores em 27/08/1790, sem novo batismo na árvore."
+      "excerto": "«Aos vinte e sete dias do mes / de Agosto da era de mil e sete cen-/tos noventa annos baptizei So-/lemne digo puz os santos oleos, e / fiz as mais ceremonias da Igreja / a Manoel filho legitimo de Joze / Nunes, e de sua mulher Anna An-/tunes [...] Não teve pa-/drinhos por ser baptizado em ca-/za por mim no dia vinte, e seis / do dito Agosto [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «M.el filho / de Joze Nu-/nes, e de Anna / Antunes foi / bapt.o por ne-/cessid.e em 26 / de Ag.to [...] e lhe fize-/ram as mais / ceremonias / da Igr.a a / os 27 do / mesmo / Ag.to». O cura batizou-o em casa a 26/08/1790 e a 27 pôs-lhe os santos óleos e fez as cerimónias; a data de batismo, expressa, é 26/08/1790. Avós paternos Lourenço? Nunes e Ana Alves; maternos Manuel Dias e Ana Antunes, todos desta freguesia; sem padrinhos. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0040-d-02",
@@ -3625,13 +3613,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Bernarda, vinte e sete de agosto de 1790. Continuação m0041 esquerda diz filha de Domingos Gonçalves Lucas e Ana Nunes; a leitura inicial José Caetano não se sustenta. Fórmula batizei solenemente e pus os santos óleos.",
-      "duvidas": [
-        "Tinta transpassada forte impede confirmar a filiação completa; nova leitura preservada sem integração."
-      ],
-      "nota_revisao": "21/11/2026: Bernarda, vinte e sete de agosto de 1790. Continuação m0041 esquerda diz filha de Domingos Gonçalves Lucas e Ana Nunes; a leitura inicial José Caetano não se sustenta. Fórmula batizei solenemente e pus os santos óleos.",
-      "leitura_anterior": "Bernarda, filho/a de José Caetano e [continua na imagem seguinte]. Abertura de 27/08/1790; continua na m0041 esquerda. Nome materno e restantes campos por completar."
+      "estado": "confirmado",
+      "leitura_anterior": "Bernarda, vinte e sete de agosto de 1790. Continuação m0041 esquerda diz filha de Domingos Gonçalves Lucas e Ana Nunes; a leitura inicial José Caetano não se sustenta. Fórmula batizei solenemente e pus os santos óleos.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Bernarda",
+        "sexo": "F"
+      },
+      "pai": "Domingos Gonçalves Lucas",
+      "mae": "Ana Nunes",
+      "data_batismo": "27/08/1790",
+      "excerto": "«Aos vinte e sete dias do mes / de Agosto da era de mil e sete / centos noventa annos [m0041 esquerda] baptizei / Solemnemente e puz / os santos oleos a Bernarda fi-/lha legitima de Domingos Gon-/çalves Lucas e de sua mulher / Anna Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do novo cura, que assina «o Cura Joze Bernardo de Aguiar e Silva» (ou «de Ag.ar e S.a») e já situa a freguesia no bispado de Pinhel; escreve os apelidos por extenso, e a margem, com a sua rubrica, repete o nome, a filiação e a data do batismo. Margem «Bernarda / filha de Dom.os / Glz Lucas e / de Anna Nu-/nes bapt.a / 27 de Ag.to de / 1790». O termo começa no fim de m0040 direita e acaba no alto de m0041 esquerda, página que o arquivo marca com tinta transpassada; o nome, a filiação e a data, no corpo e na margem, leem-se. Avós paternos Domingos Gonçalves Lucas e Catarina Martins, natural de «Aldeia Velha»?; padrinhos o capitão Manuel Alves e sua mulher Maria «Tacheira»?. Não é filha de José Caetano. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B3-m0041-e-01",
@@ -15331,6 +15325,316 @@
         }
       ],
       "observacoes": "Batismos de 1789–1790 (m0035 esquerda, 1 a m0037 direita, 3; 17 assentos), da letra do cura que assina «o Cura Joze Bapt.a Dias». Dos 13 confirmados, 2 foram reconfirmados e 11 despromovidos; os 4 pendentes continuam pendentes, com leituras corrigidas. Reconfirmados: Manuel, filho de Sebastião Vaz e Ana Garcia, 13/11/1789; e Luísa, filha de Domingos Dias e Luísa Nunes, 06/01/1790. Despromovidos por apelido só abreviado: Manuel, filho de Domingos «Lou.ro» (não Antunes) e Maria Jorge, de 11/09/1789 (não 09/11); Manuel, filho de Manuel «M.iz» e Doroteia Pires, de 28/11/1789 (não 24); Maria, filha de Manuel «Fr.z» da Mansa (não Fernandes Galhardo) e Maria «Fr.z», de 20/12/1789 (não 23); Vicente, filho de José Robalo e Maria «Gon.ces»; Manuel, filho natural de Miguel «M.iz» e Isabel «Gon.ces», de 11/02/1790 (não 09/03); Isabel, filha de Domingos «Gon.ces» de Matos e Isabel «Gon.ces»; Isabel, filha de Manuel Nunes e Rita «M.iz», de 04/03/1790 (não 05); e Leonardo, filho de Francisco «P.ra» (não Pires) e Luísa Nunes. Despromovidos por outras dúvidas: Manuel, filho de Manuel Vaz e Maria Ramos, de 29 de setembro (não 25/12), sem ano próprio; Leonardo, de 18/10/1789 (não 04/10), cuja mãe é Maria Nabais no corpo e Maria «Gon.ces» na margem; e Domingas (não José), filha de Manuel e Maria «M.iz», só com os santos óleos a 06/12/1789. Continuam pendentes: o filho de António Garcia e Maria Nunes, de 08/10/1789, com o nome em branco; André, filho de António Soares (não António João Gago) e Rosária «Corr.a»; Manuel, filho de Francisca Pires, solteira, e de António Soares, casado (não André Nunes), só com os santos óleos; e Isabel, filha de Francisco de Carvalho? (não Lopes) e Maria «M.iz». Corrigida a nota de m0036 esquerda (Domingas, não José). Seguem-se os batismos de 1790, a partir de m0038 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0038",
+        "m0039",
+        "m0040"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1790 (m0038–m0040): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 1, corrigidos 5, despromovidos 2, reconfirmados 5, pendentes revistos 0, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B3-m0038-e-01",
+        "S8-B3-m0038-e-02",
+        "S8-B3-m0038-e-03",
+        "S8-B3-m0038-d-01",
+        "S8-B3-m0038-d-02",
+        "S8-B3-m0039-e-01",
+        "S8-B3-m0039-e-02",
+        "S8-B3-m0039-d-01",
+        "S8-B3-m0039-d-02",
+        "S8-B3-m0040-e-01",
+        "S8-B3-m0040-e-02",
+        "S8-B3-m0040-d-01",
+        "S8-B3-m0040-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B3-m0038-e-01",
+        "S8-B3-m0038-e-02",
+        "S8-B3-m0038-e-03",
+        "S8-B3-m0038-d-01",
+        "S8-B3-m0038-d-02",
+        "S8-B3-m0039-e-01",
+        "S8-B3-m0039-e-02",
+        "S8-B3-m0039-d-01",
+        "S8-B3-m0039-d-02",
+        "S8-B3-m0040-e-01",
+        "S8-B3-m0040-e-02",
+        "S8-B3-m0040-d-01",
+        "S8-B3-m0040-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B3-m0040-d-02"
+      ],
+      "corrigidos": [
+        "S8-B3-m0038-e-02",
+        "S8-B3-m0038-e-03",
+        "S8-B3-m0038-d-01",
+        "S8-B3-m0039-e-01",
+        "S8-B3-m0039-d-01"
+      ],
+      "despromovidos": [
+        "S8-B3-m0038-e-01",
+        "S8-B3-m0038-d-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B3-m0038-e-01",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Luísa",
+            "sexo": "F"
+          },
+          "pai": "José Gonçalves",
+          "mae": "Luísa Martins",
+          "data_batismo": "10/04/1790",
+          "leitura_anterior": "Luísa, filho/a de José Gonçalves e Luísa Martins. Batismo em 10/04/1790. Avós paternos Manuel Gonçalves e Maria João; maternos Nicolau Martins e Maria Alves. Padrinhos Domingos João e Francisca Martins, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai José Gonçalves; mãe Luísa Martins; batismo 10/04/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0038-e-02",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Antónia",
+            "sexo": "F"
+          },
+          "pai": "Manuel Manso de Lúcia",
+          "mae": "Rosária Jorge",
+          "data_batismo": "09/05/1790",
+          "leitura_anterior": "Antónia, filho/a de Manuel Manso de Lúcia e Rosária Jorge. Batismo em 09/05/1790. Avós paternos José Manso de Lúcia e Rosa Martins; maternos Francisco Fernandes e Isabel Jorge. Padrinhos Manuel Fernandes da Ermida e Luísa Gonçalves, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Antónia; pai Manuel Manso de Lúcia; mãe Rosária Jorge; batismo 09/05/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0038-e-03",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Pedro Garcia de João",
+          "mae": "Luísa de Oliveira",
+          "data_batismo": "19/05/1790",
+          "leitura_anterior": "Maria, filho/a de Pedro Garcia de João e Luísa de Oliveira. Batismo em 19/05/1790. Avós paternos João Garcia [...] e Maria André; maternos Manuel de Oliveira do Freixo, bispado da Guarda, e Ana Jorge. Padrinhos Manuel Martins, médico do Souto, e Maria de Oliveira, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Pedro Garcia de João; mãe Luísa de Oliveira; batismo 19/05/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0038-d-01",
+          "imagem": "m0038",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Vitória",
+            "sexo": "F"
+          },
+          "pai": "Manuel Garrido",
+          "mae": "Maria Afonso",
+          "data_batismo": "02/06/1790",
+          "leitura_anterior": "Vitória, filho/a de Manuel Garrido e Maria Afonso. Batismo em 02/06/1790. Avós paternos Francisco Garrido e Maria Gonçalves; maternos Estêvão Carrilho e Isabel Afonso. Padrinhos Manuel João Carrilho e Isabel Gonçalves, provisórios. Nota marginal posterior, de 23/07/1805, a transcrever separadamente; sem inferir o respetivo evento.",
+          "excerto": "Leitura normalizada dos campos essenciais: Vitória; pai Manuel Garrido; mãe Maria Afonso; batismo 02/06/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 23/07/1805 ainda por transcrever; não cria evento genealógico confirmado."
+        },
+        {
+          "id": "S8-B3-m0038-d-02",
+          "imagem": "m0038",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "António Lourenço",
+          "mae": "Catarina Isabel Gonçalves",
+          "data_batismo": "11/07/1790",
+          "leitura_anterior": "Manuel, filho/a de António Lourenço e Catarina Isabel Gonçalves. Batismo em 11/07/1790. Avós paternos Manuel Lourenço de Inês e Maria Isabel Luís; maternos Domingos Dias e Maria Nunes de Marcos. Padrinhos José João Nabais do Pinhel e Luísa Nunes de Aldeia da Ponte, provisórios. Nota marginal posterior, de 18/11/1805, a transcrever separadamente.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai António Lourenço; mãe Catarina Isabel Gonçalves; batismo 11/07/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 18/11/1805 ainda por transcrever; não cria evento genealógico confirmado."
+        },
+        {
+          "id": "S8-B3-m0039-e-01",
+          "imagem": "m0039",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Alexandre",
+            "sexo": "M"
+          },
+          "pai": "António Martins Daniel",
+          "mae": "Luísa Robala",
+          "data_batismo": "14/07/1790",
+          "leitura_anterior": "Alexandre, filho/a de António Martins Daniel e Luísa Robala. Batismo em 14/07/1790. Pai natural do Souto e mãe da Sé, cidade da Guarda. Avós paternos António Martins e Maria Martins; maternos José Robalo e Isabel Gonçalves de Vilar Maior. Padrinhos José Robalo e Maria Fernandes do Souto, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Alexandre; pai António Martins Daniel; mãe Luísa Robala; batismo 14/07/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0039-e-02",
+          "imagem": "m0039",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Gabriel Vaz",
+          "mae": "Maria Martins",
+          "data_batismo": "30/07/1790",
+          "leitura_anterior": "Manuel, filho/a de Gabriel Vaz e Maria Martins. Batismo em 30/07/1790. Avós paternos José Vaz e Maria Ferreira; maternos Manuel Martins Daniel e Luísa Martins. Padrinhos João Martins Garcia e Ana Garcia. Todos do Souto, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Gabriel Vaz; mãe Maria Martins; batismo 30/07/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0039-d-01",
+          "imagem": "m0039",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Nunes dos Lopes",
+          "mae": "Luísa Garcia",
+          "data_batismo": "30/07/1790",
+          "leitura_anterior": "Maria, filho/a de Manuel Nunes dos Lopes e Luísa Garcia. Batismo em 30/07/1790. Avós paternos Manuel Nunes e Maria João dos Pires; maternos João Garcia e Ana Lopes. Padrinhos o cura e Ana Jorge. Nota marginal posterior datada de 22/04/1805, ainda por transcrever; menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Nunes dos Lopes; mãe Luísa Garcia; batismo 30/07/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 22/04/1805 ainda por transcrever; não cria evento genealógico confirmado."
+        },
+        {
+          "id": "S8-B3-m0039-d-02",
+          "imagem": "m0039",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Nunes",
+          "mae": "Luísa Martins",
+          "data_batismo": "02/08/1790",
+          "leitura_anterior": "Maria, filho/a de Manuel Nunes e Luísa Martins. Batismo em 02/08/1790. Avós paternos Manuel Nunes e Ana Gonçalves; maternos Francisco Martins Garcia e Maria Martins do Casal. Padrinhos Manuel Nabais e Catarina Gonçalves. Nota marginal posterior datada de 02/08/1805, ainda por transcrever; menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Nunes; mãe Luísa Martins; batismo 02/08/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Averbamento marginal posterior de 02/08/1805 ainda por transcrever; não cria evento genealógico confirmado."
+        },
+        {
+          "id": "S8-B3-m0040-e-01",
+          "imagem": "m0040",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "Modesto Nunes",
+          "mae": "Maria Dias",
+          "data_batismo": "06/08/1790",
+          "leitura_anterior": "Isabel, filho/a de Modesto Nunes e Maria Dias. Batismo em 06/08/1790. Pai e avô materno segundo matrimónio. Avós paternos Manuel Robalo e Francisca Nunes; maternos Manuel Dias e Maria Antunes. Padrinhos João Martins, Domingos Dias, Luísa Gonçalves e Antão João, provisórios.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Modesto Nunes; mãe Maria Dias; batismo 06/08/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0040-e-02",
+          "imagem": "m0040",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Manuel Lopes",
+          "mae": "Vitória Martins",
+          "data_batismo": "24/08/1790",
+          "leitura_anterior": "Manuel, filho/a de Manuel Lopes e Vitória Martins. Batismo em 24/08/1790. Avós paternos Francisco Lopes e Domingas Martins; maternos Brás Luís e Catarina Martins. Padrinhos José Lopes e Maria Antunes, esta freguesia; termina na m0040 direita, menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Manuel Lopes; mãe Vitória Martins; batismo 24/08/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B3-m0040-d-01",
+          "imagem": "m0040",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Nunes",
+          "mae": "Ana Antunes",
+          "data_batismo": "26/08/1790",
+          "leitura_anterior": "Manuel, filho/a de José Nunes e Ana Antunes. Batismo em 26/08/1790. Em 27/08/1790, o cura corrige baptizei sub conditione digo pus os santos óleos e fiz mais cerimónias; diz expressamente batizado em casa por necessidade em 26/08/1790. Conservar separadas as duas datas. Avós paternos Francisco Nunes e Ana Alves; maternos Afonso Dias e Ana Antunes da Covilhã, bispado de Pinhel. Sem padrinhos legíveis nesta primeira leitura.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes; mãe Ana Antunes; batismo 26/08/1790.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais na leitura anterior são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Conferida a data expressa do batismo em casa: 26/08/1790. Cerimónias posteriores em 27/08/1790, sem novo batismo na árvore."
+        },
+        {
+          "id": "S8-B3-m0040-d-02",
+          "imagem": "m0040",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Bernarda, vinte e sete de agosto de 1790. Continuação m0041 esquerda diz filha de Domingos Gonçalves Lucas e Ana Nunes; a leitura inicial José Caetano não se sustenta. Fórmula batizei solenemente e pus os santos óleos.",
+          "duvidas": [
+            "Tinta transpassada forte impede confirmar a filiação completa; nova leitura preservada sem integração."
+          ],
+          "nota_revisao": "21/11/2026: Bernarda, vinte e sete de agosto de 1790. Continuação m0041 esquerda diz filha de Domingos Gonçalves Lucas e Ana Nunes; a leitura inicial José Caetano não se sustenta. Fórmula batizei solenemente e pus os santos óleos.",
+          "leitura_anterior": "Bernarda, filho/a de José Caetano e [continua na imagem seguinte]. Abertura de 27/08/1790; continua na m0041 esquerda. Nome materno e restantes campos por completar."
+        }
+      ],
+      "observacoes": "Batismos de 1790 (m0038 esquerda, 1 a m0040 direita, 2, com o fim em m0041 esquerda; 13 assentos). Até m0038 esquerda escreve o cura José Baptista Dias; a partir de m0038 direita, o cura José Bernardo de Aguiar e Silva, que escreve os apelidos por extenso, repete a data na margem e situa a freguesia no bispado de Pinhel. Dos 12 confirmados, 5 foram reconfirmados, 5 corrigidos e 2 despromovidos; o pendente foi promovido. Corrigidos: Bárbara (não Antónia), filha de Manuel Manso e Rosária Jorge; Maria, filha de Pedro Garcia de Carvalho (não de João) e Luísa de Oliveira; Vitória, filha de Manuel Garrido e Maria Afonso, de 10/07/1790 (não 02/06); Alexandre, filho de António Martins de Furriel (não Daniel) e Luísa Robala, de 18/07/1790 (não 14); e Maria, filha de Manuel Nunes de Marcos (não dos Lopes) e Luísa Garcia. Despromovidos: Luísa, filha de José de Carvalho (não Gonçalves) e Luísa «M.iz», de 12/04/1790 (não 10); e Manuel, filho de António Lourenço e de Catarina, de apelido ilegível (não Catarina Isabel Gonçalves). Promovida: Bernarda, filha de Domingos Gonçalves Lucas e Ana Nunes, 27/08/1790, legível apesar da tinta transpassada de m0041. Corrigida a nota do alto de m0041 esquerda. Seguem-se os batismos de 1790, a partir de m0041 esquerda, 1 (S8-B3-m0041-e-01, depois do fecho de Bernarda)."
     }
   ],
   "revisto_em": "2026-12-06"
