@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **666 confirmadas e 264 pendentes**.
+O B2 tem 930 entradas: **665 confirmadas e 265 pendentes**.
 
-**Retomar nos batismos de 1739, a partir de m0065 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1740, a partir de m0068 esquerda, 2.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -28,6 +28,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1737 | m0052 e – m0056 d | 16 | 2 | 4 | 3 | 9/7 |
 | 1738 | m0057 e – m0061 d | 24 | 1 | 5 | 9 | 8/16 |
 | 1739 (1.ª parte) | m0062 e – m0064 d | 15 | 4 | 4 | 1 | 8/7 |
+| 1739 (2.ª parte) | m0065 e – m0068 e | 16 | 2 | 4 | 3 | 6/10 |
 
 ### 1728–1729
 
@@ -84,6 +85,10 @@ Até maio escrevem o padre Francisco Alves (termos com licença do cura) e o cur
 ### 1739 (m0062–m0064)
 
 Escreve o cura que assina «P.e Cura M.el … Esteves». Fevereiro é «fuereiro», com o mesmo traçado em m0062 esquerda, 1 e 2, e direita, 1 a 3 (m0062-d-02 tinha sido lido janeiro); José é «Jozeph», com o J aberto. Visto de visita de 23/04/1739 em m0063 esquerda. Dos 5 confirmados anteriores, 4 foram corrigidos: Manuel, filho de Bernardo Lourenço e Maria Segura («Segora»; a madrinha é a cunhada Ana Segura), a 09/02 e não 09/01 (m0062-d-02); Manuel, filho de Domingos Gonçalves Ambrósio e Luísa Álvares, a 24/05 (m0063-e-02; lido José Gonçalves Ambrósio e Isabel Rodrigues, 21/04); Quitéria, filha de Francisco Domingues (m0063-d-01; lido João; o casal de m0051-d-01); Manuel, filho de Manuel Mendes («de de M.el Mendes») e Ana Marques, a 24/07 (m0064-e-02; lido António Mendes, 28/06). Em m0064 os termos não estão por ordem: 24/07, 28/06, 18/07, 04/08. Volta a pendente Domingos, filho de Manuel Martins «tibro»? e Isabel Fernandes, 04/08/1739 (m0064-d-02; lido Velho). Promovidos: Isabel, filha de António Gonçalves e Catarina Jorge, 05/02/1739 (m0062-e-02); Manuel, filho de Domingos Gonçalves e Maria Martins, 27/02/1739 (m0062-d-03; avós maternos João Martins Gaam e Ana Gonçalves); Manuel, filho de José Gonçalves Balam e Maria Afonso, 25/04/1739 (m0063-e-01; avós paternos os de m0052-d-01); José, filho de António Jorge e Catarina Nabais, 16/06/1739 (m0063-d-02, «dezaseis»). Continuam pendentes m0062-e-01 (termo de 06/02/1739 de um batismo de 08/03/1738: Lúcia no corpo, Bárbara na margem), m0062-d-01 (Luzia, pai Domingos Gonçalves «Vel…»?, com «digo terceiro matrimonio»), m0064-e-01 (santos óleos após batismo em casa sem data), m0064-e-03 (pai «M.el Mz. Raim»?), m0064-d-01 (pai Francisco «Mz Vito»?) e m0064-d-03 (pai sob mancha de tinta).
+
+### 1739 (m0065–m0068)
+
+Escreve o mesmo cura; quatro é «coatro», dois «doij», dezasseis «delaseis» e Domingos «Dgos». Em setembro batiza com a sua licença o padre Francisco Nabais, e o cura escreve os termos a 27/09/1739. Dois termos têm o ano «mil e sete centos e nove», sem «trinta» (m0065-e-03, Ana, filha de António «gralia»?, 16/08; m0067-d-02, Isabel, filha de Francisco Gonçalves «da Menteira»?, 09/12): ficam pendentes. Dos 7 confirmados anteriores, 4 foram corrigidos: Isabel, filha de Luís Carrilho e Isabel Nabais, a 24/08 e não 28/08 (m0066-e-01, «vinte e coatro»); Manuel, filho de Manuel Gonçalves e Catarina Afonso, a 16/09 e não 10/09 (m0066-d-03, «delaseis»); Maria, filha de Domingos João (lido José João) e Maria Gonçalves, 21/09 (m0066-d-04); Maria, filha de Manuel João e Maria Gonçalves, a 04/11 e não 14/11 (m0067-d-01, «coatro»). Domingos João e Manuel João são ambos filhos de Domingos João e Maria Lourença; sem fusão. Voltam a pendentes Bárbara, filha de Manuel Gomes Gigante e Leonor Martins (m0066-e-02, dia «deze»?); Maria, lida António, filha de André Martins e Maria Gonçalves (m0066-d-01, dia «vinte d…y»?); Manuel, filho de Manuel «Mz», natural da Vane, e Isabel Gonçalves, 28/11/1739 (m0068-e-01; lido Manuel Luís, 24/11; o casal de m0059-e-02). Promovidos: Manuel, filho de Manuel Gonçalves Seixas e Maria Teixeira, 22/08/1739 (m0065-d-01, «vinte e doij»; padrinhos por procuração; o casal de m0045-d-02 e m0050-e-01; lido José Gonçalves Lopes); Manuel, filho de Domingos Manso e Maria Afonso, da Aldeia Velha, 27/10/1739 (m0067-e-01; lido João Manuel, 28/12). Continuam pendentes os santos óleos após batismo em casa ou por remissão: m0065-e-01 (pai Domingos Nunes, lido José), m0065-e-02 (mãe solteira), m0066-e-03 (pai Domingos Jorge, lido José), m0066-d-02 (pai Francisco? Gonçalves Ambrósio) e m0067-e-02 (mãe Maria Lopes, lida Maria Luís). No alto de m0067 direita há um começo de termo esbatido e não inventariado (Manuel, filho de Manuel …, natural da Vane, e de Isabel Gonçalves, novembro de 1739); parece um começo apagado de m0068-e-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
