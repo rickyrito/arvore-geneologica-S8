@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **364 confirmadas e 89 pendentes**.
+O B3 tem 453 entradas: **363 confirmadas e 90 pendentes**.
 
-**Retomar em m0008 esquerda, 1 (próximo lote: m0008–m0010).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0011 esquerda, 1 (próximo lote: m0011–m0013).** Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -16,6 +16,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 |---|---|---:|---:|---:|---:|---|
 | 1786 | m0002 d – m0004 d | 10 | 0 | 1 | 3 | 2/8 |
 | 1786 | m0005 e – m0007 d | 11 | 2 | 4 | 3 | 7/4 |
+| 1786 | m0008 e – m0010 d | 12 | 0 | 5 | 1 | 9/3 |
 
 ### 1786 (m0002–m0004)
 
@@ -72,6 +73,34 @@ São despromovidos 3:
 Continua pendente 1:
 
 - Maria (m0007-d-02), 13/08/1786, filha de José «Gon.ces» de Ambrósio e Isabel Martins: o corpo diz «a Maria» (não Antónia), mas o nome na margem está escrito por cima de outro, e «Gonçalves» só vem abreviado.
+
+### 1786 (m0008–m0010)
+
+12 assentos, de m0008 esquerda, 1 a m0010 direita, 2, todos da letra do cura José Baptista Dias.
+
+Ficam reconfirmados 4:
+
+- João (m0008-d-01), filho de Manuel Lourenço e Ângela Nunes, 03/09/1786.
+- Luísa (m0010-e-02), filha de Manuel Lopes de Clara e Teodora Gonçalves (de Aldeia do Bispo), 24/09/1786.
+- José (m0010-d-01), filho de José Manso e Brites Martins, 23/09/1786.
+- Ana (m0010-d-02), filha de Manuel Dias e Maria Neta, 25/10/1786: uma mancha cobre o fim de «vin[te]»; «e Sinco» lê-se inteiro.
+
+São corrigidos 5:
+
+- José (m0008-e-01), filho de Manuel Nunes de Alfaiate («d.e Alfaita» no corpo; Alfaiate na margem e no avô) e Luzia Lopes, não Lúcia, 13/08/1786.
+- Manuel (m0008-e-02), filho natural de Manuel Vaz, do lugar de Valongo da Quinta de Cima, e de Francisca Pires, solteira, 16/08/1786 («dezaseis»), não 19. Estava com o pai «Manuel Vaz de Valongo».
+- Domingos (m0009-e-01), filho de Anselmo Martins (não Bartolomeu) e Maria Gonçalves, 10/09/1786 («dez»), não 12.
+- José (m0009-e-02), filho de José de Carvalho e Luísa («Luiza» no corpo; a margem parece «Luzia») Martins, não Ana, 13/09/1786.
+- Maria (m0010-e-01), filha de Manuel Gonçalves e Maria Gonçalves, 23/09/1786: a criança é Maria, não Ana; segundo casamento do pai.
+
+É despromovida 1:
+
+- Ana (m0009-d-01), filha de José «Gon.ces» Balão e Rosária Martins, 18/09/1786: «Gonçalves» só vem abreviado no termo.
+
+Continuam pendentes 2:
+
+- Bernarda (m0008-d-02), filha de Eusébio Monteiro e Maria Nunes Viegas: só os santos óleos (10/09/1786); o batismo de necessidade em casa não tem data.
+- Isabel (m0009-d-02), filha de Manuel João «da Con.ce»?, dos Colimos, e Maria «Gon.ces», 23/09/1786 («vinte e tres»), não 21.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
