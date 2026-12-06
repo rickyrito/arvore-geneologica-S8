@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **279 confirmadas e 174 pendentes**.
+O B3 tem 453 entradas: **277 confirmadas e 176 pendentes**.
 
-**Retomar em m0095 esquerda (próximo lote: m0095–m0097).** m0095 esquerda começa com um termo novo (agosto de 1797), depois do fim do Manuel filho de Luís Lourenço e Luísa Martins (m0094-d-01), assinado em m0094 direita. A placa do arquivo assinala tinta transpassada. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0098 esquerda (próximo lote: m0098–m0100).** m0098 esquerda começa com um termo novo (19 de novembro de 1797), depois do Manuel filho de João Pereira e Maria Fernandes (m0097-d-03), assinado em m0097 direita. A tinta transpassada continua: o «S» alto e o «F» confundem-se (Sequeira/Figueira em m0095-e-02). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -45,6 +45,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1796 | m0086 e – m0088 d | 10 | 0 | 2 | 5 | 3/7 |
 | 1796–1797 | m0089 e – m0091 d | 10 | 0 | 7 | 1 | 7/3 |
 | 1797 | m0092 e – m0094 d | 8 | 1 | 5 | 0 | 7/1 |
+| 1797 | m0095 e – m0097 d | 13 | 2 | 6 | 4 | 9/4 |
 
 ### 1786 (m0002–m0004)
 
@@ -876,6 +877,35 @@ São corrigidos 5:
 Continua pendente 1, com leitura nova:
 
 - Maria (m0094-e-01), filha de José Martins André e Joaquina Pereira: santos óleos em 15/06/1797, batismo em casa por perigo de vida sem data nem ministro (não «pela parteira»).
+
+### 1797 (m0095–m0097)
+
+13 assentos, de m0095 esquerda, 1 a m0097 direita, 3, da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada. Os três termos de m0097 esquerda são do mesmo dia (16/10/1797) e foram feitos a 18 de outubro; não dizem «legítimo». Os padrinhos Pedro Garcia e Luísa de Oliveira (pais de m0082-d-01) aparecem três vezes. Tomás Pires e Rita Robalo são avós paternos em m0096-e-01 e maternos em m0097-e-01 (sem fusão).
+
+É reconfirmado 1:
+
+- José (m0097-d-01), filho de José Gomes e Maria de Oliveira, 30/10/1797.
+
+São promovidos 2:
+
+- Manuel (m0097-e-02; não Maria), filho de Manuel Rodrigues Cunha e Joaquina Nunes, 16/10/1797 por «Em o mesmo dia de[za]seis», com remissão a m0097-e-01. Batismo solene, não santos óleos. Na margem: «Declaro q a avó paterna se chama Maria Villa desta freg.a».
+- Maria (m0097-d-02), filha de Manuel Gonçalves (complemento «Balandas»? de fora) e Ana Fernandes, de Vila Boa, 05/11/1797; não Tomás de Matos e Maria Rodrigues.
+
+São corrigidos 6:
+
+- Ana (m0095-e-01), filha de Gabriel Vaz (não Dias) e Maria Martins, 14/08/1797.
+- Domingos (m0095-d-01), filho de Paulo (não Bento) Nunes e Maria Afonso, 27/08/1797.
+- Manuel (m0096-e-01; não Maria), filho de José Pires e Maria Gonçalves, 10/09/1797; não José Gonçalves e Maria Fernandes. Batizou, com licença do cura, o padre José Gonçalves Lages, das Naves. Duas cruzes na margem.
+- Maria (m0096-d-02), filha de Domingos Sagaz (não Dias) e Maria (não Páscoa) Gonçalves Garrido («garrida»), 29/09/1797.
+- Manuel (m0097-e-01), filho de José Francisco (não Gonçalves), do Monte [...], e Maria Robalo («Robala»), 16/10/1797.
+- Ana (m0097-e-03), filha de João Robalo e Maria Gonçalves, 16/10/1797 por «Em o mesmo dia dezaseis», com remissão a m0097-e-01; não José Luís Cardo e Maria Jorge.
+
+São despromovidos 4:
+
+- Manuel (m0095-e-02), filho de Bernardo da Fonseca (sem «José»), da Guarda, e Rosália «Sequera» ou «Feguera» (Sequeira ou Figueira), de Malcata, 22/08/1797.
+- Manuel (m0095-d-02), filho de Manuel Gonçalves [...] e de uma mãe que o corpo dá como «Lu?ia» Gonçalves e a margem parece dar como «M.a», 03/09/1797 (não 13).
+- José (m0096-d-01), filho de José Marques e Luísa Gonçalves, 24/09/1797: a margem parece dar «Luiza / e Af.a» (Afonso, o apelido do avô materno).
+- Manuel (m0097-d-03; não Isabel), filho de João Pereira e Maria Fernandes (não José Pereira e Manuela Pereira), «dele» (dez ou doze) de novembro de 1797. Duas cruzes na margem.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
