@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **644 confirmadas e 286 pendentes**.
+O B2 tem 930 entradas: **646 confirmadas e 284 pendentes**.
 
-**Retomar nos batismos de 1744, a partir de m0110 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1744, a partir de m0113 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -43,6 +43,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1744 | m0101 e – m0103 d | 8 | 0 | 3 | 4 | 3/5 |
 | 1744 (2.ª parte) | m0104 e – m0106 d | 9 | 1 | 2 | 3 | 4/5 |
 | 1744 (3.ª parte) | m0107 e – m0109 d | 7 | 0 | 3 | 3 | 3/4 |
+| 1744 (4.ª parte) | m0110 e – m0112 d | 7 | 3 | 1 | 1 | 6/1 |
 
 ### 1728–1729
 
@@ -199,6 +200,16 @@ Escreve todos os termos o cura Francisco Nabais. Em dois termos de agosto o nume
 - Despromovidos: Diogo (m0107-e-01), de agosto, filho de Diogo Martins e Maria Mendes, com o dia incerto (lido filho de André Martins, a 28/08); Catarina (m0107-d-01), santos óleos em agosto depois de batismo em casa, com o pai Nunes no corpo e Antunes na margem (lida 24/08, filha de Francisco Antunes); Vitória (m0109-e-02), 10/09, filha de José Lopes «Lobalo»? («Robalo»?) e Ana Fernandes (lida Antónia, filha de José Lopes Lobato, a 02/09).
 - Continua pendente: António (m0109-e-01), santos óleos a 04/09 depois de batismo em casa, filho de Domingos Dias e Catarina Nabais (lido filho de Domingos Luís, a 05/09).
 - Ligações anotadas, sem fusão: os avós paternos de Vitória (m0109-e-02), João Lopes «Lobalo»? e Domingas Nunes, são os de Luísa (m0102-d-01), cujo pai tem o mesmo complemento incerto; os avós paternos de José (m0109-d-01), Manuel Nunes e Isabel Esteves, são os maternos de Manuel (m0101-d-02); os avós maternos de Domingos (m0108-d-01) são os paternos de Manuel (m0096-d-01); os pais de António (m0109-e-01) são os padrinhos de José (m0098-d-01).
+
+### 1744 (m0110–m0112)
+
+Escreve e assina todos os termos o cura Francisco Nabais. Maria (01/10) é batizada com licença pelo padre Manuel da Fonseca?, natural de Longroiva? e assistente no Souto; João (12/10), pelo padre Manuel Vaz, do Souto.
+
+- Promovidos: Maria (m0111-e-01), 01/10, filha de Manuel Vaz e Catarina Gonçalves (lida filha de Manuel Lopes e Catarina Gonçalves Josefa, com santos óleos a 01/08; o termo é de batismo solene); Rita (m0111-d-01), 02/10, filha de Francisco Martins e Maria Martins (lida Luísa; o numeral tem a forma do «dois» de m0112-d-01); João (m0111-d-02), 12/10, filho do capitão João Martins Gaião e Maria Fernandes (lido filho de João Nogueira, a 13/10). O corpo escreve o apelido «Gua-am», com a mesma forma que o mesmo punho usa para o capitão padrinho de m0101-d-01, que assina «Joam M.z Gaiam de Amaral».
+- Corrigida: Catarina (m0110-e-01), 20/09, filha de André Martins e Maria Gonçalves (lida António, filho de Pedro Martins, a 21/09).
+- Reconfirmados: Manuel (m0110-d-01), 26/09, filho de António Fernandes e Ana Jorge; Maria (m0112-e-01), 19/10, filha de Baltasar Martins e Maria Nunes.
+- Despromovido: António (m0112-d-01), 22/10, filho natural («nam he de matrimonio») de João «N. Neito»?, filho de Manuel Jorge e Isabel Mansa, e de Maria Pais, viúva de Manuel Nunes (lido filho de Simão Esteves e Maria Pires, a 23/10). O termo acaba em m0113 esquerda.
+- Ligações anotadas, sem fusão: os avós paternos de Catarina (m0110-e-01) são os de José (m0103-e-02); os de Rita (m0111-d-01) são os de Diogo (m0107-e-01); os pais de João (m0111-d-02) são os padrinhos de m0095-e-01 e m0101-d-01; os avós maternos de Maria (m0112-e-01) são os paternos de Maria (m0100-e-01), cujos pais são os padrinhos; a mãe de António (m0112-d-01) é a madrinha de José (m0100-d-01), e os pais dela são os avós maternos de Manuel (m0093-e-01). O padrinho de Catarina (m0110-e-01) é Manuel Lopes «Robalo»?, com a mulher Catarina Nunes, como os pais de Luísa (m0102-d-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
