@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **640 confirmadas e 290 pendentes**.
+O B2 tem 930 entradas: **636 confirmadas e 294 pendentes**.
 
-**Retomar nos batismos de 1746, a partir de m0128 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1746, a partir de m0131 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -49,6 +49,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1745 | m0119 e – m0121 d | 7 | 0 | 1 | 2 | 3/4 |
 | 1745 | m0122 e – m0124 d | 6 | 0 | 1 | 0 | 3/3 |
 | 1745–1746 | m0125 e – m0127 d | 12 | 0 | 1 | 3 | 4/8 |
+| 1746 (1.ª parte) | m0128 e – m0130 d | 13 | 0 | 0 | 4 | 3/10 |
 
 ### 1728–1729
 
@@ -264,6 +265,16 @@ Escreve todos os termos o cura Domingos Luís. Escreve oito «outto» (m0126-d-0
 - Despromovidos: Manuel (m0126-e-01), 06/10/1745, filho de Francisco Rodrigues, cardador, e Maria Correia (lido filho de Francisco Rodrigues Andaluz, a 06/07): o termo m0126-d-02 regista um Manuel dos mesmos pais, avós e padrinhos (Tiago de Morais e Maria Antónia) a 08/12/1745, batizado pelo padre Manuel da Fonseca, e parece o mesmo batismo; os dois ficam pendentes, sem fusão. Domingos (m0126-e-02), filho de Manuel Martins e Isabel Gonçalves, com o mês lido «No-bembro» (novembro?; lido setembro). Ana (m0126-d-01), 30/10, filha de Francisco Gonçalves «de Reysas»? e Catarina Nunes, do Sabugal pelo lado paterno (lido de Rezas).
 - Pendentes com leitura nova: m0125-e-02, filha de Francisco Lourenço e Isabel Gonçalves, Maria no corpo e Rosa na margem; m0125-d-02, «Maria Rozalia»? (margem «M.a Roza»), filha de João Martins «Grancho»? e Catarina Nunes, batismo solene a 03/10; m0127-e-01, Ana, filha de António Gallos (por «digo») e Ana Freire, com o dia «oude»; m0127-e-02, Domingos, filho de Manuel João e Maria Gonçalves, santos óleos no mesmo dia depois de batismo em casa por Isabel «Alfaiata»?, viúva.
 - Ligações anotadas, sem fusão: os avós paternos de m0125-e-02 são os maternos de m0117-d-01 e m0122-e-01; os padrinhos de Bárbara são os pais de m0111-d-02; os de m0125-d-02, os pais de m0116-d-01; os pais de m0126-e-02 parecem os padrinhos de m0108-e-01 e m0124-e-01.
+
+### 1746 (m0128–m0130)
+
+Escreve todos os termos o cura Domingos Luís; José? (m0130-d-01, 05/05) é batizado com licença pelo padre Manuel da Fonseca. «Dezoutto» é dezoito (m0129-d-01).
+
+- Reconfirmados: Maria (m0128-d-02), 31/03, filha de Domingos Jorge e «Gimar» (Guiomar) Nunes (a margem dá «Gimar Jorge»; o corpo prevalece); Luísa (m0129-d-01), 18/04, filha de Manuel Lourenço e Maria Lourença; João (m0129-d-02), 18/04 por remissão, filho de Manuel Nunes e Ana Gonçalves.
+- Despromovidos: Isabel (m0128-e-01), 16/01, com os pais escritos por cima de outros nomes (Domingos Afonso? Manuel Correia e Isabel Afonso?, que os avós confirmam; lida filha de Domingos Afonso e Isabel Correia); Ana (m0128-e-02), 27/03, filha de Domingos Martins com o complemento borrado («Manso»?) e Maria Afonso (lida filha de Domingos Nabais); Maria Ramos (m0129-e-03), 12/04, filha de José Manso e de «Flora»? («Clara»?) Martins (lida filha de João Manso e Rosa Martins); Luísa Ramos (m0130-e-02), 09/04, filha de Manuel Pires e Maria Fernandes (lida 19/04).
+- Duplicado: Luísa Ramos tem dois termos, m0130-e-02 (09/04, escrito depois de termos de 18/04) e m0129-e-02 (10/04, que começa «Anna Ramos filha legitima de Bastiam Pires […] digo a Luiza Ramos filha de Manoel Pires»), com avós e padrinhos diferentes; os dois ficam pendentes, sem fusão.
+- Pendentes com leitura nova: m0128-d-01, Luísa, filha de Maria, solteira, com pai e avós paternos incógnitos; m0129-e-01, Domingos, santos óleos a 31/03 depois de batismo em casa pelo cura; m0130-e-01, Manuel António, filho de António «v.s»? (Vaz?) e Isabel Lourença; m0130-d-01, José? Diogo?, com o nome emendado no corpo e na margem; m0130-d-02, José, 21/06, com o ano escrito «mil sete centos e corenta».
+- m0121-e-01: o avô materno «Pernil»? é provavelmente o Manuel Nunes «Furriel» de m0128-d-02 (a mesma mulher, Maria Martins); anotado, sem fusão.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
