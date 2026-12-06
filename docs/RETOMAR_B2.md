@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **630 confirmadas e 300 pendentes**.
+O B2 tem 930 entradas: **626 confirmadas e 304 pendentes**.
 
-**Retomar nos batismos de 1746, a partir de m0134 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1747, a partir de m0137 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -51,6 +51,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1745–1746 | m0125 e – m0127 d | 12 | 0 | 1 | 3 | 4/8 |
 | 1746 (1.ª parte) | m0128 e – m0130 d | 13 | 0 | 0 | 4 | 3/10 |
 | 1746 (2.ª parte) | m0131 e – m0133 d | 14 | 0 | 1 | 6 | 6/8 |
+| 1746–1747 | m0134 e – m0136 d | 15 | 0 | 5 | 4 | 11/4 |
 
 ### 1728–1729
 
@@ -285,6 +286,16 @@ Escreve todos os termos o cura Domingos Luís. Três numerais de dia ficam por r
 - Corrigida: Isabel (m0133-e-02), 18/09, filha de Francisco Nunes e Isabel Nabais, de Valdespinho (lida filha de Francisco Antunes; são os pais de m0107-d-01).
 - Despromovidos: José (m0131-e-02), 25/06, filho de Manuel Gomes «Preyra» e de «Lianor»? Martins (lido filho de Manuel Gomes Reja e Vicenta Martins; cf. m0120-d-01); Manuel (m0131-d-01), filho de Nicolau Martins e Maria Alves, cujo «mesmo dia» remete para m0131-e-02, pendente; Maria (m0131-d-03), filha de João Nunes e Maria Martins, dia «deis»; Manuel (m0132-e-03), filho de João Fernandes e Bárbara Gonçalves, dia «quenove» de julho; Maria (m0132-d-02), filha de Manuel Martins e «Be-/vera»? Fernandes, dia «vinte conto» de agosto (lida Genebra, a 24/08); Luísa (m0133-d-01), 06/10, filha de Manuel «Robalho»? e Catarina Nunes (lida filha de Manuel Lopes Lobato; os avós paternos são os de m0109-e-02).
 - Pendentes com leitura nova: João (m0131-d-02), 02/07, filho de António Antunes, sem o nome próprio da mãe («sua molher Martins Alves»); José (m0132-e-01), santos óleos depois de batismo em casa a «vinse e tres» (23?) de junho, filho de Domingos Nunes e Maria Fernandes: os avós paternos e o avô materno são os de m0109-d-01, onde a mãe é Maria Martins.
+
+### 1746–1747 (m0134–m0136)
+
+Escreve todos os termos o cura Domingos Luís. Abreviaturas correntes como «G.lz» (Gonçalves, por extenso no avô) não impedem a confirmação; «Preyra» é Pereira e «Gracia» é Garcia.
+
+- Reconfirmados: Ana (m0134-d-01), 02/11/1746, filha de Manuel Gonçalves Balão e Ana Nabais; José (m0135-e-02), 12/02/1747, filho de Manuel Gonçalves Ambrósio e Maria Esteves; Domingos (m0135-d-01), 23/02, filho de André Martins e Maria Nunes; Ana (m0136-e-02), 25/03, filha de António Esteves e Maria Nabais; José (m0136-d-01), 25/03, filho de Manuel Gomes e Ana «Gracia» (Garcia); José (m0136-d-02), 18/04, filho de Manuel Fernandes e Maria Lourença.
+- Corrigidos: Ana (m0134-e-01), 08/10/1746, filha de José Nunes e Maria Afonso (lida 05/10: o numeral é «outto»); Isabel (m0135-e-01), 28/01/1747, filha de José Lopes e Catarina «Preyra» (lida Correia); Manuel (m0135-d-02), 18/02, filho de Domingos Nunes e Ana Martins, e Luísa (m0135-d-03), no mesmo dia, filha de Manuel Gonçalves Quinteiro e Maria Afonso (lidos 19/02: o numeral é «dezoutto»); Manuel (m0136-e-01), 21/03/1747, filho de José Martins e Maria Mendes (lido filho de Maria Nunes, em 1746): os avós dos dois lados são os de m0107-e-01, onde o pai é Diogo Martins.
+- Despromovidos: Manuel (m0134-e-02), 02/11/1746, filho de Manuel Mendes Gago e de Maria «dos»? (Dias?; lido 10/11); os gémeos José (m0134-d-02) e Maria (m0134-d-03), filhos de Manuel Gonçalves de Matos e Catarina Afonso, em termos separados, com o dia «onvre» (onze? nove?) de novembro (lidos 09/11); Quitéria (m0136-d-03), 01/06/1747, filha de João de Carvalho e de Catarina Nabais «de enes» (na avó, «de Ines»: Inês? Eanes?).
+- m0122-d-01: o apelido da mãe, lido «Grafia»?, será «Gracia» (Garcia), como em m0136-d-01, com os mesmos avós; fica pendente pelos santos óleos.
+- Ligações anotadas, sem fusão: os padrinhos de Isabel (m0135-e-01) são os pais de m0111-d-02; os de Domingos (m0135-d-01), Manuel «Robalho»? e Catarina Nunes, os pais de m0133-d-01; os de Luísa (m0135-d-03), os pais de m0116-d-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
