@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **296 confirmadas e 157 pendentes**.
+O B3 tem 453 entradas: **295 confirmadas e 158 pendentes**.
 
-**Retomar em m0044 esquerda, 1 (próximo lote: m0044–m0046).** O alto de m0044 esquerda pode ser o fim de m0043-d-02 (Isabel). Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0047 esquerda, 1 (próximo lote: m0047–m0049).** O alto de m0047 esquerda é o fim de m0046-d-02 (Manuel, filho de Adrião Nunes), que repete «Maria». Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -28,6 +28,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1789–1790 | m0035 e – m0037 d | 17 | 0 | 0 | 11 | 2/15 |
 | 1790 | m0038 e – m0040 d | 13 | 1 | 5 | 2 | 11/2 |
 | 1790 | m0041 e – m0043 d | 9 | 1 | 5 | 0 | 7/2 |
+| 1790–1791 | m0044 e – m0046 d | 11 | 1 | 3 | 2 | 9/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -441,6 +442,33 @@ Continuam pendentes 2:
 
 - Manuel (m0042-d-02), 21/11/1790 (não 21/10). O cura escreve «de Manoel Gonçalves Sagas e de sua mulher digo filho de Joze Gonçalves Sagas», mas a margem diz Manuel; mãe Luísa? Luzia? Martins. Corrigida a nota do alto de m0043 esquerda (Sagas, não Sago; padrinho Manuel, não Miguel).
 - Sebastião (m0043-e-01), filho de Manuel de Oliveira e Ana Rebela, «no mesmo dia e mes» desse termo pendente.
+
+### 1790–1791 (m0044–m0046)
+
+11 assentos, de m0044 esquerda, 1 a m0046 direita, 2, com o fim em m0047 esquerda, todos da letra do cura José Bernardo de Aguiar e Silva, em páginas com «tinta transpassada». Em m0045 esquerda, 2 a freguesia aparece em «Riba Coa», bispado de Pinhel, «Arcyprestado do Sabugal».
+
+Ficam reconfirmados 5:
+
+- Manuel (m0044-e-02), filho de Manuel Lopes e Maria João, 28/12/1790.
+- Manuel (m0044-d-02), filho de João Luís e Isabel Esteves, 10/03/1791. O complemento do pai diverge (Nabais no corpo, «G.lz» na margem); fixa-se só João Luís. Padrinhos de Alfaiates.
+- Isabel (m0045-d-02), filha de Manuel Gonçalves Correia («Corr.a»; por extenso na avó paterna) e Ana Nunes, 20/04/1791.
+- Manuel (m0046-e-01), filho de Paulo Nunes e Maria Afonso, 27/04/1791. Batizou o padre Bernardo Dias, dos Fóios (não João Fernandes Dias).
+- Manuel (m0046-d-02), filho de Adrião Nunes e Maria Martins, 15/05/1791. Avós paternos os de m0046-e-01; sem fusão.
+
+São corrigidos 3:
+
+- Manuel (m0044-e-01), filho de João Gonçalves Lucas e Bárbara («Barbora»; não Bartoleia) Gonçalves, 23/12/1790.
+- Maria (m0044-d-01), filha de Agostinho Manso e Maria Garcia, 20/01/1791 («vinte»; não 02/01).
+- Isabel (m0045-e-02), filha de José Gonçalves Balão e Rosália («Rozalia»; não Rosária) Martins, 07/04/1791.
+
+São despromovidos 2:
+
+- O filho de Nicolau Pereira e Ana Gonçalves (m0045-e-01), de 19 de março: o corpo chama-lhe José e dá o ano de 1790 («noventa annos»); a margem diz Manuel e 1791.
+- Maria (m0045-d-01), filha de Manuel Alves, de Vila Boa, 10/04/1791; o nome próprio da mãe, «L…ia» Nabais, não se lê com segurança (Lúcia? Luzia?).
+
+É promovida 1:
+
+- Ana (m0046-d-01), filha de Manuel Gonçalves de Luís e Maria Gonçalves, 06/05/1791. O «de Siquilho» da leitura antiga era «E si-/gundo Matrimonio da parte do pai». A margem, entre duas cruzes, não tem data; a do corpo é clara.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
