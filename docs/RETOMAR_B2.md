@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1754, a partir de m0198 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1754, a partir de m0201 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -72,6 +72,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1753 | m0189 e – m0191 d | 10 | 0 | 3 | 0 | 9/1 |
 | 1753 | m0192 e – m0194 d | 13 | 1 | 3 | 0 | 10/3 |
 | 1753–1754 | m0195 e – m0197 d | 13 | 0 | 5 | 1 | 11/2 |
+| 1754 | m0198 e – m0200 d | 13 | 0 | 8 | 0 | 12/1 |
 
 ### 1728–1729
 
@@ -658,6 +659,30 @@ São corrigidos 5:
 É despromovido Paulo José (m0196-e-02, 29/10/1753), filho de João Esteves e Maria Jorge: o complemento do pai lê-se «omolo»?, como o do padrinho João Esteves em m0176-d-02; não é Marçal e não tem leitura segura.
 
 Continua pendente Custódio (m0197-d-03, 20/01/1754, «aliás José» num averbamento de 1779), filho de António «Galos»? e Ana Pereira: a inicial do apelido do pai e do avô tem o laço da inicial de «Pereira» no mesmo termo, e só em «Brizida Galos», a madrinha, o «G» desce abaixo da linha. Não se infere pela família dos padrinhos.
+
+### 1754 (m0198–m0200)
+
+13 assentos, de m0198 esquerda, 1 a m0200 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 12 confirmados anteriores, 4 ficam reconfirmados:
+
+- Maria (m0199-d-01), filha de Sebastião Afonso e Maria Gonçalves, 24/04/1754.
+- Sebastião (m0199-d-02), filho de Sebastião Lopes, de «Tornovillo»?, bispado de Coria, e Maria Amara, 29/05/1754.
+- Manuel (m0200-e-02), filho de Manuel Lourenço Nabais e Rosa Luís, 15/08/1754; em m0190-d-01, Manuel Lourenço Lavrador e Rosa Luís, com os mesmos avós; sem fusão.
+- Luísa (m0200-d-02), filha de José Robalo e Isabel Gonçalves, 22/09/1754 («filla de»); em m0193-e-01, outra Luísa do mesmo casal; sem fusão.
+
+São corrigidos 8:
+
+- Isabel (m0198-e-01, 08/02/1754) é filha de João Gracia de Carvalho e Maria André («Maria Andre», com o nome do avô materno, André Afonso); não Garcia nem Maria Afonso.
+- Adrião (m0198-e-02, 01/03/1754) é filho de Manuel Fernandes, natural dos Fóios, e Maria Fernandes; não Manuel Gonçalves Torceiro.
+- Lázaro (m0198-d-01, 07/04/1754) é filho de Manuel Gonçalves Balão e Ana Nabais: o cura escreve «Bolaõ», com o «a» que parece «o», e «Ba-/laõ» no padrinho de m0199-e-02; normaliza-se como os outros filhos do casal (m0155-e-01, m0190-d-02).
+- José (m0199-e-01, 22/04/1754) é filho de Manuel Gracia de Carvalho e Ana Nunes; não Garcia.
+- m0199-e-03 (22/04/1754, por remissão a m0199-e-01, através de m0199-e-02) é Maria dos Prazeres, filha de Domingos Gonçalves Lucas e Maria Martins; não Maria Ignácia.
+- José (m0200-e-01), filho de Manuel Gomes e Mariana Martins, é de 09/08/1754 («nove»); não 12.
+- João (m0200-e-03), filho de José Lourenço e Ana Lopes, é de 27/08/1754: o laço do «d» de «dias» sobrepõe-se ao fim de «sete»; não 26.
+- Ângela (m0200-d-01), filha de José Nunes e Maria Afonso, é de 17/09/1754: «dezasete» numa palavra, letra a letra como em m0189-e-02; não 7.
+
+Continua pendente Isabel (m0199-e-02, 22/04/1754, «no mesmo dia»), filha de Manuel Martins «Raimomoco»? e Isabel Martins: o complemento do pai lê-se de forma diferente no corpo e na margem e não tem leitura segura.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
