@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **348 confirmadas e 105 pendentes**.
+O B3 tem 453 entradas: **336 confirmadas e 117 pendentes**.
 
-**Retomar em m0023 esquerda, 1 (próximo lote: m0023–m0025).** O alto de m0023 esquerda é o fecho de m0022 direita, 2. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0026 esquerda, 1 (próximo lote: m0026–m0028).** O alto de m0026 esquerda é o fecho de m0025 direita, 2; m0026 tem a placa «Êrro de numeração». Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -21,6 +21,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1787 | m0014 e – m0016 d | 12 | 0 | 3 | 2 | 7/5 |
 | 1787 | m0017 e – m0019 d | 12 | 0 | 5 | 4 | 7/5 |
 | 1787–1788 | m0020 e – m0022 d | 14 | 0 | 4 | 6 | 5/9 |
+| 1788 | m0023 e – m0025 d | 14 | 0 | 0 | 12 | 1/13 |
 
 ### 1786 (m0002–m0004)
 
@@ -162,7 +163,7 @@ Continuam pendentes 3:
 - José (m0015-d-01), filho de Manuel Nunes «Ambrozario»? (margem e avó «da Ambrozia») e Luísa Martins, 15/03/1787.
 - Angélica (m0016-e-01), filha de Luísa de Proença (não Luísa Sobrinha) e de pai incógnito, 28/03/1787; avós maternos Luís Francisco e Isabel Esteves, de Penamacor.
 
-Ligações anotadas, sem fusão: os avós maternos de m0014-d-02 (João Luís e Maria Nunes) têm os nomes dos de m0013-e-01; os padrinhos de m0016-d-01 e m0016-d-02 são os mesmos (António «M.iz» do Gurriel e Luísa Robala).
+Ligações anotadas, sem fusão: os avós maternos de m0014-d-02 (João Luís e Maria Nunes) têm os nomes dos de m0013-e-01; os padrinhos de m0016-d-01 e m0016-d-02 são os mesmos (António «M.iz» do Furriel e Luísa Robala; lido antes «Gurriel»).
 
 ### 1787 (m0017–m0019)
 
@@ -179,7 +180,7 @@ São corrigidos 5:
 - Ana (m0017-d-01), filha de Modesto (não «Maduro») Nunes, no segundo casamento, e Maria Dias, 17/07/1787 («Julho»), não 17/06.
 - Alexandre (m0018-e-01), filho de Manuel Garcia e Maria «Gon.ces» (por extenso na avó materna), 27/07/1787 («vinte e Sete … Julho»), não 23/06.
 - Maria (m0018-d-01), filha de Manuel Martins e Doroteia («Dorothea») Pires, não Ana Pires, 12/06/1787 («dore» = doze), não 11; termo fora de ordem.
-- José (m0019-d-02), filho de Manuel Martins Gurriel (não Daniel) e Isabel Lopes (não Pires), 02/09/1787, «No mesmo dia» de m0019-d-01.
+- José (m0019-d-02), filho de Manuel Martins Furriel (não Daniel; relido em 06/12/2026: não «Gurriel») e Isabel Lopes (não Pires), 02/09/1787, «No mesmo dia» de m0019-d-01.
 
 São despromovidos 4, todos com «Gonçalves» só abreviado («Gon.ces»):
 
@@ -192,7 +193,7 @@ Continua pendente 1:
 
 - Bernarda (m0019-e-01), filha de Manuel «F.z» de Marcos (não Manuel Gonçalves de Marcos) e Ana Nunes, 21/08, com o ano escrito «oitenta, e quatro» (1784).
 
-Ligações anotadas, sem fusão: os avós paternos de m0019-d-02 (Manuel Martins Gurriel e Luzia Martins) têm os nomes dos de m0013-e-01; o padrinho de m0018-d-02 é um José Martins «da Lu…ia», com a mulher Maria Nunes.
+Ligações anotadas, sem fusão: os avós paternos de m0019-d-02 (Manuel Martins Furriel e Luzia Martins) têm os nomes dos de m0013-e-01; o padrinho de m0018-d-02 é um José Martins «da Lu…ia», com a mulher Maria Nunes.
 
 ### 1787–1788 (m0020–m0022)
 
@@ -216,13 +217,42 @@ São despromovidos 6:
 - Luís (m0021-e-03), filho de João Robalo e Maria «Gon.ces»: «No mesmo dia» de m0021-e-02, pendente.
 - Bárbara (m0021-d-01), filha de José Esteves, dos Foios, e Bárbara «Gon.ces» (não Gomes), 01/12/1787.
 - Manuel (m0021-d-02), filho de José Carrilho e Quitéria Nunes, 12/12 («doze»; não 10), «da era supra» de m0021-d-01, pendente.
-- Maria (m0022-e-03), filha de Francisco «Br.o» (não Francisco José) e Luísa Nunes, 06/01/1788 («seis»; não 9).
+- Maria (m0022-e-03), filha de Francisco «P.ro» (não Francisco José; relido: a inicial é a de «Paulo», não «Br.o») e Luísa Nunes, 06/01/1788 («seis»; não 9).
 
 Continuam pendentes 3:
 
 - Maria (m0020-d-01), filha de Manuel «F.z» da Mansa e Maria «F.z» (não Maria Martins Fernandes), 14/10/1787.
 - Isabel (m0021-e-02), filha de Domingos Luís e Maria Vaz: santos óleos a 06/10/1787; a margem diz «foi baptizada em caza», sem data. Estava como Eufémia, com o texto «interrompido».
 - José (m0022-d-01), filho de José Gomes e Maria «de Oliv.ra» (não Calveira/Caldeira), 07/01, «da era supra» de m0022-e-03.
+
+### 1788 (m0023–m0025)
+
+14 assentos, de m0023 esquerda, 1 a m0025 direita, 2 (o último acaba no alto de m0026 esquerda), todos da letra do cura José Baptista Dias. Dois termos vêm fora de ordem: o José de 02/02 depois dos de 21 e 28/02, e o Manuel de 13/04 depois do de 20/04. Entre o António de 01/05 e o José de 03/06 está a nota da visitação de 02/06/1788. As remissões encadeiam-se em termos pendentes: m0023-d-02 → d-03; m0024-e-01 → e-02 → d-01; m0024-d-02 → d-03 → m0025-e-01; m0025-e-02 → d-01.
+
+Fica reconfirmado 1:
+
+- José (m0025-d-02), filho de José Gomes e Luísa («Lu-/ira») Martins, 03/06/1788.
+
+São despromovidos 12:
+
+- José (m0023-e-01), filho de António «M.iz» do Furriel (não Martins Daniel) e Luísa Robala, 21/02/1788 («da era supra» de m0022-d-02, confirmado): «M.iz» só abreviado. Os pais têm os nomes dos padrinhos de m0016-d-01 e m0016-d-02; sem fusão.
+- Maria (m0023-e-02), filha de António «Lour.co» (não Brás) e Catarina Dias, 28/02/1788.
+- José (m0023-d-01), filho de Eusébio «Montr.o» e Maria Nunes, 02/02/1788, fora de ordem; os mesmos pais de m0008-d-02, sem fusão.
+- Manuel (m0023-d-02), filho de Pedro Garcia («Gracia») e Luísa «de Oliv.ra», 08/02/1788 (não 04/01).
+- Ana (m0023-d-03), filha de Domingos Dias e Luzia («Lu-/ria»; não Maria) Nunes, 21/02, «da era supra» de m0023-d-02.
+- Manuel (m0024-e-01), filho de Paulo João e Ana «P.ra» (não Francisca; inicial P, como em «Paulo»), 01/03/1788 (não 05/03). Avós maternos Manuel «P.ro» e «Ilena» «F.z», com os nomes dos avós paternos de m0022-e-03; sem fusão.
+- Matias (m0024-e-02), filho de Gabriel Nunes e Ana Lourença («Lour.sa»; não Antunes), 03/04, «da era supra» de m0024-e-01.
+- Manuel (m0024-d-01), filho de Manuel Garrido e Maria Afonso, 20/04, «da era supra» de m0024-e-02.
+- Manuel (m0024-d-02), filho de João Martins «Gaviam»? (não Vaz; «M.iz» por extenso no avô) e Ana Garcia («Gracia»), 13/04/1788, fora de ordem.
+- José (m0024-d-03), filho de Estêvão Gonçalves Delgado («Delegado») e Feliciana Antunes, naturais de Caria, 18/04, «da era supra» de m0024-d-02.
+- Luísa (m0025-e-01), filha de Manuel «de Oliv.ra» e Ana Rebela (não Robala), 23/04, sem ano («era ut supra» de m0024-d-03).
+- Manuel (m0025-e-02), filho de Manuel João «do For-/te»? (não Duarte com segurança) e Bernarda Fernandes, 01/05/1788.
+
+Continua pendente 1:
+
+- António (m0025-d-01), filho de Manuel João, do lugar de Rendo, e «Pa…oa»? (Páscoa?) Gonçalves («Gon.ces», por extenso no avô materno), «No mesmo dia» de m0025-e-02.
+
+Releituras em lotes anteriores: o complemento lido «Gurriel» é «Furriel» (o «F» cortado deste punho, o de «Francisco» e «Foios»). Isso corrige o pai de m0019-d-02 (Manuel Martins Furriel, que continua confirmado) e as menções em m0013-e-01, m0015-d-01, m0016-d-01 e m0016-d-02. O «Br.o» de m0022-e-03 é «P.ro», que continua pendente. A nota de página de m0025 esquerda foi corrigida: avós Manuel «Gon.ces» «Delegado» e Maria Pires, de Caria; Manuel Antunes Ramos, de Quadrazais, e Eufrásia da Costa, de Caria; padrinhos Manuel Nunes e Luísa «Gracia».
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
