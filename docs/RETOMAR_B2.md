@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **614 confirmadas e 316 pendentes**.
+O B2 tem 930 entradas: **613 confirmadas e 317 pendentes**.
 
-**Retomar nos batismos de 1748, a partir de m0153 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1749, a partir de m0156 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -57,6 +57,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1748 | m0143 e – m0145 d | 12 | 0 | 3 | 5 | 5/7 |
 | 1748 | m0146 e – m0148 d | 12 | 1 | 3 | 2 | 9/3 |
 | 1748 | m0149 e – m0152 d | 11 | 1 | 1 | 3 | 4/7 |
+| 1748–1749 | m0153 e – m0155 d | 11 | 0 | 2 | 1 | 8/3 |
 
 ### 1728–1729
 
@@ -364,6 +365,22 @@ Continuam pendentes:
 - António, filho de Francisco Rodrigues e Maria Correia: santos óleos em agosto de 1748, depois de batismo em casa feito pelo próprio cura (não por João Nabais), com o dia incerto.
 - Maria, filha de António Gonçalves (não Marques) e Maria Martins: santos óleos «no mesmo dia, mes, era» que um termo pendente, depois de batismo em casa por Isabel Fernandes Alfaiata.
 - Dois termos de gémeos: Manuel e Ana (lidos Manuel e António), filhos de Fabião Rodrigues e Catarina Alves, a 26/08/1748; Isabel e Ana, filhas de Domingos Gonçalves Lucas e Catarina Martins, a 18/09/1748 (lidas a 14 de setembro de 1749?).
+
+### 1748–1749 (m0153–m0155)
+
+11 assentos, de m0153 esquerda, 1 a m0155 direita, 3. Rosa (28/11/1748) foi batizada pelo padre Eusébio da Fonseca Carvalho, com licença do pároco. Os outros termos são do cura que assina «Hippolito Tavares»?; o de Domingos (03/03/1749) é de outra mão («mandei fazer»). No alto de m0153 esquerda está o fim do termo de «Luiza»? (m0152 direita, 2): avós maternos Francisco Dias e Maria Nabais, de Val de Espinho; padrinhos João Nunes e Maria Gonçalves.
+
+Dos 9 confirmados anteriores, 6 ficam reconfirmados. Em Domingos, o pai está abreviado «M.el G.lz de Matos», mas «gonçalves» está por extenso antes do «digo». Bárbara (filha de Domingos Martins Manso e Maria Afonso) e Manuel (filho de Domingos Martins Manso e Ana Afonso) têm avós diferentes; sem fusão. São corrigidos 2:
+
+- Bárbara é de 05/12/1748 («dezenbro»), não de 05/10.
+- Paulo, filho de Manuel João e Maria Gonçalves, é de 25/01/1749 («Janeiro»), não de 25/02.
+
+Volta a pendente Maria, filha de «Joam»? de Carvalho e Maria Mansa. Tinha sido lida como filha de Bernardo de Carvalho, que é o avô paterno.
+
+Continuam pendentes:
+
+- Páscoa da Ressurreição, a 05/04/1749, filha de Manuel Gomes «Lagarito»? e Leonor Martins, tendo por padrinho o próprio cura. Tinha sido lida Isabel, filha de Joana Martins. Os avós são os de Domingos em m0143 esquerda, 1 (pais lidos Manuel Gomes «Caganiz»? e «Mianor»? Martins); sem fusão. Na margem há uma nota posterior sobre o crisma («1779»?).
+- Ana, filha de Manuel de Carvalho e Maria João (santos óleos).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
