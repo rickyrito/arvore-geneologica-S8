@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **228 confirmadas e 737 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **229 confirmadas e 736 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1694, a partir de m0067 esquerda, 4.** Os óbitos de 1692–1693 (m0064 direita, 1 a m0067 esquerda, 3) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1695, a partir de m0069 direita, 4.** Os óbitos de 1692–1694 (m0064 direita, 1 a m0069 direita, 3) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -423,6 +423,7 @@ Regras próprias dos óbitos:
 | Anos | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1692–1693 | m0064 d – m0067 e | 26 | 3 | 1 | 1 | 6/20 |
+| 1694 | m0067 e – m0069 d | 22 | 2 | 5 | 1 | 8/14 |
 
 ### 1692–1693
 
@@ -441,3 +442,25 @@ No alto de m0064 direita está o título «Livro dos Defuntos que começa deste 
 - **Correções de leitura dos pendentes:** muitos meses estavam errados na primeira leitura (por exemplo m0064 d-02, julho e não março; m0065 e-02, novembro de 1692 e não junho; m0066 e-02, maio e não julho). O m0066 d-04 não é um clérigo Gaspar de Almeida, e o m0066 d-05 não é Catarina, mas António. O pai da criança de m0065 d-01 é António Afonso, e não Sebastião.
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos (uma pessoa por óbito, sem núcleos): base intacta, 10 080 pessoas S8 iguais por fonte, 2 reconfirmadas só com excerto novo, +3 −1 assentos, 6 amostras, reciprocidade e carregamento duplo OK.
+
+### 1694
+
+No alto de m0068 esquerda está um visto de visitação («Visto em visitação no Souto, 14 de Mayo de 694»), sem assento. Dos 7 confirmados antes da revisão, 1 manteve-se, 5 foram corrigidos e 1 despromovido. Os dois últimos assentos de m0069 direita (4 e 5) são de janeiro de 1695 e ficam para o lote seguinte.
+
+- **Promovidos:**
+  - m0067 d-02: Francisco, solteiro, 21/04/1694, filho de Gaspar Gonçalves, do lugar de S. Pedro, do arcebispado de Braga (só o nome próprio). A leitura anterior dava «de alcunha Gaspar, guardador».
+  - m0068 e-01: Isabel Fernandes, viúva, 25/05/1694. A leitura anterior dava junho.
+- **Reconfirmado:** m0069 d-02 (Lucas Gonçalves, 06/12/1694).
+- **Corrigidos:**
+  - m0067 d-01: António, filho de André Pires, morreu a 18/04/1694 («dezoito»), e não a 08/04.
+  - m0068 e-02: Isabel Antunes, e não Isabel Nunes; o nome próprio do marido (Lucas?) não se lê com segurança e o marido não é Francisco.
+  - m0068 d-03: Bastião Pires (forma popular de Sebastião, como está no corpo), e não Basílio Pires.
+  - m0069 e-01: Catarina Álvares, viúva, «sepultada», e não Sebastião Nunes; o filho testamenteiro é «… Álvares», e não Vasco Nunes.
+  - m0069 e-05: Maria Miguel, e não Maria Antunes (maiúscula igual à de «Maria», «g» descendente, «l» final em laçada).
+- **Despromovido:** m0067 d-04: o corpo diz «Pedro Gonçalves …», no masculino, com um último elemento inseguro («La fora»?), e não Catarina Gonçalves.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0067 e-04, d-03, m0068 e-03, d-01, d-02, d-04, d-05, m0069 e-02, e-03, e-04, d-01, d-03; o d-03 é um só assento para duas crianças de um parto).
+  - Nome próprio inseguro (m0067 e-05, «La…ro? Gonçalves», 24/02/1694).
+- **Correções de leitura dos pendentes:** m0067 e-04 é de uma criança de oito dias e não de vinte e três; m0067 e-05 é de fevereiro e não de janeiro; m0068 d-02 é de julho, filha de Domingos Jorge; m0068 d-05 e m0069 d-01 são filhas de Manuel Monteiro e Maria Rodrigues, naturais do Sabugal; m0069 e-02 é filha de Francisco Luís do Fundão?, com três anos, e não de Francisco Gonçalves, o Jurado; o pai dos gémeos de m0069 d-03 é «Ioaõ? Vaas?», e não Brás Pires.
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 10 079 pessoas S8 iguais por fonte, 1 reconfirmada só com excerto novo, +2 −1 assentos, 8 amostras, reciprocidade e carregamento duplo OK.

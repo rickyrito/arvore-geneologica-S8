@@ -6966,12 +6966,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de vinte e três dias; janeiro de 1694. Filha de António e Maria Martins (conferir filiação).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura aparente vinte e oito de janeiro de 1694; idade vinte e três dias. Pai António Marques e mãe Maria Martins, provisoriamente. Sepultura na igreja."
+      "leitura_parcial": "«Aos vinte e oito dias do mes de Janeiro de mil e seis centos e noventa e coatro annos falleceo hũa criança de menor idade que tinha oito dias depois de baptizada filha de Antonio Martins e de sua m[ulhe]r Maria Martins». A leitura anterior dava vinte e três dias de idade.",
+      "leitura_anterior": "Criança de vinte e três dias; janeiro de 1694. Filha de António e Maria Martins (conferir filiação).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0067-e-05",
@@ -6979,12 +6980,14 @@
       "lado": "esquerda",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Adulto; janeiro de 1694. Nome e dia por confirmar; referências a testamento e sepultura.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Nome próprio do falecido de leitura insegura.",
+        "Numeral do dia junto a um borrão."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Nome aparentemente Luísa Gonçalves; data por remissão em janeiro de 1694. Referência a testamento e sufrágios; nome e remissão ainda por conferir."
+      "leitura_parcial": "Adulto (margem 250). «Aos vinte e quatro dias do mes de Fev[erei]ro de mil e seis centos e noventa e coatro annos falleceo La…ro? Gonçalves», com o nome próprio de leitura insegura (Lázaro?); não fez testamento; «sua m[ulhe]r está obrigada a pagar o bem de alma»; recebeu todos os sacramentos; sepultado nesta igreja do lugar do Souto. A leitura anterior dava janeiro.",
+      "leitura_anterior": "Adulto; janeiro de 1694. Nome e dia por confirmar; referências a testamento e sepultura.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0067-d-01",
@@ -6994,28 +6997,33 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "António Rilho, de André Pires (conferir leitura e relação); abril de 1694. Não fez testamento; referência a pouca idade.",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de António em 08/04/1694.",
       "falecido": {
         "nome": "António",
         "sexo": "M"
       },
-      "data_obito": "08/04/1694",
-      "excerto": "«Aos oito dias do mes de Abril de mil e seis centos e noventa e quatro annos falleceo Antonio filho de Andre Pires não fez testamento [...] por não ser de idade que teria huns nove annos foi enterrado nesta igreja do lugar do Souto».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "data_obito": "18/04/1694",
+      "excerto": "«Aos dezoito dias do mes de Abril de mil e seis centos e noventa e quatro annos falleceo Antonio filho de André Pires não fes testamento seu pai está obrigado a pagar o bem de alma recebeo os sacramentos excepto o da sagrada comunhão por não ter idade [...] foi interrado nesta Igreja do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to». Só o nome próprio no corpo; teria cerca de nove anos. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 com a data de 08/04/1694: o dia é «dezoito».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0067-d-02",
       "imagem": "m0067",
       "lado": "direita",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Francisco, de alcunha Gaspar, guardador do lugar (conferir); abril de 1694. Nome completo e dia sob mancha.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e um de abril de 1694; a relação com Gaspar Gonçalves parece de sobrinho, não uma alcunha segura. Sem testamento, sacramentos e sepultura na igreja. Nome completo requer releitura."
+      "leitura_anterior": "Francisco, de alcunha Gaspar, guardador do lugar (conferir); abril de 1694. Nome completo e dia sob mancha.",
+      "falecido": {
+        "nome": "Francisco",
+        "sexo": "M"
+      },
+      "data_obito": "21/04/1694",
+      "excerto": "«Aos vinte e hum dias do mes de Abril de mil e seis centos e noventa e quatro annos falleceo Fran[cis]co solteiro f[ilh]o de Gaspar Gonçalves do lugar de S. Pedro freguesia de [...] do Arcebispado de Braga não fes testam[ent]o recebeo todos os sacramentos foi interrado nesta Igreja do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to». Só o nome próprio no corpo; solteiro, natural de fora da paróquia (o nome da freguesia não se lê com segurança). Parentes citados não criam ligações genealógicas. A leitura anterior dava «de alcunha Gaspar, guardador do lugar»: Gaspar Gonçalves é o pai.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0067-d-03",
@@ -7023,43 +7031,45 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de oito dias; abril de 1694. Filiação e data por confirmar; o dia aparente exige revisão.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura parece trinta e um de abril, data civil impossível; não se corrigiu automaticamente para outro mês ou dia. Criança de cerca de oito dias, filha de Rui Luís e Inês Pires, provisoriamente. Sepultura na igreja."
+      "leitura_parcial": "«Aos vinte e hum dias do mes de Abril de mil e seis centos e noventa e quatro annos falleceo hũa criança» batizada em casa, que viveu oito dias, «f[ilh]a de Fran[cis]co M[art]i[n]z Ruivo? e de Cn.ª Lopes». Margem 200.",
+      "leitura_anterior": "Criança de cerca de oito dias; abril de 1694. Filiação e data por confirmar; o dia aparente exige revisão.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0067-d-04",
       "imagem": "m0067",
       "lado": "direita",
       "ordem": 4,
-      "estado": "confirmado",
-      "duvidas": [],
+      "estado": "pendente",
+      "duvidas": [
+        "Último elemento do nome de leitura insegura."
+      ],
       "tipo": "obito",
-      "leitura_anterior": "Catarina Gonçalves; aparentemente 2 de maio de 1694. Testamento, filho Domingos Gonçalves e sacramentos.",
-      "falecido": {
-        "nome": "Catarina Gonçalves",
-        "sexo": "F"
-      },
-      "data_obito": "02/05/1694",
-      "excerto": "«Aos dois dias do mes de Maio de mil e seis centos e noventa e quatro annos falleceo Catherina Gonçalves fez testamento ficou por testamenteiro seu filho Domingos Gonçalves Recebeo todos os sacramentos Foi sepultada nesta igreja do lugar do Souto».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "leitura_parcial": "Adulto (margem «Fes testam.to», 250). «Aos dois dias do mes de Mayo de mil e seis centos e noventa e quatro annos falleceo Pedro Gonçalves …», com um último elemento de leitura insegura («La fora»?); fez testamento; ficou por testamenteiro seu filho Domingos Gonçalves; recebeu todos os sacramentos; sepultado nesta igreja do lugar do Souto. Publicado até 06/12/2026 como Catarina Gonçalves: o corpo diz Pedro Gonçalves, no masculino.",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Catarina Gonçalves em 02/05/1694.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0068-e-01",
       "imagem": "m0068",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Isabel Fernandes; junho de 1694. Não fez testamento; nome e dia por confirmar.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: A abertura parece vinte e cinco de maio de 1694, em divergência com junho na leitura anterior. Isabel Fernandes, natural aparentemente de Penalobo; sem testamento, sacramentos e sepultura na igreja. Confirmar data e naturalidade."
+      "leitura_anterior": "Isabel Fernandes; junho de 1694. Não fez testamento; nome e dia por confirmar.",
+      "falecido": {
+        "nome": "Isabel Fernandes",
+        "sexo": "F"
+      },
+      "data_obito": "25/05/1694",
+      "excerto": "«Aos vinte e cinco dias do mes de Mayo de mil e seis centos e noventa e quatro annos falleceo Izabel Fernandes V[iúv]a natural do lugar de [...] não fes testamento seus filhos estão obrigados a lhe fazerem o bem de alma recebeo todos os sacram[ent]os foi sepultada nesta Igreja do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Viúva; o lugar de naturalidade (Val das Éguas?) não se lê com segurança. Parentes citados não criam ligações genealógicas. A leitura anterior dava junho.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0068-e-02",
@@ -7069,15 +7079,15 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "Isabel Nunes, mulher de Francisco Gonçalves; aparentemente 4 de junho de 1694. Testamento e sacramentos.",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Isabel Nunes em 04/06/1694.",
       "falecido": {
-        "nome": "Isabel Nunes",
+        "nome": "Isabel Antunes",
         "sexo": "F"
       },
       "data_obito": "04/06/1694",
-      "excerto": "«Aos coatro dias do mes de Junho de mil e seis centos e noventa e quatro annos falleceo Izabel Nunes mulher de Francisco Gonçalves fez testamento [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos coatro dias do mes de Junho de mil e seis centos e noventa e quatro annos falleceo Izabel Antunes molher de [...] Gonçalves fes testamento seu marido está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. O nome próprio do marido (Lucas?) não se lê com segurança. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 como Isabel Nunes, mulher de Francisco Gonçalves: o apelido é «Antunes», com o «t» sob a haste da linha de cima.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0068-e-03",
@@ -7085,12 +7095,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de dois meses, filha de Domingos Nunes Sapateiro e da sua mulher; junho de 1694. Nome, dia e filiação completa por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura aparente vinte e dois de junho de 1694; idade dois meses. Pai Domingos Nunes sapateiro e mãe Joana Lopes, provisoriamente. Sepultura na igreja; nome da criança não seguro."
+      "leitura_parcial": "«Aos vinte e dois dias do mes de Junho de mil e seis centos e noventa e quatro annos falleceo hũa criança baptizada de dois mezes f[ilh]a de D[omingo]s Nunes Sapateiro e de sua m[ulhe]r Guiomar Lopes». Margem 100. O casal é o de S8-B1-m0066-e-02 (1693); sem fusão.",
+      "leitura_anterior": "Criança de dois meses, filha de Domingos Nunes Sapateiro e da sua mulher; junho de 1694. Nome, dia e filiação completa por confirmar.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0068-d-01",
@@ -7098,12 +7109,13 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança morta logo após o nascimento; junho de 1694. Filha de Domingos Martins e Isabel Gonçalves (conferir).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e quatro de junho; criança batizada antes de morrer. Pai Domingos Martins de Barroco e mãe Isabel Gonçalves, provisoriamente. Sepultura na igreja; nome da criança não fixado."
+      "leitura_parcial": "«Aos vinte e quatro dias do mes de Junho de mil e seis centos e noventa e quatro annos falleceo hũa criança que assim como foi baptizada logo morreo filha de Domingos M[art]i[n]z de Barbone? e de sua m[ulhe]r Izabel Gonçalves». Margem 100.",
+      "leitura_anterior": "Criança morta logo após o nascimento; junho de 1694. Filha de Domingos Martins e Isabel Gonçalves (conferir).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0068-d-02",
@@ -7111,12 +7123,13 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um ano; junho de 1694. Filha de Jorge e da sua mulher, do lugar da Nave (leituras provisórias).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e um de julho, divergindo da hipótese anterior junho. Idade um ano; pai Jorge e mãe Joana, provisoriamente. Sepultura na igreja. Data completa e filiação por conferir."
+      "leitura_parcial": "«Aos vinte e hum dias do mes de Julho de mil e seis centos e noventa e quatro annos falleceo hũa criança que teria hum anno filha de D[omingo]s Jorge e de sua m[ulhe]r Izabel M[art]i[n]z?». Margem 100. A leitura anterior dava junho e o lugar da Nave.",
+      "leitura_anterior": "Criança de um ano; junho de 1694. Filha de Jorge e da sua mulher, do lugar da Nave (leituras provisórias).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0068-d-03",
@@ -7126,15 +7139,15 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "Basílio Pires; agosto de 1694. Testamento, mulher Ana Fernandes (conferir).",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Basílio Pires em 14/08/1694.",
       "falecido": {
-        "nome": "Basílio Pires",
+        "nome": "Bastião Pires",
         "sexo": "M"
       },
       "data_obito": "14/08/1694",
-      "excerto": "«Aos quatorze dias do mes de Agosto de mil e seis centos e noventa e quatro annos falleceo Basilio Pires não fez testamento sua m[ulher] Anna Fernandes [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos quatorze dias do mes de Agosto de mil e seis centos e noventa e quatro annos falleceo Bastiaõ Pires não fes testamento sua m[ulhe]r Anna Fernandes está obrigada a pagar o bem de alma [...] foi sepultado nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem 250. «Bastião», forma popular de Sebastião, como está no corpo. A passagem sobre os sacramentos lê-se só em parte. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 como Basílio Pires: o corpo diz «Bastiaõ».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0068-d-04",
@@ -7142,12 +7155,13 @@
       "lado": "direita",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de quinze dias; agosto de 1694. Filha de Diogo e Isabel Fernandes (conferir).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e quatro de agosto de 1694; idade quinze dias, filiação Diogo Fernandes e Isabel Fernandes, provisoriamente. Sepultura na igreja; nome não seguro."
+      "leitura_parcial": "«Aos vinte e quatro dias do mes de Agosto de mil e seis centos e noventa e quatro annos falleceo hũa criança de tenra idade de quinze dias f[ilh]a de Diogo Lourenço e de sua m[ulhe]r Izabel Fernandes». Margem 100.",
+      "leitura_anterior": "Criança de quinze dias; agosto de 1694. Filha de Diogo e Isabel Fernandes (conferir).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0068-d-05",
@@ -7155,12 +7169,13 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Criança de quatro anos; setembro de 1694. Filha de Manuel e Maria Vaz (conferir nomes).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura treze de setembro de 1694; idade quatro anos. Filiação Manuel Marques e Maria Vaz, provisoriamente. Sepultura na igreja; nome da criança não fixado."
+      "leitura_parcial": "«Aos dez? dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo hũa criança de menor idade que teria quatro annos f[ilh]a de Manoel Monteiro e de sua m[ulhe]r M[ari]a Roiz?», naturais da vila do Sabugal. Margem 100. O casal parece o de S8-B1-m0069-d-01; sem fusão. A leitura anterior dava a mãe Maria Vaz.",
+      "leitura_anterior": "Criança de quatro anos; setembro de 1694. Filha de Manuel e Maria Vaz (conferir nomes).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-e-01",
@@ -7170,15 +7185,15 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "Sebastião Nunes; setembro de 1694. Testamento e filho Vasco Nunes (conferir).",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Sebastião Nunes em 15/09/1694.",
       "falecido": {
-        "nome": "Sebastião Nunes",
-        "sexo": "M"
+        "nome": "Catarina Álvares",
+        "sexo": "F"
       },
       "data_obito": "15/09/1694",
-      "excerto": "«Aos quinze dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo Sebastião Nunes fez testamento seu filho Vasco Nunes [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos quinze dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo Catherina Alvres V[iúv]a fes testam[ent]o seu filho [...] Alvres está obrigado a pagar o bem de alma q[ue] é testamenteiro recebeo todos os sacramentos foi sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250, com uma nota posterior de leitura insegura. Viúva. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 como Sebastião Nunes, com o filho Vasco Nunes: o corpo diz «Catherina Alvres V.a» e «foi sepultada»; o filho é «… Alvres» (Brás?).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0069-e-02",
@@ -7186,12 +7201,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de dez anos, filha de Francisco Gonçalves, o Jurado (conferir); setembro de 1694.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e seis de setembro de 1694; idade dez anos, pai Francisco Gonçalves, aparentemente o Jurado. Sepultura na igreja. Nome da criança não seguro."
+      "leitura_parcial": "«Aos vinte e seis dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo hũa criança que teria tres annos filha de Fran[cis]co Luís do Fundão?». Margem 100. A leitura anterior dava dez anos, filha de Francisco Gonçalves, o Jurado.",
+      "leitura_anterior": "Criança de dez anos, filha de Francisco Gonçalves, o Jurado (conferir); setembro de 1694.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-e-03",
@@ -7199,12 +7215,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um ano e meio, filha de António Jorge e Madalena (apelido por confirmar); setembro de 1694.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e nove de setembro de 1694; idade um ano e meio. Filiação António Jorge e Madalena Correia, provisoriamente. Sepultura na igreja; nome não fixado."
+      "leitura_parcial": "«Aos vinte e nove dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo hũa criança de menor idade que teria anno e m[ei]o filha de Ant[óni]o Jorge e de sua m[ulhe]r Magdanella Ferreira». Margem 100.",
+      "leitura_anterior": "Criança de um ano e meio, filha de António Jorge e Madalena (apelido por confirmar); setembro de 1694.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-e-04",
@@ -7212,12 +7229,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de seis anos, filha de Francisco Lopes e da sua mulher; setembro de 1694. Nome e filiação completa por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte de setembro de 1694; idade seis anos. Filiação Francisco Lopes e Maria Martins, provisoriamente. Sepultura na igreja; nome da criança por conferir."
+      "leitura_parcial": "«Aos trinta dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo hũa criança de menor idade que teria tres? annos filha de Fran[cis]co Lopes e de sua m[ulhe]r Ana? M[art]i[n]z». Margem 100. A leitura anterior dava seis anos.",
+      "leitura_anterior": "Criança de seis anos, filha de Francisco Lopes e da sua mulher; setembro de 1694. Nome e filiação completa por confirmar.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-e-05",
@@ -7227,15 +7245,15 @@
       "estado": "confirmado",
       "duvidas": [],
       "tipo": "obito",
-      "leitura_anterior": "Maria Lopes, mulher de Francisco Nabais (conferir); outubro de 1694. Sem testamento.",
+      "leitura_anterior": "Publicado até 06/12/2026 como óbito de Maria Antunes em 19/10/1694.",
       "falecido": {
-        "nome": "Maria Antunes",
+        "nome": "Maria Miguel",
         "sexo": "F"
       },
       "data_obito": "19/10/1694",
-      "excerto": "«Aos dezanove dias do mes de outubro de mil e seis centos e noventa e quatro annos falleceo Maria Antunes [...] não fez testamento [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas. O recorte confirma Antunes, mulher de Domingos Nabais; a hipótese Lopes foi rejeitada.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida. O recorte confirma Antunes, mulher de Domingos Nabais; a hipótese Lopes foi rejeitada."
+      "excerto": "«Aos dezanove dias do mes de Outubro de mil e seis centos e noventa e quatro annos falleceo Maria Miguel molher de Lourenço [...] seu marido está obrigado a pagar o bem de alma não fes testam[ent]o recebeo todos os sacramentos foi sepultada nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. O apelido do marido (Natais?) não se lê com segurança. Parentes citados não criam ligações genealógicas. Publicado até 06/12/2026 como Maria Antunes: o apelido começa pela mesma maiúscula de «Maria», tem um «g» descendente e acaba em «l» com laçada: «Miguel».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0069-d-01",
@@ -7243,12 +7261,13 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança de três dias; outubro de 1694. Filha de Manuel Monteiro e Maria Rodrigues (conferir).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura vinte e oito de outubro de 1694; idade três dias. Filiação Manuel Monteiro e Maria Rodrigues, provisoriamente; naturalidade dos pais parece vila de Sortelha. Sepultura na igreja; nome não seguro."
+      "leitura_parcial": "«Aos vinte e oito dias do mes de Outubro de mil e seis centos e noventa e quatro annos falleceo hũa criança de menor idade que teria 8 dias filha de Manoel Monteiro e de sua m[ulhe]r Maria Rodrigues naturais da Villa do Sabugal». Margem 100. A leitura anterior dava três dias.",
+      "leitura_anterior": "Criança de três dias; outubro de 1694. Filha de Manuel Monteiro e Maria Rodrigues (conferir).",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-d-02",
@@ -7264,9 +7283,9 @@
         "sexo": "M"
       },
       "data_obito": "06/12/1694",
-      "excerto": "«Aos seis dias do mes de Dezembro de mil e seis centos e noventa e quatro annos falleceo Lucas Gonçalves de viuvo não fez testamento seu f[ilh]o Antonio Gonçalves [...]».",
-      "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
-      "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+      "excerto": "«Aos seis dias do mes de Dezembro de mil e seis centos e noventa e quatro annos falleceo Lucas Gonçalves [...] não fes testam[ent]o seu f[ilh]o Antonio Gonçalves está obrigado a pagar o bem de alma recebeo todos os sacramentos foi sepultado nesta Igr[ej]a do lugar do Souto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Parentes citados não criam ligações genealógicas; sem identificação com o marido de Isabel Antunes (S8-B1-m0068-e-02), cujo nome próprio não se lê com segurança. Reconfirmado.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0069-d-03",
@@ -7274,12 +7293,14 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Um único assento descreve duas crianças nascidas de um parto, falecidas com cerca de quinze dias; dezembro de 1694. Filiação e dias por confirmar. Não contar como dois assentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento.",
+        "Nome do pai de quatro letras com leitura dupla (João? Vaz?)."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Abertura dezanove de dezembro de 1694; duas crianças de um parto, de cerca de quinze dias, batizadas em casa por necessidade. Pai Brás Pires e mãe Catarina Fernandes, provisoriamente. Sepulturas na igreja. Mantido um assento, sem inventar nomes individuais."
+      "leitura_parcial": "«Aos dezanove dias do mes de Dezembro de mil e seis centos e noventa e quatro annos falleceraõ duas crianças de hum ventre q[ue] baptizei em casa por necessidade», que teriam quinze dias, «filhas de Ioaõ? Vaas? e de sua m[ulhe]r Catherina Fernandes», sepultadas nesta igreja do lugar do Souto; moradores neste lugar. Margem 100. Um único assento para as duas crianças; não contar como dois assentos. A leitura anterior dava o pai Brás Pires.",
+      "leitura_anterior": "Um único assento descreve duas crianças nascidas de um parto, falecidas com cerca de quinze dias; dezembro de 1694. Filiação e dias por confirmar. Não contar como dois assentos.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0069-d-04",
@@ -24074,6 +24095,401 @@
         }
       ],
       "observacoes": "Óbitos de 1692–1693 (m0064 direita, 1 a m0067 esquerda, 3; 26 assentos; no alto de m0064 direita, título do livro dos defuntos de 1692). Dos 4 confirmados anteriores, 2 mantêm-se (Catarina Gonçalves, 19/03/1693; Maria Gomes, 19/12/1693), 1 foi corrigido (António Gonçalves, 18/09 e não 20/09/1693) e 1 despromovido (m0065 direita, 4: «Catherina Ioaõ», a 10/04, mulher de Domingos Martins). Promovidos 3: Catarina, 18/10/1692; António Antunes, 21/11/1693; António, solteiro, filho de Francisco Mendes, no mesmo dia. Ficam pendentes 13 óbitos de crianças sem nome próprio, conferidos no original, e 7 adultos com apelido ou dia inseguros. Seguem-se os óbitos de 1694, a partir de m0067 esquerda, 4."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0067",
+        "m0068",
+        "m0069"
+      ],
+      "metodo": "Revisão dirigida dos óbitos de 1694: leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos de óbito do período, confirmados e pendentes. Confirmados só com nome, sexo e data do falecimento (ou da sepultura) legíveis no corpo; parentes citados não criam ligações; óbitos de crianças sem nome próprio mantidos pendentes com esse motivo, depois de conferidos no original; nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 2, corrigidos 5, despromovidos 1, reconfirmados 1, pendentes revistos 13, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B1-m0067-e-04",
+        "S8-B1-m0067-e-05",
+        "S8-B1-m0067-d-01",
+        "S8-B1-m0067-d-02",
+        "S8-B1-m0067-d-03",
+        "S8-B1-m0067-d-04",
+        "S8-B1-m0068-e-01",
+        "S8-B1-m0068-e-02",
+        "S8-B1-m0068-e-03",
+        "S8-B1-m0068-d-01",
+        "S8-B1-m0068-d-02",
+        "S8-B1-m0068-d-03",
+        "S8-B1-m0068-d-04",
+        "S8-B1-m0068-d-05",
+        "S8-B1-m0069-e-01",
+        "S8-B1-m0069-e-02",
+        "S8-B1-m0069-e-03",
+        "S8-B1-m0069-e-04",
+        "S8-B1-m0069-e-05",
+        "S8-B1-m0069-d-01",
+        "S8-B1-m0069-d-02",
+        "S8-B1-m0069-d-03"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0067-e-04",
+        "S8-B1-m0067-e-05",
+        "S8-B1-m0067-d-01",
+        "S8-B1-m0067-d-02",
+        "S8-B1-m0067-d-03",
+        "S8-B1-m0067-d-04",
+        "S8-B1-m0068-e-01",
+        "S8-B1-m0068-e-02",
+        "S8-B1-m0068-e-03",
+        "S8-B1-m0068-d-01",
+        "S8-B1-m0068-d-02",
+        "S8-B1-m0068-d-03",
+        "S8-B1-m0068-d-04",
+        "S8-B1-m0068-d-05",
+        "S8-B1-m0069-e-01",
+        "S8-B1-m0069-e-02",
+        "S8-B1-m0069-e-03",
+        "S8-B1-m0069-e-04",
+        "S8-B1-m0069-e-05",
+        "S8-B1-m0069-d-01",
+        "S8-B1-m0069-d-02",
+        "S8-B1-m0069-d-03"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0067-d-02",
+        "S8-B1-m0068-e-01"
+      ],
+      "corrigidos": [
+        "S8-B1-m0067-d-01",
+        "S8-B1-m0068-e-02",
+        "S8-B1-m0068-d-03",
+        "S8-B1-m0069-e-01",
+        "S8-B1-m0069-e-05"
+      ],
+      "despromovidos": [
+        "S8-B1-m0067-d-04"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B1-m0067-e-04",
+          "imagem": "m0067",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de vinte e três dias; janeiro de 1694. Filha de António e Maria Martins (conferir filiação).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura aparente vinte e oito de janeiro de 1694; idade vinte e três dias. Pai António Marques e mãe Maria Martins, provisoriamente. Sepultura na igreja."
+        },
+        {
+          "id": "S8-B1-m0067-e-05",
+          "imagem": "m0067",
+          "lado": "esquerda",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Adulto; janeiro de 1694. Nome e dia por confirmar; referências a testamento e sepultura.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Nome aparentemente Luísa Gonçalves; data por remissão em janeiro de 1694. Referência a testamento e sufrágios; nome e remissão ainda por conferir."
+        },
+        {
+          "id": "S8-B1-m0067-d-01",
+          "imagem": "m0067",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "António Rilho, de André Pires (conferir leitura e relação); abril de 1694. Não fez testamento; referência a pouca idade.",
+          "falecido": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "data_obito": "08/04/1694",
+          "excerto": "«Aos oito dias do mes de Abril de mil e seis centos e noventa e quatro annos falleceo Antonio filho de Andre Pires não fez testamento [...] por não ser de idade que teria huns nove annos foi enterrado nesta igreja do lugar do Souto».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0067-d-02",
+          "imagem": "m0067",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Francisco, de alcunha Gaspar, guardador do lugar (conferir); abril de 1694. Nome completo e dia sob mancha.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e um de abril de 1694; a relação com Gaspar Gonçalves parece de sobrinho, não uma alcunha segura. Sem testamento, sacramentos e sepultura na igreja. Nome completo requer releitura."
+        },
+        {
+          "id": "S8-B1-m0067-d-03",
+          "imagem": "m0067",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de oito dias; abril de 1694. Filiação e data por confirmar; o dia aparente exige revisão.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura parece trinta e um de abril, data civil impossível; não se corrigiu automaticamente para outro mês ou dia. Criança de cerca de oito dias, filha de Rui Luís e Inês Pires, provisoriamente. Sepultura na igreja."
+        },
+        {
+          "id": "S8-B1-m0067-d-04",
+          "imagem": "m0067",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Catarina Gonçalves; aparentemente 2 de maio de 1694. Testamento, filho Domingos Gonçalves e sacramentos.",
+          "falecido": {
+            "nome": "Catarina Gonçalves",
+            "sexo": "F"
+          },
+          "data_obito": "02/05/1694",
+          "excerto": "«Aos dois dias do mes de Maio de mil e seis centos e noventa e quatro annos falleceo Catherina Gonçalves fez testamento ficou por testamenteiro seu filho Domingos Gonçalves Recebeo todos os sacramentos Foi sepultada nesta igreja do lugar do Souto».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0068-e-01",
+          "imagem": "m0068",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Isabel Fernandes; junho de 1694. Não fez testamento; nome e dia por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: A abertura parece vinte e cinco de maio de 1694, em divergência com junho na leitura anterior. Isabel Fernandes, natural aparentemente de Penalobo; sem testamento, sacramentos e sepultura na igreja. Confirmar data e naturalidade."
+        },
+        {
+          "id": "S8-B1-m0068-e-02",
+          "imagem": "m0068",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Isabel Nunes, mulher de Francisco Gonçalves; aparentemente 4 de junho de 1694. Testamento e sacramentos.",
+          "falecido": {
+            "nome": "Isabel Nunes",
+            "sexo": "F"
+          },
+          "data_obito": "04/06/1694",
+          "excerto": "«Aos coatro dias do mes de Junho de mil e seis centos e noventa e quatro annos falleceo Izabel Nunes mulher de Francisco Gonçalves fez testamento [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0068-e-03",
+          "imagem": "m0068",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de dois meses, filha de Domingos Nunes Sapateiro e da sua mulher; junho de 1694. Nome, dia e filiação completa por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura aparente vinte e dois de junho de 1694; idade dois meses. Pai Domingos Nunes sapateiro e mãe Joana Lopes, provisoriamente. Sepultura na igreja; nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0068-d-01",
+          "imagem": "m0068",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança morta logo após o nascimento; junho de 1694. Filha de Domingos Martins e Isabel Gonçalves (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e quatro de junho; criança batizada antes de morrer. Pai Domingos Martins de Barroco e mãe Isabel Gonçalves, provisoriamente. Sepultura na igreja; nome da criança não fixado."
+        },
+        {
+          "id": "S8-B1-m0068-d-02",
+          "imagem": "m0068",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um ano; junho de 1694. Filha de Jorge e da sua mulher, do lugar da Nave (leituras provisórias).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e um de julho, divergindo da hipótese anterior junho. Idade um ano; pai Jorge e mãe Joana, provisoriamente. Sepultura na igreja. Data completa e filiação por conferir."
+        },
+        {
+          "id": "S8-B1-m0068-d-03",
+          "imagem": "m0068",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Basílio Pires; agosto de 1694. Testamento, mulher Ana Fernandes (conferir).",
+          "falecido": {
+            "nome": "Basílio Pires",
+            "sexo": "M"
+          },
+          "data_obito": "14/08/1694",
+          "excerto": "«Aos quatorze dias do mes de Agosto de mil e seis centos e noventa e quatro annos falleceo Basilio Pires não fez testamento sua m[ulher] Anna Fernandes [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0068-d-04",
+          "imagem": "m0068",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de quinze dias; agosto de 1694. Filha de Diogo e Isabel Fernandes (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e quatro de agosto de 1694; idade quinze dias, filiação Diogo Fernandes e Isabel Fernandes, provisoriamente. Sepultura na igreja; nome não seguro."
+        },
+        {
+          "id": "S8-B1-m0068-d-05",
+          "imagem": "m0068",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de quatro anos; setembro de 1694. Filha de Manuel e Maria Vaz (conferir nomes).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura treze de setembro de 1694; idade quatro anos. Filiação Manuel Marques e Maria Vaz, provisoriamente. Sepultura na igreja; nome da criança não fixado."
+        },
+        {
+          "id": "S8-B1-m0069-e-01",
+          "imagem": "m0069",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Sebastião Nunes; setembro de 1694. Testamento e filho Vasco Nunes (conferir).",
+          "falecido": {
+            "nome": "Sebastião Nunes",
+            "sexo": "M"
+          },
+          "data_obito": "15/09/1694",
+          "excerto": "«Aos quinze dias do mes de Setembro de mil e seis centos e noventa e quatro annos falleceo Sebastião Nunes fez testamento seu filho Vasco Nunes [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0069-e-02",
+          "imagem": "m0069",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de dez anos, filha de Francisco Gonçalves, o Jurado (conferir); setembro de 1694.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e seis de setembro de 1694; idade dez anos, pai Francisco Gonçalves, aparentemente o Jurado. Sepultura na igreja. Nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0069-e-03",
+          "imagem": "m0069",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um ano e meio, filha de António Jorge e Madalena (apelido por confirmar); setembro de 1694.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e nove de setembro de 1694; idade um ano e meio. Filiação António Jorge e Madalena Correia, provisoriamente. Sepultura na igreja; nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0069-e-04",
+          "imagem": "m0069",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de seis anos, filha de Francisco Lopes e da sua mulher; setembro de 1694. Nome e filiação completa por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte de setembro de 1694; idade seis anos. Filiação Francisco Lopes e Maria Martins, provisoriamente. Sepultura na igreja; nome da criança por conferir."
+        },
+        {
+          "id": "S8-B1-m0069-e-05",
+          "imagem": "m0069",
+          "lado": "esquerda",
+          "ordem": 5,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Maria Lopes, mulher de Francisco Nabais (conferir); outubro de 1694. Sem testamento.",
+          "falecido": {
+            "nome": "Maria Antunes",
+            "sexo": "F"
+          },
+          "data_obito": "19/10/1694",
+          "excerto": "«Aos dezanove dias do mes de outubro de mil e seis centos e noventa e quatro annos falleceo Maria Antunes [...] não fez testamento [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas. O recorte confirma Antunes, mulher de Domingos Nabais; a hipótese Lopes foi rejeitada.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida. O recorte confirma Antunes, mulher de Domingos Nabais; a hipótese Lopes foi rejeitada."
+        },
+        {
+          "id": "S8-B1-m0069-d-01",
+          "imagem": "m0069",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de três dias; outubro de 1694. Filha de Manuel Monteiro e Maria Rodrigues (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura vinte e oito de outubro de 1694; idade três dias. Filiação Manuel Monteiro e Maria Rodrigues, provisoriamente; naturalidade dos pais parece vila de Sortelha. Sepultura na igreja; nome não seguro."
+        },
+        {
+          "id": "S8-B1-m0069-d-02",
+          "imagem": "m0069",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "confirmado",
+          "duvidas": [],
+          "tipo": "obito",
+          "leitura_anterior": "Lucas Gonçalves; dezembro de 1694. Sem testamento; filho António Gonçalves (conferir).",
+          "falecido": {
+            "nome": "Lucas Gonçalves",
+            "sexo": "M"
+          },
+          "data_obito": "06/12/1694",
+          "excerto": "«Aos seis dias do mes de Dezembro de mil e seis centos e noventa e quatro annos falleceo Lucas Gonçalves de viuvo não fez testamento seu f[ilh]o Antonio Gonçalves [...]».",
+          "nota": "Excerto de leitura parcial, com abreviaturas desenvolvidas e grafia parcialmente normalizada; [...] marca omissões. Campos essenciais confirmados: nome enunciado, sexo e data explícita de falecimento. Restante texto não constitui transcrição integral; parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "12/11/2026: Nome, sexo e data de falecimento conferidos em duas leituras visuais da página. Nascimento não inferido; identidade com outras pessoas não estabelecida."
+        },
+        {
+          "id": "S8-B1-m0069-d-03",
+          "imagem": "m0069",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Um único assento descreve duas crianças nascidas de um parto, falecidas com cerca de quinze dias; dezembro de 1694. Filiação e dias por confirmar. Não contar como dois assentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Abertura dezanove de dezembro de 1694; duas crianças de um parto, de cerca de quinze dias, batizadas em casa por necessidade. Pai Brás Pires e mãe Catarina Fernandes, provisoriamente. Sepulturas na igreja. Mantido um assento, sem inventar nomes individuais."
+        }
+      ],
+      "observacoes": "Óbitos de 1694 (m0067 esquerda, 4 a m0069 direita, 3; 22 assentos; no alto de m0068 esquerda, visto de visitação de 14/05/1694, sem assento). Dos 7 confirmados anteriores, 1 mantém-se (Lucas Gonçalves, 06/12/1694), 5 foram corrigidos (António, 18/04 e não 08/04/1694; Isabel Antunes e não Nunes; Bastião e não Basílio Pires; Catarina Álvares, viúva, e não Sebastião Nunes; Maria Miguel e não Maria Antunes) e 1 deixa de estar confirmado (m0067 direita, 4: o corpo diz Pedro Gonçalves, com um último elemento inseguro, e não Catarina Gonçalves). Promovidos Francisco (21/04/1694) e Isabel Fernandes (25/05/1694). Os 12 óbitos de crianças sem nome próprio ficam pendentes com esse motivo. Os dois assentos seguintes de m0069 direita são de janeiro de 1695. Seguem-se os óbitos de 1695, a partir de m0069 direita, 4."
     }
   ]
 }
