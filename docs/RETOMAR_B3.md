@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **280 confirmadas e 173 pendentes**.
 
-**Retomar em m0116 esquerda (próximo lote: m0116–m0118).** m0116 esquerda começa com a conclusão da Teresa filha de Manuel Fernandes e Maria Gonçalves (m0115-d-02: padrinhos e assinatura), seguida de termos novos de setembro de 1799. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0119 esquerda (próximo lote: m0119–m0121).** m0119 esquerda começa com a conclusão do Domingos? filho de José Gonçalves (m0118-d-02, de 21 de janeiro de 1800, quase todo sob tinta transpassada), seguida de termos novos de 1800. A tinta transpassada é forte desde m0117. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -52,6 +52,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1799 | m0107 e – m0109 d | 10 | 1 | 9 | 0 | 10/0 |
 | 1799 | m0110 e – m0112 d | 11 | 0 | 6 | 2 | 7/4 |
 | 1799 | m0113 e – m0115 d | 10 | 3 | 6 | 0 | 9/1 |
+| 1799–1800 | m0116 e – m0118 d | 11 | 1 | 4 | 1 | 6/5 |
 
 ### 1786 (m0002–m0004)
 
@@ -1068,6 +1069,36 @@ São promovidos 3:
 Continua pendente 1, com leitura nova:
 
 - João (m0115-d-01), filho de Domingos João («de Fortes»?) e Florência Martins (não Domingos João Fidalgo e Luísa Martins): santos óleos a 16/09/1799, batismo em casa sem data nem ministro.
+
+### 1799–1800 (m0116–m0118)
+
+11 assentos, de m0116 esquerda, 1 a m0118 direita, 2, da letra do cura Alexandre Francisco Rodrigues. A tinta transpassada é forte em m0117 direita e em m0118, e cobre por inteiro alguns nomes. Na margem de m0118 direita, antes do Paulo, «Anno de 1800». O Reverendo José Gonçalves Lages, do lugar da Nave, batizou m0117-e-02 com licença do cura.
+
+É reconfirmado 1:
+
+- Maria (m0117-e-01), filha de José Antunes e Maria Lourença, 19/10/1799.
+
+São corrigidos 4:
+
+- Maria (m0116-e-01), filha de Luís Martins («grencho»? de fora; não Garrido) e Bernarda (não Brízida) Gonçalves, 20/09/1799 (não 21), com remissão a m0115-d-02 («No mesmo dia acima»). Os pais de m0101-e-02 (sem fusão).
+- Rita (m0116-d-01; não Vitória), filha de José Lourenço e Maria Vaz («Var»; não José Lourenço Nunes e Maria José), 26/09/1799.
+- Pedro (m0118-e-02), filho de José Lourenço e Ângela Garcia (não Maria Lopes), 10/12/1799 (não 02/01/1800). Os pais de m0099-e-01 (sem fusão).
+- Paulo (m0118-d-01), filho de José de Matos e Catarina Lourença (não Manuel de Melo e Catarina Dias), 01/01/1800 (não 19). Talvez o casal de m0013-d-01 e m0059-e-01 (José Gonçalves de Matos), sem fusão.
+
+É promovido 1:
+
+- Domingos (m0117-e-02; não José), filho de Domingos Gonçalves Lages, da Nave, e Maria Gonçalves Garcia (não António Luís e Maria Nunes), 27/10/1799.
+
+É despromovido 1:
+
+- Bárbara (m0116-d-02; não Brízida), filha de José Gonçalves («Balam»?) e Rosária? Martins (não Domingos Luís Cardo e Maria Martins), 12/10/1799 («dole»; não 7). O nome da mãe está sob um borrão no corpo e cortado pela dobra na margem.
+
+Continuam pendentes 4, com leitura nova:
+
+- João (m0116-e-02), filho de João Garcia e Maria Martins Mansa (não João Gonçalves Martins e Maria Martins): santos óleos «no mesmo dia acima» (20/09/1799), sem menção do batismo em casa. Os pais de m0099-d-02 (sem fusão).
+- Joaquim? (m0117-d-01), 1 de novembro de 1799? (não 26): quase todo sob tinta transpassada; avós maternos João Garcia e Joaquina Nunes; padrinhos Domingos [...] e Luísa Antunes.
+- Vitória (m0118-e-01), filha de Luís Lourenço e Luísa Martins (não Maria Luís), 23/11/1799 (não 15/12): nome da criança coberto no corpo, só na margem. Os pais de m0094-d-01 (sem fusão).
+- Domingos? (m0118-d-02; não Maria), filho de José Gonçalves (não Manuel Pires) e de Isabel Nunes?, 21/01/1800?: filiação sob tinta transpassada.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
