@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **626 confirmadas e 304 pendentes**.
 
-**Retomar nos batismos de 1747, a partir de m0137 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1747, a partir de m0140 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -52,6 +52,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1746 (1.ª parte) | m0128 e – m0130 d | 13 | 0 | 0 | 4 | 3/10 |
 | 1746 (2.ª parte) | m0131 e – m0133 d | 14 | 0 | 1 | 6 | 6/8 |
 | 1746–1747 | m0134 e – m0136 d | 15 | 0 | 5 | 4 | 11/4 |
+| 1747 | m0137 e – m0139 d | 13 | 1 | 1 | 1 | 7/6 |
 
 ### 1728–1729
 
@@ -296,6 +297,14 @@ Escreve todos os termos o cura Domingos Luís. Abreviaturas correntes como «G.l
 - Despromovidos: Manuel (m0134-e-02), 02/11/1746, filho de Manuel Mendes Gago e de Maria «dos»? (Dias?; lido 10/11); os gémeos José (m0134-d-02) e Maria (m0134-d-03), filhos de Manuel Gonçalves de Matos e Catarina Afonso, em termos separados, com o dia «onvre» (onze? nove?) de novembro (lidos 09/11); Quitéria (m0136-d-03), 01/06/1747, filha de João de Carvalho e de Catarina Nabais «de enes» (na avó, «de Ines»: Inês? Eanes?).
 - m0122-d-01: o apelido da mãe, lido «Grafia»?, será «Gracia» (Garcia), como em m0136-d-01, com os mesmos avós; fica pendente pelos santos óleos.
 - Ligações anotadas, sem fusão: os padrinhos de Isabel (m0135-e-01) são os pais de m0111-d-02; os de Domingos (m0135-d-01), Manuel «Robalho»? e Catarina Nunes, os pais de m0133-d-01; os de Luísa (m0135-d-03), os pais de m0116-d-01.
+
+### 1747 (m0137–m0139)
+
+13 assentos, de m0137 esquerda, 1 a m0139 direita, 2 (o último acaba em m0140 esquerda), todos do cura Domingos Luís. Dos 7 confirmados anteriores, 5 ficam reconfirmados, 1 é corrigido (Quitéria, 15/06, filha de Francisco Martins e Maria Nunes, lida Teresa) e 1 volta a pendente: Ana, filha de Domingos Martins Manso e Ana Afonso, cujo «Ao mesmo dia mes e Era» remete para Quitéria (S8-B2-m0136-d-03), que está pendente. Promovido António, 04/06, filho de Manuel Martins Ruim e Isabel Lourença: o apelido acaba em «m», no pai e no avô. Reemitida a leitura de S8-B2-m0136-d-03 com os padrinhos, Manuel Gonçalves Balão e Ana Nabais, lidos no alto de m0137.
+
+Ficam pendentes: Ágata, mãe «Anavas»? (Ana Vaz?); Manuel, filho de Domingos Gonçalves e Quitéria Gonçalves, batizado em casa pelo cura a 27/07 e com os óleos num dia de numeral incerto («…? e hum»); Isabel e Ana, filhas de João Jorge e Maria «Caellos»/«Gallos», com óleos a 30/08 depois de batismo em casa sem data, por Isabel Nunes, viúva (termos separados, que não se dizem gémeas nas linhas lidas); e Francisco? ou Francisca?, filho de Manuel Monteiro e Josefa «Fonseca»? (antes lida Gonçalves), a 29/09.
+
+Notas sem fusão: Luísa (S8-B2-m0138-d-02) tem pais e avós com os nomes de S8-B2-m0116-e-01 («Brizida» modernizada ali Brígida, aqui Brízida); os avós maternos de José António (S8-B2-m0138-e-03) têm os nomes dos de Quitéria (S8-B2-m0136-d-03); João Nunes e Catarina Nunes são avós maternos em S8-B2-m0138-e-01 e S8-B2-m0139-e-03; em S8-B2-m0139-d-02, o avô materno e o padrinho chamam-se ambos Domingos de Carvalho, com mulheres diferentes.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
