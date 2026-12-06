@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **643 confirmadas e 287 pendentes**.
 
-**Retomar nos batismos de 1745, a partir de m0122 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1745, a partir de m0125 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -47,6 +47,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1744–1745 | m0113 e – m0115 d | 8 | 0 | 4 | 3 | 5/3 |
 | 1745 | m0116 e – m0118 d | 6 | 2 | 3 | 1 | 5/1 |
 | 1745 | m0119 e – m0121 d | 7 | 0 | 1 | 2 | 3/4 |
+| 1745 | m0122 e – m0124 d | 6 | 0 | 1 | 0 | 3/3 |
 
 ### 1728–1729
 
@@ -243,6 +244,15 @@ Escreve todos os termos o cura Francisco Nabais. Batiza ou põe os santos óleos
 - Pendentes com leitura nova, por santos óleos depois de batismo em casa: Maria (m0120-e-01), 07/03/1745, filha natural de Manuel de Sousa e Maria de Andrade, de Longroiva; João (m0121-e-01), 27/03/1745, filho de António Martins e Maria Martins (ambos lidos em 1746).
 - Ana (m0118-d-01) ganha os padrinhos, no alto de m0119 esquerda: António Rodrigues Lima, solteiro, e sua irmã Ana.
 - Ligações anotadas, sem fusão: os avós maternos de Maria (m0119-d-01) são os paternos de m0058-d-03; os maternos de João (m0121-d-01) são os de m0109-e-01, e a madrinha, Ana Nunes, mulher de Domingos de Carvalho, é a de m0116-e-01.
+
+### 1745 (m0122–m0124)
+
+Escreve até junho o cura Francisco Nabais; a partir de 15/07/1745 (m0124-e-02) escreve o novo cura, o padre Domingos Luís, que assina «P.e Dom.os Luiz» ou «Cura Domingos Luiz». Em m0123 esquerda há uma nota de visita («V.to em vizitaçam Souto 31 de Mayo de 1745») antes da justificação de m0123-e-01.
+
+- Reconfirmados: Ana (m0122-e-01), 21/05, filha de António Antunes e Inês Antunes; Maria (m0124-e-01), 20/06, filha de António Fernandes e Maria Nabais.
+- Corrigida: Rosa Maria (m0124-e-02), 15/07, filha de Francisco Nabais e Maria Miguel, da Aldeia Velha (lida Maria).
+- Pendentes com leitura nova: Maria (m0122-d-01), santos óleos a 21/05/1745 depois de batismo em casa, filha de Manuel Gomes e de Ana «Grafia»? («Gracia»?), lida Ana Josefa em 1746; Manuel (m0123-e-01), justificação de 02/06/1745 de um batismo antigo, feito pelo cura Silvestre Ferreira de Carvalho, de um filho de Manuel Esteves e Catarina Martins com mais de 26 anos; Manuel (m0124-d-01), filho de Manuel Fernandes Farinha, da Nave, e Isabel Martins Cordeira, dos Forcalhos: o complemento Farinha lê-se no pai e no avô, mas o dia («oute»: oito? onze?) e o ano («mil sete centos conta e cinco») ficam por resolver.
+- Ligações anotadas, sem fusão: os avós maternos de Ana (m0122-e-01) são os de m0117-d-01; os padrinhos de Maria (m0124-e-01) são os de m0108-e-01; António Lampreia e Teresa Frias, padrinhos de m0118-e-01, voltam em m0124-e-02 e m0124-d-01; o Manuel Gomes de m0122-d-01 não é o de m0120-d-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
