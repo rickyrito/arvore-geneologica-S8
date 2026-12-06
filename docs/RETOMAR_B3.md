@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
+O B3 tem 453 entradas: **292 confirmadas e 161 pendentes**.
 
-**Retomar em m0056 esquerda, 1 (próximo lote: m0056–m0058).** m0055 direita acaba com a assinatura do termo de Manuel, filho de José Nunes (m0055-d-02), pelo que m0056 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0059 esquerda, 1 (próximo lote: m0059–m0061).** m0058 direita acaba com a assinatura do termo de José, filho de Bernardo de Afonseca (m0058-d-02), pelo que m0059 esquerda deve abrir um termo novo; segundo a nota de página, o rodapé de m0059 esquerda mostra o topo de outra reprodução. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -32,6 +32,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1791 | m0047 e – m0049 d | 10 | 0 | 5 | 2 | 8/2 |
 | 1791 | m0050 e – m0052 d | 10 | 1 | 5 | 1 | 9/1 |
 | 1791 | m0053 e – m0055 d | 10 | 2 | 4 | 2 | 8/2 |
+| 1791–1792 | m0056 e – m0058 d | 11 | 1 | 4 | 2 | 9/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -549,6 +550,33 @@ São promovidas 2:
 
 - Maria (m0053-e-01), filha de António Soares, natural de Quadrazais, e Maria Correia (não António João e Maria Garcia), 23/10/1791 por remissão a m0052-d-02, como diz a margem.
 - Isabel (m0053-e-02), filha de Matias (não Mateus) Dias e Maria Jorge, 23/10/1791 por remissão a m0053-e-01, como diz a margem.
+
+### 1791–1792 (m0056–m0058)
+
+11 assentos, de m0056 esquerda, 1 a m0058 direita, 2, da letra do cura José Bernardo de Aguiar e Silva. Há várias emendas no corpo: em m0056-d-01, «a Domingos digo a Anna»; em m0057-e-02, «dois» do ano carregado de tinta; em m0057-d-02, «noventa» e «baptizei» reescritos; em m0058-e-01 e m0058-e-02, a palavra do mês reescrita; em m0058-d-02, «Pedro de Afonseca digo Pedro Gracia de Carvalho» nos padrinhos.
+
+Ficam reconfirmados 4:
+
+- Maria (m0056-e-01), filha de Manuel Antunes e Maria Nunes, 19/12/1791. Avós maternos Manuel Nunes «Alfaiatta» e Catarina Jorge (os mesmos nomes dos avós paternos de m0055-d-02; sem fusão).
+- Domingos (m0056-e-02), filho de Domingos Nunes e Catarina Garcia («Gracia»), 19/12/1791.
+- Ana (m0056-d-01), filha de José Dias e Maria Gonçalves, 19/12/1791: o corpo diz «a Domingos digo a Anna» e a margem dá Anna.
+- Maria (m0058-e-01), filha de Sebastião Vaz e Ana Garcia, 31/01/1792 («trinta e hum»; Janeiro reescrito por cima de outra palavra, no corpo e na margem, mas legível). Avô paterno José Vaz «Fazenda», com Maria Gonçalves Correia (cf. m0054-d-01, onde se leu «Fezunda»?).
+
+São corrigidos 4:
+
+- José (m0057-e-01), filho de José Gomes e Maria de Oliveira (não José Gonçalves e Maria Esteves), 28/12/1791 («vinte e outo»; não 27).
+- Maria (m0057-e-02), filha de Sebastião Antunes e Angélica Martins (não Ângela), 01/01/1792.
+- Silvestre (m0057-d-01), filho de Manuel Lourenço e Águeda Jorge (não Luísa), 09/01/1792. Padrinhos o próprio cura e sua irmã Anastácia Maria de Aguiar.
+- Domingos (m0058-d-01), filho de Domingos Lourenço e Maria Jorge (não Isabel Maria Jorge), 12/02/1792 («doze»; não 13).
+
+São despromovidos 2:
+
+- Bernardo (m0057-d-02), filho de Manuel Manso «da Poeira»? (não Manuel Martins de Pereira), 19/01/1792: a mãe é «Rozaria» Jorge no corpo e «Rozalia» na margem (não Teresa).
+- Luísa (m0058-e-02), filha de António Martins «de Ferriel» (não de Francisco) e Luísa Robala: o mês está reescrito e ilegível no corpo; só a margem dá «pr.o de F.ro E 1792».
+
+É promovido 1:
+
+- José (m0058-d-02), filho de Bernardo de Afonseca, natural da cidade da Guarda, freguesia de São Vicente (não «de Abegão»), e Rosária Segura, natural de Malcata, bispado da Guarda (não Ana Segunda, de Ciudad Rodrigo), 28/02/1792. Corpo e margem dão «Rozaria».
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
