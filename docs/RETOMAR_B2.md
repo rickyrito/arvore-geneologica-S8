@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **636 confirmadas e 294 pendentes**.
+O B2 tem 930 entradas: **630 confirmadas e 300 pendentes**.
 
-**Retomar nos batismos de 1746, a partir de m0131 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1746, a partir de m0134 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -50,6 +50,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1745 | m0122 e – m0124 d | 6 | 0 | 1 | 0 | 3/3 |
 | 1745–1746 | m0125 e – m0127 d | 12 | 0 | 1 | 3 | 4/8 |
 | 1746 (1.ª parte) | m0128 e – m0130 d | 13 | 0 | 0 | 4 | 3/10 |
+| 1746 (2.ª parte) | m0131 e – m0133 d | 14 | 0 | 1 | 6 | 6/8 |
 
 ### 1728–1729
 
@@ -275,6 +276,15 @@ Escreve todos os termos o cura Domingos Luís; José? (m0130-d-01, 05/05) é bat
 - Duplicado: Luísa Ramos tem dois termos, m0130-e-02 (09/04, escrito depois de termos de 18/04) e m0129-e-02 (10/04, que começa «Anna Ramos filha legitima de Bastiam Pires […] digo a Luiza Ramos filha de Manoel Pires»), com avós e padrinhos diferentes; os dois ficam pendentes, sem fusão.
 - Pendentes com leitura nova: m0128-d-01, Luísa, filha de Maria, solteira, com pai e avós paternos incógnitos; m0129-e-01, Domingos, santos óleos a 31/03 depois de batismo em casa pelo cura; m0130-e-01, Manuel António, filho de António «v.s»? (Vaz?) e Isabel Lourença; m0130-d-01, José? Diogo?, com o nome emendado no corpo e na margem; m0130-d-02, José, 21/06, com o ano escrito «mil sete centos e corenta».
 - m0121-e-01: o avô materno «Pernil»? é provavelmente o Manuel Nunes «Furriel» de m0128-d-02 (a mesma mulher, Maria Martins); anotado, sem fusão.
+
+### 1746 (m0131–m0133)
+
+Escreve todos os termos o cura Domingos Luís. Três numerais de dia ficam por resolver: «deis» (m0131-d-03), que não é a forma «dez» nem a de «dois» deste cura; «quenove» (m0132-e-03); «vinte conto» (m0132-d-02), que lembra o «coutto» do cura Nabais. Em dois termos os avós não estão bem escritos: em m0131-e-01 o cura recomeça e repete os pais; em m0132-d-01 os avós maternos têm os nomes dos pais.
+
+- Reconfirmados: Maria (m0131-e-01), 21/06, filha de Domingos Manso e Maria Gonçalves; Isabel (m0132-e-02), 10/08, filha de Baltasar Martins e Maria Nunes (os pais de m0112-e-01); Luísa (m0132-d-01), 16/08, filha de Marcos Fernandes e Isabel Fernandes; Manuel (m0133-e-01), 18/09, filho de Domingos Nabais e Maria Afonso; José (m0133-d-02), 06/10, filho de Domingos Dias e Catarina Nabais, com a data escrita no próprio termo (os pais de m0109-e-01).
+- Corrigida: Isabel (m0133-e-02), 18/09, filha de Francisco Nunes e Isabel Nabais, de Valdespinho (lida filha de Francisco Antunes; são os pais de m0107-d-01).
+- Despromovidos: José (m0131-e-02), 25/06, filho de Manuel Gomes «Preyra» e de «Lianor»? Martins (lido filho de Manuel Gomes Reja e Vicenta Martins; cf. m0120-d-01); Manuel (m0131-d-01), filho de Nicolau Martins e Maria Alves, cujo «mesmo dia» remete para m0131-e-02, pendente; Maria (m0131-d-03), filha de João Nunes e Maria Martins, dia «deis»; Manuel (m0132-e-03), filho de João Fernandes e Bárbara Gonçalves, dia «quenove» de julho; Maria (m0132-d-02), filha de Manuel Martins e «Be-/vera»? Fernandes, dia «vinte conto» de agosto (lida Genebra, a 24/08); Luísa (m0133-d-01), 06/10, filha de Manuel «Robalho»? e Catarina Nunes (lida filha de Manuel Lopes Lobato; os avós paternos são os de m0109-e-02).
+- Pendentes com leitura nova: João (m0131-d-02), 02/07, filho de António Antunes, sem o nome próprio da mãe («sua molher Martins Alves»); José (m0132-e-01), santos óleos depois de batismo em casa a «vinse e tres» (23?) de junho, filho de Domingos Nunes e Maria Fernandes: os avós paternos e o avô materno são os de m0109-d-01, onde a mãe é Maria Martins.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
