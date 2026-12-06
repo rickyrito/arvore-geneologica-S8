@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **278 confirmadas e 175 pendentes**.
+O B3 tem 453 entradas: **279 confirmadas e 174 pendentes**.
 
-**Retomar em m0107 esquerda (próximo lote: m0107–m0109).** m0107 esquerda começa com a conclusão do João filho de Manuel Dias e Maria Lopes (m0106-d-03), seguida da margem «Anno de 1799» e de um termo novo de janeiro de 1799. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0110 esquerda (próximo lote: m0110–m0112).** m0110 esquerda começa com um termo novo («Aos Sete dias de Abril» de 1799, um Manuel), depois da Isabel filha de João Dias e Maria Nunes (m0109-d-02), que acaba no fundo de m0109 direita. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -49,6 +49,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1797–1798 | m0098 e – m0100 d | 14 | 2 | 7 | 1 | 12/2 |
 | 1798 | m0101 e – m0103 d | 13 | 3 | 4 | 3 | 10/3 |
 | 1798 | m0104 e – m0106 d | 12 | 0 | 12 | 0 | 12/0 |
+| 1799 | m0107 e – m0109 d | 10 | 1 | 9 | 0 | 10/0 |
 
 ### 1786 (m0002–m0004)
 
@@ -836,7 +837,7 @@ Continuam pendentes 2, com leitura nova:
 
 ### 1796–1797 (m0089–m0091)
 
-10 assentos, de m0089 esquerda, 1 a m0091 direita, 2, da letra do cura Alexandre Francisco Rodrigues. O ano de 1797 abre em m0089-d-02, com «Anno de 1797» na margem. Quase todos os campos publicados estavam errados: só a mãe Bernarda Pereira, o pai António José e o pai Valente Nunes resistem à releitura.
+10 assentos, de m0089 esquerda, 1 a m0091 direita, 2, da letra do cura Alexandre Francisco Rodrigues. O ano de 1797 abre em m0089-d-02, com «Anno de 1797» na margem. Quase todos os campos publicados estavam errados: só a mãe Bernarda Pereira, o pai António José e o pai Nunes de m0091-d-02 resistem à releitura (este é Jacinto, não Valente: corrigido na revisão de m0107–m0109).
 
 São corrigidos 7:
 
@@ -846,7 +847,7 @@ São corrigidos 7:
 - Ana (m0090-e-01), filha de João Dias, dos Fojos, e Maria Nunes, 25/01/1797; não José Dias e Ana Isabel. Batizou, com licença do cura, o padre Bernardo Dias, cura de Vale de Espinho, que foi também padrinho. Cruzes na margem.
 - Maria (m0090-d-01), filha de Manuel Martins Mano (não Santo; «Mano» no corpo, duas vezes, e na margem) e Bernarda Pereira, 07/02/1797.
 - Maria (m0091-e-01), filha de António José e Maria (não Josefa) Martins, 19/02/1797 («dezanove», com o «z» alto; não 13).
-- Isabel (m0091-d-02), filha de Valente Nunes e Rita (não Isabel) Martins, 24/02/1797 (não 28). A margem e o fim do termo estão no alto de m0092 esquerda.
+- Isabel (m0091-d-02), filha de Jacinto («Jalinto»; lido «Valente» até à revisão de m0107–m0109) Nunes e Rita (não Isabel) Martins, 24/02/1797 (não 28). A margem e o fim do termo estão no alto de m0092 esquerda.
 
 É despromovido 1:
 
@@ -993,6 +994,28 @@ Filiação corrigida:
 - Gabriel (m0106-e-01), filho de Gabriel Nunes e Isabel (não Maria) Martins, 13/10/1798. Padrinhos o capitão Manuel Alves e Maria da Silva, como em m0102-e-01.
 - Isabel (m0106-e-02), filha de Domingos Gonçalves de Matos e Isabel Gonçalves (não Miguel Gonçalves de António João e Maria Gonçalves), 10/11/1798.
 - Ana (m0106-d-01), filha de José Nunes de Matos (não José Luís) e Maria Fernandes, 10/11/1798 por «No mesmo dia mez era et supra», com remissão a m0106-e-02. Padrinhos Manuel Jorge e Maria Antónia, os pais de m0101-e-01.
+
+### 1799 (m0107–m0109)
+
+10 assentos, de m0107 esquerda, 1 a m0109 direita, 2, da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada. O ano de 1799 abre em m0107-e-01 («Anno de 1799» na margem). Três batismos de 19 de janeiro (m0107-d-01, m0107-d-02 e m0108-e-01) foram feitos, com licença do cura, pelo padre Manuel Martins [...], natural de Aldeia da [...], freguesia das Naves, e assinados a 28. O cura escreve «Jalinto» por Jacinto, «Var» por Vaz e «quatolle» por quatorze.
+
+Corrigido também m0091-d-02: o pai é Jacinto («Jalinto» no corpo, «Jac.to» na margem de m0092), não Valente, Nunes. Jacinto Nunes e Rita Martins, de Quadrazais, são também os pais de m0107-e-01, com os mesmos avós maternos (sem fusão).
+
+É promovido 1:
+
+- Isabel (m0109-d-02; não Maria), filha de João Dias e Maria Nunes (não José Dias e Maria Luís), 27/03/1799 por «No mesmo dia vinte Sete de Março», com remissão a m0109-d-01.
+
+São corrigidos 9:
+
+- Isabel (m0107-e-01), filha de Jacinto Nunes e Rita Martins (não Vicente Nunes e Isabel Martins), 11/01/1799 («onle»; não 1).
+- Manuel (m0107-d-01), filho de José (não Manuel) Martins André e Joaquina Pereira, 19/01/1799.
+- Miguel (m0107-d-02), filho de Miguel Martins (sem «Fidalgo») e Luísa Pereira (não Vieira), 19/01/1799, com remissão a m0107-d-01.
+- Sebastião (m0108-e-01), filho de Manuel Lopes («do Amaral» só no corpo) e Angélica Martins, de Vila Boa (não Manuel Martins Jorge e Luísa Gonçalves), 19/01/1799, com remissão a m0107-d-02.
+- Domingos (m0108-e-02), filho de Manuel Lourenço (complemento incerto; não «Lucas») e Bárbara (não Maria) Martins, 10/02/1799.
+- José (m0108-d-01), filho de António Garcia e Maria Nunes (não José Antunes e Maria Pires), 24/02/1799 (não 28).
+- Domingos (m0109-e-01), filho de Manuel de Matos (não Cardo) e Luísa Garcia, 26/02/1799.
+- João (m0109-e-02), filho de Gabriel Vaz («Var»; não Dias) e Maria Martins, 14/03/1799 («quatolle»; não 4).
+- José (m0109-d-01), filho de António Martins (complemento sob borrão) e Maria Nabais (não Nunes), 27/03/1799.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
