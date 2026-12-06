@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **284 confirmadas e 169 pendentes**.
+O B3 tem 453 entradas: **279 confirmadas e 174 pendentes**.
 
-**Retomar em m0086 esquerda (próximo lote: m0086–m0088).** O alto de m0086 esquerda é o fim de Maria, filha de Manuel Gonçalves (m0085-d-03), com a margem desse assento; o primeiro termo novo começa depois dessa assinatura (12 de agosto de 1796). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma.
+**Retomar em m0089 esquerda (próximo lote: m0089–m0091).** O alto de m0089 esquerda é o fim da filha de Manuel Martins e Doroteia Martins (m0088-d-02), com o assento feito «aos [5?] de Dezembro de 1796»; o primeiro termo novo começa depois dessa assinatura (4 de dezembro de 1796). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -42,6 +42,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1795 | m0077 e – m0079 d (e m0074-e-01) | 11 + 1 | 2 | 6 | 0 | 12/0 |
 | 1795–1796 | m0080 e – m0082 d | 10 | 1 | 6 | 3 | 7/3 |
 | 1796 | m0083 e – m0085 d | 11 | 0 | 5 | 4 | 5/6 |
+| 1796 | m0086 e – m0088 d | 10 | 0 | 2 | 5 | 3/7 |
 
 ### 1786 (m0002–m0004)
 
@@ -800,6 +801,32 @@ Continuam pendentes 2, com leitura nova:
 
 - João (m0084-e-01), filho de Modesto Nunes e Maria Dias: santos óleos em 24/06/1796, batismo em casa sem data; não José, filho de Manuel Robalo Pires e Maria Pires Ferreira.
 - Luís (m0084-d-01), filho de José Lourenço «Lagrado» e Maria «Natais»? (como em m0076-d-01), 11/07/1796; não Maria Martins, que é a avó materna. Os avós paternos são os de m0081-e-01.
+
+### 1796 (m0086–m0088)
+
+10 assentos, de m0086 esquerda, 1 a m0088 direita, 2, da letra do cura Alexandre Francisco Rodrigues. Mais um termo de santos óleos sem data do batismo em casa (m0086-d-01), e o seguinte (m0086-d-02) remete para ele. Há emendas («digo») em quase todos os termos; só se confirmam quando a forma final é legível e concorda com a margem.
+
+É reconfirmado 1:
+
+- Bernarda (m0087-e-01), filha de José Antunes e Quitéria Garcia («Guarlia»), 09/09/1796. Duas cruzes na margem.
+
+São corrigidos 2:
+
+- Teresa (m0086-e-01), filha de Manuel Fernandes (complemento «da Mansa» de fora) e Maria Fernandes, 12/08/1796; não Isabel, filha de Manuel Gonçalves de Maria Francisca. O cura escreveu primeiro, como mãe, a avó paterna, Catarina Garcia, e emendou («digo»); a margem dá «M.a Fer[…]z».
+- Maria (m0088-d-01), filha de João Garcia («guarlia») e Maria Martins, 01/11/1796; não Manuel Martins de Sousa. O ano completa-se na margem.
+
+São despromovidos 5:
+
+- Manuel (m0086-d-01), filho de Manuel Gonçalves de António («de Antam») e Joaquina Nunes (não Rosa Rodrigues): santos óleos em 08/09/1796, batismo em casa sem data.
+- Quitéria (m0087-e-02), filha de José Gonçalves Balão («Balam»; não Robalo) e de uma mãe que o cura escreveu «Quiteria» e emendou para «Cla-[…]ica»? ou «Ilaria»?, 09/09/1796. Os avós paternos são os maternos de m0077-d-02.
+- Joaquina (m0088-e-01), filha de Miguel Martins e «Luiza»? Pereira, 28/10/1796: o mesmo cura escreve «Lucia» para a mãe do mesmo casal em m0072-d-01.
+- Domingos (m0088-e-02), filho de Domingos ou João «da Forte» (emenda «digo» com entrelinha) e Florência Martins, 30? ou 31/10/1796 (palavra riscada depois de «trinta»); não Domingos Inácio de Sousa e Maria Gonçalves Cunha.
+- Luzia no corpo, Luísa na margem (m0088-d-02), filha de Manuel Martins e Doroteia (não Domingas) Martins, 24/11/1796 (não 27).
+
+Continuam pendentes 2, com leitura nova:
+
+- Domingos (m0086-d-02), filho de Manuel Lopes «Canhoto» e Maria João (não Manuel Luís «Punto» e Maria Lourença), por «No mesmo dia […] acima», que remete para m0086-d-01.
+- Manuel (m0087-d-01), filho de José Fernandes? Luís (começo do apelido sob mancha) e Maria Luísa, 26 de outubro, com o ano escrito «Cinquenta? e seis».
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
