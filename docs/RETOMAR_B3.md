@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0053 esquerda, 1 (próximo lote: m0053–m0055).** O alto de m0053 esquerda é o fim de m0052-d-02 (Maria, filha de Manuel Pires Santo e Ana Jorge); o termo seguinte começa por «No mesmo dia». Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0056 esquerda, 1 (próximo lote: m0056–m0058).** m0055 direita acaba com a assinatura do termo de Manuel, filho de José Nunes (m0055-d-02), pelo que m0056 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -31,6 +31,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1790–1791 | m0044 e – m0046 d | 11 | 1 | 3 | 2 | 9/2 |
 | 1791 | m0047 e – m0049 d | 10 | 0 | 5 | 2 | 8/2 |
 | 1791 | m0050 e – m0052 d | 10 | 1 | 5 | 1 | 9/1 |
+| 1791 | m0053 e – m0055 d | 10 | 2 | 4 | 2 | 8/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -509,7 +510,7 @@ Ficam reconfirmados 3:
 
 São corrigidos 5:
 
-- Bernardo (m0050-d-01), filho de Manuel Nunes Mirinho (não Merino) e Luísa Martins, 11/09/1791 («onze»; não 09). Padrinhos o padre Bernardo Dias e Maria, solteira, prima do batizado.
+- Bernardo (m0050-d-01), filho de Manuel Nunes Meirinho (não Merino) e Luísa Martins, 11/09/1791 («onze»; não 09). Padrinhos o padre Bernardo Dias e Maria, solteira, prima do batizado.
 - Gabriel (m0051-d-01), filho de José Gonçalves de Ambrósio (não de António) e Isabel Martins, 02/10/1791.
 - José (m0052-e-01), filho de Manuel Gonçalves de Antão (não de António) e Joaquina Nunes, 09/10/1791.
 - Maria (m0052-d-01), filha de Manuel Luís («Moço», não Mestre) e Maria Nabais, 16/10/1791.
@@ -522,6 +523,32 @@ São corrigidos 5:
 É promovida 1:
 
 - Maria (m0050-e-01), filha de João Martins («da Luzia») e Luísa Gonçalves, batizada em casa por Maria Martins a 29/08/1791; «não lhe puzeram os Santos oleos [...] por falecer no mesmo dia que naceu».
+
+### 1791 (m0053–m0055)
+
+10 assentos, de m0053 esquerda, 1 a m0055 direita, 2, da letra do cura José Bernardo de Aguiar e Silva. Os dois primeiros começam por «No mesmo dia» e encadeiam-se em m0052-d-02 (23/10/1791). Há dois batismos em casa por perigo de vida: um feito pelo cura (m0055-d-01, que morreu antes dos santos óleos) e outro pela parteira Maria Martins (m0055-d-02). Em m0054-e-02 o cura escreveu batismo solene e emendou «digo baptizei em caza». Neste lote corrige-se também m0050-d-01: o pai é Manuel Nunes **Meirinho** (corpo e margem «Mei-/rinho»; o padrinho de m0054-e-01 é «Manoel Nunes Meirinho»; sem fusão), não Mirinho como se publicou no lote anterior.
+
+Ficam reconfirmados 2:
+
+- Manuel (m0054-e-02), filho de Manuel Pereira e Ângela Garcia («Angella Gracia»), batizado em casa pelo cura a 15/11/1791, com os santos óleos a 22/11.
+- Francisco (m0055-e-01), filho de Manuel de Afonseca, natural dos Meios (bispado da Guarda), e Luísa Jorge, 13/12/1791. O avô materno é Francisco Fernandes Farinha (não Carrilho).
+
+São corrigidos 4:
+
+- Sebastião (m0053-d-01), filho de José Paulo e Maria de Afonseca («Afonçequa»; não da Ascensão), 24/10/1791.
+- Maria (m0054-d-01), filha de Gabriel Vaz («Vas»; não Pires) e Maria Martins, 22/11/1791.
+- Manuel (m0055-d-01), filho de Sebastião Gonçalves de Ambrósio (não de António) e Maria Martins (sem «Dias»), batizado em casa pelo cura a 11/12/1791. «M.el Innocente» na margem; o corpo dá Manuel.
+- Manuel (m0055-d-02), filho de José Nunes e Luísa Gonçalves, batizado em casa pela parteira Maria Martins a 08/12/1791 («outto», 8 na margem; não 02), com os santos óleos a 18/12.
+
+São despromovidos 2:
+
+- Bernardo (m0054-e-01), filho de José Gomes (não Gonçalves) de Leonor e Luísa Martins: «Aos trinta [e …?]» no corpo e o segundo algarismo borrado na margem, 30 ou 31/10/1791.
+- A filha (m0054-d-02) de João Rabelo (não Carvalho) e Maria Gonçalves, 04/12/1791: «Rozalia» no corpo, «Rozaria» na margem (não Vitória).
+
+São promovidas 2:
+
+- Maria (m0053-e-01), filha de António Soares, natural de Quadrazais, e Maria Correia (não António João e Maria Garcia), 23/10/1791 por remissão a m0052-d-02, como diz a margem.
+- Isabel (m0053-e-02), filha de Matias (não Mateus) Dias e Maria Jorge, 23/10/1791 por remissão a m0053-e-01, como diz a margem.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
