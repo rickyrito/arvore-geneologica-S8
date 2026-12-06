@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **670 confirmadas e 260 pendentes**.
+O B2 tem 930 entradas: **671 confirmadas e 259 pendentes**.
 
-**Retomar nos batismos de 1735, a partir de m0043 esquerda, 2.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1736, a partir de m0048 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -23,6 +23,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1732 | m0027 d – m0032 e | 19 | 0 | 8 | 2 | 15/4 |
 | 1733 | m0032 d – m0038 d | 22 | 1 | 11 | 2 | 17/5 |
 | 1734 | m0039 e – m0043 e | 12 | 0 | 8 | 1 | 10/2 |
+| 1735 | m0043 e – m0047 d | 17 | 3 | 2 | 2 | 7/10 |
 
 ### 1728–1729
 
@@ -59,6 +60,10 @@ Dos 18 confirmados anteriores, 5 estavam certos. Pais corrigidos: Manuel Nunes (
 ### 1734
 
 Todos os termos vêm depois do visto de visita de 31/05/1734. Dos 11 confirmados anteriores, 2 estavam certos (m0041-d-01 e m0042-e-02). Os três primeiros são de junho, que o cura escreve «Junho» com o J em forma de S, sem o l alto de «Julho»: Maria, filha de Manuel Lopes (m0039-e-01), a 02/06/1734 e não a 08/12/1733; Manuel, filho de Manuel Nunes («Nuny», lido Esteves), a 05/06 e não 05/01 (m0039-e-02); Maria, filha de Domingos Dias, a 05/06 e não 05/03 (m0039-d-01). Corrigidos ainda: Maria, filha de Manuel Gonçalves Balam (não Bolama), a 16/07 («delaseis … Julho») e não 06/04 (m0040-e-01); António, filho de Manuel Pires, a 17/07 e não 17/06 (m0040-d-01); Luís, filho de Luís Carrilho, a 02/09 («dois») e não 08/09 (m0042-e-01); Manuel, filho de Manuel Nunes e Maria Paulos, e não de Manuel Antunes e Maria Quelhas (m0042-d-01); Manuel, filho de Gabriel Alves, a 25/12 e não 27/12 (m0043-e-01, corpo noutro punho). Volta a pendente Maria, filha de Manuel Nunes (lido Antunes) e Ana Gonçalves (m0041-e-02): o mês é agosto e não julho, mas o dia («em tres?») é inseguro. Continua pendente Francisco, filho de Francisco Vaz (m0041-e-01): batismo em casa pelo cura sem data; os santos óleos são de 17/07, não de 26/06.
+
+### 1735
+
+Dos 6 confirmados anteriores, 2 estavam certos (m0046-e-01 e m0047-d-02). Corrigidos: Manuel, filho de André Martins e Maria Nunes, e não de Pedro Martins e Maria Antunes (m0045-e-01, «delouto», 18/08); Manuel, filho de Manuel Nunes («Nuny», lido Antunes) e Ana Martins (m0047-e-02), com os avós de m0041-e-02, onde a mãe se chama Ana Gonçalves; sem fusão. Promovidos: José, filho de José Vaz e Helena Antunes, a 10/09/1735 (m0046-d-01; lido 1725, com o pai José Antunes e a mãe Inês Antunes); Manuel, filho de Domingos Nunes e Ana Martins, batizado em casa pelo cura a 06/09/1735 (m0047-e-01; lido Domingos Antunes, 03/09); Francisco, filho de Francisco Nunes Sapateiro e Catarina Antunes, batizado em casa pelo cura a 10/09/1735 (m0047-d-01; lido Francisco Antunes). Nos dois batismos em casa a data vem logo a seguir ao batismo, antes de «e lhe pus os santos oleos». Voltam a pendente Manuel, filho de Francisco Rodrigues «de Belo?» e Teodora Nunes (m0044-e-02; lido Manuel Rodrigues Belo e Páscoa Antunes), e Francisco, filho de João Martins Pais (m0045-d-01), com a palavra do ano sobrescrita. Isabel, filha de Manuel Gonçalves Seixas e Maria Teixeira (m0045-d-02), tem o ano escrito 1736 entre termos de agosto de 1735 e fica pendente. Ficam ainda pendentes: m0043-e-02 e m0046-e-02 (filhas de Francisco Martins Sarzeiro?; em m0046-e-02 só o nascimento, 02/09/1735, está datado), m0043-d-01 (tinta esbatida), m0044-e-01 e m0044-d-01 (apelido da mãe), m0044-d-02 (dia emendado, abril fora de sequência) e m0045-e-02 (batismo em casa sem data; nascimento a 23/08/1735).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
