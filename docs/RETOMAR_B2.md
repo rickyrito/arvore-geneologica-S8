@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **654 confirmadas e 276 pendentes**.
+O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
 
-**Retomar nos batismos de 1742, a partir de m0086 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1742–1743, a partir de m0089 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -35,6 +35,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1741 (2.ª parte) | m0077 e – m0079 d | 13 | 0 | 5 | 1 | 7/6 |
 | 1742 (1.ª parte) | m0079 d – m0082 d | 15 | 1 | 5 | 3 | 7/8 |
 | 1742 (2.ª parte) | m0083 e – m0085 d | 9 | 0 | 2 | 2 | 3/6 |
+| 1742 (3.ª parte) | m0086 e – m0088 d | 9 | 0 | 0 | 1 | 0/9 |
 
 ### 1728–1729
 
@@ -119,6 +120,10 @@ Escreve o cura, salvo m0081 esquerda, 2, do padre Francisco Nabais «em auzencia
 ### 1742 (m0083–m0085)
 
 Desde 25/07/1742 escreve um novo cura, que assina «Cura Paulo Ant.o Mont…» (o apelido fica por ler; a leitura inicial chamou-lhe João Paulo António Manso) e escreve «Sinco», «Septe Centos», «Coarenta». m0084 e m0085 têm tinta repassada do verso, assinalada na própria imagem. Dos 5 confirmados anteriores, 2 foram corrigidos: Domingos, filho de Domingos Nabais e Maria Afonso, 25/07 (lido 31/07; os avós são os de m0074-d-02, pendente) (m0083-e-01); Ana, filha de José Nunes e Isabel Lourença, 26/09 (lido 22/10) (m0085-e-02). Reconfirmado Paulo, filho de Francisco Luís e Ana Gonçalves, 26/09 (m0085-e-01; os avós maternos são os paternos de m0083-d-02). Voltam a pendentes Maria, 19/08, filha de Fabião Rodrigues (lido Sebastião) e Catarina «Alvz», apelido abreviado (m0083-d-02; lida Catarina Antunes); Ana, filha de Francisco Nunes (lido Gabriel) e Isabel Nabais, com o dia «tre…» de outubro incerto (m0085-d-01; lido 30/10). Continuam pendentes, com leituras novas: Maria, santos óleos, filha de «André Pais [...] digo [...] Antonio Pais» e Ana Pereira (m0083-e-02; lida filha de Manuel Vaz e Ana Ribeira); Domingos, santos óleos, filho de Domingos Martins Manso e Maria Afonso (lida Martins), sem padrinhos «por Nao ser Necessario» (m0083-d-01); Domingos, filho de Francisco Lopes da Costa e Domingas …?, de Castela, a 13?/09 (m0084-e-01; lido filho de Manuel Pires de Carvalho, em agosto); Domingos, filho de Manuel …? Clare? e Catarina «Marca»?, 26/09 (m0084-d-01; lido em agosto).
+
+### 1742 (m0086–m0088)
+
+As três imagens têm tinta repassada do verso, com manchas sobre nomes; nada se confirma. Volta a pendente Bárbara, filha de António Luís, de Guimarães, e Domingas Gonçalves (lida Domingas Patrícia), com o dia «tres»? «doze»? (m0088-e-02; os avós maternos são os de m0078-e-01). Leituras novas dos pendentes: Manuel, 07/10, batizado pelo padre Manuel Vaz com licença do cura, filho de José Lopes [mancha] e Ana Fernandes (m0086-e-01; lido filho de José Fernandes e Isabel Nunes); Isabel, filha de Manuel Martins «Zebro»? e Isabel Fernandes (m0086-d-01); Domingos, 22/11, filho de Domingos Gonçalves «Lucas»? e Catarina Martins, de Aldeia Velha (m0086-d-02; lido filho de Domingos Fernandes); Francisco, filho de António Nunes e Maria Nabais, com o mês coberto (m0087-e-01); Manuel, filho de Manuel «Joanes»? (margem «Manoel Joaõ»?) e Maria Gonçalves Fortes, em dezembro (m0087-d-01; lido filho de Manuel Fernandes e Maria Rodrigues); Maria, 10/12, filha de Manuel Pires? e Maria Fernandes, da Nave (m0088-e-01); André, filho de José Luís e Brígida Lopes, batizado sem solenidade por necessidade a 03/12 e com os santos óleos no dia seguinte (m0088-d-01; lido 28/12). m0087-d-02 é uma entrada duplicada do inventário: repete m0087-d-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
