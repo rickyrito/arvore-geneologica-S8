@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **671 confirmadas e 259 pendentes**.
+O B2 tem 930 entradas: **670 confirmadas e 260 pendentes**.
 
-**Retomar nos batismos de 1734, a partir de m0039 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1735, a partir de m0043 esquerda, 2.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -22,6 +22,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1731, julho a novembro | m0024 e – m0027 e | 14 | 1 | 4 | 1 | 10/4 |
 | 1732 | m0027 d – m0032 e | 19 | 0 | 8 | 2 | 15/4 |
 | 1733 | m0032 d – m0038 d | 22 | 1 | 11 | 2 | 17/5 |
+| 1734 | m0039 e – m0043 e | 12 | 0 | 8 | 1 | 10/2 |
 
 ### 1728–1729
 
@@ -54,6 +55,10 @@ Dos 17 confirmados anteriores, 7 estavam certos. Pais corrigidos: Francisco Vaz 
 ### 1733
 
 Dos 18 confirmados anteriores, 5 estavam certos. Pais corrigidos: Manuel Nunes (m0033-d-01, com a mãe Maria Paulos) e Domingos Nunes (m0036-d-01), lidos Esteves; João Gonçalves Vigário (m0035-e-02; Francisco é o avô, batismo a 21/07 e não 29/07); Manuel Gonçalves Balam (m0034-e-02), não Bolama. Mães corrigidas: Catarina Nunes (m0033-e-01, que é de fevereiro: nascimento 09/02 e batismo 20/02), Maria Segura (m0036-e-01, não Serrana) e Helena Antunes (m0036-e-02; o pai lê-se «Jo[seph]» Vaz e os avós são os de Luísa, filha de Jorge Vaz, em m0020-d-01; sem fusão). Batismos corrigidos: 19/02 (m0033-e-02, «delanoue»), 12/04 (m0034-e-01, «dole»), 12/07 (m0035-e-01) e 13/09 (m0035-d-02, «trele»). Voltam a pendentes os dois batismos em casa sem data de m0034 direita (Manuel, filho de João Rodrigues Penda?, e não de Francisco Rodrigues Perna; Maria, filha de Domingos Jorge), cujas datas são as dos santos óleos. Promovida Maria, filha de António Manso Frade e Isabel Lourença (m0037-e-02), batizada em casa a 10/11/1733 («dey»), com santos óleos a 27/11. Em m0032-d-02 a primeira oração diz «dito mes» (janeiro, antes do nascimento) e o cura repete-a com fevereiro, que se conserva. Continuam pendentes m0032-d-01 (José, filho de Manuel Fernandes Alfange? e Isabel Mança?; batismo em casa sem data), m0037-e-01 (Cecília, 10/11/1733, não Felícia de 1726; complemento do pai «de Seixas?» inseguro) e m0038-d-01 (Pedro, termo por justificação de um batismo de 1714, «quatorle», não de 1733). m0038-e-01 é o termo, também por justificação, de Manuel, batizado a 10/10/1732 por frei Patrício. O visto de visita de 31/05/1734 está em m0037 direita, antes desses termos. O termo de m0039 esquerda, 1, lido antes a 08/12/1733, é de 1734 e fica para o lote seguinte.
+
+### 1734
+
+Todos os termos vêm depois do visto de visita de 31/05/1734. Dos 11 confirmados anteriores, 2 estavam certos (m0041-d-01 e m0042-e-02). Os três primeiros são de junho, que o cura escreve «Junho» com o J em forma de S, sem o l alto de «Julho»: Maria, filha de Manuel Lopes (m0039-e-01), a 02/06/1734 e não a 08/12/1733; Manuel, filho de Manuel Nunes («Nuny», lido Esteves), a 05/06 e não 05/01 (m0039-e-02); Maria, filha de Domingos Dias, a 05/06 e não 05/03 (m0039-d-01). Corrigidos ainda: Maria, filha de Manuel Gonçalves Balam (não Bolama), a 16/07 («delaseis … Julho») e não 06/04 (m0040-e-01); António, filho de Manuel Pires, a 17/07 e não 17/06 (m0040-d-01); Luís, filho de Luís Carrilho, a 02/09 («dois») e não 08/09 (m0042-e-01); Manuel, filho de Manuel Nunes e Maria Paulos, e não de Manuel Antunes e Maria Quelhas (m0042-d-01); Manuel, filho de Gabriel Alves, a 25/12 e não 27/12 (m0043-e-01, corpo noutro punho). Volta a pendente Maria, filha de Manuel Nunes (lido Antunes) e Ana Gonçalves (m0041-e-02): o mês é agosto e não julho, mas o dia («em tres?») é inseguro. Continua pendente Francisco, filho de Francisco Vaz (m0041-e-01): batismo em casa pelo cura sem data; os santos óleos são de 17/07, não de 26/06.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
