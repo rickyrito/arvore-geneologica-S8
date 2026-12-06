@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
+O B4 tem 1851 entradas: **1215 confirmadas e 636 pendentes**.
 
-Retomar em m0008 esquerda, depois do termo dos gémeos de 16/08/1804 (m0007-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0011 esquerda: o topo fecha o Manuel de 31/10/1804 (m0010-d-03, já revisto); m0009 repete m0008. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
@@ -16,6 +16,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 |---|---|---:|---:|---:|---:|---|
 | 1803–1804 | m0002 – m0004 d | 15 (1 acrescentado) | 1 | 7 | 3 | 8/7 |
 | 1804 | m0005 e – m0007 d | 14 | 2 | 9 | 2 | 11/3 |
+| 1804 | m0008 e – m0010 d (m0009 repete m0008) | 10 | 0 | 8 (1 reconfirmado) | 1 | 9/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -80,6 +81,29 @@ São despromovidos 2:
 Continua pendente, com leitura nova, 1:
 
 - Luísa (m0005-e-01), 19/03/1804, batizada pelo padre Manuel Martins Vaz com licença do cura, filha de José [V/C]alles? e Maria da Fonseca. Estava como filha de Manuel Martins [...], que é o padre, e Francisca Lopes.
+
+### 1804 (m0008–m0010)
+
+10 assentos, de agosto a outubro de 1804, de m0008 esquerda, 1 a m0010 direita, 3. m0009 é outra fotografia da abertura m0008, sem termos novos; o António de m0008-d-03 fecha no topo de m0010. Quatro batismos são do padre Manuel Martins Vaz, «natural de Aldeia da Dona», com licença do cura, e o de 19 de outubro (m0010-d-02) é escrito e assinado por ele («Eu Manoel Martins Vaz… Batizei»). A leitura anterior tomou outra vez o nome do padre pelo do pai (m0010-d-01).
+
+É reconfirmado 1:
+
+- Luísa (m0008-e-01), filha de José Esteves, de Vila Boa, e Maria Nabais, 26/08/1804.
+
+São corrigidos 8:
+
+- Domingos (m0008-d-01), filho de José Lourenço Legrado e Ana Jorge, 19/09/1804. Estava como filho de Vicente Lourenço Cardo. Os avós paternos são os do José de m0006-e-01.
+- João (m0008-d-02), filho de Gabriel Vaz e Maria Martins, 22/09/1804. Estava como Joana, filha de José Cardo.
+- António (m0008-d-03), filho de Domingos Vaz e Maria Nunes, 29/09/1804. Estava como Pedro, filho de Manuel Luís Vaz e Maria Marques.
+- Manuel (m0010-e-01), filho de José Martins, de Vila Boa, e Luísa Gonçalves, 29/09/1804. Estava como filho de Sebastião Costa Pires, 25/09/1804.
+- Margarida (m0010-e-02), filha de Manuel Nunes e Ana Martins, 06/10/1804. Estava como Maria, filha de Manuel Pires.
+- José (m0010-d-01), filho de José Pires e Maria Gonçalves, 10/10/1804. Estava como filho de Manuel Martins Dias e Josefa Pires.
+- Domingos (m0010-d-02), filho de Gabriel Nunes e Isabel Martins, 19/10/1804. Estava como filho de Manuel Nunes, que é o padrinho.
+- Manuel (m0010-d-03), filho de Manuel Jorge e Luísa Carrilha, 31/10/1804. Estava como Maria, filha de Manuel Jorge e Luísa Gonçalves, 30/10/1804. Continua em m0011.
+
+É despromovido 1:
+
+- Teresa (m0008-e-02), filha de [...] Gonçalves Balam e Rosária Martins, 27/08/1804, batizada pelo padre Manuel Martins Vaz: o primeiro nome do pai («[...]lo», Paulo?) não se fixa. Estava como Joaquina, filha de Bernardo Nunes e Isabel Gonçalves.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
