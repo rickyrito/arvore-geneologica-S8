@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **591 confirmadas e 339 pendentes**.
+O B2 tem 930 entradas: **590 confirmadas e 340 pendentes**.
 
-**Retomar nos batismos de 1754, a partir de m0204 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1755, a partir de m0207 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -74,6 +74,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1753–1754 | m0195 e – m0197 d | 13 | 0 | 5 | 1 | 11/2 |
 | 1754 | m0198 e – m0200 d | 13 | 0 | 8 | 0 | 12/1 |
 | 1754 | m0201 e – m0203 d | 12 | 0 | 0 | 3 | 9/3 |
+| 1754–1755 | m0204 e – m0206 d | 12 | 0 | 5 | 1 | 9/3 |
 
 ### 1728–1729
 
@@ -706,6 +707,32 @@ São despromovidos 3:
 - Francisco (m0201-d-01), filho de Manuel Pereira e Helena («Elena») Fernandes, e Maria (m0201-d-02), filha de Francisco Fernandes Claro e Maria Martins: o «mesmo dia» remete, direta ou indiretamente, para Paulo, pendente.
 
 Volta também a pendente Maria dos Prazeres (m0199-e-03), corrigida e confirmada no lote anterior: o «mesmo dia» remete para m0199-e-02, pendente pelo complemento do pai. Os precedentes deste livro (m0131-d-01, m0175-e-02, m0176-d-01, m0177-e-01) não confirmam a data por remissão a um termo pendente, mesmo que este remeta, por sua vez, para um termo confirmado.
+
+### 1754–1755 (m0204–m0206)
+
+12 assentos, de m0204 esquerda, 1 a m0206 direita, 3, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada em m0204–m0206.
+
+Dos 10 confirmados anteriores, 4 ficam reconfirmados:
+
+- Ana Luísa (m0204-d-02), filha de Manuel Lopes e Isabel Nunes, 15/01/1755.
+- Teresa (m0205-e-01), filha de José Nabais e Isabel Nabais, 29/01/1755; em m0195-d-02, o casal com outra avó paterna; sem fusão.
+- Anselmo (m0206-e-01), filho de José Martins Pais («M.iz», por extenso no avô) e Ana Nunes, 08/04/1755.
+- Luísa (m0206-d-02), filha de Manuel Gonçalves Ambrósio e Maria Esteves, 15/04/1755, com os avós trocados e emendados por «digo».
+
+São corrigidos 5:
+
+- Catarina (m0204-e-01, 27/12/1754) é filha de Francisco Lourenço («Fr.co L.co» na margem) e Isabel Gonçalves («G.lz», por extenso no avô materno); não Tourado.
+- Paulo (m0204-d-01) é filho de Diogo Martins Corceiro, com o «C» de «Coadrazais», como em m0181-e-02 (não Torceiro), e é de 08/01/1755 («outto»); não 5.
+- m0205-d-01 (08/03/1755) é Matias («Mathias» no corpo e na margem), filho de António Gonçalves e Maria Martins; não Mateus.
+- m0206-d-01 (08/04/1755, por remissão a m0206-e-01) é Angélica («Angelica»), filha de Manuel Mendes e Maria Carrilha; não Ângela.
+- Luísa dos Prazeres (m0206-d-03), filha de Manuel de Oliveira e Ana Jorge, é do «mesmo dia» de m0206-d-02, 15/04/1755; a continuação não traz outra data; não 02/05.
+
+É despromovida Paula (m0205-e-02, 01/02/1755), filha de José «Galos»? e Maria Jorge: a inicial do apelido do pai e do avô André tem o laço e a descida do «P» de «Paula» no mesmo termo; a mesma dúvida ficou aberta em m0197-d-03.
+
+Continuam pendentes:
+
+- João (m0204-e-02), filho de João Martins Caçador e Francisca Lourença (não Joana): santos óleos a 27/12/1754, depois de batismo em casa sem data.
+- Ana (m0205-d-02), filha de Francisco Fernandes «Fari-/lla»? (corpo) ou «Farinla»? (margem e avô) e Isabel Barrosa: Farilha ou Farinha; não se escolhe pelo avô.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
