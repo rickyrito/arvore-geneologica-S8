@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **590 confirmadas e 340 pendentes**.
+O B2 tem 930 entradas: **589 confirmadas e 341 pendentes**.
 
-**Retomar nos batismos de 1756, a partir de m0213 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1756, a partir de m0216 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -77,6 +77,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1754–1755 | m0204 e – m0206 d | 12 | 0 | 5 | 1 | 9/3 |
 | 1755 | m0207 e – m0209 d | 11 | 0 | 2 | 2 | 8/3 |
 | 1755 | m0210 e – m0212 d | 13 | 3 | 4 | 1 | 12/1 |
+| 1756 | m0213 e – m0215 d | 13 | 0 | 3 | 1 | 10/3 |
 
 ### 1728–1729
 
@@ -789,6 +790,33 @@ São promovidos os 3 pendentes:
 É despromovida Brites (m0210-e-01; não Beatriz), filha de Francisco Martins e Maria Domingues: o «mesmo dia» remete para m0209-d-02, os santos óleos de 29/08/1755, pendente.
 
 Fora do lote, a mesma leitura de «Ruço» corrige o pai de Ana (m0176-e-01, 19/09/1751): é João Fernandes Ruço, não Rico. No corpo lê-se «Ru-/ço», com a cedilha; no avô, «Ruço»; na margem, «Ruco». Pela mesma leitura, passam a Ruço a leitura de m0176-d-01 (pendente; «Ant.o Fr.z Ruco» no corpo e na margem) e a nota de m0183-d-01 (avô e padrinho). Em m0220-e-02 e m0239-d-02, ainda por rever, o pai está publicado como João Fernandes Rico.
+
+### 1756 (m0213–m0215)
+
+13 assentos, de m0213 esquerda, 1 a m0215 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 11 confirmados anteriores, 7 ficam reconfirmados:
+
+- Paula (m0213-d-02), filha de Gonçalo Martins e Maria Lopes, 30/01/1756; acaba no alto de m0214 esquerda. Os avós paternos têm os nomes dos avós maternos de m0211-d-02; sem fusão.
+- Paulo (m0214-e-01), filho de Manuel Afonso e Maria Fernandes, 22/02/1756. «dos Fojos» é a naturalidade do pai, não um complemento: o corpo prevalece sobre a margem. Em m0198-e-02, Adrião é filho de Manuel Fernandes, natural dos Fóios, com os mesmos avós; sem fusão.
+- Catarina (m0214-e-02), filha de João de Carvalho e Maria Afonso, 01/03/1756 («O primeiro dia»).
+- Maria (m0214-d-02), filha de António Luís e Ana Jorge, 25/03/1756.
+- José (m0215-e-02), filho de João de Carvalho e Catarina Nabais, 15/04/1756. Este João de Carvalho tem outros avós que o de m0214-e-02; sem fusão.
+- Maria (m0215-e-03), filha de José Gonçalves e Brízida Jorge, 20/04/1756; acaba no alto de m0215 direita.
+- Pascoal Manuel (m0215-d-01), filho de Manuel Pires e Maria Martins, do «mesmo dia» de m0215-e-03 (20/04/1756).
+
+São corrigidos 3:
+
+- O filho de Francisco Gracia e Maria Martins (m0214-d-01, 15/03/1756) chama-se Sidório, não Silvério. O corpo e a margem dão «Sidorio». Entre «Si» e «rio» há só um «d», com o bojo à esquerda e o laço que volta para a esquerda, como o «d» de «de» na mesma margem, e um «o»; não cabem «lv» nem «e». O pai é Gracia, não Garcia: «gracia» no corpo e «Gra-/cia» na margem.
+- A filha de Manuel Gonçalves Balão e Ana Nabais (m0215-e-01) é Florência Ramos, não Domingas: «Florencia Ramos» no corpo e na margem. É de 11/04/1756: há letras riscadas sob uma mancha depois de «Aos», e o numeral que as substitui, «onze», é claro, com o «z» curto de «doze»; não 9.
+- Manuel (m0215-d-02), filho de Manuel Fernandes e Ignácia Nunes, é de 03/05/1756. O numeral, «tres», tem o mesmo traçado do de m0212-d-01; não seis.
+
+É despromovido José António (m0213-e-01, 12/01/1756), filho de José Manso e Rosa Martins. O complemento do pai, que se repete no avô materno, não é «da Igreja»: tem uma inicial de laço e lê-se «da Poçeira»? ou «da Soçeira»? (cf. «da Socejra»? em m0129-e-03, pendente, com os mesmos avós; sem fusão). A margem omite-o.
+
+Continuam pendentes:
+
+- José (m0213-e-02, 15/01/1756), filho de Manuel Martins «Roimomoco»? e Isabel Martins; o complemento é o de m0199-e-02 («Raimomoco»?), com outros avós.
+- Luísa (m0213-d-01, 23/01/1756), filha de Manuel Fernandes «Ramajais»? ou «Ramagais»?, natural de Aldeia da Ponte, e Maria Antunes; o g/j fica incerto no corpo e na margem.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
