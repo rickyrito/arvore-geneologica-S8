@@ -5292,13 +5292,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria, pai abreviado antes de Gonçalves Cereja e Isabel Gonçalves; quatro de janeiro de 1741.",
-      "duvidas": [
-        "Resolver primeiro nome paterno abreviado."
-      ],
-      "leitura_anterior": "Maria, filha de José Gonçalves Cereja e Isabel Gonçalves; batismo aparentemente 4 de janeiro de 1741. Avós paternos Francisco Gonçalves Cereja e Maria João, maternos Domingos Gonçalves Martins e Maria Gonçalves.",
-      "nota_revisao": "20/11/2026: Maria, pai abreviado antes de Gonçalves Cereja e Isabel Gonçalves; quatro de janeiro de 1741."
+      "estado": "confirmado",
+      "leitura_anterior": "Maria, pai abreviado antes de Gonçalves Cereja e Isabel Gonçalves; quatro de janeiro de 1741.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Cereja",
+      "mae": "Isabel Gonçalves",
+      "data_batismo": "04/01/1741",
+      "excerto": "«Aos coatro dias do mes de Janeiro de mil e sete centos e quarenta e hum annos solenemente nesta Igr[ej]a deste Souto freguesia de Nossa S[enho]ra da Conceiçam Batizei e puz os santos oleos a Maria filha legitima de M[anu]el Gonçalves Cereia e de sua molher Izabel Gonçalves todos deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» (assinatura antes lida «… Esteves»); o nome está por extenso em m0076 direita, 1 e 2. Margem «M.a». Avós paternos Francisco Gonçalves Cereja e Maria …?; maternos Domingos Gonçalves de Matos e Maria Gonçalves; padrinhos António Gonçalves Ambrósio, que assina de cruz, e sua mulher Maria Gonçalves. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com o pai José Gonçalves Cereja. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0074-e-02",
@@ -5307,12 +5313,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "António, pai Manuel com apelido abreviado aparentemente Vaz e Isabel Luís; trinta de janeiro de 1741, com naturalidades externas.",
+      "leitura_parcial": "António (margem «Ant.o»). «Aos trinta dias do mes de Janeiro de mil e sete centos e quarenta e hum annos» o padre Francisco Nabais, com licença do cura, batizou solenemente e pôs os santos óleos a António, filho legítimo de Manuel «Rz.», natural do Seixo?, bispado da Guarda, e de sua mulher Isabel «Rz.», natural dos Casais de …?, freguesia de …?; avós paternos António Rodrigues, natural de São Paio?, termo de Gouveia, e Maria Mendes, natural do Seixo; maternos António Martins «da Quinta»? e Domingas Gonçalves, natural dos Rios?, deste bispado de Lamego; padrinhos António Martins e sua irmã Maria. Publicado até 06/12/2026 como pendente, com a mãe Isabel Luís.",
+      "leitura_anterior": "António, pai Manuel com apelido abreviado aparentemente Vaz e Isabel Luís; trinta de janeiro de 1741, com naturalidades externas.",
       "duvidas": [
-        "Reconferir apelido paterno abreviado; não o completar pelos avós."
+        "Apelidos do pai e da mãe abreviados «Rz.» (Rodrigues?), sem leitura segura."
       ],
-      "leitura_anterior": "António, filho de Manuel, apelido abreviado por conferir, e Isabel Luís; batismo aparentemente 30 de janeiro de 1741. Pais naturais de fora do Soito; avós e naturalidades muito abreviados, exigir conferência.",
-      "nota_revisao": "20/11/2026: António, pai Manuel com apelido abreviado aparentemente Vaz e Isabel Luís; trinta de janeiro de 1741, com naturalidades externas."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0074-d-01",
@@ -5321,17 +5327,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 10/03/1741, filho(a) de António Antunes e Maria Luís.",
       "duvidas": [],
-      "leitura_anterior": "Maria, filha de António Antunes e Maria Luís; batismo aparentemente 10 de março de 1741. Pai natural do Soito e mãe de Vila Boa; avós e naturalidades indicados. Primeiro matrimónio.",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
       "pai": "António Antunes",
-      "mae": "Maria Luís",
+      "mae": "Maria Vaz",
       "data_batismo": "10/03/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Maria, filha de António Antunes e de sua mulher Maria Luís; batismo em 10/03/1741. O texto declara batizei e pus os santos óleos em dez de março de 1741.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Aos dez dias do mes de Marso de mil e sete centos e quarenta e hum annos solenemente nesta Igreja deste Souto freguesia de Nossa Senhora da Conceiçam Batizei e puz os santos oleos a Maria filha legitima de Antonio Antunes natural deste lugar e de sua molher Maria uaz do lugar de Vila boa primeiro matrimonio [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» (assinatura antes lida «… Esteves»); o nome está por extenso em m0076 direita, 1 e 2. Margem «M.a». Avós paternos António Antunes, o velho?, e Maria Gomes; maternos Manuel Álvares e Catarina Vaz, de Vila Boa; padrinhos Manuel Martins, que assina, e sua mulher Ana Segura. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com a mãe Maria Luís: o apelido é «uaz», como o da avó materna.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0074-d-02",
@@ -5339,19 +5346,13 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Catarina, filha de Domingos Nabais e Maria Nunes; batismo por remissão à mesma data acima, aparentemente 10 de março de 1741. Avós paternos Bartolomeu Nabais e Ana Antunes, maternos Bartolomeu Lourenço e Maria Afonso.",
-      "nota_revisao": "20/11/2026: Catarina, Domingos Nabais e Maria Pinto; no mesmo dia acima solenemente batizei e pus os santos óleos, remetendo para dez de março de 1741. Campos essenciais reconferidos em ampliação.",
-      "crianca": {
-        "nome": "Catarina",
-        "sexo": "F"
-      },
-      "pai": "Domingos Nabais",
-      "mae": "Maria Pinto",
-      "data_batismo": "10/03/1741",
-      "excerto": "Leitura normalizada dos campos essenciais: Catarina; pai Domingos Nabais; mãe Maria Pinto; batismo 10/03/1741.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "estado": "pendente",
+      "leitura_parcial": "Catarina (margem «Catrina»). «Em o mesmo dia acima» (10/03/1741) o cura batizou solenemente e pôs os santos óleos a Catarina, filha de Domingos Nabais e de sua mulher Maria «Afonto»?, deste lugar; avós paternos Bartolomeu Nabais e Inês? Antunes; maternos «Lourenço Afonso digo de Antonio Lourenço» e Maria «Afonto»; padrinhos Manuel Gonçalves Quinteiro, que assina, e sua mulher Maria Afonso (os pais de S8-B2-m0068-d-02). Publicado até 06/12/2026 como confirmado, com a mãe Maria Pinto: o apelido parece «Afonto», a grafia do cura para Afonso.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Catarina, batismo 10/03/1741, filho(a) de Domingos Nabais e Maria Pinto.",
+      "duvidas": [
+        "Apelido da mãe sem leitura segura (Afonso?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0074-d-03",
@@ -5360,8 +5361,8 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
-      "duvidas": [],
       "leitura_anterior": "Ana, filha de Manuel Nunes e Ana Gonçalves; batismo aparentemente 1 de abril de 1741. Avós paternos José Nunes e Catarina Nunes, maternos Domingos Gonçalves Ambrósio e Catarina Gonçalves; conferir.",
+      "duvidas": [],
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
@@ -5369,8 +5370,9 @@
       "pai": "Manuel Nunes",
       "mae": "Ana Gonçalves",
       "data_batismo": "01/04/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de Manuel Nunes e de sua mulher Ana Gonçalves; batismo em 01/04/1741. O texto declara batizei e pus os santos óleos no primeiro dia de abril de 1741.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Ao primeiro de Abril de mil e sete centos e quarenta e hum solenemente nesta Igreja deste Souto freguesia de Nossa Senhora da Conceiçam Batizei e puz os santos oleos a Ana filha de Manoel Nunes e de sua molher Ana Gonçalves deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» (assinatura antes lida «… Esteves»); o nome está por extenso em m0076 direita, 1 e 2. Margem «Ana». Avós paternos João Nunes «da Ferra»? e Catarina Nunes; maternos Domingos Gonçalves Ambrósio e Beatriz Gonçalves; padrinhos João Nunes, o moço, que assina, e sua mulher Maria Gonçalves. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0075-e-01",
@@ -5379,12 +5381,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria, António Silveira e Maria Rodrigues com designação adicional; seis de abril de 1741.",
+      "leitura_parcial": "Maria (margem «M.a»). «Em os seis dias do mes de Abril de mil e sete centos e quarenta e hum annos» o cura batizou solenemente e pôs os santos óleos a Maria, «filha de Maria solteira e de Manoel Vaz solteiro deste lugar»; avós paternos José Vaz e Helena Álvares; maternos Manuel Fernandes e Isabel de Oliveira; padrinhos o próprio cura («fiz eu o padrinho»?) e Maria …?. Publicado até 06/12/2026 como pendente, filha de António Silveira e Maria Rodrigues.",
+      "leitura_anterior": "Maria, António Silveira e Maria Rodrigues com designação adicional; seis de abril de 1741.",
       "duvidas": [
-        "Resolver designação materna adicional no corpo do texto."
+        "Filha de pais solteiros; a mãe tem só o nome próprio."
       ],
-      "leitura_anterior": "Maria, filha de António Silveira e Maria Rodrigues, apelido adicional por conferir; batismo aparentemente 6 de abril de 1741. Pai e avós naturais do Soito; conferir o nome completo da mãe.",
-      "nota_revisao": "20/11/2026: Maria, António Silveira e Maria Rodrigues com designação adicional; seis de abril de 1741."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0075-e-02",
@@ -5393,12 +5395,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Manuel, Manuel Marques e Ana Lopes; santos óleos por remissão; declara ter sido batizado em casa.",
+      "leitura_parcial": "Manuel (margem «M.el»). «Em o mesmo dia acima» o cura pôs os santos óleos a Manuel, filho legítimo de Manuel Marques e de sua mulher Ana Lopes, deste lugar, que tinha sido batizado em casa; avós paternos João Marques, natural de Pesos de Cima?, e Catarina Martins; maternos João Lopes e Maria Gonçalves Clarinha?; sem data do batismo.",
+      "leitura_anterior": "Manuel, Manuel Marques e Ana Lopes; santos óleos por remissão; declara ter sido batizado em casa.",
       "duvidas": [
-        "Falta data explícita do batismo particular."
+        "Batismo em casa sem data; a data por remissão é a dos santos óleos."
       ],
-      "leitura_anterior": "Manuel, filho de Manuel Marques e Ana Lopes. Santos óleos por remissão à mesma data acima, após batismo em casa; data autónoma do batismo não explicitada no excerto.",
-      "nota_revisao": "20/11/2026: Manuel, Manuel Marques e Ana Lopes; santos óleos por remissão; declara ter sido batizado em casa."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0075-e-03",
@@ -5407,8 +5409,8 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
-      "duvidas": [],
       "leitura_anterior": "Brígida, filha de António Gonçalves Ambrósio e Maria Gonçalves; batismo aparentemente 4 de abril de 1741. Segundo matrimónio do pai e primeiro da mãe. Avós paternos Domingos Gonçalves Ambrósio e Brites Gonçalves, maternos Domingos Gonçalves Fernandes e Maria Gonçalves.",
+      "duvidas": [],
       "crianca": {
         "nome": "Brígida",
         "sexo": "F"
@@ -5416,8 +5418,9 @@
       "pai": "António Gonçalves Ambrósio",
       "mae": "Maria Gonçalves",
       "data_batismo": "04/04/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Brígida, filha de António Gonçalves Ambrósio e de sua mulher Maria Gonçalves; batismo em 04/04/1741. O texto declara batismo solene e santos óleos em quatro de abril de 1741.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Aos coatro dias do mes de Abril de mil e sete centos e quarenta e hum annos solenemente nesta Igr[ej]a deste Souto freguesia de Nossa Senhora da Conceiçam Batizei e puz os santos oleos a Brizida filha legitima de Antonio Gonçalves Ambrozio segundo matrimonio e de sua molher Maria Gonçalves primeiro matrimonio [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» (assinatura antes lida «… Esteves»); o nome está por extenso em m0076 direita, 1 e 2. Margem «Brizida». Avós paternos Domingos Gonçalves Ambrósio e Beatriz Gonçalves; maternos Domingos Gonçalves de Matos e Maria Gonçalves (os de S8-B2-m0074-e-01); padrinhos o capitão João Martins Gaam, que assina, e sua mulher Maria Fernandes. Vem depois de dois termos de 06/04. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0075-d-01",
@@ -5426,8 +5429,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
-      "duvidas": [],
       "leitura_anterior": "Catarina, filha de Baltasar Martins e Maria Nunes; batismo aparentemente 9 de abril de 1741. Avós paternos Francisco Martins e Leonor Martins, maternos José Nunes e Maria Gonçalves. Primeiro matrimónio.",
+      "duvidas": [],
       "crianca": {
         "nome": "Catarina",
         "sexo": "F"
@@ -5435,8 +5438,9 @@
       "pai": "Baltasar Martins",
       "mae": "Maria Nunes",
       "data_batismo": "09/04/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Catarina, filha de Baltasar Martins e de sua mulher Maria Nunes; batismo em 09/04/1741. O texto declara batismo solene e santos óleos em nove de abril de 1741.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Aos noue dias do mes de Abril de mil e sete centos e quarenta e hum annos nesta Igreja deste Souto freguesia de Nossa Senhora da Conceiçam solenemente Batizei e puz os santos oleos a Catrina filha legitima de Baltezar Martins e de Maria Nunes deste lugar primeiro matrimonio [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» (assinatura antes lida «… Esteves»); o nome está por extenso em m0076 direita, 1 e 2. Margem «Catrina». Avós paternos António Martins e Ana Martins; maternos Domingos Nunes e Maria Gonçalves, os mesmos de S8-B2-m0068-d-01, onde a mãe se chama Maria Gonçalves; sem fusão. Padrinhos João Martins Gaam, que assina, e Isabel …?. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0075-d-02",
@@ -5445,12 +5449,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Ana, Domingos Nunes e Maria Martins; santos óleos por remissão; a madrinha Isabel Pires a batizou em casa.",
+      "leitura_parcial": "Ana (margem «Ana»). «Em o mesmo dia acima» o cura pôs os santos óleos a Ana, que foi batizada em casa, filha legítima de Domingos Nunes e de sua mulher Maria Martins, deste lugar; avós paternos Manuel Nunes e Isabel Esteves; maternos Estêvão Martins e Maria Fernandes; foi madrinha Isabel Pires, que a batizou em casa; sem data do batismo.",
+      "leitura_anterior": "Ana, Domingos Nunes e Maria Martins; santos óleos por remissão; a madrinha Isabel Pires a batizou em casa.",
       "duvidas": [
-        "Falta data explícita do batismo particular; não confundir madrinha com mãe."
+        "Batismo em casa sem data; a data por remissão é a dos santos óleos."
       ],
-      "leitura_anterior": "Ana, filha de Domingos Nunes e Maria Martins. Santos óleos na mesma data acima; padrinha Isabel Pires, que a batizou em casa. A data do batismo em casa não é explicitada.",
-      "nota_revisao": "20/11/2026: Ana, Domingos Nunes e Maria Martins; santos óleos por remissão; a madrinha Isabel Pires a batizou em casa."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0075-d-03",
@@ -5458,19 +5462,14 @@
       "lado": "direita",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Maria, filha de Domingos Nunes e Maria Martins; texto parece referir batismo em 24 de janeiro de 1736 pelo padre Francisco Barrela, com assento feito em 12 de abril de 1741 por omissão anterior. Conferir o ano e a distinção entre cerimónia e redação; não ajustar pela sequência.",
-      "nota_revisao": "20/11/2026: Maria, Domingos Nunes e Maria Martins; reposição escrita em 12/04/1741 refere batismo em vinte e quatro de janeiro de mil setecentos e trinta e quatro pelo padre Francisco Barrela. Campos essenciais reconferidos em ampliação.",
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "Domingos Nunes",
-      "mae": "Maria Martins",
-      "data_batismo": "24/01/1734",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Domingos Nunes; mãe Maria Martins; batismo 24/01/1734.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "estado": "pendente",
+      "leitura_parcial": "Maria (margem «M.a» e, por outra mão, «Dgos Nunes»). Termo tardio, feito pelo cura a 09/04/1741, do batismo que o padre Francisco Barbosa, «sendo cura nesta freguesia», fez «em os vinte e coatro de Janeiro de mil e sete centos e trinta e coatro» a Maria, filha legítima de [nome riscado] Nunes e de Maria Martins, sua mulher; avós paternos Manuel Nunes e Isabel Esteves; maternos Estêvão Martins e Maria Fernandes (os de S8-B2-m0075-d-02); padrinhos António Nunes e sua mulher Maria Nabais. Publicado até 06/12/2026 como confirmado, filha de Domingos Nunes.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Maria, batismo 24/01/1734, filho(a) de Domingos Nunes e Maria Martins.",
+      "duvidas": [
+        "Termo tardio, sete anos depois do batismo.",
+        "Nome do pai riscado no corpo; Domingos só na margem."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0076-e-01",
@@ -5478,18 +5477,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Ana, filha de José Luís e Maria Mendes; batismo aparentemente 9 de abril de 1741. Avós paternos Domingos Martins da Raposa e Isabel Gonçalves; maternos António Mendes e Maria Nunes. Conferir abreviaturas.",
-      "crianca": {
-        "nome": "Ana",
-        "sexo": "F"
-      },
-      "pai": "José Luís",
-      "mae": "Maria Mendes",
-      "data_batismo": "09/04/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de José Luís e de sua mulher Maria Mendes; batismo em 09/04/1741. O texto declara batismo solene e santos óleos em nove de abril de 1741.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "estado": "pendente",
+      "leitura_parcial": "Ana (margem «Ana»). «Aos nove dias do mes de Abril de mil e sete centos e quarenta e hum annos» o cura batizou solenemente e pôs os santos óleos a Ana, filha legítima de «Jozeph Mz» e de sua mulher Maria Mendes, deste lugar; avós paternos Domingos Martins «de Barbora»?, deste lugar, e Isabel Gonçalves, da Lomba dos Palheiros, bispado da Guarda (os de S8-B2-m0069-d-01); maternos António Mendes e Maria Nunes …?; padrinhos Francisco Lopes «da Cova», que assina, e sua mulher Domingas Monteira. Publicado até 06/12/2026 como confirmado, filha de José Luís.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Ana, batismo 09/04/1741, filho(a) de José Luís e Maria Mendes.",
+      "duvidas": [
+        "Apelido do pai abreviado «Mz» (Martins?), sem leitura segura."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0076-e-02",
@@ -5497,18 +5491,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Manuel, filho de Baltasar Soares e Maria Gonçalves; batismo aparentemente 16 de abril de 1740, ano e dia por conferir. O texto parece quarenta sem um, apesar da sequência de 1741; não normalizar em silêncio.",
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "Baltasar Soares",
-      "mae": "Maria Gonçalves",
-      "data_batismo": "16/04/1740",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Manuel, filho de Baltasar Soares e de sua mulher Maria Gonçalves; batismo em 16/04/1740. A data lê-se dezasseis de abril de mil setecentos e quarenta, sem um. Conserva-se 1740 como escrito, apesar da sequência de registos de 1741; o texto declara batismo e santos óleos.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "estado": "pendente",
+      "leitura_parcial": "Manuel (margem «M.el»). «Aos dezaseis dias do mes de Abril de mil e sete centos e quarenta annos» (sem «e hum», entre termos de 1741) o cura batizou solenemente e pôs os santos óleos a Manuel, filho legítimo de Bastião Pais e de sua mulher Maria Gonçalves, deste lugar; avós paternos João Pais e Isabel Nunes; maternos António Manso? e Maria Gonçalves …?; padrinhos Francisco Fernandes Duarte, que assina, e sua filha Helena, solteira. Publicado até 06/12/2026 como confirmado, filho de Baltasar Soares, a 16/04/1740.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 16/04/1740, filho(a) de Baltasar Soares e Maria Gonçalves.",
+      "duvidas": [
+        "Ano escrito «quarenta», sem «e hum», entre termos de 1741."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0076-e-03",
@@ -5516,19 +5505,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "António, filho de António Martins e Páscoa Nunes; batismo aparentemente 28 de abril de 1741. Pai natural de fora do Soito, mãe do Soito. Avós e fecho continuam à direita.",
-      "nota_revisao": "20/11/2026: António, António Martins e Páscoa Nunes; vinte e oito de abril de 1741, com avós e fecho em m0076 direita. Campos essenciais reconferidos em ampliação.",
-      "crianca": {
-        "nome": "António",
-        "sexo": "M"
-      },
-      "pai": "António Martins",
-      "mae": "Páscoa Nunes",
-      "data_batismo": "28/04/1741",
-      "excerto": "Leitura normalizada dos campos essenciais: António; pai António Martins; mãe Páscoa Nunes; batismo 28/04/1741.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "estado": "pendente",
+      "leitura_parcial": "António (margem «Ant.o»). «Aos vinte e tres dias do mes de Abril de mil e sete centos e quarenta e hum annos» o cura batizou e pôs os santos óleos a António, filho legítimo de António «Martins» (apelido escrito por cima de outra palavra), natural de …?, e de sua mulher Inês Antunes, natural deste lugar; o termo acaba em m0076 direita: avós paternos …? Antunes e Maria Afonso, de Vila Boa?; maternos Francisco Lourenço e Maria Nabais; padrinhos Francisco Lourenço e sua irmã Ana. Publicado até 06/12/2026 como confirmado, com a mãe Páscoa Nunes e o batismo a 28/04/1741.",
+      "leitura_anterior": "Publicado até 06/12/2026 como António, batismo 28/04/1741, filho(a) de António Martins e Páscoa Nunes.",
+      "duvidas": [
+        "Apelido do pai escrito sobre emenda."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0076-d-01",
@@ -5537,17 +5520,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como José, batismo 02/05/1741, filho(a) de Francisco Rodrigues Botelho e Teodora Nunes.",
       "duvidas": [],
-      "leitura_anterior": "José, filho de Francisco Rodrigues Botelho e Teodora Nunes; batismo aparentemente 2 de maio de 1741 pelo padre Francisco Nabais com licença. Avós paternos Francisco Rodrigues Botelho e Isabel Martins; maternos Domingos Nunes e Ana Antunes.",
       "crianca": {
         "nome": "José",
         "sexo": "M"
       },
-      "pai": "Francisco Rodrigues Botelho",
+      "pai": "Francisco Rodrigues Rebelo",
       "mae": "Teodora Nunes",
       "data_batismo": "02/05/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: José, filho de Francisco Rodrigues Botelho e de sua mulher Teodora Nunes; batismo em 02/05/1741. O padre Francisco Nabais declara que batizou solenemente e pôs os santos óleos em dois de maio de 1741, com licença do cura.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Aos dois dias do mes de Mai da era de mil e sete corenta e hum annos eu o P[adr]e Francisco Nabais deste Lugar do Souto de licença do P[adr]e Cura Manoel da Fonsequa esCobar Batizei solenemente e puz os santos oleos a Jozeph filho de Francisco Rodrigues Rebello e de sua molher Theadora Nunes e dos primeiros matrimonios [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, que batiza «de licença do P.e Cura Manoel da Fonsequa esCobar» e assina o termo. Margem «Jozeph de Fran.co Rz e de Theodora Nunes». Avós paternos Francisco Rodrigues Rebelo e Isabel Martins; maternos Domingos Nunes e Ana Antunes; padrinhos Marcos Fernandes, que assina, e sua mulher Isabel Fernandes. É o casal de S8-B2-m0058-e-01; sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Francisco Rodrigues Botelho.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0076-d-02",
@@ -5556,8 +5540,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
-      "duvidas": [],
       "leitura_anterior": "Ana, filha de Manuel Antunes e Catarina Nunes; data aparentemente 4 de junho de 1741. A continuação em m0077 esquerda identifica a criança como Ana; a hipótese inicial António e a filiação incompleta ficam no histórico. Conferir a fórmula do batismo e a data entre as duas páginas.",
+      "duvidas": [],
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
@@ -5565,8 +5549,9 @@
       "pai": "Manuel Antunes",
       "mae": "Catarina Nunes",
       "data_batismo": "04/06/1741",
-      "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de Manuel Antunes e de sua mulher Catarina Nunes; batismo em 04/06/1741. Data no início de m0076 direita; nome da criança, pais e fórmula batizei solenemente e pus os santos óleos na continuação de m0077 esquerda. A hipótese inicial António foi corrigida para Ana.",
-      "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+      "excerto": "«Aos coatro dias do mes de Junh[o] da era de mil e sete centos e corenta e hum annos eu o P[adr]e Francisco Nabais deste Lugar do Souto [...] de licença do P[adr]e Cura desta freguesia Manoel da Fonsequa esCobar Baptizei solenemente e puz os santos oleos a Ana filha de Manoel Antunes e de sua molher Catherina Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do padre Francisco Nabais, que batiza «de licença do P.e Cura Manoel da Fonsequa esCobar» e assina o termo. Margem «Anna de M.el Antunes e Cat.na Nunes»; o termo acaba em m0077 esquerda. Segundo matrimónio da mãe. Avós paternos Francisco Antunes e Maria Lopes; maternos António Nunes e Catarina Rodrigues; padrinhos José Nunes e …? Antunes. É o casal de S8-B2-m0068-e-02, outra Ana, de 07/02/1740; sem fusão. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0077-e-01",
@@ -31885,6 +31870,350 @@
         }
       ],
       "observacoes": "Batismos de 1740, segunda parte (m0071 esquerda, 1 a m0073 direita, 2; 16 assentos). Escreve o cura que assina «P.e Cura M.el … Esteves»; em dezembro batizam com a sua licença dois padres do lugar. Dos 10 confirmados anteriores, 4 foram corrigidos, 4 reconfirmados e 2 deixam de estar confirmados (João, filho de João Fernandes e Ana «Vaz»?, lida Lopes; Domingos, filho de Francisco «Fermoso»?, lido Lourenço). Nenhum promovido. Corrigidos: Francisco, filho de Manuel de Carvalho (lido António); Maria, filha de José Lopes Rebelo (lido Velho); Bernardo, filho de João Gralha (lido Garcia); Manuel, filho de Manuel Jorge e Maria Rodrigues (lido Maria Rodrigues Fortes). Seguem-se os batismos de 1741, a partir de m0074 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0074",
+        "m0075",
+        "m0076"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1741 (m0074–m0076): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 1, corrigidos 2, despromovidos 5, reconfirmados 4, pendentes revistos 4, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0074-e-01",
+        "S8-B2-m0074-e-02",
+        "S8-B2-m0074-d-01",
+        "S8-B2-m0074-d-02",
+        "S8-B2-m0074-d-03",
+        "S8-B2-m0075-e-01",
+        "S8-B2-m0075-e-02",
+        "S8-B2-m0075-e-03",
+        "S8-B2-m0075-d-01",
+        "S8-B2-m0075-d-02",
+        "S8-B2-m0075-d-03",
+        "S8-B2-m0076-e-01",
+        "S8-B2-m0076-e-02",
+        "S8-B2-m0076-e-03",
+        "S8-B2-m0076-d-01",
+        "S8-B2-m0076-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0074-e-01",
+        "S8-B2-m0074-e-02",
+        "S8-B2-m0074-d-01",
+        "S8-B2-m0074-d-02",
+        "S8-B2-m0074-d-03",
+        "S8-B2-m0075-e-01",
+        "S8-B2-m0075-e-02",
+        "S8-B2-m0075-e-03",
+        "S8-B2-m0075-d-01",
+        "S8-B2-m0075-d-02",
+        "S8-B2-m0075-d-03",
+        "S8-B2-m0076-e-01",
+        "S8-B2-m0076-e-02",
+        "S8-B2-m0076-e-03",
+        "S8-B2-m0076-d-01",
+        "S8-B2-m0076-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B2-m0074-e-01"
+      ],
+      "corrigidos": [
+        "S8-B2-m0074-d-01",
+        "S8-B2-m0076-d-01"
+      ],
+      "despromovidos": [
+        "S8-B2-m0074-d-02",
+        "S8-B2-m0075-d-03",
+        "S8-B2-m0076-e-01",
+        "S8-B2-m0076-e-02",
+        "S8-B2-m0076-e-03"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0074-e-01",
+          "imagem": "m0074",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, pai abreviado antes de Gonçalves Cereja e Isabel Gonçalves; quatro de janeiro de 1741.",
+          "duvidas": [
+            "Resolver primeiro nome paterno abreviado."
+          ],
+          "leitura_anterior": "Maria, filha de José Gonçalves Cereja e Isabel Gonçalves; batismo aparentemente 4 de janeiro de 1741. Avós paternos Francisco Gonçalves Cereja e Maria João, maternos Domingos Gonçalves Martins e Maria Gonçalves.",
+          "nota_revisao": "20/11/2026: Maria, pai abreviado antes de Gonçalves Cereja e Isabel Gonçalves; quatro de janeiro de 1741."
+        },
+        {
+          "id": "S8-B2-m0074-e-02",
+          "imagem": "m0074",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "António, pai Manuel com apelido abreviado aparentemente Vaz e Isabel Luís; trinta de janeiro de 1741, com naturalidades externas.",
+          "duvidas": [
+            "Reconferir apelido paterno abreviado; não o completar pelos avós."
+          ],
+          "leitura_anterior": "António, filho de Manuel, apelido abreviado por conferir, e Isabel Luís; batismo aparentemente 30 de janeiro de 1741. Pais naturais de fora do Soito; avós e naturalidades muito abreviados, exigir conferência.",
+          "nota_revisao": "20/11/2026: António, pai Manuel com apelido abreviado aparentemente Vaz e Isabel Luís; trinta de janeiro de 1741, com naturalidades externas."
+        },
+        {
+          "id": "S8-B2-m0074-d-01",
+          "imagem": "m0074",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Maria, filha de António Antunes e Maria Luís; batismo aparentemente 10 de março de 1741. Pai natural do Soito e mãe de Vila Boa; avós e naturalidades indicados. Primeiro matrimónio.",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Antunes",
+          "mae": "Maria Luís",
+          "data_batismo": "10/03/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Maria, filha de António Antunes e de sua mulher Maria Luís; batismo em 10/03/1741. O texto declara batizei e pus os santos óleos em dez de março de 1741.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0074-d-02",
+          "imagem": "m0074",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Catarina, filha de Domingos Nabais e Maria Nunes; batismo por remissão à mesma data acima, aparentemente 10 de março de 1741. Avós paternos Bartolomeu Nabais e Ana Antunes, maternos Bartolomeu Lourenço e Maria Afonso.",
+          "nota_revisao": "20/11/2026: Catarina, Domingos Nabais e Maria Pinto; no mesmo dia acima solenemente batizei e pus os santos óleos, remetendo para dez de março de 1741. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Catarina",
+            "sexo": "F"
+          },
+          "pai": "Domingos Nabais",
+          "mae": "Maria Pinto",
+          "data_batismo": "10/03/1741",
+          "excerto": "Leitura normalizada dos campos essenciais: Catarina; pai Domingos Nabais; mãe Maria Pinto; batismo 10/03/1741.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0074-d-03",
+          "imagem": "m0074",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana, filha de Manuel Nunes e Ana Gonçalves; batismo aparentemente 1 de abril de 1741. Avós paternos José Nunes e Catarina Nunes, maternos Domingos Gonçalves Ambrósio e Catarina Gonçalves; conferir.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Manuel Nunes",
+          "mae": "Ana Gonçalves",
+          "data_batismo": "01/04/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de Manuel Nunes e de sua mulher Ana Gonçalves; batismo em 01/04/1741. O texto declara batizei e pus os santos óleos no primeiro dia de abril de 1741.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0075-e-01",
+          "imagem": "m0075",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, António Silveira e Maria Rodrigues com designação adicional; seis de abril de 1741.",
+          "duvidas": [
+            "Resolver designação materna adicional no corpo do texto."
+          ],
+          "leitura_anterior": "Maria, filha de António Silveira e Maria Rodrigues, apelido adicional por conferir; batismo aparentemente 6 de abril de 1741. Pai e avós naturais do Soito; conferir o nome completo da mãe.",
+          "nota_revisao": "20/11/2026: Maria, António Silveira e Maria Rodrigues com designação adicional; seis de abril de 1741."
+        },
+        {
+          "id": "S8-B2-m0075-e-02",
+          "imagem": "m0075",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, Manuel Marques e Ana Lopes; santos óleos por remissão; declara ter sido batizado em casa.",
+          "duvidas": [
+            "Falta data explícita do batismo particular."
+          ],
+          "leitura_anterior": "Manuel, filho de Manuel Marques e Ana Lopes. Santos óleos por remissão à mesma data acima, após batismo em casa; data autónoma do batismo não explicitada no excerto.",
+          "nota_revisao": "20/11/2026: Manuel, Manuel Marques e Ana Lopes; santos óleos por remissão; declara ter sido batizado em casa."
+        },
+        {
+          "id": "S8-B2-m0075-e-03",
+          "imagem": "m0075",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Brígida, filha de António Gonçalves Ambrósio e Maria Gonçalves; batismo aparentemente 4 de abril de 1741. Segundo matrimónio do pai e primeiro da mãe. Avós paternos Domingos Gonçalves Ambrósio e Brites Gonçalves, maternos Domingos Gonçalves Fernandes e Maria Gonçalves.",
+          "crianca": {
+            "nome": "Brígida",
+            "sexo": "F"
+          },
+          "pai": "António Gonçalves Ambrósio",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "04/04/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Brígida, filha de António Gonçalves Ambrósio e de sua mulher Maria Gonçalves; batismo em 04/04/1741. O texto declara batismo solene e santos óleos em quatro de abril de 1741.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0075-d-01",
+          "imagem": "m0075",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Catarina, filha de Baltasar Martins e Maria Nunes; batismo aparentemente 9 de abril de 1741. Avós paternos Francisco Martins e Leonor Martins, maternos José Nunes e Maria Gonçalves. Primeiro matrimónio.",
+          "crianca": {
+            "nome": "Catarina",
+            "sexo": "F"
+          },
+          "pai": "Baltasar Martins",
+          "mae": "Maria Nunes",
+          "data_batismo": "09/04/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Catarina, filha de Baltasar Martins e de sua mulher Maria Nunes; batismo em 09/04/1741. O texto declara batismo solene e santos óleos em nove de abril de 1741.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0075-d-02",
+          "imagem": "m0075",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Ana, Domingos Nunes e Maria Martins; santos óleos por remissão; a madrinha Isabel Pires a batizou em casa.",
+          "duvidas": [
+            "Falta data explícita do batismo particular; não confundir madrinha com mãe."
+          ],
+          "leitura_anterior": "Ana, filha de Domingos Nunes e Maria Martins. Santos óleos na mesma data acima; padrinha Isabel Pires, que a batizou em casa. A data do batismo em casa não é explicitada.",
+          "nota_revisao": "20/11/2026: Ana, Domingos Nunes e Maria Martins; santos óleos por remissão; a madrinha Isabel Pires a batizou em casa."
+        },
+        {
+          "id": "S8-B2-m0075-d-03",
+          "imagem": "m0075",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Maria, filha de Domingos Nunes e Maria Martins; texto parece referir batismo em 24 de janeiro de 1736 pelo padre Francisco Barrela, com assento feito em 12 de abril de 1741 por omissão anterior. Conferir o ano e a distinção entre cerimónia e redação; não ajustar pela sequência.",
+          "nota_revisao": "20/11/2026: Maria, Domingos Nunes e Maria Martins; reposição escrita em 12/04/1741 refere batismo em vinte e quatro de janeiro de mil setecentos e trinta e quatro pelo padre Francisco Barrela. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Domingos Nunes",
+          "mae": "Maria Martins",
+          "data_batismo": "24/01/1734",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Domingos Nunes; mãe Maria Martins; batismo 24/01/1734.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0076-e-01",
+          "imagem": "m0076",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana, filha de José Luís e Maria Mendes; batismo aparentemente 9 de abril de 1741. Avós paternos Domingos Martins da Raposa e Isabel Gonçalves; maternos António Mendes e Maria Nunes. Conferir abreviaturas.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "José Luís",
+          "mae": "Maria Mendes",
+          "data_batismo": "09/04/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de José Luís e de sua mulher Maria Mendes; batismo em 09/04/1741. O texto declara batismo solene e santos óleos em nove de abril de 1741.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0076-e-02",
+          "imagem": "m0076",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Manuel, filho de Baltasar Soares e Maria Gonçalves; batismo aparentemente 16 de abril de 1740, ano e dia por conferir. O texto parece quarenta sem um, apesar da sequência de 1741; não normalizar em silêncio.",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Baltasar Soares",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "16/04/1740",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Manuel, filho de Baltasar Soares e de sua mulher Maria Gonçalves; batismo em 16/04/1740. A data lê-se dezasseis de abril de mil setecentos e quarenta, sem um. Conserva-se 1740 como escrito, apesar da sequência de registos de 1741; o texto declara batismo e santos óleos.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0076-e-03",
+          "imagem": "m0076",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "António, filho de António Martins e Páscoa Nunes; batismo aparentemente 28 de abril de 1741. Pai natural de fora do Soito, mãe do Soito. Avós e fecho continuam à direita.",
+          "nota_revisao": "20/11/2026: António, António Martins e Páscoa Nunes; vinte e oito de abril de 1741, com avós e fecho em m0076 direita. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "pai": "António Martins",
+          "mae": "Páscoa Nunes",
+          "data_batismo": "28/04/1741",
+          "excerto": "Leitura normalizada dos campos essenciais: António; pai António Martins; mãe Páscoa Nunes; batismo 28/04/1741.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0076-d-01",
+          "imagem": "m0076",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "José, filho de Francisco Rodrigues Botelho e Teodora Nunes; batismo aparentemente 2 de maio de 1741 pelo padre Francisco Nabais com licença. Avós paternos Francisco Rodrigues Botelho e Isabel Martins; maternos Domingos Nunes e Ana Antunes.",
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Francisco Rodrigues Botelho",
+          "mae": "Teodora Nunes",
+          "data_batismo": "02/05/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: José, filho de Francisco Rodrigues Botelho e de sua mulher Teodora Nunes; batismo em 02/05/1741. O padre Francisco Nabais declara que batizou solenemente e pôs os santos óleos em dois de maio de 1741, com licença do cura.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        },
+        {
+          "id": "S8-B2-m0076-d-02",
+          "imagem": "m0076",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana, filha de Manuel Antunes e Catarina Nunes; data aparentemente 4 de junho de 1741. A continuação em m0077 esquerda identifica a criança como Ana; a hipótese inicial António e a filiação incompleta ficam no histórico. Conferir a fórmula do batismo e a data entre as duas páginas.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Manuel Antunes",
+          "mae": "Catarina Nunes",
+          "data_batismo": "04/06/1741",
+          "excerto": "Campos essenciais lidos no original, com grafia normalizada: Ana, filha de Manuel Antunes e de sua mulher Catarina Nunes; batismo em 04/06/1741. Data no início de m0076 direita; nome da criança, pais e fórmula batizei solenemente e pus os santos óleos na continuação de m0077 esquerda. A hipótese inicial António foi corrigida para Ana.",
+          "nota": "Leitura parcial dos campos essenciais, com grafia normalizada; não é transcrição diplomática integral. Referências adicionais na leitura anterior permanecem provisórias. Não inferidos apelidos ou identidades entre assentos."
+        }
+      ],
+      "observacoes": "Batismos de 1741, primeira parte (m0074 esquerda, 1 a m0076 direita, 2; 16 assentos). O cura é Manuel da Fonseca Escobar: o padre Francisco Nabais, que escreve m0076 direita, 1 e 2, põe o nome por extenso («Manoel da Fonsequa esCobar»), e a assinatura antes lida «P.e Cura M.el … Esteves» é «P.e Cura M.el da Fon.ca EsCobar». Dos 11 confirmados anteriores, 2 foram corrigidos, 4 reconfirmados e 5 deixam de estar confirmados (Catarina, mãe «Afonto»?, lida Pinto; um termo tardio de 1734 com o pai riscado; Ana, pai «Jozeph Mz», lido José Luís; Manuel, pai Bastião Pais, lido Baltasar Soares, com o ano sem «e hum»; António, pai sobre emenda e mãe Inês Antunes, lida Páscoa Nunes). Promovida Maria, 04/01/1741, filha de Manuel Gonçalves Cereja. Corrigidos: Maria, filha de António Antunes e Maria Vaz (lida Maria Luís); José, filho de Francisco Rodrigues Rebelo (lido Botelho). Seguem-se os batismos de 1741, a partir de m0077 esquerda, 1."
     }
   ]
 }

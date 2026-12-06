@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **663 confirmadas e 267 pendentes**.
+O B2 tem 930 entradas: **659 confirmadas e 271 pendentes**.
 
-**Retomar nos batismos de 1741, a partir de m0074 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1741, a partir de m0077 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -31,6 +31,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1739 (2.ª parte) | m0065 e – m0068 e | 16 | 2 | 4 | 3 | 6/10 |
 | 1740 (1.ª parte) | m0068 e – m0070 d | 14 | 2 | 5 | 2 | 8/6 |
 | 1740 (2.ª parte) | m0071 e – m0073 d | 16 | 0 | 4 | 2 | 8/8 |
+| 1741 (1.ª parte) | m0074 e – m0076 d | 16 | 1 | 2 | 5 | 7/9 |
 
 ### 1728–1729
 
@@ -99,6 +100,10 @@ Escreve o mesmo cura; fevereiro é «feuereiro», março «Marso», dezoito «de
 ### 1740 (m0071–m0073)
 
 Escreve o mesmo cura, que desde setembro diz batizar «nesta Igreja deste Souto, freguesia de Nossa Senhora da Conceição»; Francisco é «Fran.co» e Marcos «Marlos». Em dezembro batizam com a sua licença dois padres do lugar (m0073-d-01 e d-02). Dos 10 confirmados anteriores, 4 foram corrigidos: Francisco, não António, filho de Manuel de Carvalho e Maria João, 07/08 (m0071-e-02; a mãe é filha de Domingos João e Maria Lourença); Maria, filha de José Lopes Rebelo (lido Velho) e Ana Fernandes, 25/09 (m0072-e-01; irmão de Manuel Lopes Rebelo, m0069-e-01); Bernardo, filho de João Gralha («Joam gralia», lido Garcia) e Maria João, 01/10 (m0072-d-01; o casal de m0056-d-01; avós paternos os de m0065-e-03); Manuel, filho de Manuel Jorge e Maria Rodrigues, 20/12 (m0073-d-01; «Fortes» era «todos»). Reconfirmados: Ana, filha de Manuel Pires e Josefa Martins, por remissão a m0071-e-02 (m0071-e-03); José, filho de Luís Carrilho e Isabel Nabais, 07/10 (m0072-d-02); António, filho de António Nunes e Maria Nabais, 01/11 (m0073-e-02); Manuel, filho de Francisco Nunes e Isabel Nabais, 24/12 (m0073-d-02). Voltam a pendentes João, filho de João Fernandes e Ana «Vaz»? (m0072-e-02; lida Lopes, 23/09; o dia é 26), e Domingos, filho de Francisco «Fermoso»? e Ana Gonçalves (m0073-e-01; lido Lourenço, 17/10; dia «vinte»?). Continuam pendentes m0071-e-01 (pai Manuel Mendes «Guago»?, com os avós aparentemente trocados em relação a m0064-e-02), m0071-d-01 (Bartolomeu, pai «Joseph digo de Ant.o Lopes», dia «coatro» sobre emenda), m0071-d-02 (santos óleos após batismo em casa), m0071-d-03 (José, de dia e mês incertos, «sethembro»?, lido dezembro), m0072-d-03 (Ana, filha de Francisco Lopes e Domingas Monteira, de outubro e não dezembro, dia incerto) e m0073-e-03 (Ana, pai «M.el de Chicoira»?, 17/12; avós maternos os de m0065-e-03).
+
+### 1741 (m0074–m0076)
+
+O cura é Manuel da Fonseca Escobar. O padre Francisco Nabais, que escreve m0076 direita, 1 e 2, batiza «de licença do P.e Cura Manoel da Fonsequa esCobar»; a assinatura que se leu «P.e Cura M.el … Esteves» desde julho de 1738 é «P.e Cura M.el da Fon.ca EsCobar». Dos 11 confirmados anteriores, 2 foram corrigidos: Maria, filha de António Antunes e Maria Vaz («uaz», como a avó Catarina Vaz; lida Maria Luís), 10/03 (m0074-d-01); José, filho de Francisco Rodrigues Rebelo (lido Botelho) e Teodora Nunes, 02/05 (m0076-d-01; o casal de m0058-e-01). Reconfirmados: Ana, filha de Manuel Nunes e Ana Gonçalves, 01/04 (m0074-d-03); Brígida, filha de António Gonçalves Ambrósio e Maria Gonçalves, 04/04 (m0075-e-03); Catarina, filha de Baltasar Martins e Maria Nunes, 09/04 (m0075-d-01; em m0068-d-01, com os mesmos avós maternos, a mãe é Maria Gonçalves; sem fusão); Ana, filha de Manuel Antunes e Catarina Nunes, 04/06 (m0076-d-02; outra Ana do casal em m0068-e-02). Voltam a pendentes Catarina, filha de Domingos Nabais e Maria «Afonto»? (m0074-d-02; lida Pinto); Maria, termo tardio de 09/04/1741 de um batismo de 24/01/1734 feito por Francisco Barbosa, com o nome do pai riscado e «Dgos Nunes» na margem (m0075-d-03); Ana, filha de «Jozeph Mz» e Maria Mendes (m0076-e-01; lido José Luís; os avós paternos são os de m0069-d-01); Manuel, filho de Bastião Pais (lido Baltasar Soares) e Maria Gonçalves, com o ano escrito «quarenta» entre termos de 1741 (m0076-e-02); António, filho de António «Martins», sobre emenda, e Inês Antunes (lida Páscoa Nunes), 23/04 (m0076-e-03). Promovida Maria, filha de Manuel Gonçalves Cereja (lido José) e Isabel Gonçalves, 04/01/1741 (m0074-e-01). Continuam pendentes m0074-e-02 (pai e mãe «Rz.»), m0075-e-01 (Maria, «filha de Maria solteira e de Manoel Vaz solteiro»; lida filha de António Silveira e Maria Rodrigues), m0075-e-02 e m0075-d-02 (santos óleos após batismo em casa).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
