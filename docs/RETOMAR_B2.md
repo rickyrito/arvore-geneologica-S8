@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
+O B2 tem 930 entradas: **656 confirmadas e 274 pendentes**.
 
-**Retomar nos batismos de 1742–1743, a partir de m0089 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1743, a partir de m0092 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -36,6 +36,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1742 (1.ª parte) | m0079 d – m0082 d | 15 | 1 | 5 | 3 | 7/8 |
 | 1742 (2.ª parte) | m0083 e – m0085 d | 9 | 0 | 2 | 2 | 3/6 |
 | 1742 (3.ª parte) | m0086 e – m0088 d | 9 | 0 | 0 | 1 | 0/9 |
+| 1742–1743 | m0089 e – m0091 d | 8 | 4 | 1 | 1 | 7/1 |
 
 ### 1728–1729
 
@@ -124,6 +125,16 @@ Desde 25/07/1742 escreve um novo cura, que assina «Cura Paulo Ant.o Mont…» (
 ### 1742 (m0086–m0088)
 
 As três imagens têm tinta repassada do verso, com manchas sobre nomes; nada se confirma. Volta a pendente Bárbara, filha de António Luís, de Guimarães, e Domingas Gonçalves (lida Domingas Patrícia), com o dia «tres»? «doze»? (m0088-e-02; os avós maternos são os de m0078-e-01). Leituras novas dos pendentes: Manuel, 07/10, batizado pelo padre Manuel Vaz com licença do cura, filho de José Lopes [mancha] e Ana Fernandes (m0086-e-01; lido filho de José Fernandes e Isabel Nunes); Isabel, filha de Manuel Martins «Zebro»? e Isabel Fernandes (m0086-d-01); Domingos, 22/11, filho de Domingos Gonçalves «Lucas»? e Catarina Martins, de Aldeia Velha (m0086-d-02; lido filho de Domingos Fernandes); Francisco, filho de António Nunes e Maria Nabais, com o mês coberto (m0087-e-01); Manuel, filho de Manuel «Joanes»? (margem «Manoel Joaõ»?) e Maria Gonçalves Fortes, em dezembro (m0087-d-01; lido filho de Manuel Fernandes e Maria Rodrigues); Maria, 10/12, filha de Manuel Pires? e Maria Fernandes, da Nave (m0088-e-01); André, filho de José Luís e Brígida Lopes, batizado sem solenidade por necessidade a 03/12 e com os santos óleos no dia seguinte (m0088-d-01; lido 28/12). m0087-d-02 é uma entrada duplicada do inventário: repete m0087-d-01.
+
+### 1742–1743 (m0089–m0091)
+
+Escreve o cura que assina «Cura Paulo Ant.o Mont…»; o padre Manuel Vaz batiza na ausência do cura (26/01/1743) e com licença dele (31/01/1743). As três imagens têm tinta repassada do verso, que aqui só cobre por inteiro um termo.
+
+- Promovidos 4: Manuel (m0089-e-01), 23/12/1742, filho de Manuel Pereira e Maria Fernandes (lida Maria Rodrigues, a 26/12); José (m0089-d-02), 13/01/1743, filho de Manuel Fernandes Calvo e Maria Lourença (lido filho de António Fernandes e Isabel Mendes); Maria (m0090-d-02), 31/01/1743, filha de Baltasar Martins e Maria Nunes (lida Manuel, filho de Guilherme Matos); Águeda (m0091-e-01), 06/02/1743, filha de João Fernandes e Ana Vaz Mocha (lida André, filho de Manuel Fernandes e Ana Vaz Moita).
+- Corrigido: Joaquim (m0089-d-01), 26/12/1742, a mãe é Maria Lourença (corpo e margem «M.a Lour.ca»), não Maria Pires.
+- Despromovido: Manuel (m0090-e-01), 26/01/1743, filho de «Joam Martins Pyn-»…? e Catarina Nunes; o complemento do pai passa de linha sob tinta repassada.
+- Reconfirmados: Pedro (m0090-d-01), 31/01/1743; Paulo (m0091-d-01), 06/02/1743.
+- Ligações anotadas, sem fusão: Domingos Gonçalves Louceiro e Maria João voltam como avós maternos (m0090-d-01, como em m0078-e-01 e m0088-e-02); Gregório de Carvalho e Ana Pereira são avós paternos em m0089-e-01 e maternos em m0083-e-02; os padrinhos de Paulo, António Pais? e Ana Pereira, têm os nomes dos pais de m0083-e-02.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 

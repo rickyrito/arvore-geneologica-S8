@@ -6318,13 +6318,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel, Maria Rodrigues e abertura de vinte e seis de dezembro de 1742; nome/designação paternos muito sobrepostos por tinta transpassada.",
-      "duvidas": [
-        "Resolver nome paterno completo no corpo; não repetir filiação a partir dos padrinhos."
-      ],
-      "leitura_anterior": "Manuel, filho de pai com nome Manuel ou nome a confirmar e Maria Rodrigues. Batismo em 26 de dezembro de 1742 aparentemente. Avós paternos António de Carvalho e Ana Pereira; maternos Francisco Fernandes e Ana Lopes. Padrinhos Manuel Nunes Jorge e sua irmã Maria Alves. Texto sobre a filiação está muito coberto.",
-      "nota_revisao": "20/11/2026: Manuel, Maria Rodrigues e abertura de vinte e seis de dezembro de 1742; nome/designação paternos muito sobrepostos por tinta transpassada."
+      "estado": "confirmado",
+      "leitura_anterior": "Manuel, Maria Rodrigues e abertura de vinte e seis de dezembro de 1742; nome/designação paternos muito sobrepostos por tinta transpassada.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Pereira",
+      "mae": "Maria Fernandes",
+      "data_batismo": "23/12/1742",
+      "excerto": "«Aos vinte e tres dias do Mes de Dezembro de Mil Septe Centos e Coarenta e dois annos baptizei solemnemente e pus os santos oleos a Manoel filho de Manoel Pereira e de sua Mulher Maria Fernandes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. No alto da página, o fim de S8-B2-m0088-d-01 (André): avós paternos Francisco Luís e Maria Nabais; maternos Francisco Lopes e Maria Martins; testemunha João Martins Gaião. Margem «Man.el f.o de Manoel P.ra e de Maria F…». Avós paternos Gregório de Carvalho e Ana Pereira, os maternos de S8-B2-m0083-e-02; maternos Francisco Fernandes e Teresa João, todos do Souto; padrinhos Manuel Nunes Lopes, que assina, e sua irmã Maria M…?. Sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com a mãe Maria Rodrigues e o batismo a 26/12/1742. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0089-d-01",
@@ -6333,18 +6339,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Joaquim, batismo 26/12/1742, filho(a) de Manuel Lourenço e Maria Pires.",
       "duvidas": [],
-      "leitura_anterior": "Joaquim, filho de Manuel Lourenço e Maria Pires, leitura provisória. Batismo em 26 de dezembro de 1742 aparentemente. Avós paternos Domingos Lourenço e Isabel, nome adicional por conferir; maternos Manuel e Isabel Lopes, nomes completos por decifrar. Padrinhos padre Manuel e Ana, representada por procurador, com referência a Manuel Nunes Lopes e Manuel Pires.",
-      "nota_revisao": "20/11/2026: Joaquim, Manuel Lourenço e Maria Pires; abertura de vinte e seis de dezembro de 1742, sob tinta transpassada. Campos essenciais reconferidos em ampliação.",
       "crianca": {
         "nome": "Joaquim",
         "sexo": "M"
       },
       "pai": "Manuel Lourenço",
-      "mae": "Maria Pires",
+      "mae": "Maria Lourença",
       "data_batismo": "26/12/1742",
-      "excerto": "Leitura normalizada dos campos essenciais: Joaquim; pai Manuel Lourenço; mãe Maria Pires; batismo 26/12/1742.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "excerto": "«Aos vinte e seis dias do mes de Dezembro de Mil Septe Centos e Coarenta e dois annos Baptizei solemnemente e pus os santos oleos a Joaquim filho de Manoel Lourenço e sua Mulher Maria Lourença [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Joaquim f.o de Man.el Lour.co e de M.a Lour.ca». Avós paternos Bernardo Lourenço e Isabel Segura?; maternos Manuel Lourenço e Isabel Vaz, todos do Souto; padrinhos o próprio cura, que nomeou Manuel Nunes Lopes «para que em meu Nome tocasse no Baptizado», e Ana Segura, deste lugar; assina Manuel Nunes Lopes. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com a mãe Maria Pires.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0089-d-02",
@@ -6352,13 +6358,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José, António Fernandes e Isabel Mendes; abertura de janeiro com dia e ano atravessados por tinta transpassada; avós e fecho em m0090 esquerda.",
-      "duvidas": [
-        "Resolver dia e ano escritos na abertura; a continuação não repete a data."
-      ],
-      "leitura_anterior": "José, filho de António Fernandes e Isabel Mendes, leitura provisória. Assento começa no fundo de m0089 direita e continua em m0090 esquerda. Data e campos restantes por completar.",
-      "nota_revisao": "20/11/2026: José, António Fernandes e Isabel Mendes; abertura de janeiro com dia e ano atravessados por tinta transpassada; avós e fecho em m0090 esquerda."
+      "estado": "confirmado",
+      "leitura_anterior": "José, António Fernandes e Isabel Mendes; abertura de janeiro com dia e ano atravessados por tinta transpassada; avós e fecho em m0090 esquerda.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Fernandes Calvo",
+      "mae": "Maria Lourença",
+      "data_batismo": "13/01/1743",
+      "excerto": "«Aos treze dias do mes de Janeiro de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente e pus os santos oleos a José filho legitimo de Manoel Fernandes Calvo e de sua Mulher Maria Lourença [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «José f.o de M.el Frz Calvo»; o termo acaba em m0090 esquerda. Avós paternos António Fernandes Calvo e Ana Gonçalves; maternos Domingos Lourenço e Maria Mendes, todos do Souto; padrinhos Manuel Pires, que assina de cruz, e sua irmã Maria Fernandes, da vila do Sabugal. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, filho de António Fernandes e Isabel Mendes. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0090-e-01",
@@ -6366,19 +6378,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "leitura_anterior": "Manuel, filho de João Martins e Catarina Nunes. Data aparentemente 26 de janeiro de 1743. Avós paternos Bartolomeu Martins e Isabel (apelido por conferir).",
-      "nota_revisao": "20/11/2026: Manuel, João Martins e Catarina Nunes; abertura de vinte e seis de janeiro de 1743. Campos essenciais reconferidos em ampliação.",
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "João Martins",
-      "mae": "Catarina Nunes",
-      "data_batismo": "26/01/1743",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai João Martins; mãe Catarina Nunes; batismo 26/01/1743.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "estado": "pendente",
+      "leitura_parcial": "Manuel (margem «Manoel f.o de Joaõ M.rz e Catharina Nunes»). «Aos vinte e Seis dias do Mes de Janeiro de Mil Septe Centos e Coarenta e tres annos» batizou solenemente e pôs os santos óleos «o Padre Manoel Vaz natural deste lugar do Souto em minha abzencia» a Manuel, filho de «Joam Martins Pyn-»…? (o complemento passa de linha sob tinta repassada) e de sua mulher Catarina Nunes; avós paternos Francisco …? e …?; maternos Francisco Martins? e Maria Nunes?, deste lugar; padrinhos Domingos …? e sua mulher Catarina Afonso?; assinam o cura e o padre Manuel Vaz. Tinta repassada do verso em todo o termo. Publicado até 06/12/2026 como confirmado, filho de João Martins e Catarina Nunes, a 26/01/1743.",
+      "leitura_anterior": "Publicado até 06/12/2026 como Manuel, batismo 26/01/1743, filho(a) de João Martins e Catarina Nunes.",
+      "duvidas": [
+        "Complemento do apelido do pai sem leitura segura («Pyn-…»?)."
+      ],
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0090-d-01",
@@ -6387,6 +6393,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Pedro, filho de Manuel Lopes e Ana Gonçalves. Batismo aparentemente em 31 de janeiro de 1743. Avós paternos Manuel Lopes e Benta Lopes; maternos Domingos Gonçalves Lourenço e Maria João, leituras provisórias.",
       "duvidas": [],
       "crianca": {
         "nome": "Pedro",
@@ -6395,10 +6402,9 @@
       "pai": "Manuel de Oliveira",
       "mae": "Ana Gonçalves",
       "data_batismo": "31/01/1743",
-      "leitura_anterior": "Pedro, filho de Manuel Lopes e Ana Gonçalves. Batismo aparentemente em 31 de janeiro de 1743. Avós paternos Manuel Lopes e Benta Lopes; maternos Domingos Gonçalves Lourenço e Maria João, leituras provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Pedro; pai Manuel de Oliveira; mãe Ana Gonçalves; batismo 31/01/1743.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado. Correção da hipótese inicial: pai=Manuel de Oliveira."
+      "excerto": "«Aos trinta e hum dias do Mez de Janeyro de Mil Septe Centos e Coarenta e tres annos baptizou com minha licença o Padre Manoel Vaz deste lugar do Souto, e pos os Santos oleos a Pedro filho de Manoel de Olyveira [...] e de sua Mulher Anna Gonçalves natural deste lugar [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Pedro f.o de Manoel de Olyv.ra e de Anna G.lz». O pai é natural de …? (Ferro?), bispado da Guarda. Avós paternos Manuel de Oliveira e Benta Lopes, do mesmo lugar; maternos Domingos Gonçalves Louceiro, natural de Malhada Sorda, e Maria João, deste lugar, os maternos de S8-B2-m0078-e-01 e S8-B2-m0088-e-02; padrinhos o padre Manuel Vaz e Isabel …?. Sem fusão. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0090-d-02",
@@ -6406,13 +6412,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel e Maria Nunes; filiação paterna aparentemente Guilherme Matos, mas abertura e nome paterno continuam cobertos por tinta transpassada. Continuação m0091 esquerda traz avós e fecho.",
-      "duvidas": [
-        "Reconferir dia e filiação paterna na abertura sobreposta; não promover com base na margem."
-      ],
-      "leitura_anterior": "Manuel, filho de Guilherme Matos e Maria Nunes. Data aparentemente 23 de fevereiro de 1743; continua em m0091 esquerda.",
-      "nota_revisao": "20/11/2026: Manuel e Maria Nunes; filiação paterna aparentemente Guilherme Matos, mas abertura e nome paterno continuam cobertos por tinta transpassada. Continuação m0091 esquerda traz avós e fecho."
+      "estado": "confirmado",
+      "leitura_anterior": "Manuel e Maria Nunes; filiação paterna aparentemente Guilherme Matos, mas abertura e nome paterno continuam cobertos por tinta transpassada. Continuação m0091 esquerda traz avós e fecho.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Baltasar Martins",
+      "mae": "Maria Nunes",
+      "data_batismo": "31/01/1743",
+      "excerto": "«Aos trinta e hum dias do Mes de Janeiro de Mil Septe Centos e Coarenta e tres annos Baptizou solemnemente e pos os santos oleos com minha licença o Padre Manoel Vaz a Maria filha de Baltezar Martins e de sua Mulher Maria Nunes [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Maria f.a de Baltezar M.rz e Maria Nunes»; o termo acaba em m0091 esquerda. Avós paternos «Domingos Nunes digo de Antonio Martins» e Ana Gonçalves; maternos Domingos Nunes e Maria Gonçalves, todos do Souto; padrinhos Domingos Nunes? e sua mulher Ana Nabais; assinam o cura e o padre Manuel Vaz. A emenda «digo» é no avô paterno, fora dos campos essenciais. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com a criança lida Manuel e o pai Guilherme Matos. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0091-e-01",
@@ -6420,13 +6432,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "André, Manuel Fernandes, com referência ao Pinhal como naturalidade, e Ana Vaz Moita; fevereiro de 1743. O numeral do dia está parcialmente coberto.",
-      "duvidas": [
-        "Resolver numeral do dia e conferir que Pinhal é naturalidade, sem o acrescentar como apelido."
-      ],
-      "leitura_anterior": "André, filho de Manuel Fernandes, associado ao Pinhal, e Ana Vaz Moita, deste lugar. Menciona os avós paternos Lourenço Fernandes e Maria (apelido não confirmado) e maternos António Vaz Moita e Catarina Lopes. Data por conferir.",
-      "nota_revisao": "20/11/2026: André, Manuel Fernandes, com referência ao Pinhal como naturalidade, e Ana Vaz Moita; fevereiro de 1743. O numeral do dia está parcialmente coberto."
+      "estado": "confirmado",
+      "leitura_anterior": "André, Manuel Fernandes, com referência ao Pinhal como naturalidade, e Ana Vaz Moita; fevereiro de 1743. O numeral do dia está parcialmente coberto.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Águeda",
+        "sexo": "F"
+      },
+      "pai": "João Fernandes",
+      "mae": "Ana Vaz Mocha",
+      "data_batismo": "06/02/1743",
+      "excerto": "«Aos Seis dias do Mes de Fevereiro de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente e pus os santos oleos a Agueda filha de Joam Fernandes natural de [...] Bispado da Guarda, e de sua Mulher Anna Vaz Mocha deste lugar do Souto [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Agueda f.a de Joaõ Frz e Anna Vaz Mo…» (o fim sob uma mancha). Avós paternos João Fernandes de …? e Maria Vicente, natural de …?; maternos António Vaz Mocho e Catarina Lopes, deste lugar; padrinhos João Esteves, que assina, e sua irmã Maria Esteves. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com a criança lida André, o pai Manuel Fernandes e a mãe Ana Vaz Moita. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0091-d-01",
@@ -6435,6 +6453,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Paulo, filho de António Fernandes e Maria Jorge. Batismo aparentemente em 6 de fevereiro de 1743. Avós e padrinhos parcialmente cobertos por tinta transpassada.",
       "duvidas": [],
       "crianca": {
         "nome": "Paulo",
@@ -6443,10 +6462,9 @@
       "pai": "António Fernandes",
       "mae": "Maria Jorge",
       "data_batismo": "06/02/1743",
-      "leitura_anterior": "Paulo, filho de António Fernandes e Maria Jorge. Batismo aparentemente em 6 de fevereiro de 1743. Avós e padrinhos parcialmente cobertos por tinta transpassada.",
-      "excerto": "Leitura normalizada dos campos essenciais: Paulo; pai António Fernandes; mãe Maria Jorge; batismo 06/02/1743.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos Seis dias do mes de Fevereiro de Mil Septe Centos e Coarenta e tres Baptizei solemnemente e pus os santos oleos a Paulo filho de Antonio Fernandes e de sua Mulher Maria Jorge [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Paulo f.o de Ant.o Frz e Maria Jorge». Avós paternos António Fernandes, natural de Adão?, bispado da Guarda, e Clara Pires; maternos Manuel Nabais e …?, deste lugar; padrinhos António Pais? e sua mulher Ana Pereira (os pais de S8-B2-m0083-e-02 têm os mesmos nomes; sem fusão). Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0092-e-01",
@@ -33170,6 +33188,186 @@
         }
       ],
       "observacoes": "Batismos de 1742, terceira parte (m0086 esquerda, 1 a m0088 direita, 1; 9 entradas do inventário, 8 assentos). Escreve o cura que assina «Cura Paulo Ant.o Mont…»; as três imagens têm tinta repassada do verso, com manchas sobre nomes. O único confirmado anterior deixa de o estar: Bárbara, filha de António Luís e Domingas Gonçalves (lida Domingas Patrícia), com o dia incerto. Os pendentes continuam pendentes, com leituras novas: Manuel, 07/10, filho de José Lopes [mancha] e Ana Fernandes, batizado pelo padre Manuel Vaz com licença (lido filho de José Fernandes e Isabel Nunes); Domingos, 22/11, filho de Domingos Gonçalves «Lucas»? e Catarina Martins, de Aldeia Velha; André, 03/12 (lido 28/12). m0087-d-02 repete m0087-d-01. Seguem-se os batismos de 1742–1743, a partir de m0089 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0089",
+        "m0090",
+        "m0091"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1742–1743 (m0089–m0091): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 4, corrigidos 1, despromovidos 1, reconfirmados 2, pendentes revistos 0, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0089-e-01",
+        "S8-B2-m0089-d-01",
+        "S8-B2-m0089-d-02",
+        "S8-B2-m0090-e-01",
+        "S8-B2-m0090-d-01",
+        "S8-B2-m0090-d-02",
+        "S8-B2-m0091-e-01",
+        "S8-B2-m0091-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0089-e-01",
+        "S8-B2-m0089-d-01",
+        "S8-B2-m0089-d-02",
+        "S8-B2-m0090-e-01",
+        "S8-B2-m0090-d-01",
+        "S8-B2-m0090-d-02",
+        "S8-B2-m0091-e-01",
+        "S8-B2-m0091-d-01"
+      ],
+      "novos_confirmados": [
+        "S8-B2-m0089-e-01",
+        "S8-B2-m0089-d-02",
+        "S8-B2-m0090-d-02",
+        "S8-B2-m0091-e-01"
+      ],
+      "corrigidos": [
+        "S8-B2-m0089-d-01"
+      ],
+      "despromovidos": [
+        "S8-B2-m0090-e-01"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0089-e-01",
+          "imagem": "m0089",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, Maria Rodrigues e abertura de vinte e seis de dezembro de 1742; nome/designação paternos muito sobrepostos por tinta transpassada.",
+          "duvidas": [
+            "Resolver nome paterno completo no corpo; não repetir filiação a partir dos padrinhos."
+          ],
+          "leitura_anterior": "Manuel, filho de pai com nome Manuel ou nome a confirmar e Maria Rodrigues. Batismo em 26 de dezembro de 1742 aparentemente. Avós paternos António de Carvalho e Ana Pereira; maternos Francisco Fernandes e Ana Lopes. Padrinhos Manuel Nunes Jorge e sua irmã Maria Alves. Texto sobre a filiação está muito coberto.",
+          "nota_revisao": "20/11/2026: Manuel, Maria Rodrigues e abertura de vinte e seis de dezembro de 1742; nome/designação paternos muito sobrepostos por tinta transpassada."
+        },
+        {
+          "id": "S8-B2-m0089-d-01",
+          "imagem": "m0089",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Joaquim, filho de Manuel Lourenço e Maria Pires, leitura provisória. Batismo em 26 de dezembro de 1742 aparentemente. Avós paternos Domingos Lourenço e Isabel, nome adicional por conferir; maternos Manuel e Isabel Lopes, nomes completos por decifrar. Padrinhos padre Manuel e Ana, representada por procurador, com referência a Manuel Nunes Lopes e Manuel Pires.",
+          "nota_revisao": "20/11/2026: Joaquim, Manuel Lourenço e Maria Pires; abertura de vinte e seis de dezembro de 1742, sob tinta transpassada. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Joaquim",
+            "sexo": "M"
+          },
+          "pai": "Manuel Lourenço",
+          "mae": "Maria Pires",
+          "data_batismo": "26/12/1742",
+          "excerto": "Leitura normalizada dos campos essenciais: Joaquim; pai Manuel Lourenço; mãe Maria Pires; batismo 26/12/1742.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0089-d-02",
+          "imagem": "m0089",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, António Fernandes e Isabel Mendes; abertura de janeiro com dia e ano atravessados por tinta transpassada; avós e fecho em m0090 esquerda.",
+          "duvidas": [
+            "Resolver dia e ano escritos na abertura; a continuação não repete a data."
+          ],
+          "leitura_anterior": "José, filho de António Fernandes e Isabel Mendes, leitura provisória. Assento começa no fundo de m0089 direita e continua em m0090 esquerda. Data e campos restantes por completar.",
+          "nota_revisao": "20/11/2026: José, António Fernandes e Isabel Mendes; abertura de janeiro com dia e ano atravessados por tinta transpassada; avós e fecho em m0090 esquerda."
+        },
+        {
+          "id": "S8-B2-m0090-e-01",
+          "imagem": "m0090",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Manuel, filho de João Martins e Catarina Nunes. Data aparentemente 26 de janeiro de 1743. Avós paternos Bartolomeu Martins e Isabel (apelido por conferir).",
+          "nota_revisao": "20/11/2026: Manuel, João Martins e Catarina Nunes; abertura de vinte e seis de janeiro de 1743. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "João Martins",
+          "mae": "Catarina Nunes",
+          "data_batismo": "26/01/1743",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai João Martins; mãe Catarina Nunes; batismo 26/01/1743.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0090-d-01",
+          "imagem": "m0090",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Pedro",
+            "sexo": "M"
+          },
+          "pai": "Manuel de Oliveira",
+          "mae": "Ana Gonçalves",
+          "data_batismo": "31/01/1743",
+          "leitura_anterior": "Pedro, filho de Manuel Lopes e Ana Gonçalves. Batismo aparentemente em 31 de janeiro de 1743. Avós paternos Manuel Lopes e Benta Lopes; maternos Domingos Gonçalves Lourenço e Maria João, leituras provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Pedro; pai Manuel de Oliveira; mãe Ana Gonçalves; batismo 31/01/1743.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado. Correção da hipótese inicial: pai=Manuel de Oliveira."
+        },
+        {
+          "id": "S8-B2-m0090-d-02",
+          "imagem": "m0090",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel e Maria Nunes; filiação paterna aparentemente Guilherme Matos, mas abertura e nome paterno continuam cobertos por tinta transpassada. Continuação m0091 esquerda traz avós e fecho.",
+          "duvidas": [
+            "Reconferir dia e filiação paterna na abertura sobreposta; não promover com base na margem."
+          ],
+          "leitura_anterior": "Manuel, filho de Guilherme Matos e Maria Nunes. Data aparentemente 23 de fevereiro de 1743; continua em m0091 esquerda.",
+          "nota_revisao": "20/11/2026: Manuel e Maria Nunes; filiação paterna aparentemente Guilherme Matos, mas abertura e nome paterno continuam cobertos por tinta transpassada. Continuação m0091 esquerda traz avós e fecho."
+        },
+        {
+          "id": "S8-B2-m0091-e-01",
+          "imagem": "m0091",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "André, Manuel Fernandes, com referência ao Pinhal como naturalidade, e Ana Vaz Moita; fevereiro de 1743. O numeral do dia está parcialmente coberto.",
+          "duvidas": [
+            "Resolver numeral do dia e conferir que Pinhal é naturalidade, sem o acrescentar como apelido."
+          ],
+          "leitura_anterior": "André, filho de Manuel Fernandes, associado ao Pinhal, e Ana Vaz Moita, deste lugar. Menciona os avós paternos Lourenço Fernandes e Maria (apelido não confirmado) e maternos António Vaz Moita e Catarina Lopes. Data por conferir.",
+          "nota_revisao": "20/11/2026: André, Manuel Fernandes, com referência ao Pinhal como naturalidade, e Ana Vaz Moita; fevereiro de 1743. O numeral do dia está parcialmente coberto."
+        },
+        {
+          "id": "S8-B2-m0091-d-01",
+          "imagem": "m0091",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Paulo",
+            "sexo": "M"
+          },
+          "pai": "António Fernandes",
+          "mae": "Maria Jorge",
+          "data_batismo": "06/02/1743",
+          "leitura_anterior": "Paulo, filho de António Fernandes e Maria Jorge. Batismo aparentemente em 6 de fevereiro de 1743. Avós e padrinhos parcialmente cobertos por tinta transpassada.",
+          "excerto": "Leitura normalizada dos campos essenciais: Paulo; pai António Fernandes; mãe Maria Jorge; batismo 06/02/1743.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        }
+      ],
+      "observacoes": "Batismos de 1742–1743 (m0089 esquerda, 1 a m0091 direita, 1; 8 assentos). Escreve o cura que assina «Cura Paulo Ant.o Mont…»; o padre Manuel Vaz batiza na ausência do cura (26/01/1743) e com licença dele (31/01/1743); as três imagens têm tinta repassada do verso. Dos 4 confirmados anteriores, 2 foram reconfirmados (Pedro, 31/01; Paulo, 06/02), 1 corrigido (Joaquim, 26/12/1742, filho de Manuel Lourenço e Maria Lourença, lida Maria Pires) e 1 deixa de estar confirmado (Manuel, 26/01/1743, filho de João Martins «Pyn-…»?, com o complemento sem leitura segura). Promovidos 4: Manuel, 23/12/1742, filho de Manuel Pereira e Maria Fernandes (lida Maria Rodrigues, a 26/12); José, 13/01/1743, filho de Manuel Fernandes Calvo e Maria Lourença (lido filho de António Fernandes e Isabel Mendes); Maria, 31/01/1743, filha de Baltasar Martins e Maria Nunes (lida Manuel, filho de Guilherme Matos); Águeda, 06/02/1743, filha de João Fernandes e Ana Vaz Mocha (lida André, filho de Manuel Fernandes e Ana Vaz Moita). Seguem-se os batismos de 1743, a partir de m0092 esquerda, 1."
     }
   ]
 }
