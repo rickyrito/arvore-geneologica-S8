@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **290 confirmadas e 163 pendentes**.
+O B3 tem 453 entradas: **288 confirmadas e 165 pendentes**.
 
-**Retomar em m0080 esquerda (próximo lote: m0080–m0082).** O alto de m0080 esquerda é o fim de José, filho de Francisco Bernardo (m0079-d-02); o primeiro termo novo começa depois dessa assinatura. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data.
+**Retomar em m0083 esquerda (próximo lote: m0083–m0085).** O alto de m0083 esquerda é o fim da criança de m0082-d-02 (Maria no corpo, Ana na margem), filha de António Luís e Luzia Martins; o primeiro termo novo começa depois dessa assinatura (8 de junho de 1796). A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -40,6 +40,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1793–1795 | m0071 e – m0073 d | 8 | 0 | 5 | 2 | 5/3 |
 | 1795 | m0074 e – m0076 d | 10 | 1 | 4 | 4 | 5/5 |
 | 1795 | m0077 e – m0079 d (e m0074-e-01) | 11 + 1 | 2 | 6 | 0 | 12/0 |
+| 1795–1796 | m0080 e – m0082 d | 10 | 1 | 6 | 3 | 7/3 |
 
 ### 1786 (m0002–m0004)
 
@@ -751,6 +752,29 @@ São promovidos 2:
 
 - Isabel (m0077-d-02), filha de Manuel Martins Nunes e Maria Gonçalves Balona, 20/09/1795; os pais do José de m0062-e-02 (sem fusão).
 - José (m0074-e-01), filho de António Garcia («Guarlia») e Maria Nunes, 26/02/1795, despromovido no lote anterior pelo apelido do pai.
+
+### 1795–1796 (m0080–m0082)
+
+10 assentos, de m0080 esquerda, 1 a m0082 direita, 2, da letra do cura Alexandre Francisco Rodrigues. Pedro Garcia («Pedro guarlia», «P.o Guarlia» na margem) e Luísa de Oliveira, padrinhos em m0079-e-01, m0080-e-02 e m0081-d-01, são os pais de m0082-d-01. Em m0081-d-02 batizou, com licença, o padre José Lopes, do lugar das Naves; a margem desse assento está no alto de m0082 esquerda, onde o termo continua.
+
+São corrigidos 6:
+
+- Teresa (m0080-e-01), filha de Manuel Dias e Maria Lopes, 29/11/1795; não Vicenta. O ano completa-se na margem, com chamada.
+- José (m0080-e-02), filho de José Gomes e Maria de Oliveira, 02/12/1795 («dos»); não 06/12 nem Maria Gonçalves de Oliveira.
+- Ana (m0080-d-01), filha de Manuel de Oliveira e Ana Robalo («Roballa»), 23/12/1795; não Manuel Monteiro e Ângela Gonçalves.
+- Luísa (m0081-d-01), filha de Manuel Jorge e Maria Antónia, 28/02/1796; não Maria Alves nem 25/02.
+- Maria (m0081-d-02), filha de João Luís e Isabel Gonçalves, 11/04/1796; não António Luís.
+- Ana (m0082-d-01), filha de Pedro Garcia e Luísa de Oliveira, 26/05/1796; não António Pires Quaresma. Cruzes na margem, sem data.
+
+É promovido 1:
+
+- Manuel (m0081-e-01), filho de Manuel Lourenço (complemento «Lagrado»? de fora, também no avô paterno) e Bárbara Martins, 15/01/1796 («quinle»); não Manuel «Leijão»? e Luísa Martins, 11/01. Os padrinhos, Domingos Nunes e Catarina Garcia, são os pais de m0079-e-01.
+
+São despromovidos 3:
+
+- Domingos (m0081-e-02), filho de Manuel de «Oyra»? (Oliveira?; a margem parece dizer «Lopes de […]») e Maria Martins, 24/02/1796; não Manuel Gonçalves nem 28/02. O avô paterno é Francisco Lopes.
+- Bernardo (m0082-e-01), filho de João («Joaõ» no corpo, emendado com borrão na margem) Robalo e Maria Gonçalves, 11/04/1796; não Manuel, filho de José Robalo. O avô paterno é José Robalo, e a avó, emendada duas vezes («digo»), parece Ana Mendes, como em m0074-d-02; não se exclui que o pai seja José.
+- Maria no corpo, Ana na margem (m0082-d-02), filha de António Luís e Luzia («Lulia») Martins, natural de Quadrazais, 26/05/1796 por «No mesmo dia acima»; não Maria Martins.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
