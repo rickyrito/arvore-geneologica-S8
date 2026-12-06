@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
+O B2 tem 930 entradas: **591 confirmadas e 339 pendentes**.
 
-**Retomar nos batismos de 1754, a partir de m0201 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1754, a partir de m0204 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -73,6 +73,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1753 | m0192 e – m0194 d | 13 | 1 | 3 | 0 | 10/3 |
 | 1753–1754 | m0195 e – m0197 d | 13 | 0 | 5 | 1 | 11/2 |
 | 1754 | m0198 e – m0200 d | 13 | 0 | 8 | 0 | 12/1 |
+| 1754 | m0201 e – m0203 d | 12 | 0 | 0 | 3 | 9/3 |
 
 ### 1728–1729
 
@@ -677,12 +678,34 @@ São corrigidos 8:
 - Adrião (m0198-e-02, 01/03/1754) é filho de Manuel Fernandes, natural dos Fóios, e Maria Fernandes; não Manuel Gonçalves Torceiro.
 - Lázaro (m0198-d-01, 07/04/1754) é filho de Manuel Gonçalves Balão e Ana Nabais: o cura escreve «Bolaõ», com o «a» que parece «o», e «Ba-/laõ» no padrinho de m0199-e-02; normaliza-se como os outros filhos do casal (m0155-e-01, m0190-d-02).
 - José (m0199-e-01, 22/04/1754) é filho de Manuel Gracia de Carvalho e Ana Nunes; não Garcia.
-- m0199-e-03 (22/04/1754, por remissão a m0199-e-01, através de m0199-e-02) é Maria dos Prazeres, filha de Domingos Gonçalves Lucas e Maria Martins; não Maria Ignácia.
+- m0199-e-03 (22/04/1754, por remissão a m0199-e-01, através de m0199-e-02) é Maria dos Prazeres, filha de Domingos Gonçalves Lucas e Maria Martins; não Maria Ignácia. Volta a pendente no lote seguinte, porque o «mesmo dia» remete para um termo pendente.
 - José (m0200-e-01), filho de Manuel Gomes e Mariana Martins, é de 09/08/1754 («nove»); não 12.
 - João (m0200-e-03), filho de José Lourenço e Ana Lopes, é de 27/08/1754: o laço do «d» de «dias» sobrepõe-se ao fim de «sete»; não 26.
 - Ângela (m0200-d-01), filha de José Nunes e Maria Afonso, é de 17/09/1754: «dezasete» numa palavra, letra a letra como em m0189-e-02; não 7.
 
 Continua pendente Isabel (m0199-e-02, 22/04/1754, «no mesmo dia»), filha de Manuel Martins «Raimomoco»? e Isabel Martins: o complemento do pai lê-se de forma diferente no corpo e na margem e não tem leitura segura.
+
+### 1754 (m0201–m0203)
+
+12 assentos, de m0201 esquerda, 1 a m0203 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. As páginas m0202 e m0203 estão rasgadas no alto.
+
+Dos 12 confirmados anteriores, 9 ficam reconfirmados:
+
+- Luísa (m0201-e-01), filha de Baltasar Martins e Maria Nunes, 22/09/1754, por remissão a m0200-d-02.
+- Maria (m0202-e-01), filha de Gonçalo Martins e Maria Lopes, 12/10/1754 («doze»). A palavra emendada no alto da margem («Ro…aria»?) repete-se no canto de m0203 esquerda e não é o nome da criança; o corpo diz «Maria».
+- Vitória (m0202-e-02), filha de José Luís e Brízida Martins, 13/10/1754 («filla de»).
+- Catarina (m0202-d-01), filha de João Peres e Catarina Sanches, de «Tornovillo»?, bispado de Coria, 27/10/1754; padrinhos Sebastião Lopes e Maria Amara.
+- Caetano José (m0202-d-02), filho de António Antunes e Maria Alves («Alvres»), 29/10/1754; Doroteia Maria (m0203-e-01), filha de Manuel Pires e Maria Martins, do «mesmo dia».
+- José Inácio (m0203-e-02), filho de Domingos Jorge e Guiomar Nunes, 31/10/1754, batizado com licença do cura pelo padre Luís Tavares, reitor da Nave.
+- Manuel (m0203-d-01), filho de Domingos Fernandes Claro e Maria Martins, 15/11/1754; os avós paternos são os de m0201-d-02, com o pai Francisco Fernandes Claro; sem fusão.
+- Manuel (m0203-d-02), filho de Manuel Lourenço Logrado e Ana Fernandes, 23/11/1754.
+
+São despromovidos 3:
+
+- Paulo (m0201-e-02, 01/10/1754), filho de João Fernandes «Ruelo»? e Bárbara Fernandes: o complemento do pai não começa pelo «D» de «Domingos» (não é Duelo); a inicial parece o «R» de «Rodrigues» (m0200-d-01), mas o resto da palavra não é seguro e o apelido não aparece noutro termo.
+- Francisco (m0201-d-01), filho de Manuel Pereira e Helena («Elena») Fernandes, e Maria (m0201-d-02), filha de Francisco Fernandes Claro e Maria Martins: o «mesmo dia» remete, direta ou indiretamente, para Paulo, pendente.
+
+Volta também a pendente Maria dos Prazeres (m0199-e-03), corrigida e confirmada no lote anterior: o «mesmo dia» remete para m0199-e-02, pendente pelo complemento do pai. Os precedentes deste livro (m0131-d-01, m0175-e-02, m0176-d-01, m0177-e-01) não confirmam a data por remissão a um termo pendente, mesmo que este remeta, por sua vez, para um termo confirmado.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
