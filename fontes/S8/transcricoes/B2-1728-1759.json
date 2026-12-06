@@ -6597,12 +6597,13 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "José, filho de Mónica solteira, com ascendência materna adicional; abertura aparentemente de 19/05/1743. A ampliação admite a fórmula batizei solenemente e pus os santos óleos, divergindo da classificação inicial como apenas óleos após batismo anterior.",
+      "leitura_parcial": "José (margem «José f.o de Monica solt.ra»). No alto da página, o fim de S8-B2-m0094-d-02, coberto por tinta repassada; assina Diogo Gonçalves. «Aos dezasseis? dias do Mez de Abril de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente e pus os Santos oleos a José filho de Monica solteira Escrava de Manoel Robalo Capitam Mor de …?, pay incognito»; avós maternos Francisco, natural de Angola, e Catarina, natural do Rio de Janeiro; «Nam vai este assento com mais individuaçam, porque a mesma May Monica nem outra qualquer pessoa o sabe»; padrinhos o capitão João Martins Gaião, que assina, e sua mulher Maria Fernandes. Publicado até 06/12/2026 como pendente, com o batismo a 19/05/1743.",
+      "leitura_anterior": "José, filho de Mónica solteira, com ascendência materna adicional; abertura aparentemente de 19/05/1743. A ampliação admite a fórmula batizei solenemente e pus os santos óleos, divergindo da classificação inicial como apenas óleos após batismo anterior.",
       "duvidas": [
-        "Resolver fórmula sacramental no trecho sobreposto, nome materno integral e papel da mulher mencionada; conservar divergência sobre batismo/óleos, sem inferir pai."
+        "Pai incógnito.",
+        "Numeral do dia sob tinta repassada (dezasseis?)."
       ],
-      "leitura_anterior": "José, filho de Mónica, solteira. Administração dos santos óleos aparentemente em 19 de maio de 1743; há referência a batismo anterior, administrado por uma mulher. Identificação da mãe e dos ascendentes ilegível em parte.",
-      "nota_revisao": "20/11/2026: José, filho de Mónica solteira, com ascendência materna adicional; abertura aparentemente de 19/05/1743. A ampliação admite a fórmula batizei solenemente e pus os santos óleos, divergindo da classificação inicial como apenas óleos após batismo anterior."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0095-d-01",
@@ -6610,13 +6611,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José, António Martins e Maria Martins, com indicação de Amarel junto à filiação; seis de junho de 1743.",
-      "duvidas": [
-        "Conferir se Amarel é naturalidade ou designação pessoal; não acrescentar automaticamente ao nome."
-      ],
-      "leitura_anterior": "José, filho de António (nome completo por conferir, aparentemente Martins e referência a Amarel) e Maria Martins, associada a Amarel. Batismo em 6 de junho de 1743, leitura inicial. Avós paternos António Martins e Maria Nabais; maternos Manuel Nunes e Maria Martins, provisórios. Padrinhos Domingos de Carvalho e Ana Nunes.",
-      "nota_revisao": "20/11/2026: José, António Martins e Maria Martins, com indicação de Amarel junto à filiação; seis de junho de 1743."
+      "estado": "confirmado",
+      "leitura_anterior": "José, António Martins e Maria Martins, com indicação de Amarel junto à filiação; seis de junho de 1743.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "António Martins",
+      "mae": "Maria Martins de Amaral",
+      "data_batismo": "06/06/1743",
+      "excerto": "«Aos Seis dias do Mez de Junho de Mil Septe Centos e Coarenta e tres annos baptizei solemnemente e pus os santos oleos a José filho de Antonio Martins, e de sua Mulher Maria Martins de Amaral [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «José f.o de Ant.o M.rz e M.a M.rz de Amaral». Avós paternos António Martins e Maria Nabais; maternos Manuel Nunes e Maria Martins de Amaral, todos do Souto; padrinhos Domingos de Carvalho, que assina, e sua mulher Ana Nunes («e por verdade foram padrinhos digo e por verdade fiz este termo»). Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 como pendente, com o complemento da mãe por confirmar. Promovido.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0095-d-02",
@@ -6625,18 +6632,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Joaquina, batismo 14/07/1743, filho(a) de Manuel Rodrigues Patrício e Isabel Martins.",
       "duvidas": [],
-      "leitura_anterior": "Joaquina, filha de Manuel Rodrigues Patrício e Isabel Martins, leitura inicial. Batismo aparentemente em 14 de julho de 1743. Continua em m0096 esquerda.",
-      "nota_revisao": "20/11/2026: Joaquina, Manuel Rodrigues Patrício e Isabel Martins; catorze de julho de 1743, com continuação de filiação e avós em m0096 esquerda. Campos essenciais reconferidos em ampliação.",
       "crianca": {
         "nome": "Joaquina",
         "sexo": "F"
       },
-      "pai": "Manuel Rodrigues Patrício",
+      "pai": "Manuel Rodrigues",
       "mae": "Isabel Martins",
       "data_batismo": "14/07/1743",
-      "excerto": "Leitura normalizada dos campos essenciais: Joaquina; pai Manuel Rodrigues Patrício; mãe Isabel Martins; batismo 14/07/1743.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "excerto": "«Aos quatorze dias do Mes de Julho de Mil Septe Centos e Coarenta e tres annos baptizei solemnemente, e pus os Santos oleos nesta Igreja Matriz de Nossa Senhora da Conceiçam do lugar do Souto a Joaquina filha de Manoel Rodrigues natural do lugar do [...] Bispado da Guarda, e de sua Mulher Izabel Martins [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Margem «Joaquina f.a de Man.el Roiz e sua m.er Izabel M.rz». O pai é natural do Peixeiro?; o termo acaba em m0096 esquerda, onde a tinta repassada cobre quase tudo: a mãe é natural de …?; avós paternos António Rodrigues …?, natural de …?, bispado de Coimbra?, e Maria Martins, natural do Peixeiro?; maternos António Martins? e Domingas Lourença?, natural de …?, bispado de Lamego; padrinhos o padre Manuel Vaz, que assina, e Maria Martins …?. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Manuel Rodrigues Patrício: o corpo não dá «Patrício».",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0096-e-01",
@@ -6645,18 +6652,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como João, batismo 29/08/1743, filho(a) de Manuel Gonçalves Cunca e Maria Gonçalves.",
       "duvidas": [],
       "crianca": {
         "nome": "João",
         "sexo": "M"
       },
-      "pai": "Manuel Gonçalves Cunca",
+      "pai": "Manuel Gonçalves Correia",
       "mae": "Maria Gonçalves",
       "data_batismo": "29/08/1743",
-      "leitura_anterior": "João, filho de Manuel Gonçalves Cunca e Maria Gonçalves. Batismo aparentemente em 29 de agosto de 1743. Avós paternos Francisco Gonçalves e Maria Gonçalves, do primeiro matrimónio; maternos Domingos Gonçalves de Matos e Maria Gonçalves. Continua à direita.",
-      "excerto": "Leitura normalizada dos campos essenciais: João; pai Manuel Gonçalves Cunca; mãe Maria Gonçalves; batismo 29/08/1743.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos vinte e Nove dias do Mes de Agosto de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente, e pus os santos oleos a Joam filho legitimo de Manoel Gonçalves Correa e de sua Mulher Maria Gonçalves [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Tinta repassada do verso, sem cobrir os campos essenciais. Margem «Joaõ f.o de Man.el G.lz Correa, e M.a G.lz»; o termo acaba em m0096 direita. Avós paternos Francisco Gonçalves e Maria Gonçalves Correia, «do primeiro Matrimonio»; maternos Domingos Gonçalves de Mato e Maria Gonçalves, todos do Souto, bispado de Lamego; padrinhos Domingos Gonçalves de Mato, que assina, e sua filha Cristina, solteira. Os avós maternos são os de S8-B2-m0097-e-02; sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o pai Manuel Gonçalves Cunca.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0096-d-01",
@@ -6665,6 +6672,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Manuel, filho de Domingos Martins Manso e Maria Afonso. Batismo em 6 de setembro de 1743, leitura inicial. Avós paternos Francisco Martins Manso e Isabel Claro; maternos João Afonso, de Aldeia Velha, e Maria Lopes. Padrinhos António Lopes Cabral e Ana Fernandes.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -6673,10 +6681,9 @@
       "pai": "Domingos Martins Manso",
       "mae": "Maria Afonso",
       "data_batismo": "06/09/1743",
-      "leitura_anterior": "Manuel, filho de Domingos Martins Manso e Maria Afonso. Batismo em 6 de setembro de 1743, leitura inicial. Avós paternos Francisco Martins Manso e Isabel Claro; maternos João Afonso, de Aldeia Velha, e Maria Lopes. Padrinhos António Lopes Cabral e Ana Fernandes.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Domingos Martins Manso; mãe Maria Afonso; batismo 06/09/1743.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
-      "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+      "excerto": "«Aos Seis dias do Mes de Septembro de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente e pus os Santos oleos, Nesta Igreja Matriz de Nossa Senhora da Conceiçam do lugar do Souto, a Manoel filho de Domingos Martins Manço, e de sua Mulher Maria Affonço [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Margem «Man.el f.o de Dom.os M.rz Manço, e de sua m.er M.a Affonço». Avós paternos Francisco Martins Manso e Isabel Jorge; maternos João Afonso, natural de Aldeia Velha, e Maria Lopes, deste lugar; padrinhos Inácio? Lopes Rebelo, que assina, e sua mulher Ana Fernandes. Os pais e os avós paternos são os de S8-B2-m0083-d-01 (Domingos, pendente), onde a avó materna é Maria Martins; sem fusão. Avós e padrinhos não criam ligações genealógicas.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0097-e-01",
@@ -6685,12 +6692,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Ana, Domingos Lombo e Maria Gonçalves com designação Maral/Amaral ainda insegura; doze de setembro de 1743.",
+      "leitura_parcial": "Ana (margem «Anna f.a de Dom.os Joaõ e M.a Manea?»). «Aos onze dias do Mes de Septembro de Mil Septe Centos e Coarenta e tres annos Baptizei solemnemente, e pus os santos oleos a Anna filha legitima de Domingos Joam e Maria Gonçalves» «Manta»?; avós paternos Domingos João e Maria Lourença (os de S8-B2-m0087-d-01); maternos Domingos Gonçalves e Maria «Manea»?, naturais do Souto; padrinhos Manuel de Carvalho, que assina, e sua mulher Maria João (os pais de S8-B2-m0092-d-02). Publicado até 06/12/2026 como pendente, com o pai Domingos Lombo, o complemento Maral/Amaral e o batismo a 12/09/1743.",
+      "leitura_anterior": "Ana, Domingos Lombo e Maria Gonçalves com designação Maral/Amaral ainda insegura; doze de setembro de 1743.",
       "duvidas": [
-        "Resolver grafia da designação materna adicional, sem completar por semelhança."
+        "Complemento do apelido da mãe sem leitura segura («Manta»? «Mança»?)."
       ],
-      "leitura_anterior": "Ana, filha de Domingos Lombo e Maria Gonçalves, com outro elemento aparentemente Maral, por conferir. Batismo em 12 de setembro de 1743, leitura inicial. Avós paternos Domingos Lombo e Maria Lourença; maternos Domingos Gonçalves e Micaela Nunes, provisórios. Padrinhos Manuel de Carvalho e Maria Coito, provisório.",
-      "nota_revisao": "20/11/2026: Ana, Domingos Lombo e Maria Gonçalves com designação Maral/Amaral ainda insegura; doze de setembro de 1743."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0097-e-02",
@@ -6699,18 +6706,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 06/12/2026 como Ana, batismo 13/09/1743, filho(a) de António Gonçalves Ambrósio e Maria Gonçalves.",
       "duvidas": [],
-      "leitura_anterior": "Ana, filha de António Gonçalves Ambrósio e Maria Gonçalves. Batismo aparentemente em 13 de setembro de 1743. Avós paternos Domingos Gonçalves e Beatriz Martins; maternos Domingos Gonçalves de Matos e Maria Gonçalves. Padrinhos Manuel Gonçalves de Matos e Catarina Rodrigues, leituras provisórias. Continua à direita.",
-      "nota_revisao": "20/11/2026: Ana, António Gonçalves Ambrósio e Maria Gonçalves; treze de setembro de 1743, avós e fecho no topo de m0097 direita. Campos essenciais reconferidos em ampliação.",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "António Gonçalves Ambrósio",
       "mae": "Maria Gonçalves",
-      "data_batismo": "13/09/1743",
-      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai António Gonçalves Ambrósio; mãe Maria Gonçalves; batismo 13/09/1743.",
-      "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+      "data_batismo": "12/09/1743",
+      "excerto": "«Aos doze dias do Mez de Setembro de Mil Sete Centos e Coarenta e tres annos Baptizei solemnemente e pus os santos oleos a Anna, filha de Antonio Gonçalves Ambrozio, e de sua Mulher Maria Gonçalves [...]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «Cura Paulo Ant.o Mont…» (apelido abreviado, sem leitura segura). Margem «Anna f.a de Ant.o G.lz Ambrozio e de M.a G.lz»; o termo acaba em m0097 direita. Avós paternos Domingos Gonçalves e Beatriz Martins; maternos Domingos Gonçalves de Mato e Maria Gonçalves, os de S8-B2-m0096-e-01, todos do Souto; padrinhos Manuel Gonçalves de Mato, que assina, e sua mulher Catarina Lourença?. Sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 06/12/2026 com o batismo a 13/09/1743.",
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B2-m0097-d-01",
@@ -6719,12 +6726,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Paula, Marcos Fernandes e Isabel Fernandes; vinte e cinco de setembro de 1743 pus os santos óleos, por ser batizada em casa por António Pereira, examinado pelo cura.",
+      "leitura_parcial": "Paula (margem «Paula f.a de Marcos Frz e de Izabel Frz»). «Aos vinte e Sinco dias do mez de Setembro de Mil Septe Centos e Coarenta e tres pus os santos oleos a Paula que foi Baptizada em Caza por haver Necessidade de Antonio Pereira, o qual examinei e achei por tudo o Necessario para fazer o Sacramento», filha legítima de Marcos Fernandes e de sua mulher Isabel Fernandes, natural de Vale de Prazeres?, bispado da Guarda; avós paternos Marcos Fernandes e Catarina Rodrigues, do Souto; maternos Marcos Fernandes e Isabel Fernandes, do mesmo lugar; «Nam teve padrinhos»; assina António Pereira?. Publicado até 06/12/2026 como pendente, com a mesma leitura.",
+      "leitura_anterior": "Paula, Marcos Fernandes e Isabel Fernandes; vinte e cinco de setembro de 1743 pus os santos óleos, por ser batizada em casa por António Pereira, examinado pelo cura.",
       "duvidas": [
-        "Falta data explícita do batismo particular; a abertura data os santos óleos."
+        "Santos óleos depois de batismo em casa, sem a data deste."
       ],
-      "leitura_anterior": "Paula, filha de Marcos Fernandes e Isabel Fernandes. Santos óleos em 25 de setembro de 1743; já batizada em casa por António Pereira. O sacerdote declara ter examinado o batizante e julgado válido o batismo. Avós paternos Marcos Fernandes e Catarina Rodrigues; maternos Marcos Fernandes e Isabel Fernandes, provisórios.",
-      "nota_revisao": "20/11/2026: Paula, Marcos Fernandes e Isabel Fernandes; vinte e cinco de setembro de 1743 pus os santos óleos, por ser batizada em casa por António Pereira, examinado pelo cura."
+      "nota_revisao": "06/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B2-m0098-e-01",
@@ -33534,6 +33541,183 @@
         }
       ],
       "observacoes": "Batismos de 1743 (m0092 esquerda, 1 a m0094 direita, 2; 8 assentos). Escreve o cura que assina «Cura Paulo Ant.o Mont…»; Teresa é batizada com licença pelo padre Francisco Nabais e Miguel por outro padre, noutro punho; as três imagens têm tinta repassada do verso. Dos 5 confirmados anteriores, 2 foram corrigidos (Antónia, 21/02, lida Ana Maria; Miguel, 31/03, lido 29/03) e 3 deixam de estar confirmados: Manuel, 09/03, filho de Manuel Martins «perdido» e de uma mãe sem leitura segura (lido 11/03, filho de Manuel Martins Pedrado e Clara Fernandes); Teresa, filha de Domingos Jorge e Maria Gonçalves, com o dia sob tinta repassada (lida Maria, filha de Maria Pereira, a 27/03); Mariana, 03/04, filha de António Martins e de uma mãe sob uma mancha (lida Manuel, filho de Estêvão Martins e Lúcia Pires, a 08/04). Os 3 pendentes continuam pendentes, com leituras novas: Isabel e Maria, com os santos óleos a 21/02 depois de batismo em casa (lidos 29/03 e 01/04); Eustáquia, santos óleos em junho depois de batismo em casa. Seguem-se os batismos de 1743, a partir de m0095 esquerda, 1."
+    },
+    {
+      "data": "2026-12-06",
+      "imagens": [
+        "m0095",
+        "m0096",
+        "m0097"
+      ],
+      "metodo": "Revisão dirigida dos batismos de batismos de 1743 (m0095–m0097): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos do ano, confirmados e pendentes. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; santos óleos de batismo de necessidade sem data, nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 1, corrigidos 3, despromovidos 0, reconfirmados 1, pendentes revistos 3, notas ajustadas 0.",
+      "assentos_revistos": [
+        "S8-B2-m0095-e-01",
+        "S8-B2-m0095-d-01",
+        "S8-B2-m0095-d-02",
+        "S8-B2-m0096-e-01",
+        "S8-B2-m0096-d-01",
+        "S8-B2-m0097-e-01",
+        "S8-B2-m0097-e-02",
+        "S8-B2-m0097-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B2-m0095-e-01",
+        "S8-B2-m0095-d-01",
+        "S8-B2-m0095-d-02",
+        "S8-B2-m0096-e-01",
+        "S8-B2-m0096-d-01",
+        "S8-B2-m0097-e-01",
+        "S8-B2-m0097-e-02",
+        "S8-B2-m0097-d-01"
+      ],
+      "novos_confirmados": [
+        "S8-B2-m0095-d-01"
+      ],
+      "corrigidos": [
+        "S8-B2-m0095-d-02",
+        "S8-B2-m0096-e-01",
+        "S8-B2-m0097-e-02"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B2-m0095-e-01",
+          "imagem": "m0095",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, filho de Mónica solteira, com ascendência materna adicional; abertura aparentemente de 19/05/1743. A ampliação admite a fórmula batizei solenemente e pus os santos óleos, divergindo da classificação inicial como apenas óleos após batismo anterior.",
+          "duvidas": [
+            "Resolver fórmula sacramental no trecho sobreposto, nome materno integral e papel da mulher mencionada; conservar divergência sobre batismo/óleos, sem inferir pai."
+          ],
+          "leitura_anterior": "José, filho de Mónica, solteira. Administração dos santos óleos aparentemente em 19 de maio de 1743; há referência a batismo anterior, administrado por uma mulher. Identificação da mãe e dos ascendentes ilegível em parte.",
+          "nota_revisao": "20/11/2026: José, filho de Mónica solteira, com ascendência materna adicional; abertura aparentemente de 19/05/1743. A ampliação admite a fórmula batizei solenemente e pus os santos óleos, divergindo da classificação inicial como apenas óleos após batismo anterior."
+        },
+        {
+          "id": "S8-B2-m0095-d-01",
+          "imagem": "m0095",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, António Martins e Maria Martins, com indicação de Amarel junto à filiação; seis de junho de 1743.",
+          "duvidas": [
+            "Conferir se Amarel é naturalidade ou designação pessoal; não acrescentar automaticamente ao nome."
+          ],
+          "leitura_anterior": "José, filho de António (nome completo por conferir, aparentemente Martins e referência a Amarel) e Maria Martins, associada a Amarel. Batismo em 6 de junho de 1743, leitura inicial. Avós paternos António Martins e Maria Nabais; maternos Manuel Nunes e Maria Martins, provisórios. Padrinhos Domingos de Carvalho e Ana Nunes.",
+          "nota_revisao": "20/11/2026: José, António Martins e Maria Martins, com indicação de Amarel junto à filiação; seis de junho de 1743."
+        },
+        {
+          "id": "S8-B2-m0095-d-02",
+          "imagem": "m0095",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Joaquina, filha de Manuel Rodrigues Patrício e Isabel Martins, leitura inicial. Batismo aparentemente em 14 de julho de 1743. Continua em m0096 esquerda.",
+          "nota_revisao": "20/11/2026: Joaquina, Manuel Rodrigues Patrício e Isabel Martins; catorze de julho de 1743, com continuação de filiação e avós em m0096 esquerda. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Joaquina",
+            "sexo": "F"
+          },
+          "pai": "Manuel Rodrigues Patrício",
+          "mae": "Isabel Martins",
+          "data_batismo": "14/07/1743",
+          "excerto": "Leitura normalizada dos campos essenciais: Joaquina; pai Manuel Rodrigues Patrício; mãe Isabel Martins; batismo 14/07/1743.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0096-e-01",
+          "imagem": "m0096",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "João",
+            "sexo": "M"
+          },
+          "pai": "Manuel Gonçalves Cunca",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "29/08/1743",
+          "leitura_anterior": "João, filho de Manuel Gonçalves Cunca e Maria Gonçalves. Batismo aparentemente em 29 de agosto de 1743. Avós paternos Francisco Gonçalves e Maria Gonçalves, do primeiro matrimónio; maternos Domingos Gonçalves de Matos e Maria Gonçalves. Continua à direita.",
+          "excerto": "Leitura normalizada dos campos essenciais: João; pai Manuel Gonçalves Cunca; mãe Maria Gonçalves; batismo 29/08/1743.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0096-d-01",
+          "imagem": "m0096",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Domingos Martins Manso",
+          "mae": "Maria Afonso",
+          "data_batismo": "06/09/1743",
+          "leitura_anterior": "Manuel, filho de Domingos Martins Manso e Maria Afonso. Batismo em 6 de setembro de 1743, leitura inicial. Avós paternos Francisco Martins Manso e Isabel Claro; maternos João Afonso, de Aldeia Velha, e Maria Lopes. Padrinhos António Lopes Cabral e Ana Fernandes.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Domingos Martins Manso; mãe Maria Afonso; batismo 06/09/1743.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais de avós e padrinhos na leitura anterior são provisórias e não criam relações na árvore. Não inferidos apelidos, nascimentos ou identidades entre assentos.",
+          "nota_revisao": "13/11/2026: campos essenciais conferidos em duas leituras visuais; histórico inicial conservado."
+        },
+        {
+          "id": "S8-B2-m0097-e-01",
+          "imagem": "m0097",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Ana, Domingos Lombo e Maria Gonçalves com designação Maral/Amaral ainda insegura; doze de setembro de 1743.",
+          "duvidas": [
+            "Resolver grafia da designação materna adicional, sem completar por semelhança."
+          ],
+          "leitura_anterior": "Ana, filha de Domingos Lombo e Maria Gonçalves, com outro elemento aparentemente Maral, por conferir. Batismo em 12 de setembro de 1743, leitura inicial. Avós paternos Domingos Lombo e Maria Lourença; maternos Domingos Gonçalves e Micaela Nunes, provisórios. Padrinhos Manuel de Carvalho e Maria Coito, provisório.",
+          "nota_revisao": "20/11/2026: Ana, Domingos Lombo e Maria Gonçalves com designação Maral/Amaral ainda insegura; doze de setembro de 1743."
+        },
+        {
+          "id": "S8-B2-m0097-e-02",
+          "imagem": "m0097",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana, filha de António Gonçalves Ambrósio e Maria Gonçalves. Batismo aparentemente em 13 de setembro de 1743. Avós paternos Domingos Gonçalves e Beatriz Martins; maternos Domingos Gonçalves de Matos e Maria Gonçalves. Padrinhos Manuel Gonçalves de Matos e Catarina Rodrigues, leituras provisórias. Continua à direita.",
+          "nota_revisao": "20/11/2026: Ana, António Gonçalves Ambrósio e Maria Gonçalves; treze de setembro de 1743, avós e fecho no topo de m0097 direita. Campos essenciais reconferidos em ampliação.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "António Gonçalves Ambrósio",
+          "mae": "Maria Gonçalves",
+          "data_batismo": "13/09/1743",
+          "excerto": "Leitura normalizada dos campos essenciais: Ana; pai António Gonçalves Ambrósio; mãe Maria Gonçalves; batismo 13/09/1743.",
+          "nota": "Revisão visual dirigida do original, com reconferência dos campos essenciais em ampliação, sem OCR. Não é transcrição diplomática integral. Menções adicionais de avós, padrinhos e naturalidades não criam relações. Não inferidos apelidos da criança nem identidades entre assentos. Ver nota de revisão para distinção entre cerimónias e redação."
+        },
+        {
+          "id": "S8-B2-m0097-d-01",
+          "imagem": "m0097",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Paula, Marcos Fernandes e Isabel Fernandes; vinte e cinco de setembro de 1743 pus os santos óleos, por ser batizada em casa por António Pereira, examinado pelo cura.",
+          "duvidas": [
+            "Falta data explícita do batismo particular; a abertura data os santos óleos."
+          ],
+          "leitura_anterior": "Paula, filha de Marcos Fernandes e Isabel Fernandes. Santos óleos em 25 de setembro de 1743; já batizada em casa por António Pereira. O sacerdote declara ter examinado o batizante e julgado válido o batismo. Avós paternos Marcos Fernandes e Catarina Rodrigues; maternos Marcos Fernandes e Isabel Fernandes, provisórios.",
+          "nota_revisao": "20/11/2026: Paula, Marcos Fernandes e Isabel Fernandes; vinte e cinco de setembro de 1743 pus os santos óleos, por ser batizada em casa por António Pereira, examinado pelo cura."
+        }
+      ],
+      "observacoes": "Batismos de 1743 (m0095 esquerda, 1 a m0097 direita, 1; 8 assentos). Escreve o cura que assina «Cura Paulo Ant.o Mont…»; as três imagens têm tinta repassada do verso, densa no alto de m0095 esquerda e de m0096 esquerda. Dos 4 confirmados anteriores, 1 foi reconfirmado (Manuel, 06/09, filho de Domingos Martins Manso) e 3 corrigidos: Joaquina, 14/07, filha de Manuel Rodrigues (lido Manuel Rodrigues Patrício); João, 29/08, filho de Manuel Gonçalves Correia (lido Cunca); Ana, 12/09, filha de António Gonçalves Ambrósio (lida a 13/09). Promovido: José, 06/06, filho de António Martins e Maria Martins de Amaral. Continuam pendentes: José, filho de Mónica, solteira, escrava, e de pai incógnito (16/04?, lido 19/05); Ana, 11/09, filha de Domingos João e de Maria Gonçalves com o complemento incerto (lida filha de Domingos Lombo, a 12/09); Paula, santos óleos a 25/09 depois de batismo em casa. Seguem-se os batismos de 1743, a partir de m0098 esquerda, 1."
     }
   ]
 }

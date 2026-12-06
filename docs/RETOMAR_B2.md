@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
+O B2 tem 930 entradas: **654 confirmadas e 276 pendentes**.
 
-**Retomar nos batismos de 1743, a partir de m0095 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1743, a partir de m0098 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -38,6 +38,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1742 (3.ª parte) | m0086 e – m0088 d | 9 | 0 | 0 | 1 | 0/9 |
 | 1742–1743 | m0089 e – m0091 d | 8 | 4 | 1 | 1 | 7/1 |
 | 1743 | m0092 e – m0094 d | 8 | 0 | 2 | 3 | 2/6 |
+| 1743 (2.ª parte) | m0095 e – m0097 d | 8 | 1 | 3 | 0 | 5/3 |
 
 ### 1728–1729
 
@@ -145,6 +146,16 @@ Escreve o cura que assina «Cura Paulo Ant.o Mont…»; Teresa é batizada com l
 - Despromovidos: Manuel (m0093-e-01), 09/03, filho de Manuel Martins «perdido» e de uma mãe «Ba…era»? (lido 11/03, filho de Manuel Martins Pedrado e Clara Fernandes); Teresa (m0093-d-01), filha de Domingos Jorge e Maria Gonçalves, com o dia «…zasete»? sob tinta repassada (lida Maria, filha de Maria Pereira, a 27/03); Mariana (m0094-d-02), 03/04, filha de António Martins e de uma mãe sob uma mancha (lida Manuel, filho de Estêvão Martins e Lúcia Pires, a 08/04, assento que não existe nestas páginas).
 - Pendentes com leitura nova: Isabel (m0092-d-01) e Maria (m0092-d-02), santos óleos a 21/02 depois de batismo em casa (lidos 29/03 e 01/04); Eustáquia (m0094-e-01), santos óleos em junho depois de batismo em casa, entre termos de março e abril.
 - Ligações anotadas, sem fusão: os padrinhos de Miguel, Manuel de Oliveira e Ana Gonçalves, são os pais de Pedro (m0090-d-01).
+
+### 1743 (m0095–m0097)
+
+Escreve o cura que assina «Cura Paulo Ant.o Mont…». As três imagens têm tinta repassada do verso, densa no alto de m0095 esquerda e de m0096 esquerda.
+
+- Promovido: José (m0095-d-01), 06/06/1743, filho de António Martins e Maria Martins de Amaral (complemento por extenso no corpo e na margem).
+- Corrigidos: Joaquina (m0095-d-02), 14/07, filha de Manuel Rodrigues e Isabel Martins (o corpo não dá «Patrício»); João (m0096-e-01), 29/08, filho de Manuel Gonçalves «Correa» (lido Cunca); Ana (m0097-e-02), 12/09, filha de António Gonçalves Ambrósio (lida a 13/09).
+- Reconfirmado: Manuel (m0096-d-01), 06/09, filho de Domingos Martins Manso e Maria Afonso.
+- Pendentes com leitura nova: José (m0095-e-01), filho de Mónica, solteira, escrava de Manuel Robalo, capitão-mor, e de pai incógnito, 16?/04 (lido 19/05); Ana (m0097-e-01), 11/09, filha de Domingos João e de Maria Gonçalves «Manta»? (lida filha de Domingos Lombo); Paula (m0097-d-01), santos óleos a 25/09 depois de batismo em casa por António Pereira.
+- Ligações anotadas, sem fusão: Domingos Gonçalves de Mato e Maria Gonçalves são avós maternos de João (m0096-e-01) e de Ana (m0097-e-02); os pais e avós paternos de Manuel (m0096-d-01) são os de Domingos (m0083-d-01), mas a avó materna é lá Maria Martins e aqui Maria Lopes; os padrinhos da primeira Ana são os pais de Maria (m0092-d-02).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
