@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **291 confirmadas e 162 pendentes**.
+O B3 tem 453 entradas: **288 confirmadas e 165 pendentes**.
 
-**Retomar em m0074 esquerda (próximo lote: m0074–m0076).** O alto de m0074 esquerda é o fim de Maria, filha de José Manso Vaz (m0073-d-02; padrinhos e data do assento, 24/02/1795); o primeiro termo novo começa depois dessa assinatura. A letra é a do cura Alexandre Francisco Rodrigues («Alex.e Fr.co Roiz»), que não escreve o próprio nome no corpo; a margem dá só o nome e a filiação. Em m0070–m0072 as folhas estão fora de ordem (placa «erro de numeração»): confirmar sempre, pelo conteúdo, se o alto de uma página continua a anterior.
+**Retomar em m0077 esquerda, 1 (próximo lote: m0077–m0079).** m0076 direita acaba com a assinatura do termo de Luís, filho de Joaquim de Amaral (m0076-d-01), pelo que m0077 esquerda deve abrir um termo novo. A letra é a do cura Alexandre Francisco Rodrigues, que escreve o «z» alto, como um «l» («Jolé» = Jozé, «dôle» = doze, «quatole» = quatorze); a margem dá só o nome e a filiação, sem data. Confirmar sempre se o alto de uma página continua a anterior.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -38,6 +38,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1792 | m0065 e – m0067 d | 10 | 1 | 4 | 1 | 8/2 |
 | 1792–1793 | m0068 e – m0070 d | 10 | 1 | 4 | 1 | 8/2 |
 | 1793–1795 | m0071 e – m0073 d | 8 | 0 | 5 | 2 | 5/3 |
+| 1795 | m0074 e – m0076 d | 10 | 1 | 4 | 4 | 5/5 |
 
 ### 1786 (m0002–m0004)
 
@@ -698,6 +699,32 @@ São despromovidos 2:
 Continua pendente 1:
 
 - José (m0072-d-01), filho de Miguel Martins e «Lucia»? Pereira, janeiro de 1795 (dia «seis»?); não João, filho de Luís Martins e Luísa Cardosa. É o terceiro filho do casal de m0052-e-02 e m0068-d-01, com os mesmos avós; esta letra escreve «Lucia», o que favorece Lúcia ou Luzia, sem fixar o nome.
+
+### 1795 (m0074–m0076)
+
+10 assentos, de m0074 esquerda, 1 a m0076 direita, 1, da letra do cura Alexandre Francisco Rodrigues. Neste punho o «z» é alto, como um «l»: «dôle» é doze (não sete) e «quatole» é quatorze. A leitura anterior trocava a filiação de quase todos os termos. Em m0074-d-01 batizou, com licença do cura, o padre Joaquim «Salgueiro»?. Fica corrigida a nota de página de m0075 esquerda.
+
+São corrigidos 4:
+
+- João (m0075-e-01), filho de Manuel Gonçalves «Gua-rrido» (Garrido) e Maria Afonso, 12/06/1795; não Manuel Gonçalves Nico e Maria Rodrigues, 07/06. O apelido da mãe está escrito por cima de outro, com «Alias Afonso» à margem. Os mesmos pais e avós de m0068-d-02 (sem fusão); o avô materno, lido ali «Cabello»?, é aqui Estêvão Carrilho.
+- José (m0075-d-01), filho de José Carvalho e Lúcia Martins («Lucia», com «c» curto), 12/07/1795 por remissão a m0075-e-02; não João, filho de José Gonçalves. Os pais devem ser os de m0065-e-01, que continua pendente (sem fusão).
+- Ana (m0075-d-02), filha de José Martins André e Joaquina Pereira, 05/08/1795; não Sebastião André e Joaquina Gonçalves Correia.
+- Domingos (m0076-e-01), filho de Gabriel («Guabriel») Vaz e Maria Martins, 14/08/1795; não Gonçalo Gonçalves. Os avós paternos, José Vaz e Maria Gonçalves Correia, são os de m0073-d-01.
+
+São despromovidos 4:
+
+- José (m0074-e-01), filho de António «Guarlia»? e Maria Nunes, 26/02/1795; não António Gonçalves. O apelido do pai, também na margem e na madrinha de m0076-e-01, não tem forma segura.
+- Maria (m0074-d-01), 29/04/1795: o corpo dá José Lourenço e Luiza Jorge (a família de m0069-d-01), a margem Manuel Lourenço e Rosa Luís, que no corpo são os avós paternos; não Sebastião Nunes Fidalgo e Luísa Lourença.
+- Alexandre (m0074-d-02), maio de 1795 (dia emendado): filho de José Robalo e Maria Gonçalves no corpo, Maria Fernandes na margem; não António, filho de José Carrilho e Maria Fernandes.
+- Luís (m0076-d-01), filho de Joaquim de Amaral e Maria «Natais»?, 25/08/1795; não Domingos Gonçalves Cardo e Maria Lourença. O avô paterno, Miguel de Amaral, é natural de «Navas Frias, Reino de Castella».
+
+É promovido 1:
+
+- Manuel (m0075-e-02), filho de José Fernandes (complemento «Ruço»? de fora) e Maria Luísa, 12/07/1795 (não 07/07). Os mesmos pais de m0067-e-01 (sem fusão).
+
+Continua pendente 1:
+
+- Isabel (m0076-e-02), filha de Domingos Fernandes «de Claro» (não Domingos Cardo) e Luiza Gracia, 24 de agosto: o corpo omite o ano, e a margem parece dar outro apelido à mãe.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
