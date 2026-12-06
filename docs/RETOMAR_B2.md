@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **611 confirmadas e 319 pendentes**.
+O B2 tem 930 entradas: **609 confirmadas e 321 pendentes**.
 
-**Retomar nos batismos de 1749, a partir de m0159 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1750, a partir de m0162 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -59,6 +59,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1748 | m0149 e – m0152 d | 11 | 1 | 1 | 3 | 4/7 |
 | 1748–1749 | m0153 e – m0155 d | 11 | 0 | 2 | 1 | 8/3 |
 | 1749 | m0156 e – m0158 d | 11 | 1 | 2 | 3 | 5/6 |
+| 1749–1750 | m0159 e – m0161 d | 14 | 0 | 3 | 2 | 6/8 |
 
 ### 1728–1729
 
@@ -404,6 +405,27 @@ Continuam pendentes:
 
 - Manuel, filho de Manuel de Carvalho e Ana «Nunes»?, e Brízida, filha de António Galos e Ana Pereira: santos óleos sem data do batismo em casa. Os avós paternos de Manuel são os de Maria (m0155 direita, 2); sem fusão.
 - Manuel, a 10/08/1749, filho de Manuel Nunes e Ana Gonçalves depois do «digo» (começava por António Gonçalves Ambrósio). Os avós paternos são Gonçalves Ambrósio e os maternos Nunes, ao contrário da filiação corrigida. Os padrinhos são Manuel «Robalo»? e Catarina Nunes, os mesmos de Gabriel.
+
+### 1749–1750 (m0159–m0161)
+
+14 assentos, de m0159 esquerda, 1 a m0161 direita, 2, numerados na margem de 42 a 55. Os termos são do cura que assina «Hippolito Tavares»?. Os de Jacinto e Maria (52 e 53, janeiro de 1750) são de outra mão («mandei fazer»).
+
+Dos 8 confirmados anteriores, 3 ficam reconfirmados: António (30/09/1749), Jacinto (01/01/1750) e Quitéria (27/01/1750). A avó paterna de António, Maria João, é dada como natural de Pousafoles; em m0155 esquerda, 1 tinha sido lida «Touro»?. São corrigidos 3:
+
+- Manuel, filho de José de Carvalho e Maria Gonçalves, é de 26/08/1749, não de 1748. O ano lê-se «corenta e noue», com as letras de «corenta e nove» do termo seguinte, e não «couto», a forma que este cura dá a «e outo». José (m0148 direita, 2), com os mesmos pais e avós, é de 28/07/1748; sem fusão.
+- Manuel (30/09/1749, «no mesmo dia» de António) é filho de Domingos Nunes do Alferes («do alferes»), não de Domingos Nunes Alferes. Catarina (m0197 esquerda, 1) tem os mesmos pais e avós; sem fusão.
+- Manuel (19/11/1749) é filho de Manuel Nunes («Nunez»), não de Manuel Marques. Francisco (m0177 direita, 1) tem os mesmos pais e avós; sem fusão.
+
+Voltam a pendentes 2:
+
+- Maria (03/01/1750), filha de João «Frz» «Luco»? (ou «Ruço»?) e Bárbara «G.lz». Os apelidos só aparecem abreviados no termo.
+- José (09/02/1750), filho de José Manso … e Rosa Martins. Depois de «Manso» há uma palavra sob uma mancha.
+
+Continuam pendentes:
+
+- Maria, a 17 de agosto, filha de Manuel Fernandes e Inácia …: o apelido da mãe está sobreposto e ilegível (não é Maria Antónia). O ano tem letras a mais («corenta e noue e da»?) e não se lê «quarenta e oito».
+- Maria (02/09/1749), filha de João Jorge e Maria «Galos»? (ou «Pasos»?).
+- Quatro termos de santos óleos sem data do batismo em casa: Manuel (17/09/1749), filho de «Diogo»? Martins «Corceiro»? e Maria Lopes, de Quadrazais (estava Gregório Martins Correia); Ana, filha de Manuel Nunes «do Forte»? e Helena Gonçalves (não Domingas); Manuel, filho de Manuel Martins «Roim»? e Isabel Martins; Manuel, filho de Francisco Martins Manso e Maria Jorge.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
