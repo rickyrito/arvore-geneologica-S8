@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **590 confirmadas e 340 pendentes**.
+O B2 tem 930 entradas: **588 confirmadas e 342 pendentes**.
 
-**Retomar nos batismos de 1755, a partir de m0207 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1755, a partir de m0210 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -75,6 +75,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1754 | m0198 e – m0200 d | 13 | 0 | 8 | 0 | 12/1 |
 | 1754 | m0201 e – m0203 d | 12 | 0 | 0 | 3 | 9/3 |
 | 1754–1755 | m0204 e – m0206 d | 12 | 0 | 5 | 1 | 9/3 |
+| 1755 | m0207 e – m0209 d | 11 | 0 | 2 | 2 | 8/3 |
 
 ### 1728–1729
 
@@ -733,6 +734,31 @@ Continuam pendentes:
 
 - João (m0204-e-02), filho de João Martins Caçador e Francisca Lourença (não Joana): santos óleos a 27/12/1754, depois de batismo em casa sem data.
 - Ana (m0205-d-02), filha de Francisco Fernandes «Fari-/lla»? (corpo) ou «Farinla»? (margem e avô) e Isabel Barrosa: Farilha ou Farinha; não se escolhe pelo avô.
+
+### 1755 (m0207–m0209)
+
+11 assentos, de m0207 esquerda, 1 a m0209 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 10 confirmados anteriores, 6 ficam reconfirmados:
+
+- Ângela (m0207-e-02), filha de Nicolau Martins e Maria Alves, 12/06/1755; o termo continua no alto de m0207 direita.
+- Joana Florência (m0207-d-01), filha de António Pires e Rosa Rodrigues, 01/07/1755.
+- Ana (m0208-e-01), filha de João Esteves e Maria Jorge, 26/07/1755 («jullo»).
+- Domingas (m0208-d-02), filha de Manuel Nunes e Ana Gonçalves («G.lz» na margem, por extenso no corpo), 06/08/1755.
+- Ana (m0209-e-02), filha de Domingos Manso e Ana Afonso, 15/08/1755: «filla de», sem «legitima», mas a mãe é «sua molher».
+- Maria (m0209-d-01), filha de Francisco Manso e Maria Jorge, do «mesmo dia» de m0209-e-02 (15/08/1755); os dois pais têm os mesmos avós paternos; sem fusão.
+
+São corrigidos 2:
+
+- Caetano (m0208-e-02, 27/07/1755) é filho de Francisco Rodrigues da Quintã, não da Quinta: o corpo tem «quintañ», com o final de «Covillañ» (Covilhã) no mesmo termo, e não o «am» de «Balam» (Balão).
+- m0209-e-01 (09/08/1755, «noue») é Quitéria («qiteria» no corpo e na margem), filha de Domingos Martins e Ana Esteves; não Glória.
+
+São despromovidos 2:
+
+- Manuel (m0207-e-01), filho de Paulino Gonçalves e Maria Martins, de abril de 1755: o dia escreve-se «vinte dios dias», sem o «e» de «vinte e dois»; pode ser 20 ou 22.
+- Brízida (m0208-d-01, 27/07/1755, por remissão a m0208-e-02), filha de Domingos de Frias e Brízida «Galos»?: a inicial do apelido da mãe e do avô André desce abaixo da linha como o «P» de «Pires» no mesmo termo. É a dúvida de m0205-e-02. A margem começa por «Anna»?, contra «Brizida» no corpo, e o corpo prevalece. Em m0162-e-01 e m0189-e-02, Domingos Gonçalves de Oliveira e Brízida Galos têm os mesmos avós e padrinhos; sem fusão.
+
+Continua pendente Manuel (m0209-d-02), filho de João Rodrigues e Quitéria Jorge: santos óleos a 29/08/1755, depois de batismo de necessidade sem data, sem padrinhos.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
