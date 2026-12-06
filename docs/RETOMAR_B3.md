@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **278 confirmadas e 175 pendentes**.
 
-**Retomar em m0104 esquerda (próximo lote: m0104–m0106).** m0104 esquerda começa com um termo novo (9 de setembro de 1798, a Maria filha de Agostinho? Manso e Maria Garcia), depois da Isabel filha de Manuel Nunes de Ambrósio e Luísa Martins (m0103-d-02), assinada em m0103 direita. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0107 esquerda (próximo lote: m0107–m0109).** m0107 esquerda começa com a conclusão do João filho de Manuel Dias e Maria Lopes (m0106-d-03), seguida da margem «Anno de 1799» e de um termo novo de janeiro de 1799. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -48,6 +48,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1797 | m0095 e – m0097 d | 13 | 2 | 6 | 4 | 9/4 |
 | 1797–1798 | m0098 e – m0100 d | 14 | 2 | 7 | 1 | 12/2 |
 | 1798 | m0101 e – m0103 d | 13 | 3 | 4 | 3 | 10/3 |
+| 1798 | m0104 e – m0106 d | 12 | 0 | 12 | 0 | 12/0 |
 
 ### 1786 (m0002–m0004)
 
@@ -970,6 +971,28 @@ São despromovidos 3:
 - A filha (m0101-d-02; não Rosa) de Domingos Fernandes Claro e Luísa Garcia (não Domingos Fernandes e Maria Gonçalves), 22/04/1798 por «Em o mesmo dia vinte e dous»: o nome é «Claria» no corpo e na margem, com o mesmo traço do da madrinha, e pode ser Clara ou Maria. A avó paterna tem uma emenda («Maria digo») por ler.
 - Modesto (m0103-e-02; não Maria), filho de Modesto [dito?] Nunes, em segundas núpcias do pai, 04/07/1798: a mãe é Maria Nunes no corpo e Maria Dias na margem (avô materno Manuel Dias).
 - Manuel (m0103-d-01), filho de José «Cato? da Ponte?» (margem «Ra[…]o?», sob um borrão) e Maria da Fonseca?, 05/08/1798; não José Luís Cardo e Maria Francisca.
+
+### 1798 (m0104–m0106)
+
+12 assentos, de m0104 esquerda, 1 a m0106 direita, 3, da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada. Estavam todos confirmados e todos são corrigidos; nenhum é reconfirmado. O cura escreve o «z» final de Vaz como um «r» («Var»). Manuel Dias e Maria Antunes são avós paternos em m0104-d-01 e m0106-d-03 e maternos em m0103-e-02; Modesto Nunes e sua mulher Maria Dias são padrinhos em m0104-d-01 e m0106-d-03 (sem fusão). Isto apoia a margem de m0103-e-02 («Maria Dias»), que continua pendente porque o corpo diz Nunes; a nota foi acrescentada a esse assento.
+
+Mês corrigido:
+
+- Maria (m0104-e-01), filha de Agostinho (não António) Manso e Maria Garcia (não Gonçalves), 05/09/1798 («Cinco»; não 9).
+- Brízida (m0104-e-02), filha de João (não José) Martins e Luísa Gonçalves, 12/09/1798 (não outubro).
+- Isabel (m0104-d-01), filha de Domingos Dias e Maria Lopes (não Garcia), 13/09/1798 (não novembro).
+- Luísa (m0104-d-02), filha de Sebastião Vaz («Var»; não Dias) e Ana Garcia, 16/09/1798 (não dezembro).
+- Ana (m0106-d-02), filha de Manuel João e Bernarda Fernandes, 26/12/1798 (não 4). Os padrinhos só vêm na margem.
+- João (m0106-d-03; não José), filho de Manuel Dias e Maria Lopes, 27/12/1798 (não setembro). Avô materno José Lourenço (não José Luís), no topo de m0107 esquerda.
+
+Filiação corrigida:
+
+- Alexandra (m0105-e-01), filha de Domingos Vaz Lavrador (não Domingos João Lourenço) e Maria Nunes, 22/09/1798.
+- Maria (m0105-e-02), filha de João Nunes e Luísa («Luila»; não Maria) Martins, 26/09/1798.
+- Bernardo (m0105-d-01), filho de António Luís Tolda (não Cardo) e Luísa Martins, de Quadrazais, 26/09/1798, com remissão a m0105-e-02.
+- Gabriel (m0106-e-01), filho de Gabriel Nunes e Isabel (não Maria) Martins, 13/10/1798. Padrinhos o capitão Manuel Alves e Maria da Silva, como em m0102-e-01.
+- Isabel (m0106-e-02), filha de Domingos Gonçalves de Matos e Isabel Gonçalves (não Miguel Gonçalves de António João e Maria Gonçalves), 10/11/1798.
+- Ana (m0106-d-01), filha de José Nunes de Matos (não José Luís) e Maria Fernandes, 10/11/1798 por «No mesmo dia mez era et supra», com remissão a m0106-e-02. Padrinhos Manuel Jorge e Maria Antónia, os pais de m0101-e-01.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
