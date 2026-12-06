@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
+O B2 tem 930 entradas: **596 confirmadas e 334 pendentes**.
 
-**Retomar nos batismos de 1753, a partir de m0192 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1753, a partir de m0195 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -70,6 +70,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1752 | m0183 e – m0185 d | 9 | 0 | 4 | 0 | 7/2 |
 | 1752–1753 | m0186 e – m0188 d | 9 | 0 | 1 | 0 | 8/1 |
 | 1753 | m0189 e – m0191 d | 10 | 0 | 3 | 0 | 9/1 |
+| 1753 | m0192 e – m0194 d | 13 | 1 | 3 | 0 | 10/3 |
 
 ### 1728–1729
 
@@ -609,6 +610,29 @@ São corrigidos 3:
 - João (m0190-d-02, 09/04/1753) é filho de Manuel Gonçalves Balão («Ballam», no pai e no avô) e Ana Nabais, não «Baltum».
 
 Continua pendente Isabel (m0191-d-02), filha de António Antunes e Inês Nabais, 06/06/1753: o complemento do pai lê-se «Louça», mas a inicial tem o traçado do «S» de «Souto» na mesma linha e a terminação não é segura.
+
+### 1753 (m0192–m0194)
+
+13 assentos, de m0192 esquerda, 1 a m0194 direita, 3, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. Entre m0192 esquerda, 1 e 2, o visto da visita de 14/06/1753.
+
+Dos 9 confirmados anteriores, 6 ficam reconfirmados:
+
+- António (m0192-e-01), filho de António Antunes e Maria Alves, 12/06/1753: a mãe é «Alveres» no corpo e na margem; mantém-se Alves, como em m0029-d-01 («Alvres»).
+- José (m0192-e-02), filho de Sebastião Martins e Isabel Rodrigues, 18/06/1753: a margem dá a mãe como «Anna M.z», o nome da avó paterna; o corpo prevalece.
+- Doroteia (m0193-e-02), filha de Manuel Mendes Gago e Maria Carrilho, 24/07/1753.
+- Manuel (m0193-d-01), filho de Manuel Martins Perdido e Teresa Fernandes, 22/08/1753: batismo solene e santos óleos no mesmo ato.
+- Manuel (m0194-e-02), filho de José Lourenço e Maria Nunes, 27/08/1753.
+- Gabriel (m0194-d-02), filho de Estêvão Carrilho e Isabel Afonso, 14/09/1753: batismo solene e santos óleos no mesmo ato.
+
+São corrigidos 3:
+
+- m0193-e-01 (16/07/1753, «Ju-/llo») é Luísa («Luiza» no corpo e na margem), filha de José Robalo e Isabel Gonçalves; não Isabel, que é o nome da mãe.
+- José (m0193-d-02, 22/08/1753, por remissão a m0193-d-01) é filho de Domingos Martins Manso («Manso», com o «s» longo de «Afonso») e Ana Afonso; não Manho e Teresa.
+- Maria (m0194-d-03, 20/09/1753) é filha de Domingos Martins «de Guimar» e Ana Martins: o livro normaliza Guimar como Guiomar (m0103-e-02, m0187-e-01) e escreve Guimarães «Guimaraẽs»; fórmula «filla de», sem «legítima».
+
+É promovida Maria (m0192-d-01), filha de Manuel Fernandes Farinha e Isabel Martins, 23/06/1753 («vinte e tres», não 28): «Farinla» na margem, no pai e no avô, com «nl» por «nh», e a inicial é o «F» de «Fernandes» na mesma linha.
+
+Continuam pendentes José (m0192-d-02), filho de José de Carvalho e Maria Gonçalves, e Maria (m0194-d-01), filha de Francisco Martins e Maria Domingues, com santos óleos e batismo em casa sem data; e Maria (m0194-e-01), filha de Manuel Fernandes «Ramajais»? e Maria Antunes, com o complemento do pai sem forma segura.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
