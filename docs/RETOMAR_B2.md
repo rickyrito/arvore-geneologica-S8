@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1753, a partir de m0189 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1753, a partir de m0192 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -69,6 +69,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1752 | m0180 e – m0182 d | 11 | 0 | 5 | 2 | 7/4 |
 | 1752 | m0183 e – m0185 d | 9 | 0 | 4 | 0 | 7/2 |
 | 1752–1753 | m0186 e – m0188 d | 9 | 0 | 1 | 0 | 8/1 |
+| 1753 | m0189 e – m0191 d | 10 | 0 | 3 | 0 | 9/1 |
 
 ### 1728–1729
 
@@ -587,6 +588,27 @@ Dos 8 confirmados anteriores, 7 ficam reconfirmados:
 É corrigida 1: Maria (m0187-e-02, 06/12/1752) é filha de António Lopes e Ana Gracia («Graçia» no corpo e na margem, como o avô materno João Gracia), não Ana Garcia.
 
 Continua pendente Maria (m0188-e-01), filha de Francisco Fernandes «Jarrela»? e Isabel Francisca, santos óleos a 25/12/1752 sem data do batismo em casa.
+
+### 1753 (m0189–m0191)
+
+10 assentos, de m0189 esquerda, 1 a m0191 direita, 2. Os da letra do cura que assina «Hippolito Tavares»? trazem o nome e a filiação na margem; m0190 direita, 1 a m0191 esquerda, 1 são de outra mão, mais cuidada («Baptizey Sollemnemente», «mandey fazer este que assigney»), que assina «o P.e Cura Hippolito Tavares»? e põe na margem só o nome.
+
+Dos 9 confirmados anteriores, 6 ficam reconfirmados:
+
+- Doroteia (m0189-e-02), filha de Domingos Gonçalves de Oliveira e Brízida Galos, 17/02/1753: o termo troca os avós e emenda-os com um «digo» explícito no alto de m0189 direita.
+- António (m0189-d-01), filho de Domingos Gonçalves Lucas e Maria Martins, 20/02/1753.
+- Matias (m0190-e-02), filho de Manuel Dias e Maria Nunes, 03/03/1753.
+- Manuel (m0190-d-01), filho de Manuel Lourenço Lavrador e Rosa Luís, 31/03/1753: batismo solene e santos óleos no mesmo ato, como em m0147-d-02.
+- Isabel (m0191-e-01), filha de Manuel Martins, da Nave do Sabugal, e Maria Fernandes, 09/04/1753: fórmula «filha de», sem «legítima».
+- Maria (m0191-d-01), filha de Manuel Gomes e Mariana Lopes, 20/05/1753.
+
+São corrigidos 3:
+
+- m0189-e-01 (16/02/1753) é João, filho de João Rodrigues e Quitéria Jorge: «Joaõ», com til, no corpo e na margem; não José, filho de José Rodrigues.
+- Maria (m0190-e-01), filha de Francisco Rodrigues e Maria Afonso, é de 24/02/1753 («vinte e coatro»), não 28.
+- João (m0190-d-02, 09/04/1753) é filho de Manuel Gonçalves Balão («Ballam», no pai e no avô) e Ana Nabais, não «Baltum».
+
+Continua pendente Isabel (m0191-d-02), filha de António Antunes e Inês Nabais, 06/06/1753: o complemento do pai lê-se «Louça», mas a inicial tem o traçado do «S» de «Souto» na mesma linha e a terminação não é segura.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
