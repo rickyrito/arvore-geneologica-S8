@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **597 confirmadas e 333 pendentes**.
+O B2 tem 930 entradas: **595 confirmadas e 335 pendentes**.
 
-**Retomar nos batismos de 1752, a partir de m0180 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1752, a partir de m0183 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -66,6 +66,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1751 | m0171 e – m0173 d | 12 | 1 | 4 | 0 | 11/1 |
 | 1751 | m0174 e – m0176 d | 12 | 0 | 1 | 5 | 4/8 |
 | 1751–1752 | m0177 e – m0179 d | 12 | 2 | 3 | 2 | 8/4 |
+| 1752 | m0180 e – m0182 d | 11 | 0 | 5 | 2 | 7/4 |
 
 ### 1728–1729
 
@@ -534,6 +535,24 @@ Voltam a pendentes 2: Vitória (m0177-e-01), filha de Luís Carrilho e Isabel Na
 Continuam pendentes Vitória (m0177-e-02), filha de José Luís e Brízida Martins, batismo solene (não santos óleos) por remissão a um termo pendente, e Maria (m0179-d-02), filha de Manuel Lourenço e Rosa Luís, santos óleos sem data do batismo em casa.
 
 O cura escreve «Setembro» com um «S» alto de gancho («Seten-»), e «dezembro» com o «d» de «de» (m0179-e-01). O mês de Vitória em m0176-d-02 começa pelo «S» alto, mas a terceira letra desce como um «z»: continua por decidir.
+
+### 1752 (m0180–m0182)
+
+11 assentos, de m0180 esquerda, 1 a m0182 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem.
+
+Dos 9 confirmados anteriores, 2 ficam reconfirmados: Manuel, filho de José Nabais e Isabel Nabais (20/04/1752); Marcos, filho de Manuel Fernandes e Maria Lourença (09/05/1752). São corrigidos 5:
+
+- Pedro (m0181-e-02) é de 27/04/1752 («vinte e sete», «cincoenta e dois»), não de 17/04/1751, e filho de Diogo Martins Corceiro e Maria Lopes, de Quadrazais: o «C» de «Corçeiro» é o mesmo de «Coadrazais» no mesmo termo; não é Torceiro. O casal e os avós repetem-se em m0159-d-02 e m0168-d-02, pendentes (sem fusão).
+- Isabel (m0181-d-01), filha natural de Manuel de Oliveira, viúvo, natural do «Teixoso»?, e Ana Jorge, solteira, é do «mesmo dia» de Pedro (27/04/1752), não de 17/04/1751. A mãe é filha de Domingos Jorge de Páscoa e Catarina Nabais, como a Maria Jorge de Páscoa de m0178-e-01 (sem fusão).
+- José Inácio (m0181-d-02), filho de Domingos Jorge e Guiomar Nunes, é de 30/04/1752 («trinta»), não de 20; o padrinho é o próprio cura.
+- Justa (m0182-e-02, 22/06/1752) é filha de Manuel Nunes e Ana Gonçalves («Anna Gonçalves» no corpo), não Ana Garcia.
+- António Afonso (m0182-d-02), filho de Manuel Pereira e Helena Fernandes, é de 30/07/1752 («Ju-/llo», com dois «l» altos), não de setembro.
+
+Voltam a pendentes 2: Paulo (m0180-d-01), filho de Manuel Gonçalves de Matos e Catarina Afonso, com o ano escrito «cinco enta e hum» (19/03/1751) depois dos santos óleos de 27/02/1752; Maria (m0182-d-01), filha de Domingos Fernandes Claro e Maria Antunes, da vila do Sabugal, de julho de 1752 com o dia sem leitura segura («outo»? «onze»?; lida 11).
+
+Continuam pendentes Manuel (m0180-e-01), filho de Sebastião Lopes, do bispado de Coria, e Maria Afonso, das Casas do «Soeiro»?, santos óleos a 27/02/1752 sem data do batismo em casa, e Manuel (m0180-d-02), filho de Manuel Lourenço «Lagrado»? e Ana «Palos»?, de 20 de março (lido 9) com o ano escrito 1751.
+
+O cura escreve «junho» como «Ju-/nlo» e «julho» como «Jullo»/«Ju-/llo»: o «n» fica curto e o «l» sobe; é o mesmo «nl» de «padrinlos».
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
