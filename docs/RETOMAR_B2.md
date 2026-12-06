@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **644 confirmadas e 286 pendentes**.
+O B2 tem 930 entradas: **645 confirmadas e 285 pendentes**.
 
-**Retomar nos batismos de 1745, a partir de m0116 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1745, a partir de m0119 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -45,6 +45,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1744 (3.ª parte) | m0107 e – m0109 d | 7 | 0 | 4 | 2 | 4/3 |
 | 1744 (4.ª parte) | m0110 e – m0112 d | 7 | 3 | 1 | 1 | 6/1 |
 | 1744–1745 | m0113 e – m0115 d | 8 | 0 | 4 | 3 | 5/3 |
+| 1745 | m0116 e – m0118 d | 6 | 2 | 3 | 1 | 5/1 |
 
 ### 1728–1729
 
@@ -221,6 +222,15 @@ Escreve todos os termos o cura Francisco Nabais; Sebastião (21/01/1745) é bati
 - Reconfirmado: Maria (m0113-d-01), 28/10, filha de António Nunes e Maria Nabais.
 - Despromovidos: Maria (m0114-e-01), 06/11, filha de Manuel Pereira e de «Illina»? Fernandes, nome no corpo e na margem (lida Maria Fernandes); Maria (m0114-d-02), 26/12, filha de Manuel Martins «perdid.», complemento abreviado, e Teresa Fernandes (lido Pedrado); Sebastião (m0115-d-01), 21/01/1745, filho de João Fernandes e Ana Vaz «mo…a»? (moça?), complemento da mãe sem leitura segura.
 - Ligações anotadas, sem fusão: os avós paternos de Maria (m0113-d-01) são os de José (m0109-d-01); os de Maria (m0114-e-01) são os maternos de José (m0100-d-01); os avós maternos de Maria (m0114-d-01) são os de Luísa (m0102-d-01); os quatro avós de Maria (m0114-d-02) são os de Manuel (m0093-e-01), cujo pai é Manuel Martins «perdido»; os avós paternos de Diogo (m0107-e-01) são os de Rita (m0111-d-01).
+
+### 1745 (m0116–m0118)
+
+Escreve todos os termos o cura Francisco Nabais; Maria (m0116-e-01, 21/01/1745) é batizada com licença pelo padre Manuel da Fonseca e Cobos?, natural de Longroiva. O ano destes termos é «quarenta e sinco» (1745); a leitura anterior dava 1746 em quatro deles.
+
+- Promovidos: Manuel (m0116-d-01), 31/01, filho de Domingos Gonçalves Lucas e Catarina Martins, da Aldeia Velha (lido filho de Domingos Gonçalves Lopes e Catarina Rodrigues, com santos óleos a 21/01/1746); Maria (m0117-d-01), 02/02, filha de Manuel Gonçalves Balão e Ana Nabais (lida em 1746).
+- Corrigidos: Maria (m0116-e-01), 21/01, filha de José Luís e Brígida Lopes (lida filha de Francisco Luís); Isabel (m0117-e-01), 31/01, filha de Fabião Rodrigues e Catarina Alves (lida filha de Baltasar Rodrigues, a 21/01/1746); Teresa (m0118-e-01), 13/02, filha de Francisco Luís e Ana Gonçalves (lida Antónia, em 1746).
+- Despromovida: Ana (m0118-d-01), 18/02, filha de João Afonso «Jogo»? («Jorge»?) e Ana Martins (lida filha de João Afonso Jorge e Ana Nabais, em 1746); a margem não dá o complemento. O termo acaba em m0119 esquerda.
+- Ligações anotadas, sem fusão: os avós paternos de Maria (m0116-e-01) e de Teresa (m0118-e-01) são os mesmos, Francisco Luís e Maria Nabais; o avô paterno de Isabel (m0117-e-01) e o materno de Teresa são António Rodrigues, natural de Ponte de Lima; os pais e os avós paternos de Maria (m0117-d-01) são os de m0098-d-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
