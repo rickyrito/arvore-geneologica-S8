@@ -4,19 +4,20 @@
 
 Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1215 confirmadas e 636 pendentes**.
+O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
 
-Retomar em m0011 esquerda: o topo fecha o Manuel de 31/10/1804 (m0010-d-03, já revisto); m0009 repete m0008. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0014 esquerda, depois do José de 09/02/1805 (m0013-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
-Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem.
+Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»).
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1803–1804 | m0002 – m0004 d | 15 (1 acrescentado) | 1 | 7 | 3 | 8/7 |
 | 1804 | m0005 e – m0007 d | 14 | 2 | 9 | 2 | 11/3 |
 | 1804 | m0008 e – m0010 d (m0009 repete m0008) | 10 | 0 | 8 (1 reconfirmado) | 1 | 9/1 |
+| 1804–1805 | m0011 e – m0013 d | 12 | 1 | 9 (1 reconfirmado) | 0 | 11/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -104,6 +105,34 @@ São corrigidos 8:
 É despromovido 1:
 
 - Teresa (m0008-e-02), filha de [...] Gonçalves Balam e Rosária Martins, 27/08/1804, batizada pelo padre Manuel Martins Vaz: o primeiro nome do pai («[...]lo», Paulo?) não se fixa. Estava como Joaquina, filha de Bernardo Nunes e Isabel Gonçalves.
+
+### 1804–1805 (m0011–m0013)
+
+12 assentos, de novembro de 1804 a fevereiro de 1805, de m0011 esquerda, 1 a m0013 direita, 2. O topo de m0011 fecha o Manuel de 31/10/1804 (m0010-d-03). Dois batismos são do padre Manuel Martins Vaz (16/12/1804) e dois do padre Bernardo Dias, «Cura actual em Valdespinho» (03/02/1805), ambos com licença do cura. Antes do termo de 06/01/1805 há a nota marginal «Anno de 1805».
+
+É reconfirmado 1:
+
+- Ana (m0013-e-01), filha de Paulo Martins e Maria Martins, 02/02/1805.
+
+São corrigidos 9:
+
+- Manuel (m0011-e-01), filho de Manuel Martins e Maria Martins, 23/11/1804. Estava como filho de Manuel Martins Pires; o apelido que se segue, «Cor[d]eiro?», fica de fora.
+- Bernardo (m0011-e-02), filho de Pedro Garcia e Luísa de Oliveira, 05/12/1804. Estava como Boaventura, filho de José Luís Vieira e Luísa Nunes.
+- Luísa (m0011-d-01), filha de Miguel Ramalho e Helena Gonçalves («Elena»), 09/12/1804. Estava como filha de Teresa Gonçalves.
+- Domingos (m0011-d-02), filho de Manuel Nunes e Maria Gonçalves («Balana», fica de fora), 16/12/1804. Estava como filho de Manuel Luís Gonçalves e Maria Gonçalves Quaresma.
+- Maria (m0012-e-01), filha de Domingos Sagaz e Maria Garrida, 16/12/1804. Estava como filha de Domingos Lopes e Maria Gonçalves. O casal é provavelmente o de S8-B3-m0096-d-02 (sem fusão).
+- Isabel (m0012-d-01), filha de Manuel Martins Martinho e Isabel Fernandes, 08/01/1805. Estava como Manuel, filho de Manuel Martins Moutinho.
+- Maria (m0012-d-02), filha de Manuel Martins e Maria Martins Paganita, 20/01/1805. Estava como filha de Manuel Martins Antunes e Maria Martins Garrida; o apelido final do pai, «Mo[n]teiro?», fica de fora.
+- Maria (m0013-e-02), filha de João Dias e Ana Gonçalves, 03/02/1805. Estava como filha de Maria Gonçalves.
+- Sebastiana (m0013-d-01), filha de José Nabais e Maria Martins, 03/02/1805. Estava como filha de Luísa Martins.
+
+É promovido 1:
+
+- José (m0013-d-02), filho de José Martins André e Joaquina Gonçalves, 09/02/1805. Estava pendente como filho de José Martins Lobão e Francisca Gonçalves, com o ano entre 1805 e 1806; a palavra do ano tem o desenho do «cinco» deste cura em m0012.
+
+Continua pendente, com leitura nova, 1:
+
+- Manuel (m0012-e-02), 06/01/1805, filho de [José? Félix?] Martins Ferrador e Isabel Gonçalves: o «digo» emenda o apelido do pai, como na margem, mas o primeiro nome não se fixa.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
