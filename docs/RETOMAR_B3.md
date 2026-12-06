@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **295 confirmadas e 158 pendentes**.
+O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0047 esquerda, 1 (próximo lote: m0047–m0049).** O alto de m0047 esquerda é o fim de m0046-d-02 (Manuel, filho de Adrião Nunes), que repete «Maria». Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0050 esquerda, 1 (próximo lote: m0050–m0052).** O alto de m0050 esquerda é o fim de m0049-d-02 (Maria, filha de José Lourenço Logrado). Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -29,6 +29,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1790 | m0038 e – m0040 d | 13 | 1 | 5 | 2 | 11/2 |
 | 1790 | m0041 e – m0043 d | 9 | 1 | 5 | 0 | 7/2 |
 | 1790–1791 | m0044 e – m0046 d | 11 | 1 | 3 | 2 | 9/2 |
+| 1791 | m0047 e – m0049 d | 10 | 0 | 5 | 2 | 8/2 |
 
 ### 1786 (m0002–m0004)
 
@@ -469,6 +470,31 @@ São despromovidos 2:
 É promovida 1:
 
 - Ana (m0046-d-01), filha de Manuel Gonçalves de Luís e Maria Gonçalves, 06/05/1791. O «de Siquilho» da leitura antiga era «E si-/gundo Matrimonio da parte do pai». A margem, entre duas cruzes, não tem data; a do corpo é clara.
+
+### 1791 (m0047–m0049)
+
+10 assentos, de m0047 esquerda, 1 a m0049 direita, 2, com o fim em m0050 esquerda, da letra do cura José Bernardo de Aguiar e Silva. No alto de m0047 esquerda há a visitação de 26/05/1791, e em m0047 direita duas notas de arquivo: «Não está por ordem» e, ao longo do bordo, «Souto Cima Coa — N.B. Não …». Três batismos foram feitos com licença do cura por outros padres: Bernardo Dias, dos Fóios (m0047-e-01 e m0049-d-02), e André Gonçalves, de Alfaiates (m0047-d-01). O cura usa a forma «de Clara» onde a leitura antiga punha «Claro».
+
+Ficam reconfirmados 3:
+
+- Bárbara (m0048-e-01), filha de António Fernandes («de Clara») e Vitória Lopes, 16/07/1791; o «e hum» do ano é muito cursivo, mas a margem e a sequência dão 1791.
+- Maria (m0049-d-01), filha de Domingos Dias e Luísa Nunes, 20/08/1791.
+- Maria (m0049-d-02), filha de José Lourenço Logrado (Logrado na margem e no avô) e Maria Nabais, 29/08/1791.
+
+São corrigidos 5:
+
+- Maria (m0047-e-01), filha de Domingos Fernandes («de Clara», não Claro) e Luísa Lopes, 14/06/1791.
+- Manuel (m0047-d-01), filho de José Manso e Maria Gonçalves, 26/06/1791 (não 20).
+- Manuel (m0048-d-01), filho de Manuel Fernandes Farinha (não Carrilho) e Luísa Gonçalves (não Afonso; «G.lz», por extenso na avó materna), 31/07/1791.
+- Maria (m0048-d-02), filha de José (não Manuel) Nunes de Lourenço e Ana Dias, 09/08/1791.
+- José (m0049-e-01), filho de Domingos Martins de Guiomar e Maria Jorge, 10/08/1791 («des» no corpo, em ordem; a margem parece dizer 2).
+
+São despromovidos 2:
+
+- Manuel (m0047-d-02), filho de Luísa Jorge, 02/07/1791: o nome próprio do pai está num rasgão no alto de m0048 esquerda («M.el»?) e a margem diz José Lourenço.
+- José (m0049-e-02), batizado em casa por perigo de vida a 15/08/1791, com os santos óleos a 20; filho de Manuel João, natural de Rendo (não do Porto), e de «P…oa» (Páscoa?; não Rita) Gonçalves.
+
+Corrigidas as notas de m0047 esquerda (avós e padrinhos do fecho de m0046-d-02) e direita.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
