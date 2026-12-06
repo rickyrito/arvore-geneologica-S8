@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **585 confirmadas e 345 pendentes**.
+O B2 tem 930 entradas: **587 confirmadas e 343 pendentes**.
 
-**Retomar nos batismos de 1756, a partir de m0222 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1757, a partir de m0225 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -80,6 +80,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1756 | m0213 e – m0215 d | 13 | 0 | 3 | 1 | 10/3 |
 | 1756 | m0216 e – m0218 d | 12 | 0 | 4 | 3 | 8/4 |
 | 1756 | m0219 e – m0221 d | 13 | 2 | 3 | 0 | 13/0 |
+| 1756–1757 | m0222 e – m0224 d | 11 | 2 | 2 | 0 | 10/1 |
 
 ### 1728–1729
 
@@ -883,6 +884,31 @@ Revisão dirigida, pedida na nota de m0216–m0218. O cura que assina «Hippolit
 - Doroteia (m0189-e-02), filha de Domingos Gonçalves de Oliveira e Brízida «Galos»?, 17/02/1753. A inicial, na mãe, no avô e na margem, desce num laço que volta para a esquerda, igual ao «P» de «Pires» no fim da linha do avô.
 
 Ficam pendentes, só com a frase que dava esses termos como prova de «G» corrigida, m0197-d-03, m0208-d-01 e m0218-e-01. Nos lotes seguintes, os casais de José e de António «Galos»? (m0225-e-01, m0229-d-01, m0237-d-02, m0240-d-01, m0242-e-01) leem-se com este critério: só se confirma se a inicial se distinguir de todas as formas de «P» do mesmo punho.
+
+### 1756–1757 (m0222–m0224)
+
+11 assentos, de m0222 esquerda, 1 a m0224 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 8 confirmados anteriores, 6 ficam reconfirmados:
+
+- Maria (m0222-e-01), filha de João Peres e Catarina Sanches, 13/12/1756 («treze», com o «t» em forma de «b»); avós de Torrejoncillo?, bispado de Coria.
+- Maria (m0223-e-01), filha de Francisco Fernandes Claro e Maria Gonçalves, 12/02/1757 («doze», escrito «dole»).
+- Maria (m0223-e-02), filha de José Nabais e Isabel Nabais, 21/02/1757.
+- Josefa (m0223-d-01), filha de Domingos Gonçalves Lucas e Maria Martins, 17/03/1757; batizou-a, com licença do cura, o padre António Ramos Barreiros («digo» explícito só na fórmula da licença).
+- Maria (m0224-e-02), filha de Manuel Lopes Marques e Isabel Nunes, 20/05/1757; acaba no alto de m0224 direita.
+- Manuel (m0224-d-01), filho de António Gonçalves e Maria Martins, 22/05/1757; segue-se uma nota de visita de 30 de maio de 1757?.
+
+São corrigidos 2:
+
+- Maria (m0222-d-01), filha de Manuel Antunes e Maria Fernandes, é de 12/02/1757: «dole» é «doze», com o «z» de haste alta deste cura, e acaba em «e», sem o «is» de «dois». Não é dia 2.
+- João (m0223-d-02), 07/05/1757: o pai é «Manoel deoliveira» no corpo e «M.el de O-/liveira» na margem, e repete-se no avô; não «Pedreira».
+
+São promovidos 2:
+
+- José (m0222-e-02), filho de Manuel Lourenço Logrado e Ana Fernandes, 26/01/1757. «logrado» lê-se sem dúvida no pai, no avô, na avó («Lograda») e na margem. A mãe é «Anna», no corpo e na margem, não Rosa.
+- José (m0224-e-01), filho de Manuel Martins e Luzia Martins, 15/05/1757. A margem diz «Joze f.o», com o «o» sobrescrito de m0222-e-02, e não «Inês, filha»: não há divergência com o corpo («filho legitimo», «nepto paterno»). A mãe é «Luzia», com o «z» curto deste cura, não Lúcia.
+
+Continua pendente m0224-d-02, Manuel, filho de António Luís e Ana Jorge, de 19 de um mês escrito junto ao rasgão («Desembro»? «Setembro»?), de 1757; a primeira palavra da margem («Ro?se»?) não coincide com o corpo. O termo acaba no alto de m0225 esquerda.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
