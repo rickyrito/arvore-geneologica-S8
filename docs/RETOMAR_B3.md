@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **292 confirmadas e 161 pendentes**.
+O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
 
-**Retomar em m0062 esquerda, 1 (próximo lote: m0062–m0064).** m0061 direita acaba com a assinatura do termo de Luísa, filha de José Martins (m0061-d-01), pelo que m0062 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0065 esquerda, 1 (próximo lote: m0065–m0067).** m0064 direita acaba com a assinatura do termo de Isabel, filha de Domingos João (m0064-d-01), pelo que m0065 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -34,6 +34,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1791 | m0053 e – m0055 d | 10 | 2 | 4 | 2 | 8/2 |
 | 1791–1792 | m0056 e – m0058 d | 11 | 1 | 4 | 2 | 9/2 |
 | 1792 | m0059 e – m0061 d (m0060 repetida) | 5 | 0 | 1 | 0 | 5/0 |
+| 1792 | m0062 e – m0064 d | 9 | 1 | 4 | 0 | 9/0 |
 
 ### 1786 (m0002–m0004)
 
@@ -593,6 +594,28 @@ Ficam reconfirmados 4:
 É corrigido 1:
 
 - Luísa (m0061-d-01), filha de José Martins e Maria Nunes, 22/04/1792: o corpo dá «Jozé Martins da Luzia» (não Lúcia) e a margem só «Jozé Martins»; fixa-se José Martins, como João Martins em m0050-e-01. Os avós paternos, Manuel Martins «de Furriel» e Luzia Martins, e os padrinhos, João Martins «da Luzia» e sua mulher Luísa Gonçalves de Antão, repetem os nomes da família de m0050-e-01 (sem fusão).
+
+### 1792 (m0062–m0064)
+
+9 assentos, de m0062 esquerda, 1 a m0064 direita, 1, da letra do cura José Bernardo de Aguiar e Silva. Em dois termos (m0062-e-02 e m0064-e-01) batizou, com licença do cura, o padre Bernardo Dias, dos Fóios.
+
+Ficam reconfirmados 4:
+
+- Quitéria (m0063-e-02), filha de José Nunes de Marcos e Maria Fernandes, 30/05/1792, com a data por extenso (não «no mesmo dia»).
+- Maria (m0063-d-01), filha de Manuel Lourenço Logrado e Bárbara («Barbora») Martins, 04/06/1792.
+- João (m0064-e-01), filho de António Pereira de Carvalho e Joaquina Nunes, 07/06/1792.
+- João (m0064-e-02), filho de António Garcia («Gracia») e Maria Nunes, 27/06/1792.
+
+São corrigidos 4:
+
+- Leonarda (m0062-e-01; não Ricarda), filha de Francisco Rodrigues e Bernarda Gonçalves (não Ricarda), 22/04/1792; margem «Leonarda».
+- Joaquina (m0062-d-01), filha de Manuel Gonçalves Martelo («Martello», não Marte), natural de Quadrazais, e Paula Gonçalves (não Cecília Vaz), 09/05/1792.
+- Maria (m0063-e-01), filha de Marcos Pires «do Santto» (o avô é Manuel Pires Santo) e Ana Martins, natural de Vila Boa, 30/05/1792.
+- Isabel (m0064-d-01), filha de Domingos João (complemento incerto no corpo, «da Forte»?, omitido na margem; não «de Afonso») e Florência Martins (não Felícia), 30/06/1792.
+
+É promovido 1:
+
+- José (m0062-e-02), filho de Manuel Martins Nunes (corpo e margem; não «de Pereira») e Maria Gonçalves Balona, 05/05/1792. «Maio» está carregado de tinta no corpo e na margem, mas lê-se.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
