@@ -4,7 +4,7 @@ Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **226 confirmadas e 739 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **230 confirmadas e 735 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 A leitura de 12/11/2026 foi rápida: 722 pendentes ficaram com uma de quatro dúvidas genéricas. A avaliação de 05/12/2026 mostrou que muitos assentos se leem com ampliação e que há confirmados errados. Por isso, a revisão dirigida relê **todos** os assentos de cada ano, confirmados e pendentes.
 
@@ -16,7 +16,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Retomar nos batismos de 1700, a partir de m0035 esquerda, 3.**
+**Retomar nos batismos de 1701, a partir de m0040 direita, 1.**
 
 ## Regras da revisão
 
@@ -25,7 +25,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 - «No mesmo dia mes era ut supra» só confirma se o assento de referência estiver confirmado (`data_por_remissao`).
 - Santos óleos após batismo de necessidade sem data ficam pendentes.
 - Confirmado que não corresponde ao original é corrigido; se o campo essencial não se fixar, volta a pendente. A versão anterior fica em `leitura_anterior` e o assento inteiro em `revisoes[].assentos_anteriores`.
-- Escrivão de 1692–1699: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0035 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
+- Escrivão de 1692–1700: vigário António Baeça de Azevedo. O s longo de «Setembro» foi lido como «dezembro» na primeira leitura. Abreviaturas frequentes: «Fran.co» Francisco, «D.os» Domingos, «Mz» Martins, «Glz» Gonçalves. Escreve «sinco» por cinco, «des» por dez, «coatro» por quatro e um z parecido com r («onze» parece «onre»); o «F» maiúsculo de «Francisco» parece um «D». As m0010–m0040 têm tinta transpassada e manchas: ampliar cada nome antes de decidir. Dias escreve-se «Diz»; «Vas» (três letras) é Vaz; «Ioaõ»/«Vaas» (quatro letras, com o mesmo traçado do nome João) tem leitura dupla, João ou Vaz, e mantém o assento pendente. Desde agosto de 1697 há batismos feitos com licença por outros sacerdotes, com a data por remissão («do dito mes»).
 
 ## Resultados por ano
 
@@ -39,6 +39,7 @@ Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade
 | 1697 | m0022 e – m0025 e | 23 | 3 | 3 | 4 | 6/17 |
 | 1698 | m0025 d – m0030 d | 28 | 2 | 9 | 4 | 14/14 |
 | 1699 | m0030 d – m0035 e | 35 | 8 | 4 | 2 | 13/22 |
+| 1700 | m0035 e – m0040 e | 31 | 6 | 2 | 2 | 8/23 |
 
 ### 1692
 
@@ -274,3 +275,30 @@ Dos 7 confirmados antes da revisão, 1 estava certo (m0033 d-02). As m0031–m00
 - **Correções de leitura dos pendentes:** Matias, e não Mateus (m0031 e-03); Francisco, e não Ana (m0033 e-01); António, e não Antónia (m0033 e-04); Domingos, e não João (m0031 d-04).
 
 Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 048 pessoas S8 iguais por fonte, +8 −2 assentos, 13 amostras, reciprocidade e carregamento duplo OK.
+
+### 1700
+
+Nenhum dos 4 confirmados antes da revisão estava certo. Há batismos com licença do vigário pelos padres Manuel Rodrigues, de Lamego, e Manuel Fernandes, assistente no lugar. Nas leituras anteriores, os nomes destes padres foram tomados como os pais das crianças. A grafia «Ioas»/«Vaas» deixa pendentes quatro assentos.
+
+- **Promovidos:**
+  - m0036 e-03: Ana, e não Joana, 13/03, filha de Paulo Antunes e Ana Martins.
+  - m0037 d-01: Catarina, 30/05, filha de António Nunes e Catarina Martins.
+  - m0038 e-02: Maria, 19/08 («dezanue»), filha de Marcos Pires («Marcus») e Maria Pires.
+  - m0039 e-02: Catarina, 22/09, filha de João Francisco e Maria Carvalha.
+  - m0039 d-03: Maria, 09/11, filha de António Lourenço, de Vila Boa, e Maria Martins.
+  - m0040 e-02: Domingos, e não José, 11/11 («onre»), filho de António Martins e Maria Martins.
+- **Corrigidos:**
+  - m0035 e-03: João, e não Joana (margem «Joaõ», corpo «filho»), filho de João Martins e Ana Vaz.
+  - m0038 d-03: Manuel, filho de Domingos de Carvalho («Carua-lho», no fim da linha) e Isabel Nabais, e não de Domingos Gama e Isabel Novais.
+- **Despromovidos:**
+  - m0035 d-02: a mãe é Maria «Ioas»/«Vaas», e não Maria Pires.
+  - m0037 d-03: Guiomar, 28/07 e não 27/07, filha de … Lopes, com o nome próprio do pai sob tinta, e de Guiomar Nunes, e não Guiomar Martins.
+- **Pendentes com motivo concreto:**
+  - Apelido «Ioas»/«Vaas» (m0035 d-02, d-03, m0036 e-01, m0039 e-01).
+  - Santos óleos após batismo em casa (m0037 e-02, m0038 d-02, m0040 e-01).
+  - Nomes ou numerais sob borrão, traço ou tinta transpassada (m0036 d-01, d-02, d-03, m0037 e-03, d-02, d-03, m0038 e-01, d-01, m0039 d-01, d-02, m0040 e-03, e-04).
+  - Apelidos de leitura insegura (m0035 d-01, «Miz do Forte»?; m0036 e-02, «Gra…lia»?).
+  - Nome da criança divergente entre corpo e margem (m0037 e-01, «Joze»/«Joaõ») ou abreviado (m0039 e-03, «Jo…», de 29 de outubro, fora da ordem da página).
+- **Correções de leitura dos pendentes:** Rosa, e não Catarina (m0035 d-03); Domingos?, e não José (m0036 d-02).
+
+Validação do lote: gerador e `--check` coerentes; 11 testes OK; design sem violações; `git diff --check` limpo. Verificação Node: base intacta, 10 072 pessoas S8 iguais por fonte, +6 −2 assentos, 8 amostras, reciprocidade e carregamento duplo OK.
