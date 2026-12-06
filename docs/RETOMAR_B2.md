@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **603 confirmadas e 327 pendentes**.
+O B2 tem 930 entradas: **601 confirmadas e 329 pendentes**.
 
-**Retomar nos batismos de 1750, a partir de m0168 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1751, a partir de m0171 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -62,6 +62,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1749–1750 | m0159 e – m0161 d | 14 | 0 | 3 | 2 | 6/8 |
 | 1750 | m0162 e – m0164 d | 14 | 1 | 2 | 1 | 12/2 |
 | 1750 | m0165 e – m0167 d | 14 | 0 | 1 | 6 | 6/8 |
+| 1750–1751 | m0168 e – m0170 d | 13 | 0 | 2 | 2 | 8/5 |
 
 ### 1728–1729
 
@@ -462,6 +463,22 @@ Voltam a pendentes 6, por complementos de apelido ou nomes de pai sem leitura se
 - Manuel (29/10/1750): o pai é Francisco Fernandes «Farinla»? (estava Jarrela). A inicial não tem o traço do «F» de «Fernandes».
 
 Continuam pendentes Manuel, filho de Francisco Martins «Damaceira»? e Maria Martins, com uma emenda antes do nome da mãe, e Manuel, filho de Manuel Martins «Roimomoço»? (Roim, o moço?) e Isabel Martins.
+
+### 1750–1751 (m0168–m0170)
+
+13 assentos, de m0168 esquerda, 1 a m0170 direita, 2, todos da letra do cura que assina «Hippolito Tavares»?. A partir de m0168 deixa de numerar os termos e põe na margem o nome e a filiação. No alto de m0168 esquerda está o termo da visita de 19/11/1750: «… Contem cento e oitenta e tres assentos de baptizados sem vicio algum». Esta mão escreve «nh» como «nl» («padrinlos») e «lh» como «ll» («fillo», «Palleiras»).
+
+Dos 10 confirmados anteriores, 6 ficam reconfirmados: José (28/12/1750), Manuel (31/01/1751), Manuel (20/02/1751), Maria (24/02/1751), Matias José (01/03/1751) e José (06/03/1751). São corrigidos 2:
+
+- Isabel (30/11/1750) é filha de Josefa Pinheira, escrito «Pinleira», com um «l» de laço; não é Pinteira.
+- Quitéria (20/12/1750) é filha de Francisco Nunes Sapateiro, escrito «Çapateiro» no corpo e na margem; não é Capaceiro. Em m0047-d-01, Francisco Nunes Sapateiro é pai com Catarina Antunes; sem fusão.
+
+Voltam a pendentes 2:
+
+- Domingos (21/01/1751): no corpo está «e de sua molher Lopes», sem nome próprio; só a margem diz «M.a Lopes». O pai é Diogo Martins «Corçeiro»? (estava Torceiro).
+- José: o dia é «trez» (03/02/1751), não 10. Depois do nome do pai, António Antunes, vem «Louza»? ou «Souza»?, repetido como naturalidade («natural da Louza Bispado de Miranda»).
+
+Continuam pendentes Ana, filha de João Gracia de Carvalho, e Catarina, filha de Manuel Gonçalves Balão (santos óleos, sem data do batismo em casa), e Afonso, filho de Manuel Gomes «Lagarito»?, como Páscoa da Ressurreição em m0154-d-03.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
