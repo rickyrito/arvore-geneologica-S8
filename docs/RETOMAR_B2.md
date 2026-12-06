@@ -1,4 +1,26 @@
-# B2: revisão dirigida concluída até ao fim
+# B2: revisão integral por ano, em curso
+
+## Revisão integral de dezembro de 2026
+
+Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
+
+O B2 tem 930 entradas: **674 confirmadas e 256 pendentes**.
+
+**Retomar nos batismos de 1730, a partir de m0008 direita, 2** (José, filho de João Gracia e Maria Simão na leitura anterior). As reposições de batismos de 1714–1727 e os pendentes sem data são revistos na imagem em que estão.
+
+Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila») conservam-se como estão.
+
+Escrivães: o vigário Silvestre Pereira de Carvalho até m0005; o padre cura Francisco Nabais a partir de m0006. Neste último punho o V de «vinte» parece um f, e o N de «Nabais» tem um traço que o aproxima de um Ꞩ. Os assentos são longos, com avós e padrinhos, que não criam ligações.
+
+| Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
+|---|---|---:|---:|---:|---:|---|
+| 1728–1729 | m0003 e – m0008 d | 25 | 3 | 11 | 3 | 18/7 |
+
+### 1728–1729
+
+Dos 18 confirmados anteriores só 4 estavam certos. Corrigidos: pais (João Pais e não Luís, m0005-e-01; Marcos e não Manuel Fernandes, m0007-d-01; José Pires e não Luís, m0008-e-02; António e não André Luís, m0006-d-03), mães (Maria Nabais, Isabel Rodrigues, Helena Antunes, Maria Lourença, Josefa Martins), dias (26/08, 30/08, 12/10, 11/11 e 28/12/1729) e uma criança (Luísa e não Ana, m0006-d-03). Em m0006-e-02 o pai é «Manoel Martins Villa» e o dia é vinte e seis, não dezasseis. Em m0007-e-01 o pai é Domingos Gonçalves Alferes, não Alves. Voltam a pendentes m0003-d-02 (Manuel e não Maria, a 20/06/1728, com o nome da mãe sobre rasura), m0006-e-01 (numeral do dia inseguro) e m0008-e-01 (apelido da mãe Palos? Paulos?, não Galo). Vistos de correição (maio de 1728, m0003 d) e de visitação (18/06/1729, m0005 e) sem assento.
+
+## Revisão dirigida dos pendentes (novembro de 2026)
 
 Resumo atualizado em 21/11/2026. Revisão dirigida dos pendentes concluída até m0251. Continuar no B3 conforme `docs/RETOMAR_B3.md`. Não repetir os pendentes anteriores sem nova evidência. Atualizar as transcrições e a aplicação; validar, fazer commit e push no final do lote. Comunicar em português, com respostas curtas.
 
