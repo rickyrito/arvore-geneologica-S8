@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **643 confirmadas e 287 pendentes**.
+O B2 tem 930 entradas: **640 confirmadas e 290 pendentes**.
 
-**Retomar nos batismos de 1745, a partir de m0125 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1746, a partir de m0128 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -48,6 +48,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1745 | m0116 e – m0118 d | 6 | 2 | 3 | 1 | 5/1 |
 | 1745 | m0119 e – m0121 d | 7 | 0 | 1 | 2 | 3/4 |
 | 1745 | m0122 e – m0124 d | 6 | 0 | 1 | 0 | 3/3 |
+| 1745–1746 | m0125 e – m0127 d | 12 | 0 | 1 | 3 | 4/8 |
 
 ### 1728–1729
 
@@ -253,6 +254,16 @@ Escreve até junho o cura Francisco Nabais; a partir de 15/07/1745 (m0124-e-02) 
 - Corrigida: Rosa Maria (m0124-e-02), 15/07, filha de Francisco Nabais e Maria Miguel, da Aldeia Velha (lida Maria).
 - Pendentes com leitura nova: Maria (m0122-d-01), santos óleos a 21/05/1745 depois de batismo em casa, filha de Manuel Gomes e de Ana «Grafia»? («Gracia»?), lida Ana Josefa em 1746; Manuel (m0123-e-01), justificação de 02/06/1745 de um batismo antigo, feito pelo cura Silvestre Ferreira de Carvalho, de um filho de Manuel Esteves e Catarina Martins com mais de 26 anos; Manuel (m0124-d-01), filho de Manuel Fernandes Farinha, da Nave, e Isabel Martins Cordeira, dos Forcalhos: o complemento Farinha lê-se no pai e no avô, mas o dia («oute»: oito? onze?) e o ano («mil sete centos conta e cinco») ficam por resolver.
 - Ligações anotadas, sem fusão: os avós maternos de Ana (m0122-e-01) são os de m0117-d-01; os padrinhos de Maria (m0124-e-01) são os de m0108-e-01; António Lampreia e Teresa Frias, padrinhos de m0118-e-01, voltam em m0124-e-02 e m0124-d-01; o Manuel Gomes de m0122-d-01 não é o de m0120-d-01.
+
+### 1745–1746 (m0125–m0127)
+
+Escreve todos os termos o cura Domingos Luís. Escreve oito «outto» (m0126-d-02); a forma «oute»/«oude» (m0124-d-01, m0127-e-01) parece onze, mas fica por resolver. Escreve 1745 «corenta e cinco» ou «conta e cinco».
+
+- Reconfirmados: Maria (m0125-e-01), 25/08/1745, filha de Manuel Fernandes Calvo e Maria Martins (um «digo» troca só os avós); Bárbara (m0125-d-01), 21/09, filha de António Luís e Domingas Gonçalves; Domingos (m0127-d-01), 19/12, filho de Joaquim Gonçalves e Maria Nunes.
+- Corrigido: Domingos (m0127-d-02), 16/01/1746, filho de Manuel Gonçalves Quinteiro e Maria Afonso (lida Maria João).
+- Despromovidos: Manuel (m0126-e-01), 06/10/1745, filho de Francisco Rodrigues, cardador, e Maria Correia (lido filho de Francisco Rodrigues Andaluz, a 06/07): o termo m0126-d-02 regista um Manuel dos mesmos pais, avós e padrinhos (Tiago de Morais e Maria Antónia) a 08/12/1745, batizado pelo padre Manuel da Fonseca, e parece o mesmo batismo; os dois ficam pendentes, sem fusão. Domingos (m0126-e-02), filho de Manuel Martins e Isabel Gonçalves, com o mês lido «No-bembro» (novembro?; lido setembro). Ana (m0126-d-01), 30/10, filha de Francisco Gonçalves «de Reysas»? e Catarina Nunes, do Sabugal pelo lado paterno (lido de Rezas).
+- Pendentes com leitura nova: m0125-e-02, filha de Francisco Lourenço e Isabel Gonçalves, Maria no corpo e Rosa na margem; m0125-d-02, «Maria Rozalia»? (margem «M.a Roza»), filha de João Martins «Grancho»? e Catarina Nunes, batismo solene a 03/10; m0127-e-01, Ana, filha de António Gallos (por «digo») e Ana Freire, com o dia «oude»; m0127-e-02, Domingos, filho de Manuel João e Maria Gonçalves, santos óleos no mesmo dia depois de batismo em casa por Isabel «Alfaiata»?, viúva.
+- Ligações anotadas, sem fusão: os avós paternos de m0125-e-02 são os maternos de m0117-d-01 e m0122-e-01; os padrinhos de Bárbara são os pais de m0111-d-02; os de m0125-d-02, os pais de m0116-d-01; os pais de m0126-e-02 parecem os padrinhos de m0108-e-01 e m0124-e-01.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
