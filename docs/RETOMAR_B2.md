@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **586 confirmadas e 344 pendentes**.
+O B2 tem 930 entradas: **588 confirmadas e 342 pendentes**.
 
-**Retomar nos batismos de 1756, a partir de m0219 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1756, a partir de m0222 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -79,6 +79,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1755 | m0210 e – m0212 d | 13 | 3 | 4 | 1 | 12/1 |
 | 1756 | m0213 e – m0215 d | 13 | 0 | 3 | 1 | 10/3 |
 | 1756 | m0216 e – m0218 d | 12 | 0 | 4 | 3 | 8/4 |
+| 1756 | m0219 e – m0221 d | 13 | 2 | 3 | 0 | 13/0 |
 
 ### 1728–1729
 
@@ -846,6 +847,32 @@ São despromovidos 3:
 Continua pendente m0216-e-01, com a leitura refeita: é Doroteia da Ascensão, de 27/05/1756 (quinta-feira da Ascensão), filha de António Fernandes «de c?lara» e Maria Nunes; não Domingas Jacinta, de 26 de junho. O complemento do pai, repetido no avô, pode ser «de Clara», mas há um traço entre o «c» e o «l» no corpo, e não é seguro.
 
 Nota sobre Galos/Palos: este cura usa duas formas de «P» maiúsculo, o oval fechado («Pereira», «Pires») e o de haste descendente com bojo no alto («Paula», «P.ra»). A descida abaixo da linha não basta, por isso, para ler «G». O critério que confirmou Galos em m0183-d-02 (inicial descendente contra o «P» de «Pires» assente na linha) deve ser revisto com esta comparação, tal como m0162-e-01 e m0189-e-02 (Brízida Galos). Nos lotes seguintes, os casais de José e de António «Galos»? (m0225-e-01, m0229-d-01, m0237-d-02, m0240-d-01, m0242-e-01) leem-se com o mesmo cuidado.
+
+### 1756 (m0219–m0221)
+
+13 assentos, de m0219 esquerda, 1 a m0221 direita, 2, da letra do cura que assina «Hippolito Tavares»?, com o nome e a filiação na margem. A tinta está transpassada.
+
+Dos 11 confirmados anteriores, 8 ficam reconfirmados:
+
+- José (m0219-e-01), filho de José Lourenço e Maria Antunes, 20/09/1756.
+- Maria do Espírito Santo (m0219-e-02), filha de Estevão Carrilho («carrillo») e Isabel Afonso, 21/09/1756.
+- Catarina Ana (m0219-d-01), filha de José Robalo e Isabel Gonçalves, do Adão, 21/09/1756, por remissão direta («No mesmo dia») a m0219-e-02.
+- Rosa Maria (m0219-d-02), filha de João Martins Caçador e Francisca Lourença, 01/10/1756.
+- Domingos (m0219-d-03), filho de Domingos Manso e Ana Afonso, 03/10/1756 («tres»); «e de Dom digo e de Anna Afonso», com «digo» explícito.
+- Maria (m0220-e-01), filha de Brás Luís e Catarina Martins, 03/10/1756, por remissão direta a m0219-d-03; há uma palavra riscada entre «Bras» e «Luis».
+- Maria (m0220-d-01), filha de José de Carvalho e Maria Fernandes, 02/11/1756. O corpo repete «Joze de Joze de carvalho», sem «digo»; o segundo «Joze» não tem a descida do «g» de «Jorge» que o mesmo punho faz na linha seguinte, e a margem traz «Joze de Carv.o».
+- Florência (m0220-d-02), filha de Diogo Martins, de Quadrazais, e Maria Lopes, 08/11/1756 («outto»); acaba no alto de m0221 esquerda.
+
+São corrigidos 3:
+
+- João Martinho (m0220-e-02), 23/10/1756: o pai é João Fernandes Ruço, com cedilha bem visível na margem, e o complemento repete-se no avô Domingos Fernandes Ruço. Não é «Rico». O mesmo vale para m0239-d-02, a rever no seu lote.
+- Ana (m0221-e-01), filha de Sebastião Martins e Isabel Rodrigues, 19/11/1756: o nome é «Anna» no corpo e na margem, não Maria.
+- Maria (m0221-d-01), filha de José Lourenço Nabais e Ana Lourença, 10/12/1756 («des»): o complemento do pai é «Nabais» no corpo e na margem, não «Manso».
+
+São promovidos 2:
+
+- Rosário Maria (m0221-e-02), filha de António Vaz Lavrador e Maria Nunes, 23/11/1756. O nome é «Rosario Maria» no corpo e na margem: a letra alta depois do «Ro» é um «ſ» que desce bem abaixo da linha, e não um «l»; a inicial é o «R» com o «o» preso de «Rodrigues», na mesma página, sem o bojo alto do «P» de «Pedro». Não é Pelácio nem Pelácia.
+- Luísa (m0221-d-02), filha de Francisco Fernandes Farinha, da Nave, e Isabel Francisca, 12/12/1756 («doze»). «Farinla» lê-se Farinha, porque neste punho «nl» é «nh» (cf. «Junlo» em m0216-e-02). Acaba no alto de m0222 esquerda, com os padrinhos Pedro Francisco e Domingas Martins, de Vila Boa.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
