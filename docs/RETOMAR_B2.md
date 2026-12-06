@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **656 confirmadas e 274 pendentes**.
+O B2 tem 930 entradas: **654 confirmadas e 276 pendentes**.
 
-**Retomar nos batismos de 1742, a partir de m0083 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1742, a partir de m0086 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -34,6 +34,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1741 (1.ª parte) | m0074 e – m0076 d | 16 | 1 | 2 | 5 | 7/9 |
 | 1741 (2.ª parte) | m0077 e – m0079 d | 13 | 0 | 5 | 1 | 7/6 |
 | 1742 (1.ª parte) | m0079 d – m0082 d | 15 | 1 | 5 | 3 | 7/8 |
+| 1742 (2.ª parte) | m0083 e – m0085 d | 9 | 0 | 2 | 2 | 3/6 |
 
 ### 1728–1729
 
@@ -114,6 +115,10 @@ Escrevem o padre Francisco Nabais, com licença do cura, em m0077 esquerda, e o 
 ### 1742 (m0079–m0082)
 
 Escreve o cura, salvo m0081 esquerda, 2, do padre Francisco Nabais «em auzencia do Reverendo Padre Cura». O cura escreve «t» por «s» em alguns apelidos («Afonto», «Manto»). Promovida Teresa de Jesus, filha de João Martins «Gaam» (Gaião) e Maria Fernandes, 06/01 (m0079-d-03; o nome completo está na margem e no corpo). Dos 9 confirmados anteriores, 5 foram corrigidos: José, filho de Lourenço Nabais (lido Vicente Dias) e Maria Nabais, 01/01 (m0079-d-02; o casal tem os nomes do de m0047-d-02, com outros avós paternos; sem fusão); Manuel, filho de Francisco Domingos (lido Lourenço) e Maria Nunes, 06/01, por remissão e com a data repetida no fecho (m0080-e-01); Manuel, filho de José Lopes (lido Luís) e Catarina Pereira, 05/06 (m0082-e-02); Maria, filha de Manuel Mendes (lido Nunes) e Ana Marques, 05/06 (m0082-e-03); Domingos, filho de Domingos Jorge e Guiomar Nunes (lida Lopes), 16/06 (lido 16/07) (m0082-d-01). Reconfirmado Domingos, filho de Luís Carrilho e Isabel Nabais, 20/04 (m0081-e-02; o casal de m0072-d-02). Voltam a pendentes Paulo, de fevereiro, filho de Francisco «Lopes da Costa»? e Maria Martins, com o dia «noue»? «tres»? (m0080-e-02); Manuel, filho de Domingos «Manto» (Manso) e Ana Afonso, com o dia ilegível (m0080-d-01); Manuel, filho de Domingos Nunes e Maria Martins, «em o mesmo dia atras» de um termo pendente (m0082-e-01; o casal de m0075-d-02). Continuam pendentes, com leituras novas: «Dom.gs»?, filho de Domingos Martins Carpinteiro e Maria Lopes (lida Maria Fernandes), março (m0080-d-02); Francisco (lido António), com a abertura ilegível (m0080-d-03); João, filho de Manuel Lopes «Rebalo» e Catarina Nunes (lida Catarina Esteves), com os avós trocados (m0081-e-01); António, com o nome da mãe sob uma mancha (m0081-d-01); Maria (lida Manuel), 22/07, termo lançado depois «por ter esquecido», com tinta repassada (m0082-d-02).
+
+### 1742 (m0083–m0085)
+
+Desde 25/07/1742 escreve um novo cura, que assina «Cura Paulo Ant.o Mont…» (o apelido fica por ler; a leitura inicial chamou-lhe João Paulo António Manso) e escreve «Sinco», «Septe Centos», «Coarenta». m0084 e m0085 têm tinta repassada do verso, assinalada na própria imagem. Dos 5 confirmados anteriores, 2 foram corrigidos: Domingos, filho de Domingos Nabais e Maria Afonso, 25/07 (lido 31/07; os avós são os de m0074-d-02, pendente) (m0083-e-01); Ana, filha de José Nunes e Isabel Lourença, 26/09 (lido 22/10) (m0085-e-02). Reconfirmado Paulo, filho de Francisco Luís e Ana Gonçalves, 26/09 (m0085-e-01; os avós maternos são os paternos de m0083-d-02). Voltam a pendentes Maria, 19/08, filha de Fabião Rodrigues (lido Sebastião) e Catarina «Alvz», apelido abreviado (m0083-d-02; lida Catarina Antunes); Ana, filha de Francisco Nunes (lido Gabriel) e Isabel Nabais, com o dia «tre…» de outubro incerto (m0085-d-01; lido 30/10). Continuam pendentes, com leituras novas: Maria, santos óleos, filha de «André Pais [...] digo [...] Antonio Pais» e Ana Pereira (m0083-e-02; lida filha de Manuel Vaz e Ana Ribeira); Domingos, santos óleos, filho de Domingos Martins Manso e Maria Afonso (lida Martins), sem padrinhos «por Nao ser Necessario» (m0083-d-01); Domingos, filho de Francisco Lopes da Costa e Domingas …?, de Castela, a 13?/09 (m0084-e-01; lido filho de Manuel Pires de Carvalho, em agosto); Domingos, filho de Manuel …? Clare? e Catarina «Marca»?, 26/09 (m0084-d-01; lido em agosto).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
