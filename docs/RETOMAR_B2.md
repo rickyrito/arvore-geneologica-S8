@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano, **todos** os assentos, confirmados e pendentes, como no B1 (`docs/RETOMAR_B1.md`, que fica parado nos óbitos de 1696). Depois do B2 seguem-se o B3 e o B4, pelo mesmo método.
 
-O B2 tem 930 entradas: **656 confirmadas e 274 pendentes**.
+O B2 tem 930 entradas: **653 confirmadas e 277 pendentes**.
 
-**Retomar nos batismos de 1743, a partir de m0092 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nos batismos de 1743, a partir de m0095 esquerda, 1.** As reposições e os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila», «de Antão») conservam-se como estão.
 
@@ -37,6 +37,7 @@ Escrivães: o vigário Silvério Pereira de Carvalho até m0005 (o nome está po
 | 1742 (2.ª parte) | m0083 e – m0085 d | 9 | 0 | 2 | 2 | 3/6 |
 | 1742 (3.ª parte) | m0086 e – m0088 d | 9 | 0 | 0 | 1 | 0/9 |
 | 1742–1743 | m0089 e – m0091 d | 8 | 4 | 1 | 1 | 7/1 |
+| 1743 | m0092 e – m0094 d | 8 | 0 | 2 | 3 | 2/6 |
 
 ### 1728–1729
 
@@ -135,6 +136,15 @@ Escreve o cura que assina «Cura Paulo Ant.o Mont…»; o padre Manuel Vaz batiz
 - Despromovido: Manuel (m0090-e-01), 26/01/1743, filho de «Joam Martins Pyn-»…? e Catarina Nunes; o complemento do pai passa de linha sob tinta repassada.
 - Reconfirmados: Pedro (m0090-d-01), 31/01/1743; Paulo (m0091-d-01), 06/02/1743.
 - Ligações anotadas, sem fusão: Domingos Gonçalves Louceiro e Maria João voltam como avós maternos (m0090-d-01, como em m0078-e-01 e m0088-e-02); Gregório de Carvalho e Ana Pereira são avós paternos em m0089-e-01 e maternos em m0083-e-02; os padrinhos de Paulo, António Pais? e Ana Pereira, têm os nomes dos pais de m0083-e-02.
+
+### 1743 (m0092–m0094)
+
+Escreve o cura que assina «Cura Paulo Ant.o Mont…»; Teresa é batizada com licença pelo padre Francisco Nabais e Miguel por outro padre, noutro punho. As três imagens têm tinta repassada do verso.
+
+- Corrigidos: Antónia (m0092-e-01), 21/02/1743, filha de Manuel Fernandes, da Nave, e Isabel Martins, dos Forcalhos (lida Ana Maria; corpo «Anto-/nia», margem «Ant.a»); Miguel (m0094-d-01), 31/03/1743 (lido 29/03; o «digo» emenda «annos» para «dias»).
+- Despromovidos: Manuel (m0093-e-01), 09/03, filho de Manuel Martins «perdido» e de uma mãe «Ba…era»? (lido 11/03, filho de Manuel Martins Pedrado e Clara Fernandes); Teresa (m0093-d-01), filha de Domingos Jorge e Maria Gonçalves, com o dia «…zasete»? sob tinta repassada (lida Maria, filha de Maria Pereira, a 27/03); Mariana (m0094-d-02), 03/04, filha de António Martins e de uma mãe sob uma mancha (lida Manuel, filho de Estêvão Martins e Lúcia Pires, a 08/04, assento que não existe nestas páginas).
+- Pendentes com leitura nova: Isabel (m0092-d-01) e Maria (m0092-d-02), santos óleos a 21/02 depois de batismo em casa (lidos 29/03 e 01/04); Eustáquia (m0094-e-01), santos óleos em junho depois de batismo em casa, entre termos de março e abril.
+- Ligações anotadas, sem fusão: os padrinhos de Miguel, Manuel de Oliveira e Ana Gonçalves, são os pais de Pedro (m0090-d-01).
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
