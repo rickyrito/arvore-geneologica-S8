@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **318 confirmadas e 135 pendentes**.
+O B3 tem 453 entradas: **307 confirmadas e 146 pendentes**.
 
-**Retomar em m0032 esquerda, 1 (próximo lote: m0032–m0034).** Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0035 esquerda, 1 (próximo lote: m0035–m0037).** O alto de m0035 esquerda é o fim de m0034-d-03; m0035-e-01, publicado a 09/11/1789, parece começar «Aos onze dias do mez de Setembro». Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -24,6 +24,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1788 | m0023 e – m0025 d | 14 | 0 | 0 | 12 | 1/13 |
 | 1788 | m0026 e – m0028 d | 16 | 0 | 3 | 10 | 4/12 |
 | 1788–1789 | m0029 e – m0031 d | 14 | 0 | 2 | 8 | 4/10 |
+| 1789 | m0032 e – m0034 d | 16 | 0 | 1 | 11 | 4/12 |
 
 ### 1786 (m0002–m0004)
 
@@ -319,6 +320,38 @@ Continuam pendentes 2:
 
 - [nome em branco] (m0030-d-03), repetição de m0030-e-02, 18/01/1789 (não 01/02).
 - [nome em branco] (m0031-e-01), repetição de m0030-d-01, 18/01/1789 (não 11/01).
+
+### 1789 (m0032–m0034)
+
+16 assentos, de m0032 esquerda, 1 a m0034 direita, 3, com o fim em m0035 esquerda, todos da letra do cura José Baptista Dias. Este cura escreve «Setembro» com um traçado que parece «Sorembro». A mesma grafia volta em m0035 esquerda, antes dos termos de outubro, e o seu «Novembro» é diferente. Por isso m0034-d-02 e m0034-d-03 são de 09/09/1789, não de novembro e dezembro.
+
+Ficam reconfirmados 3:
+
+- Luísa (m0032-d-02), filha de Miguel Nunes e Ana Lopes, 23/03/1789 («Luira»).
+- Gabriel (m0033-e-02), filho de Manuel Antunes e Maria Nunes, 29/03/1789.
+- Manuel (m0033-d-02), filho de Domingos Martins e Maria Jorge, 30/05/1789; «M.iz» por extenso nos avós paternos.
+
+É corrigido 1:
+
+- Maria (m0034-e-03), filha de Manuel Nunes e Isabel Fernandes, 11/07/1789 («onze»; não 19); «Fr.z» por extenso no avô Francisco Fernandes Claro.
+
+São despromovidos 11:
+
+- José (m0032-e-01), filho de Manuel Lopes de Clara e «Riodora» (Teodora?; não Redonda) «Gon.ces», da Aldeia do Bispo, 25/02/1789.
+- João (m0032-e-02), filho de João «Gon.ces» da Correia (não Valência) e Maria (não Isabel) «Fr.z», 28/02/1789 (não 24).
+- Manuel (m0032-e-03), filho de Manuel «Gon.ces» Martelo (não Montello), de Quadrazais, e Paula «Gon.ces», 17/03/1789.
+- Manuel (m0032-d-01), filho de Manuel «Gon.ces» de Antão (não de António) e Joaquina Nunes, 23/03/1789 (não 30). Homónimo do pai de m0034-e-01; sem fusão.
+- Isabel (m0033-e-01), filha de José Manso e Maria «Gon.ces», 26/03/1789? (numeral apertado).
+- José (m0033-e-03), filho de José «Lour.co» Logrado (não Manuel Francisco) e Maria Nabais, 21/04/1789. Pais com os nomes dos de m0019-d-01; sem fusão.
+- Maria (m0033-d-01), filha de Sebastião Antunes e Angélica Martins, 3 de maio (não 11), sem ano próprio: «era ut supra» remete para m0033-e-03, pendente. Batizou o padre Bernardo. Pais os de m0022-d-02; sem fusão.
+- «Lueria» (m0034-e-01; Luzia? Lúcia?), filha de Manuel «Gon.ces» de Antão e Isabel Nunes, 06/06/1789.
+- António (m0034-d-01), filho de António «P.ra» (não Pires) e Joaquina Nunes, 04/08/1789. Pais os de m0026-e-02; sem fusão.
+- Maria (m0034-d-02), filha de José Nunes de Marcos e Maria «Fr.z», 09/09/1789 (não 09/11).
+- Maria (m0034-d-03), filha de Domingos João e Florência «M.iz», 09/09/1789 (não 09/12). O cura emenda os avós: Diogo «M.iz», de Quadrazais, e Maria Lopes de Claro são os maternos; Manuel João e Maria «Gon.ces», os paternos. Corrigida a nota do alto de m0035 esquerda.
+
+Continua pendente 1:
+
+- Antónia (m0034-e-02; não António), filha de Manuel da «Fon.ca» (não de França), dos Meios (Guarda), e Luísa «Fr.z», 13/06/1789; a margem dá à mãe o apelido Jorge e um nome que parece Luzia.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
