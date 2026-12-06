@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **293 confirmadas e 160 pendentes**.
+O B3 tem 453 entradas: **291 confirmadas e 162 pendentes**.
 
-**Retomar em m0071 esquerda (próximo lote: m0071–m0073).** O alto de m0071 esquerda é o fim do termo de Maria, filha de Maria Martins, viúva, e de pai incógnito (m0070-d-02, de 02/10/1793); o primeiro termo novo começa depois dessa assinatura. Desde m0070 direita a letra é a do novo cura António Lopes […] (a margem dá só o nome e a filiação, sem data); os batismos de fevereiro a setembro de 1793 e o fim de m0070-e-02 não estão nestas imagens (placa «erro de numeração» em m0070). Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0074 esquerda (próximo lote: m0074–m0076).** O alto de m0074 esquerda é o fim de Maria, filha de José Manso Vaz (m0073-d-02; padrinhos e data do assento, 24/02/1795); o primeiro termo novo começa depois dessa assinatura. A letra é a do cura Alexandre Francisco Rodrigues («Alex.e Fr.co Roiz»), que não escreve o próprio nome no corpo; a margem dá só o nome e a filiação. Em m0070–m0072 as folhas estão fora de ordem (placa «erro de numeração»): confirmar sempre, pelo conteúdo, se o alto de uma página continua a anterior.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -37,6 +37,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1792 | m0062 e – m0064 d | 9 | 1 | 4 | 0 | 9/0 |
 | 1792 | m0065 e – m0067 d | 10 | 1 | 4 | 1 | 8/2 |
 | 1792–1793 | m0068 e – m0070 d | 10 | 1 | 4 | 1 | 8/2 |
+| 1793–1795 | m0071 e – m0073 d | 8 | 0 | 5 | 2 | 5/3 |
 
 ### 1786 (m0002–m0004)
 
@@ -676,6 +677,27 @@ São corrigidos 4:
 Continua pendente 1:
 
 - Maria (m0070-d-02), filha de Maria Martins, viúva, natural das Casas do Rendo (Quadrazais), e de pai incógnito, 02/10/1793; o termo acaba em m0071 esquerda.
+
+### 1793–1795 (m0071–m0073)
+
+8 assentos, de m0071 esquerda, 1 a m0073 direita, 2. As folhas estão fora de ordem (placa «erro de numeração» em m0070–m0072; m0071 direita é a folha 118, m0072 direita a 126, m0073 direita a 127). Até m0072 esquerda, letra do cura António Lopes […] (o apelido lê-se «Massa»? ou «Manso»?); de m0072 direita em diante, do cura Alexandre Francisco Rodrigues. A leitura anterior juntava o alto de páginas que não se continuam e trocava a filiação de quase todos os termos. Ficam corrigidas as notas de página de m0071 direita, m0072 esquerda e m0072 direita.
+
+São corrigidos 5:
+
+- Manuel (m0071-e-01), filho de António Soares («Suarez» no corpo) e Maria Correia, 09/10/1793; não João, filho de António Luís e Maria Nunes. O fim do termo não está em m0071 direita, cujo alto é o fim de outro termo.
+- Isabel (m0072-e-01), filha de Manuel Nunes de Ambrósio e Luísa Martins, 10/06/1794 («Aos des dias»; não 02/06).
+- José (m0073-e-02), filho de Paulo Nunes Fogeiro («Foguiro») e Maria Afonso, 17/02/1795; não Gonçalo Martins Serrão e Luísa Afonso. Os mesmos pais de m0066-e-02 (sem fusão).
+- José (m0073-d-01), filho de Manuel Vaz («Vaz Fazenda» no corpo) e Maria Ramos, 20/02/1795; não Manuel Cardo e Luísa Gonçalves. Os mesmos pais de m0067-e-02 (sem fusão); avós paternos José Vaz e Maria Gonçalves Correia.
+- Maria (m0073-d-02), filha de José Manso Vaz e Brites Martins, 23/02/1795; não José Lourenço Dias e Rosa Martins.
+
+São despromovidos 2:
+
+- Maria (m0071-d-01), 19/04/1794, filha de Manuel Gonçalves «da Ferreirinha»? e de uma mãe cujo nome se lê «Gueira»? Gonçalves (não Francisca Garcia); o nome da criança, «Maria da Rosa»? no corpo, também é inseguro.
+- Ana (m0073-e-01), janeiro de 1795 (dia «doze»?), filha de Agostinho Manso; não Joana, filha de José Manso e Maria Gonçalves. A mãe é Maria Garcia («Gracia») no corpo e parece Maria Nunes na margem.
+
+Continua pendente 1:
+
+- José (m0072-d-01), filho de Miguel Martins e «Lucia»? Pereira, janeiro de 1795 (dia «seis»?); não João, filho de Luís Martins e Luísa Cardosa. É o terceiro filho do casal de m0052-e-02 e m0068-d-01, com os mesmos avós; esta letra escreve «Lucia», o que favorece Lúcia ou Luzia, sem fixar o nome.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
