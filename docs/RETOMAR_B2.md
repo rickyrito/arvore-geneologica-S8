@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Desde 06/12/2026 o B2 é relido no original ano a ano,
 
 O B2 tem 930 entradas: **674 confirmadas e 256 pendentes**.
 
-**Retomar nos batismos de 1730, a partir de m0008 direita, 2** (José, filho de João Gracia e Maria Simão na leitura anterior). As reposições de batismos de 1714–1727 e os pendentes sem data são revistos na imagem em que estão.
+**Retomar nas reposições de m0013 esquerda, 1 a m0016 esquerda, 1** (batismos de 1714–1727 lançados depois da visitação de 23/07/1730), e depois nos batismos de agosto de 1730, a partir de m0016 direita, 1. Os pendentes sem data são revistos na imagem em que estão.
 
 Regras: as do B1. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Designações escritas no corpo a seguir ao nome do pai («Alferes», «Alfaiate», «Lavrador», «Vila») conservam-se como estão.
 
@@ -15,10 +15,15 @@ Escrivães: o vigário Silvestre Pereira de Carvalho até m0005; o padre cura Fr
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1728–1729 | m0003 e – m0008 d | 25 | 3 | 11 | 3 | 18/7 |
+| 1730, janeiro a maio | m0008 d – m0012 e | 14 | 1 | 6 | 1 | 11/3 |
 
 ### 1728–1729
 
 Dos 18 confirmados anteriores só 4 estavam certos. Corrigidos: pais (João Pais e não Luís, m0005-e-01; Marcos e não Manuel Fernandes, m0007-d-01; José Pires e não Luís, m0008-e-02; António e não André Luís, m0006-d-03), mães (Maria Nabais, Isabel Rodrigues, Helena Antunes, Maria Lourença, Josefa Martins), dias (26/08, 30/08, 12/10, 11/11 e 28/12/1729) e uma criança (Luísa e não Ana, m0006-d-03). Em m0006-e-02 o pai é «Manoel Martins Villa» e o dia é vinte e seis, não dezasseis. Em m0007-e-01 o pai é Domingos Gonçalves Alferes, não Alves. Voltam a pendentes m0003-d-02 (Manuel e não Maria, a 20/06/1728, com o nome da mãe sobre rasura), m0006-e-01 (numeral do dia inseguro) e m0008-e-01 (apelido da mãe Palos? Paulos?, não Galo). Vistos de correição (maio de 1728, m0003 d) e de visitação (18/06/1729, m0005 e) sem assento.
+
+### Janeiro a maio de 1730
+
+Neste punho o J de «Joam» tem a forma de um S alto: três mães publicadas como «Simão» são Maria João (m0008-d-02 e m0011-e-01) e Catarina João (m0009-e-01). Em m0009-e-02 a mãe é Catarina João, não Vaz, que é o padre que batizou. Pais corrigidos: António Lourenço (m0009-e-01, não Francisco), Francisco Vaz (m0011-e-02, «Fran.co», não o avô António Vaz) e João Martins Caçador (m0010-d-01, não «Cacabo», e a 26/03, não 06/03). Promovido m0009-d-02 (Manuel Martins Pais, como o avô; não «Gago»). Volta a pendente m0010-e-01: a mãe é Isabel Nabais e o pai Manuel Martins com um complemento inseguro («Zobra?»). Continuam pendentes m0010-e-02 (mãe «Maria Martins de Amaral?») e m0012-e-01 (25/05/1730, não 23/05; pai João Gonçalves «Viguário?», mãe «Maria Fran.ca»). Em m0011-d-01 o corpo corrige a mãe por «digo» para Maria Gracia. A visitação de 23/07/1730 ocupa o resto de m0012.
 
 ## Revisão dirigida dos pendentes (novembro de 2026)
 
