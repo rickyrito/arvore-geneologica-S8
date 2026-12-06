@@ -6,7 +6,7 @@ Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 
 
 O B3 tem 453 entradas: **292 confirmadas e 161 pendentes**.
 
-**Retomar em m0059 esquerda, 1 (próximo lote: m0059–m0061).** m0058 direita acaba com a assinatura do termo de José, filho de Bernardo de Afonseca (m0058-d-02), pelo que m0059 esquerda deve abrir um termo novo; segundo a nota de página, o rodapé de m0059 esquerda mostra o topo de outra reprodução. Ler também o fecho de cada termo na página seguinte.
+**Retomar em m0062 esquerda, 1 (próximo lote: m0062–m0064).** m0061 direita acaba com a assinatura do termo de Luísa, filha de José Martins (m0061-d-01), pelo que m0062 esquerda deve abrir um termo novo. Ler também o fecho de cada termo na página seguinte.
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -33,6 +33,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1791 | m0050 e – m0052 d | 10 | 1 | 5 | 1 | 9/1 |
 | 1791 | m0053 e – m0055 d | 10 | 2 | 4 | 2 | 8/2 |
 | 1791–1792 | m0056 e – m0058 d | 11 | 1 | 4 | 2 | 9/2 |
+| 1792 | m0059 e – m0061 d (m0060 repetida) | 5 | 0 | 1 | 0 | 5/0 |
 
 ### 1786 (m0002–m0004)
 
@@ -577,6 +578,21 @@ São despromovidos 2:
 É promovido 1:
 
 - José (m0058-d-02), filho de Bernardo de Afonseca, natural da cidade da Guarda, freguesia de São Vicente (não «de Abegão»), e Rosária Segura, natural de Malcata, bispado da Guarda (não Ana Segunda, de Ciudad Rodrigo), 28/02/1792. Corpo e margem dão «Rozaria».
+
+### 1792 (m0059–m0061)
+
+5 assentos, de m0059 esquerda, 1 a m0061 direita, 1, da letra do cura José Bernardo de Aguiar e Silva. m0060 é uma segunda fotografia das mesmas duas páginas de m0059 (as notas de página já o dizem); não tem entradas próprias.
+
+Ficam reconfirmados 4:
+
+- Gabriel (m0059-e-01), filho de José Gonçalves de Matos e Catarina Lourença, 04/03/1792.
+- Maria (m0059-e-02), filha de Joaquim de Amaral e Maria Gonçalves, batizada em casa pelo cura a 16/03/1792, com os santos óleos a 07/04. O avô paterno, Miguel de Amaral, é natural de Navasfrías («Navas Frias»), reino de Espanha.
+- Manuel (m0059-d-01), filho de Manuel Martins Martinho e Isabel Fernandes, 07/04/1792.
+- Bárbara (m0061-e-01), filha de Manuel Nunes de Ambrósio e Luísa Martins, 22/04/1792 («Barbora»; uma cruz na margem, sem data de óbito).
+
+É corrigido 1:
+
+- Luísa (m0061-d-01), filha de José Martins e Maria Nunes, 22/04/1792: o corpo dá «Jozé Martins da Luzia» (não Lúcia) e a margem só «Jozé Martins»; fixa-se José Martins, como João Martins em m0050-e-01. Os avós paternos, Manuel Martins «de Furriel» e Luzia Martins, e os padrinhos, João Martins «da Luzia» e sua mulher Luísa Gonçalves de Antão, repetem os nomes da família de m0050-e-01 (sem fusão).
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
