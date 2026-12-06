@@ -4,9 +4,9 @@
 
 Atualizado em 06/12/2026. Depois do B2 (`docs/RETOMAR_B2.md`, concluído), o B3 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1 e no B2. Depois do B3 segue-se o B4.
 
-O B3 tem 453 entradas: **277 confirmadas e 176 pendentes**.
+O B3 tem 453 entradas: **280 confirmadas e 173 pendentes**.
 
-**Retomar em m0113 esquerda (próximo lote: m0113–m0115).** m0113 esquerda começa com a conclusão da Maria filha de Francisco Lopes e Caetana Lopes (m0112-d-02: padrinhos José [...] e Maria Fernandes, do Souto), seguida de um termo novo de agosto de 1799. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
+**Retomar em m0116 esquerda (próximo lote: m0116–m0118).** m0116 esquerda começa com a conclusão da Teresa filha de Manuel Fernandes e Maria Gonçalves (m0115-d-02: padrinhos e assinatura), seguida de termos novos de setembro de 1799. A tinta transpassada continua. A letra é a do cura Alexandre Francisco Rodrigues: «z» alto como um «l» («Jolé» = Jozé, «dôle» = doze, «onle» = onze, «quinle» = quinze, «trele» = treze, «Luila» = Luiza, «Lulia» = Luzia), «L» maiúsculo com forma de «S», «Gua» por «Ga» («Guabriel», «Guarrido») e Garcia como «Garlia», «garçia» ou «Guarlia». A margem dá só o nome e a filiação, sem data, e às vezes fica na página seguinte, onde o termo continua. «Pus os Santos oleos […] foi Battizado em Caza por estar em perigo de vida» não dá data do batismo, e um «No mesmo dia acima» que remete para esse assento também não confirma. Cuidado com «Lulia» (Luzia: «z» alto antes do «i») e «Luila» (Luiza: «z» alto depois do «i»).
 
 Regras: as do B2. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz», «Fr.z», «G.lz», «L.co») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem; uma divergência no nome da criança entre a margem e o corpo, sem emenda, fica pendente. «No mesmo dia» só confirma por remissão direta a um termo confirmado.
 
@@ -51,6 +51,7 @@ Escrivães: até ao alto de m0006 esquerda, o cura que assina «o Cura Hippolito
 | 1798 | m0104 e – m0106 d | 12 | 0 | 12 | 0 | 12/0 |
 | 1799 | m0107 e – m0109 d | 10 | 1 | 9 | 0 | 10/0 |
 | 1799 | m0110 e – m0112 d | 11 | 0 | 6 | 2 | 7/4 |
+| 1799 | m0113 e – m0115 d | 10 | 3 | 6 | 0 | 9/1 |
 
 ### 1786 (m0002–m0004)
 
@@ -1044,6 +1045,29 @@ Continuam pendentes 2, com leitura nova:
 
 - Francisca (m0111-e-01), filha de Marcos (não Manuel) Pires e Maria Martins, de Vila Boa: santos óleos a 27/06/1799, batismo em casa sem data nem ministro.
 - José (m0111-e-02), filho de José Gomes e Maria de Oliveira (não Salvador Gomes e Maria Gonçalves): santos óleos a 28/07/1799, batismo em casa pelo cura sem data. Avós maternos os de m0101-d-01 (sem fusão).
+
+### 1799 (m0113–m0115)
+
+10 assentos, de m0113 esquerda, 1 a m0115 direita, 2, da letra do cura Alexandre Francisco Rodrigues, com tinta transpassada. O Reverendo Francisco Gomes Moreira, natural da Aldeia da Ponte, batizou com licença do cura m0114-e-02, m0114-d-01 e m0115-e-01 (os três assentados a 7 de setembro de 1799) e pôs os santos óleos em m0115-d-01. Nas leituras anteriores, o nome dele tinha passado a pai («Francisco Gomes Vieira»).
+
+São corrigidos 6:
+
+- Bonifácio (m0113-e-01), filho de Domingos Garcia («garlia»; não Gaspar) e Maria Gonçalves, 16/08/1799.
+- Manuel (m0113-e-02), filho de Domingos Lourenço e Maria Gonçalves (não Lourenço), 18/08/1799.
+- Isabel (m0113-d-01), filha de Manuel Pires Santo e Ana Jorge (não Manuel Pires e Maria Gomes de Brito), 23/08/1799.
+- Maria (m0114-e-01), filha de António Gonçalves Lucas e Vitória Vaz («Var»; não Fernandes), 24/08/1799.
+- Maria (m0114-e-02), filha de Domingos Gonçalves («Miguel» só no corpo, de fora) e Maria João (não Francisco Gomes Vieira, o padre), 27/08/1799.
+- Quitéria (m0115-e-02), filha de José Lourenço («Lagrado»? de fora) e Maria Jorge Nabais (não José Lourenço Martins Jorge e Maria Jorge Lobão), 15/09/1799 («quinle»; não 5).
+
+São promovidos 3:
+
+- Maria (m0114-d-01), filha de Paulo Nunes e Maria Gonçalves, 28/08/1799. A margem tem palavras riscadas (parece «M.el M.rz Mano», o pai de m0115-e-01) e uma nota que emenda os avós; o corpo dá os pais sem emenda.
+- Manuel (m0115-e-01), filho de Manuel Martins Mano e Bernarda Pereira, 31/08/1799; os pais de m0090-d-01 (sem fusão).
+- Teresa (m0115-d-02; não Maria), filha de Manuel Fernandes («da Manfra»? de fora) e Maria Gonçalves, 20/09/1799 (não 21); acaba no topo de m0116 esquerda.
+
+Continua pendente 1, com leitura nova:
+
+- João (m0115-d-01), filho de Domingos João («de Fortes»?) e Florência Martins (não Domingos João Fidalgo e Luísa Martins): santos óleos a 16/09/1799, batismo em casa sem data nem ministro.
 
 ## Revisão dirigida de novembro de 2026 (anterior)
 
