@@ -6,15 +6,16 @@ Atualizado em 06/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 
 
 O B4 tem 1851 entradas: **1216 confirmadas e 635 pendentes**.
 
-Retomar em m0005 esquerda: o topo fecha o Manuel de 26/02/1804 (m0004-d-03, já revisto); seguem-se os termos de março de 1804. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0008 esquerda, depois do termo dos gémeos de 16/08/1804 (m0007-d-02). Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem.
 
-Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução.
+Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem.
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1803–1804 | m0002 – m0004 d | 15 (1 acrescentado) | 1 | 7 | 3 | 8/7 |
+| 1804 | m0005 e – m0007 d | 14 | 2 | 9 | 2 | 11/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -49,6 +50,36 @@ Continuam pendentes, com leitura nova, 3:
 - Maria? (m0002-e-01), filha de António Lo[...] e Ana Fer[...]: a linha da data está rasgada.
 - Marta? (m0003-e-01), filha de Bernardo da Fonseca, da Guarda, e Rosária Sequeira, de Malcata, 30/10/1803: o nome da criança, junto ao rasgão, lê-se «[...]tha».
 - Maria (m0004-e-03), filha de [José? Estêvão?] Carvalho e Luísa Nunes, 04/02/1804: os avós coincidem com os de S8-B3-m0121-d-02 (José Carvalho e Luísa Nunes, 1800), mas o primeiro nome do pai está sob uma mancha.
+
+### 1804 (m0005–m0007)
+
+14 assentos, de março a agosto de 1804, de m0005 esquerda, 1 a m0007 direita, 2. O topo de m0005 fecha o Manuel de 26 de fevereiro (m0004-d-03), e o topo de m0006 fecha o termo de 8 de abril (m0005-d-03).
+
+São corrigidos 9:
+
+- Luísa (m0005-e-02), filha de Domingos Robalo e Maria Gonçalves, 21/03/1804. Estava como filha de Domingos Rodrigues Carvalho e Maria Fernandes.
+- Domingos (m0005-d-02), filho de Manuel Lopes e Angélica Martins, de Vila Boa, 04/04/1804. Estava como filho de Manuel Martins Lopes.
+- José (m0006-e-01), filho de Manuel Legrado e Bárbara Nabais, 14/04/1804. Estava como filho de Manuel Luís Cardo e Maria Bárbara, 04/05/1804.
+- Maria (m0006-e-02), filha de Paulo Lopes e Maria Pereira, 04/06/1804. Estava como filha de António Quaresma e Maria Teresa.
+- Maria (m0006-e-03), filha de Domingos Martins e Maria Manso, «em o mesmo dia» (04/06/1804). Estava como filha de Domingos Martins e Ana Maria Martins.
+- António (m0006-d-01), filho de José Lourenço e Luísa Gonçalves, 10/06/1804. Estava como filho de José Lourenço e Isabel Gonçalves, 10/07/1804.
+- Domingos (m0006-d-02), filho de Manuel Jorge e Maria Antónia, 08/07/1804. Estava como Ana, filha de Domingos Nabais e Maria Fernandes.
+- João (m0007-e-02), filho de José Esteves e Maria Rodrigues Robalo, 01/08/1804. Estava como filho de José Esteves e Maria Domingues Ribeira.
+- Ana (m0007-d-01), filha de Paulo Robalo e Maria Gonçalves, 13/08/1804. Estava como filha de Paulo Lobão.
+
+São promovidos 2:
+
+- João (m0005-d-01), filho de Paulo Nunes e Maria Afonso, 31/03/1804. Estava pendente como José, filho de José Nunes Esteves e Maria [...], 21/03/1804.
+- José (m0007-e-01), filho de Domingos Garcia e Maria Gonçalves, 19/07/1804. Estava pendente como Maria, filha de Domingos Gonçalves.
+
+São despromovidos 2:
+
+- Hermínio? (m0005-d-03), filho de José Lourenço e Maria Vaz, 08/04/1804: o nome do rapaz, raro, não se fixa («Herm[...]dio», no corpo e na margem). Estava como Francisca, filha de Manuel Gonçalves Cardo e Maria Gonçalves, 04/04/1804.
+- Alexandre e Leonardo (m0007-d-02), gémeos, filhos de José Francisco, de Monte [...], bispado da Guarda, e Maria Robalo, 16/08/1804: um só termo para duas crianças, a desdobrar em duas entradas quando se confirmar. Estava como José, filho de Manuel Gonçalves Garrido e Josefa Gonçalves.
+
+Continua pendente, com leitura nova, 1:
+
+- Luísa (m0005-e-01), 19/03/1804, batizada pelo padre Manuel Martins Vaz com licença do cura, filha de José [V/C]alles? e Maria da Fonseca. Estava como filha de Manuel Martins [...], que é o padre, e Francisca Lopes.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
