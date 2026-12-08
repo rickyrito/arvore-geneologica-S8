@@ -111,6 +111,20 @@ def validar_confirmado(a, livro):
             raise ValueError('Sepultura anterior ao óbito: ' + ident)
 
 
+def corrigir_intervalo(livro, correcao):
+    """Substitui um intervalo de catálogo errado, só com datas válidas e motivo escrito."""
+    if (not isinstance(correcao, dict) or set(correcao) != {'data_inicial', 'data_final', 'motivo'} or
+            not isinstance(correcao['motivo'], str) or not correcao['motivo'].strip()):
+        raise ValueError('Correção de intervalo inválida: ' + livro['referencia'])
+    try:
+        inicio, fim = (datetime.fromisoformat(correcao[c]).date() for c in ('data_inicial', 'data_final'))
+    except (TypeError, ValueError):
+        raise ValueError('Correção de intervalo inválida: ' + livro['referencia']) from None
+    if inicio > fim:
+        raise ValueError('Correção de intervalo inválida: ' + livro['referencia'])
+    return dict(livro, data_inicial=correcao['data_inicial'], data_final=correcao['data_final'])
+
+
 def ler(raiz):
     registos, vistos, posicoes = [], set(), set()
     entradas = sorted((raiz / 'fontes/S8/transcricoes').glob('*.json'))
@@ -124,6 +138,8 @@ def ler(raiz):
         if caminho.is_absolute() or '..' in caminho.parts or caminho.name != 'registo.json':
             raise ValueError('Caminho de livro inválido.')
         livro = json.loads((raiz / caminho).read_text(encoding='utf-8'))
+        if 'intervalo_corrigido' in lote:
+            livro = corrigir_intervalo(livro, lote['intervalo_corrigido'])
         imagens = {re.search(r'(m\d{4})\.jpg$', im['name'])[1]: im['name']
                    for im in livro['imagens']}
         if not livro['origem'].startswith('https://digitarq.arquivos.pt/'):
@@ -377,7 +393,9 @@ def gerar(raiz):
                      imagens_duplicadas=[dict(im, livro=lote['livro']) for lote in lotes
                                          for im in lote.get('imagens_duplicadas', [])],
                      notas_pagina=[dict(nota, livro=lote['livro']) for lote in lotes
-                                   for nota in lote.get('notas_pagina', [])])
+                                   for nota in lote.get('notas_pagina', [])],
+                     intervalos_corrigidos=[dict(lote['intervalo_corrigido'], livro=lote['livro'])
+                                            for lote in lotes if 'intervalo_corrigido' in lote])
     return {
         'dados_s8.js': gerar_js(suplemento, [a['id'] for a in aplicados]),
         'assentos_s8.ged': gerar_gedcom(suplemento, aplicados),

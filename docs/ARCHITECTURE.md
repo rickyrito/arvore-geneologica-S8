@@ -153,6 +153,15 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     criança, o sexo, a mãe e a data são legíveis. Não se cria pessoa paterna: o núcleo tem só a
     mãe (marido `-1` na página, `FAM` sem `HUSB` no GEDCOM) e não entra nas coincidências de
     casais com a base. Os expostos sem pais continuam pendentes.
+13. Regra do intervalo corrigido (08/12/2026). O `registo.json` do livro é a cópia do catálogo e
+    não se edita. Quando o intervalo do catálogo está comprovadamente errado (no livro 00010, o
+    catálogo começa em 1883-12-02, mas o termo de abertura é de 01/01/1883 e o primeiro batismo de
+    02/01/1883), a entrada manual declara `intervalo_corrigido` com `data_inicial`, `data_final`
+    (ISO) e `motivo`, e as datas passam a ser validadas nesse intervalo. Sem motivo, com datas
+    inválidas ou invertidas, ou com campos a mais, a entrada é recusada. O relatório lista as
+    correções em `intervalos_corrigidos`. A regra não serve para integrar suprimentos ou certidões
+    anteriores ao livro: o intervalo corrigido acompanha os termos do próprio ano, que continuam
+    a ser a única prova.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.

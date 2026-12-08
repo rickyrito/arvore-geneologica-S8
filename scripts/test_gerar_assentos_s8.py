@@ -239,6 +239,29 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_intervalo_do_catalogo_corrigido_so_com_motivo(self):
+        self.livro.update(data_inicial='1692-12-02')
+        (self.raiz / 'fontes/S8/livro/registo.json').write_text(json.dumps(self.livro))
+        with self.assertRaises(ValueError):
+            self.ler()  # O catálogo errado continua a barrar as datas fora dele.
+        correcao = dict(data_inicial='1692-01-01', data_final='1705-12-31',
+                        motivo='Primeiro termo do livro a 02/01/1692; catálogo com o mês trocado.')
+        for errada in [dict(correcao, motivo=' '), dict(correcao, data_final='1691-12-31'),
+                       dict(correcao, data_inicial='31/12/1691'), dict(correcao, extra=1),
+                       {k: v for k, v in correcao.items() if k != 'motivo'}]:
+            with self.subTest(errada=errada):
+                self.lote['intervalo_corrigido'] = errada
+                with self.assertRaises(ValueError):
+                    self.ler()
+        self.lote['intervalo_corrigido'] = correcao
+        registos = self.ler()
+        self.assertEqual({livro['data_inicial'] for _, livro, _ in registos}, {'1692-01-01'})
+        self.assertEqual(json.loads((self.raiz / 'fontes/S8/livro/registo.json').read_text())['data_inicial'],
+                         '1692-12-02')  # O registo do catálogo não se altera.
+        _, relatorio = s8.gerar(self.raiz)
+        self.assertEqual(relatorio['intervalos_corrigidos'],
+                         [dict(correcao, livro='fontes/S8/livro/registo.json')])
+
     def test_remissao_so_para_data_confirmada_do_mesmo_evento(self):
         self.assentos[3].update(data_por_remissao='T-1', data_obito='02/01/1692')
         with self.assertRaises(ValueError):
