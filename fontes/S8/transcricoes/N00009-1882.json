@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00009/registo.json",
-  "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00008: escreve z como r, o F e o P maiúsculos semelhantes a T, o C maiúsculo semelhante a G e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 950 × 1500); os averbamentos marginais posteriores não se usam.",
+  "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00008: escreve z como r, o F e o P maiúsculos semelhantes a T («Fojeiro» é Fogeiro, a grafia atual do apelido), o C maiúsculo semelhante a G e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 950 × 1500); os averbamentos marginais posteriores não se usam.",
   "revisto_em": "2026-12-08",
   "imagens_examinadas": [
     "m0001",
@@ -923,13 +923,21 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 26,
-      "leitura_parcial": "N.º 26. Mariana, batizada solenemente pelo vigário a 04/06/1882; nasceu às onze horas da noite do dia vinte e sete de Maio de 1882. Filha legítima de José Luís «Talda» (apelido de leitura insegura, igual no corpo, na margem e no avô paterno), sapateiro, e de Maria Robalo («Roballa»), costureira. Avós paternos Manuel Luís «Talda» e Maria Gonçalves da Bárbara («Barbora»), maternos José Robalo («Roballo») e Isabel Martinha; padrinhos José Silva, alfaiate, que assinou, e sua mulher Mariana Afonsa, naturais da Aldeia da Dona. O N00001 e o N00002 têm filhos de José Robalo e Isabel Martinha; coincidência anotada, sem fusão.",
-      "duvidas": [
-        "Apelido do pai José Luís de leitura insegura («Talda»; o T do vigário pode ser F ou P: Falda?, Palda?, Tolda?), igual no avô paterno e sem paralelo nos livros anteriores: confirmar com outra ocorrência."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Mariana",
+        "sexo": "F"
+      },
+      "pai": "José Luís Tolda",
+      "mae": "Maria Roballa",
+      "data_batismo": "04/06/1882",
+      "data_nascimento": "27/05/1882",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 27/05/1882 (ver a nota).",
+      "excerto": "Leitura normalizada: Mariana; nascimento expresso 27/05/1882; batismo 04/06/1882; pai José Luís Tolda; mãe Maria Roballa.",
+      "nota": "N.º 26. Batizada solenemente pelo vigário. Nasceu às onze horas da noite do dia vinte e sete de Maio. Pai «Joze Luis Tolda» no corpo, na margem e no avô paterno (a primeira leitura dava «Talda»; a vogal é um laço pequeno e fechado), sapateiro: Tolda é apelido do Soito, com o mesmo «Luís» antes (António Luís Tolda no B3, 1798; Felícia Luís Tolda no B4, 1845 e 1847); mãe «Maria Roballa», costureira. Avós paternos Manuel Luís Tolda e Maria Gonçalves da Bárbara («Barbora»), maternos José Robalo («Roballo») e Isabel Martinha; padrinhos José Silva, alfaiate, que assinou, e sua mulher Mariana Afonsa, naturais da Aldeia da Dona. O N00001 e o N00002 têm filhos de José Robalo e Isabel Martinha; coincidência anotada, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
       "id": "S8-N00009-m0023-e-02",
@@ -1069,13 +1077,21 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 33,
-      "leitura_parcial": "N.º 33. Manuel António, batizado solenemente pelo vigário a 11/06/1882; nasceu às cinco horas da manhã do dia sete de Junho de 1882. Filho legítimo de José Garcia «Tojeiro?/Fojeiro?», almocreve, e de Isabel Luís, fiadeira. Avós paternos Manuel Garcia «Tojeiro?/Fojeiro?» e Luísa Gomes, maternos António Luís e Maria Gonçalves Ambrósia; padrinhos António José Gomes, solteiro, sapateiro, e Maria de Jesus Garcia «Tojeira?/Fojeira?», solteira. À margem, averbamento de óbito, que não cria evento.",
-      "duvidas": [
-        "Último apelido do pai com inicial de leitura dupla: Tojeiro ou Fojeiro (neste vigário o F e o T maiúsculos confundem-se), igual no avô paterno e na madrinha; mesmo caso do n.º 42 do N00005, também pendente."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel António",
+        "sexo": "M"
+      },
+      "pai": "José Garcia Fogeiro",
+      "mae": "Isabel Luís",
+      "data_batismo": "11/06/1882",
+      "data_nascimento": "07/06/1882",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 07/06/1882 (ver a nota).",
+      "excerto": "Leitura normalizada: Manuel António; nascimento expresso 07/06/1882; batismo 11/06/1882; pai José Garcia Fogeiro; mãe Isabel Luís.",
+      "nota": "N.º 33. Batizado solenemente pelo vigário. Nasceu às cinco horas da manhã do dia sete. Pai «Joze Garcia Fojeiro» no corpo e na margem, almocreve: Fogeiro, grafia atual do apelido e a do B3 e do B4, com o F do vigário semelhante a T (a primeira leitura hesitava entre Tojeiro e Fojeiro); mãe «Izabel Luis», fiadeira. Avós paternos Manuel Garcia Fogeiro e Luísa Gomes (o B4 tem Manuel Garcia Fogeiro e Lúcia Gomes em 1845), maternos António Luís e Maria Gonçalves Ambrósia; padrinhos António José Gomes, solteiro, sapateiro, e Maria de Jesus Garcia Fogeira, solteira. À margem, averbamento de óbito, que não cria evento. Assento do vigário Manuel Nunes Garcia.",
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
       "id": "S8-N00009-m0028-e-01",
@@ -1554,7 +1570,7 @@
       "data_nascimento": "21/09/1882",
       "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 21/09/1882 (ver a nota).",
       "excerto": "Leitura normalizada: Piedade; nascimento expresso 21/09/1882; batismo 01/10/1882; pai José Bernardo Gonçalves; mãe Maria Gomes da Leonor.",
-      "nota": "N.º 55. Batizado solenemente pelo vigário «ao primeiro dia do mez d'Outubro». «Piadade» no corpo e na margem, normalizado para Piedade. Nasceu às oito horas da tarde do dia vinte e um do mês de Setembro. Pai «Joze Bernardo Gonçalves»; mãe «Maria Gomes da Lianor» (normalizado da Leonor); proprietários. Avós paternos José Bernardo Gonçalves e Maria Rodrigues Penha?, maternos Bernardo Gomes da Leonor («da Lianor») e Isabel Lopes; padrinhos António Gomes da Leonor, que assina «Antonio Gomes da Lianor», e Maria de Jesus Garcia Tojeira? (ou Fojeira?), proprietários, casados. O N00006 (m0034, n.º 75) tem o mesmo casal; coincidência anotada, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+      "nota": "N.º 55. Batizado solenemente pelo vigário «ao primeiro dia do mez d'Outubro». «Piadade» no corpo e na margem, normalizado para Piedade. Nasceu às oito horas da tarde do dia vinte e um do mês de Setembro. Pai «Joze Bernardo Gonçalves»; mãe «Maria Gomes da Lianor» (normalizado da Leonor); proprietários. Avós paternos José Bernardo Gonçalves e Maria Rodrigues Penha?, maternos Bernardo Gomes da Leonor («da Lianor») e Isabel Lopes; padrinhos António Gomes da Leonor, que assina «Antonio Gomes da Lianor», e Maria de Jesus Garcia Fogeira, proprietários, casados. O N00006 (m0034, n.º 75) tem o mesmo casal; coincidência anotada, sem fusão. Assento do vigário Manuel Nunes Garcia.",
       "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
@@ -1981,13 +1997,21 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 75,
-      "leitura_parcial": "N.º 75. José, batizado solenemente pelo vigário a 03/12/1882, no mesmo dia dos n.º 72 a 74; nasceu às sete horas da noite do dia vinte e seis do mês de Novembro de 1882. Filho legítimo de Manuel Nunes («etunes») «Tojeiro?/Fojeiro?» e de Ana Martins da Teresa, proprietários. Avós paternos Gabriel Nunes «Tojeiro?/Fojeiro?» e Luísa João, maternos Luís Martins da Teresa e Maria Dias; padrinhos José Martins da Teresa e sua mulher Teresa? Gomes, proprietários, que não assinam. Margem «José, filho de Manuel Nunes Tojeiro?, e de Ana Martins»; cota «foi passada cédula em 18-7-1924» e averbamento de óbito (1961?), sem eventos.",
-      "duvidas": [
-        "Último apelido do pai (e do avô paterno) com inicial de leitura dupla: Tojeiro ou Fojeiro (neste vigário o F e o T maiúsculos confundem-se); é o mesmo casal, com os mesmos avós, do n.º 42 do N00005 (m0027), também pendente, e o mesmo caso do n.º 33 deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Nunes Fogeiro",
+      "mae": "Ana Martins da Teresa",
+      "data_batismo": "03/12/1882",
+      "data_nascimento": "26/11/1882",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 26/11/1882 (ver a nota).",
+      "excerto": "Leitura normalizada: José; nascimento expresso 26/11/1882; batismo 03/12/1882; pai Manuel Nunes Fogeiro; mãe Ana Martins da Teresa.",
+      "nota": "N.º 75. Batizado solenemente pelo vigário, no mesmo dia dos n.os 72 a 74. Nasceu às sete horas da noite do dia vinte e seis do mês de Novembro. Pai «Manoel etunes Fojeiro» no corpo e na margem (forma curta = Nunes; Fogeiro, grafia atual do apelido e a do B3 e do B4, com o F do vigário semelhante a T); mãe Ana Martins da Teresa; proprietários. Avós paternos Gabriel Nunes Fogeiro e Luísa João, maternos Luís Martins da Teresa e Maria Dias; padrinhos José Martins da Teresa e sua mulher Teresa? Gomes, proprietários, que não assinam. O segundo n.º 42 do N00005 (m0027) tem o mesmo casal com os mesmos avós, e o B4 tem em 1839 um Manuel, filho de Gabriel Nunes Fogeiro e Luísa João; coincidências anotadas, sem fusão. Cota «foi passada cédula em 18-7-1924» e averbamento de óbito (1961?), sem eventos. Assento do vigário Manuel Nunes Garcia.",
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
       "id": "S8-N00009-m0054-e-02",
@@ -2075,7 +2099,7 @@
       "data": "2026-12-08",
       "metodo": "Leitura integral do livro 00009 (batismos de 1882), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00008. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Barbora → Bárbara, Josepha → Josefa, Mattos → Matos), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 75, pendentes 4."
+      "observacoes": "Confirmados 78, pendentes 1."
     }
   ]
 }

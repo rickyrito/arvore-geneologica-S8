@@ -6,11 +6,13 @@ Atualizado em 08/12/2026. Comunicar em português. Batismos do Soito de 1878, re
 
 A revisão integral de 08/12/2026 releu no original os 63 termos, com a página inteira e recortes ampliados, sem OCR. Resultado: **63 entradas, 54 batismos confirmados e 9 pendentes**. Dos confirmados, 52 têm nascimento expresso. A integração acrescentou **161 pessoas e 54 núcleos** ao suplemento S8 (o n.º 13 tem pai incógnito e não cria pessoa paterna).
 
+Atualização de 08/12/2026, depois da leitura do 00009: o segundo n.º 42 confirmou-se com o pai **Manuel Nunes Fogeiro** (grafia atual do apelido; o vigário escreve «Fojeiro», com o F semelhante a T, e a forma curta «etunes» é Nunes). O N00009 (n.º 75) tem o mesmo casal com os mesmos avós, e o B4 tem Gabriel Nunes Fogeiro e Luísa João, os avós paternos, em 1839. Ficam **55 confirmados (53 com nascimento expresso) e 8 pendentes**; a integração passou a 164 pessoas e 55 núcleos. Ver [a decisão sobre Fogeiro e Tolda](RETOMAR_00009.md#tolda-e-fogeiro-decisão-de-08122026).
+
 A segunda leitura de 05/12/2026, que estava só neste documento, fica guardada em `leitura_anterior` em cada assento. Tinha muitos erros em pais e datas, corrigidos na revisão (ver «Correções à segunda leitura»).
 
 As imagens `m0001`–`m0004` contêm a capa, o verso, o termo de abertura (31/12/1877) e uma página em branco. O primeiro assento começa em `m0005`. O último, n.º 63, começa em `m0038` e termina em `m0039`, onde está também o visto do arcipreste, de 1879. `m0041` contém o termo de encerramento; `m0040` e `m0042`–`m0044` não têm assentos. Os termos repartidos entre imagens contam uma única vez.
 
-Os 9 pendentes só avançam com nova evidência, por exemplo o duplicado do livro ou outra fonte. Não repetir os confirmados.
+Os 8 pendentes só avançam com nova evidência, por exemplo o duplicado do livro ou outra fonte. Não repetir os confirmados.
 
 ## A letra do vigário
 
@@ -28,7 +30,6 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo do livro 00004. Além do 
 | 10 | m0010 | Maria Antónia: apelido do pai Bernardo de leitura insegura («Certoiro?»), igual no avô e na madrinha. |
 | 33 | m0023 | Isabel, filha natural: último apelido do pai, partido entre linhas, «Mano?/Manso?». |
 | 38 | m0025–m0026 | Lucinda, filha natural: apelidos do pai José Viriato («Sorriol? Sampaio?») inseguros no corpo, na margem e na assinatura. |
-| 42, segundo | m0027–m0028 | José: último apelido do pai Manuel entre Tojeiro e Fojeiro (o F e o T confundem-se); o intermédio entre Antunes e Nunes. |
 | 56 | m0035 | Maria Isabel: apelido do pai Bernardo … Himídio entre Antunes e Nunes; o avô e o pai do n.º 57 têm a forma curta, mas não se infere. |
 | 60 | m0037 | Isabel: último apelido do pai Manuel Vaz («Tortuno?», «Fortuno?»), igual no avô. |
 | 62 | m0038 | José: suprimento lançado em 29/12/1878 de um batismo de 18/08/1854. |
@@ -75,7 +76,7 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo do livro 00004. Além do 
   - Em ambos prevalece o corpo.
 - **Normalizações**, com a forma escrita guardada na nota: Lianor → Leonor, Izabel → Isabel, Ambrozio → Ambrósio, Felipe → Filipe, Ignes → Inês, Piadade → Piedade, Anjela → Ângela.
 - **Averbamentos e homónimos:** os averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos, e os homónimos não se fundem.
-- **Nota para o 00004 (mesmo vigário):** lá leu-se «Fojeira» e «Himídio Nunes». Com a regra do A/N e do F/T descrita acima, vale a pena reconferir no 00004 os apelidos Antunes/Nunes e Tojeiro/Fojeiro.
+- **Nota para o 00004 (mesmo vigário):** lá leu-se «Fojeira» e «Himídio Nunes». Com a regra do A/N e do F/T descrita acima, vale a pena reconferir no 00004 os apelidos Antunes/Nunes. A «Fojeira» do 00004 (n.º 60) normalizou-se como Fogeira em 08/12/2026.
 
 ## Validação e totais
 

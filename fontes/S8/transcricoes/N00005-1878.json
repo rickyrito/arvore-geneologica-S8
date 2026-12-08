@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00005/registo.json",
-  "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo do livro 00004: escreve z como r («onre», «dore», «dezacete»), o F e o P maiúsculos semelhantes a T («Telipe» é Felipe, «Tereira» é Pereira), o R maiúsculo semelhante a I ou T («Inco» é Ruço) e o A e o N maiúsculos com a mesma forma, semelhante a «et». Por isso «Antunes» só se lê com o «-ntunes» completo; a forma curta («et-unes») é Nunes, como na assinatura do próprio vigário no corpo dos assentos.",
+  "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo do livro 00004: escreve z como r («onre», «dore», «dezacete»), o F e o P maiúsculos semelhantes a T («Telipe» é Felipe, «Tereira» é Pereira, «Fojeiro» é Fogeiro), o R maiúsculo semelhante a I ou T («Inco» é Ruço) e o A e o N maiúsculos com a mesma forma, semelhante a «et». Por isso «Antunes» só se lê com o «-ntunes» completo; a forma curta («et-unes») é Nunes, como na assinatura do próprio vigário no corpo dos assentos.",
   "revisto_em": "2026-12-08",
   "imagens_examinadas": [
     "m0001",
@@ -292,7 +292,7 @@
       "data_nascimento": "05/01/1878",
       "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 05/01/1878 (ver a nota).",
       "excerto": "Leitura normalizada: Manuel; nascimento expresso 05/01/1878; batismo 13/01/1878; pai José Gonçalves Botão; mãe Luísa Antunes.",
-      "nota": "N.º 1. Batizado por outro presbítero com licença do vigário. Nasceu às quatro horas da manhã do dia cinco do dito mês. Pai cavador, mãe fiadeira. Avó paterna Teresa Gonçalves Botão, de avô incógnito; avós maternos António Antunes e Ana Pereira; padrinhos Joaquim Tojeiro?, lavrador, e Maria Martins da Luzia. Averbamentos marginais posteriores. Assento do vigário Manuel Nunes Garcia.",
+      "nota": "N.º 1. Batizado por outro presbítero com licença do vigário. Nasceu às quatro horas da manhã do dia cinco do dito mês. Pai cavador, mãe fiadeira. Avó paterna Teresa Gonçalves Botão, de avô incógnito; avós maternos António Antunes e Ana Pereira; padrinhos Joaquim Fogeiro, lavrador, e Maria Martins da Luzia. Averbamentos marginais posteriores. Assento do vigário Manuel Nunes Garcia.",
       "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
@@ -1212,14 +1212,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 42,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 42, segundo. José; nascimento 17/08/1878; batismo 25/08/1878; pai Manuel Antunes, complemento lido «Tafeiro»; mãe Ana Martins da Josefa; m0027–m0028.",
-      "leitura_parcial": "Segundo termo com o n.º 42, de m0027 a m0028. José, «segundo deste nome», batizado em 25/08/1878, nascido às cinco horas da tarde de 17/08/1878. Filho de Manuel (A)Nunes «Tojeiro?/Fojeiro?», lavrador, e de Ana Martins da Teresa, fiadeira; avós paternos Gabriel (A)Nunes «Tojeiro?» e Luísa João, maternos Luís Martins da Teresa e Maria Dias; padrinhos Manuel Lopes Pereira, lavrador, e Rosária Martins, fiadeira.",
-      "duvidas": [
-        "Último apelido do pai com inicial de leitura dupla: Tojeiro (apelido do Soito no livro B4) ou Fojeiro (lido «Fojeira» no livro 00004); neste vigário o F e o T maiúsculos confundem-se. O apelido intermédio (Antunes ou Nunes) também não se fixa."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Nunes Fogeiro",
+      "mae": "Ana Martins da Teresa",
+      "data_batismo": "25/08/1878",
+      "data_nascimento": "17/08/1878",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 17/08/1878 (ver a nota).",
+      "excerto": "Leitura normalizada: José; nascimento expresso 17/08/1878; batismo 25/08/1878; pai Manuel Nunes Fogeiro; mãe Ana Martins da Teresa.",
+      "nota": "Segundo termo com o n.º 42, de m0027 a m0028: José, «segundo deste nome». Nasceu às cinco horas da tarde do dia dezassete («dezacete»). Pai «Manoel etunes Fojeiro» no corpo e na margem (forma curta = Nunes, como na assinatura do vigário na mesma página; Fogeiro, grafia atual do apelido e a do B3 e do B4, com o F do vigário semelhante a T), lavrador; mãe Ana Martins da Teresa, fiadeira. Avós paternos Gabriel Nunes Fogeiro e Luísa João («Luiza João»), maternos Luís Martins da Teresa e Maria Dias; padrinhos Manuel Lopes Pereira, lavrador, e Rosária Martins, fiadeira. O N00009 (m0054, n.º 75) tem o mesmo casal com os mesmos avós, e o B4 tem em 1839 um Manuel, filho de Gabriel Nunes Fogeiro e Luísa João; coincidências anotadas, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
       "id": "S8-N00005-m0028-e-01",
@@ -1600,7 +1608,7 @@
       "data_nascimento": "15/11/1878",
       "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 15/11/1878 (ver a nota).",
       "excerto": "Leitura normalizada: Isabel; nascimento expresso 15/11/1878; batismo 28/11/1878; pai Manuel Lopes; mãe Rosária Martins da Teresa.",
-      "nota": "N.º 59. Nasceu às duas horas da manhã do dia quinze. Pai lavrador; mãe «Rozaria Martins da Tereza», fiadeira. Avós paternos José Lopes e Francisca Rodrigues Penha, maternos Luís Martins da Teresa e Maria Dias; padrinhos Manuel Nunes «Tojeiro?», lavrador, e Ana Martins da Teresa, fiadeira. Assento do vigário Manuel Nunes Garcia.",
+      "nota": "N.º 59. Nasceu às duas horas da manhã do dia quinze. Pai lavrador; mãe «Rozaria Martins da Tereza», fiadeira. Avós paternos José Lopes e Francisca Rodrigues Penha, maternos Luís Martins da Teresa e Maria Dias; padrinhos Manuel Nunes Fogeiro, lavrador, e Ana Martins da Teresa, fiadeira. Assento do vigário Manuel Nunes Garcia.",
       "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
@@ -1654,7 +1662,7 @@
       "data": "2026-12-08",
       "metodo": "Revisão integral do livro 00005 (batismos de 1878, 63 termos, m0005–m0039) a partir da segunda leitura de 05/12/2026 documentada em docs/RETOMAR_00005.md, guardada em leitura_anterior: leitura visual da página e de recortes ampliados, sem OCR, com comparação de letras do vigário. Variantes gráficas normalizadas pela forma corrente (Lianor → Leonor, Ambrozio → Ambrósio, Felipe → Filipe, Ignes → Inês, Izabel → Isabel), com a forma escrita na nota; grafias raras mantidas (Arnado, Himídio). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 54, pendentes 9. A segunda leitura de 05/12/2026 tinha erros em pais e datas, corrigidos aqui: n.º 18 (mãe Isabel, não Raquel Gonçalves), n.º 19 (Ana Fernandes Sancha, não Coelho), n.º 20 (Manuel Fernandes Ruço, não Trigo), n.º 21 (nascimento 09/04, não 11/04), n.º 24 (Isabel Garcia da Nabais, não da Natália), n.º 25 (Maria Luísa, não Maria Helena Viegas), n.º 28 e 30 repetido (Gonçalves Filipe, não Telhe), n.º 29 (José Bernardo Gonçalves, não José Nunes), n.º 30 (nascimento 02/07, não 10/07), n.º 31 (Isabel Ambrósia, não Isabel Fernandes), n.º 36 (da Teresa, não da Serra), n.º 40 (José Lourenço da Inês e Maria Pereira, não da Régua e Maria Teresa), n.º 42 primeiro (Maria Fernandes Ruça, não Meco), n.º 43 (da Inês, não da Régua), n.º 46 (Manuel Martinho, não Martins), n.º 52 (pai José, não João Gonçalves Ambrósio), n.º 55 (Maria Gonçalves Botão, não Barata), n.º 57 (Luísa João, não Luísa Poato) e Antunes/Nunes nos n.os 6, 8, 11, 16, 17, 20 e 35 (Nunes). Pendentes: n.os 5, 10, 33, 38, 42 segundo, 56 e 60 (apelidos de leitura insegura) e n.os 62 e 63 (suprimentos de batismos de 1854). Averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos."
+      "observacoes": "Confirmados 55, pendentes 8. A segunda leitura de 05/12/2026 tinha erros em pais e datas, corrigidos aqui: n.º 18 (mãe Isabel, não Raquel Gonçalves), n.º 19 (Ana Fernandes Sancha, não Coelho), n.º 20 (Manuel Fernandes Ruço, não Trigo), n.º 21 (nascimento 09/04, não 11/04), n.º 24 (Isabel Garcia da Nabais, não da Natália), n.º 25 (Maria Luísa, não Maria Helena Viegas), n.º 28 e 30 repetido (Gonçalves Filipe, não Telhe), n.º 29 (José Bernardo Gonçalves, não José Nunes), n.º 30 (nascimento 02/07, não 10/07), n.º 31 (Isabel Ambrósia, não Isabel Fernandes), n.º 36 (da Teresa, não da Serra), n.º 40 (José Lourenço da Inês e Maria Pereira, não da Régua e Maria Teresa), n.º 42 primeiro (Maria Fernandes Ruça, não Meco), n.º 43 (da Inês, não da Régua), n.º 46 (Manuel Martinho, não Martins), n.º 52 (pai José, não João Gonçalves Ambrósio), n.º 55 (Maria Gonçalves Botão, não Barata), n.º 57 (Luísa João, não Luísa Poato) e Antunes/Nunes nos n.os 6, 8, 11, 16, 17, 20 e 35 (Nunes). Pendentes: n.os 5, 10, 33, 38, 56 e 60 (apelidos de leitura insegura) e n.os 62 e 63 (suprimentos de batismos de 1854). Averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos."
     }
   ]
 }

@@ -33,7 +33,7 @@ O escrivão é o vigário Manuel Nunes Garcia. Escreve z como r («Ambrorio», �
 - N.º 46 (Manuel António, m0026–m0027): confirmado sem data de nascimento. O corpo diz «vinte e oito do dicto mez e anno», o que, com o batismo a 01/10/1877, poria o nascimento depois do batismo.
 - N.º 19: mantêm-se «Caciano» e «Himídio», escritos assim na margem e no corpo. Himídio Nunes é avô paterno neste assento e avô materno nos n.os 28 e 44.
 - N.º 18: o traço sobre «Loura» é a perna do f da linha de cima, não uma emenda.
-- N.º 60: «Fojeira» mantém-se, sem a igualar a Foiqueira.
+- N.º 60: «Fojeira» (margem e corpo) normalizou-se em 08/12/2026 como **Fogeira**, a grafia atual do apelido e a do B3 e do B4, sem a igualar a Foiqueira. Os avós maternos, Paulo Nunes «Fojeiro» e Luísa Antunes, são o casal Paulo Nunes Fogeiro e Luísa Antunes do B4 (1838 e 1842). Ver [a decisão sobre Fogeiro](RETOMAR_00009.md#tolda-e-fogeiro-decisão-de-08122026).
 - Normalizações, com a forma escrita guardada na nota: Lianor → Leonor, Ambrozio → Ambrósio, Barbora → Bárbara, Forriel → Furriel, Piadade → Piedade, Affaiata → Alfaiata, Felipe → Filipe.
 - Averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos. Os homónimos não se fundem, por exemplo os pais Manuel Nunes de Marcos dos n.os 38 e 62 ou a Eufémia Gomes do n.º 9 e a mãe do n.º 55.
 

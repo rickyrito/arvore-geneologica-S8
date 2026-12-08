@@ -15,7 +15,7 @@ Os 4 pendentes só avançam com nova evidência. Não repetir os confirmados.
 O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00007. Valem as regras descritas na [revisão do 00005](RETOMAR_00005.md), na [leitura do 00006](RETOMAR_00006.md) e na [leitura do 00007](RETOMAR_00007.md):
 
 - o z escrito como r: «Barbora» (Bárbara ou Barbosa), «trere» (treze), «deroito» (dezoito), «derasseis» (dezasseis), «deranove» (dezanove), «dore» (doze), «quinre» (quinze);
-- o F e o P maiúsculos semelhantes a T: «Telipe» (Filipe), «Tereira» (Pereira), «Tojeiro»;
+- o F e o P maiúsculos semelhantes a T: «Telipe» (Filipe), «Tereira» (Pereira), «Tojeiro» (Fogeiro, decidido em 08/12/2026: ver [RETOMAR_00009](RETOMAR_00009.md#tolda-e-fogeiro-decisão-de-08122026));
 - o A e o N maiúsculos com a mesma forma, semelhante a «et»: «etunes» (Nunes), «etabaes» (Nabais), «etarciso» (Narciso);
 - o M maiúsculo semelhante a Q: «Qeirinho» (Meirinho), «Qaurícia» (Maurícia);
 - o C maiúsculo semelhante a G: «Garrilha» (Carrilha).
@@ -61,6 +61,7 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00007.
   - Mesmos casais, com os mesmos avós e por vezes os mesmos padrinhos, nos livros N00002 a N00007, em mais de metade dos assentos (por exemplo, n.os 1, 5, 6, 7, 11, 38, 39, 40, 46, 49, 51, 54, 59, 68, 72 e 77).
   - N.º 66: o N00005 (m0032, n.º 50) dá a mãe «Isabel Pereira», o nome da avó materna; aqui está «Izabel Roballa» no corpo e na margem.
   - N.º 70: o N00007 (n.º 12) tem um Alexandre Nunes com os mesmos avós paternos, casado com outra mulher; não se infere viuvez.
+- **N.º 39 (atualização de 08/12/2026):** o pai passou de Joaquim Nunes a **Joaquim Nunes Fogeiro**. O terceiro nome, que a primeira leitura deixou como «Tojeiro?», é Fogeiro, com o F do vigário semelhante a T (ver [RETOMAR_00009](RETOMAR_00009.md#tolda-e-fogeiro-decisão-de-08122026)). Os padrinhos com o mesmo apelido nos n.os 53, 72 e 74 também passam a Fogeiro.
 - **Normalizações**, com a forma escrita guardada na nota: Lodovina → Ludovina, Lianor → Leonor, Anjella → Ângela, Izabel → Isabel, Catherina → Catarina, Russo → Ruço, Gaiona → Gaião, Lionardo → Leonardo, Gonçalla → Gonçala, Roballo → Robalo (homens), Lourenço → Lourença e Logrado → Lograda (mulheres). Mantêm-se como escritos «Roballa» e «Carrilha».
 - **Averbamentos:** os averbamentos marginais posteriores (casamentos, dissoluções, óbitos, notas de 1924 e 1929) não criam eventos nem ligam pessoas.
 
