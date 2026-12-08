@@ -1,6 +1,6 @@
 # B1: revisão dirigida por ano, em curso
 
-Atualizado em 06/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
+Atualizado em 08/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
 
 ## Estado
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1698, a partir de m0081 esquerda, 5.** Os óbitos de 1692–1697 (m0064 direita, 1 a m0081 esquerda, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1698, a partir de m0083 esquerda, 1.** Os óbitos de 1692 a junho de 1698 (m0064 direita, 1 a m0082 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -433,6 +433,7 @@ Regras próprias dos óbitos:
 | 1697 (1.º lote) | m0075 e – m0076 d | 17 | 2 | 3 | 2 | 7/10 |
 | 1697 (2.º lote) | m0077 e – m0078 d | 19 | 5 | 2 | 1 | 13/6 |
 | 1697 (3.º lote) | m0079 e – m0081 e | 22 | 7 | 1 | 1 | 12/10 |
+| 1698 (1.º lote) | m0081 e – m0082 d | 17 | 0 | 1 | 0 | 3/14 |
 
 ### 1692–1693
 
@@ -606,3 +607,16 @@ Terceiro lote de 1697, de m0079 esquerda, 1 a m0081 esquerda, 4 (22 assentos), a
 - **Correções de leitura dos pendentes:** m0079 e-04 é de 25/10 («do d[it]o mes e era») e não «no mesmo dia»; em m0080 d-03 natural de Lamego é o padre Manuel Rodrigues, que batizou a criança, e não os pais.
 
 Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9912 pessoas S8 iguais por fonte, 4 reconfirmadas só com excerto novo, 2 de assentos corrigidos ou despromovidos, +7 −1 assentos, 12 amostras, reciprocidade e carregamento duplo OK.
+
+### 1698 (m0081–m0082)
+
+Primeiro lote de 1698, de m0081 esquerda, 5 a m0082 direita, 4 (17 assentos), de 06/01/1698 a 30/06/1698. Dos 3 confirmados antes da revisão, 2 mantiveram-se e 1 foi corrigido. Não houve promoções: os outros 14 assentos são de crianças sem nome próprio.
+
+- **Reconfirmados:**
+  - m0082 e-02: Manuel Álvares («Man[o]el Alures»), 08/04/1698, natural de São Paio de Arget?, no bispado de Tui, reino da Galiza. A leitura anterior falava do concelho de Pinhel.
+  - m0082 d-01: Francisco Gonçalves, «preto», 10/06/1698, morador nos Forcalhos. Não recebeu a extrema-unção «por não me virem a chamar», e o vigário condenou os sobrinhos em dois mil réis.
+- **Corrigido:** m0081 d-06: António Pires, 07/04/1698 («Aos sete dias»), e não António Luís a 13/04. O testamenteiro, filho?, também se chama António Pires.
+- **Pendentes com motivo concreto:** crianças sem nome próprio (m0081 e-05, d-01, d-02, d-03, d-04, d-05, m0082 e-01, e-03, e-04, e-05, e-06, d-02, d-03, d-04).
+- **Correções de leitura dos pendentes:** m0082 e-06 não é Catarina, filha de João Domingues: o corpo não dá o nome da criança, e o ano está escrito «noventa annos», sem «oito». Pais corrigidos: m0081 d-03, Domingos Jorge (e não João); m0082 e-01, Marcos Pires (e não Manuel); e-04, Manuel Nunes (e não Domingues); e-05, João Rodrigues e Maria Vaz (e não João Luís e Maria Pires); d-02, Domingos Lopes (e não João); d-03, António Vaz, o moço (e não António Nunes); d-04, Domingos Dias (e não Luís).
+
+Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9921 pessoas S8 iguais por fonte, 2 reconfirmadas só com excerto novo, 1 de assentos corrigidos ou despromovidos, +0 −0 assentos, 3 amostras, reciprocidade e carregamento duplo OK.
