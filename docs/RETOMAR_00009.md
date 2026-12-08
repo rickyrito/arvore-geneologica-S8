@@ -1,0 +1,82 @@
+# Livro 00009 — leitura integral concluída
+
+Atualizado em 08/12/2026. Comunicar em português. Batismos do Soito de 1882, referência `PT/ADGRD/PRQ/PSBG33/001/00009`, com 60 imagens. Transcrição `fontes/S8/transcricoes/N00009-1882.json`; IDs `S8-N00009-…`. As imagens estão no repositório irmão `arvore-geneologica-S8`, em `fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00009/`. Têm resolução baixa (cerca de 950 × 1500) e não há cópia melhor.
+
+## Estado e retoma
+
+A leitura integral de 08/12/2026 leu no original os 79 termos, com a página inteira e recortes ampliados, sem OCR. Não havia leitura anterior. Resultado: **79 entradas, 75 batismos confirmados e 4 pendentes**. Três confirmados ficam sem nascimento (n.os 25, 48 e 54): o dia não se lê com segurança. A integração acrescentou **225 pessoas e 75 núcleos** ao suplemento S8 (todos os confirmados têm pai e mãe).
+
+As imagens `m0001`–`m0006` são a capa, a guarda, o rosto («Anno de 1882», «Duplicado», «Baptismos»), páginas em branco e o termo de abertura do arcipreste (`m0005`, de Vilar Maior, 31 de Dezembro de 1881). O primeiro assento começa em `m0007`. O último, n.º 79, está em `m0056`, com o visto do arcipreste (30 de Janeiro de 1883) e o termo de encerramento (vinte e seis meias folhas). `m0057` e `m0058` estão em branco (a segunda com uma conta a lápis), `m0059` é a guarda e `m0060` a contracapa. Os termos repartidos entre imagens contam uma única vez. A `ordem` conta só os inícios novos de cada página.
+
+Os 4 pendentes só avançam com nova evidência ou com uma decisão de conjunto sobre os apelidos em causa (ver abaixo). Não repetir os confirmados.
+
+## A letra do vigário
+
+O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00008. Valem as regras descritas na [revisão do 00005](RETOMAR_00005.md) e nas leituras do [00006](RETOMAR_00006.md), do [00007](RETOMAR_00007.md) e do [00008](RETOMAR_00008.md):
+
+- o z escrito como r: «trere» (treze), «deroito» (dezoito), «derasete» ou «deracete» (dezassete), «deranove» (dezanove), «dore» (doze), «quinre» (quinze), «quatorre» (catorze), «Barbora» (Bárbara; Barbosa quando é apelido sem «da»);
+- o F e o P maiúsculos semelhantes a T: «Telipe» (Filipe), «Tereira» (Pereira); por isso «Tojeiro/Fojeiro» e «Tarriel/Farriel» ficam em dúvida;
+- o A e o N maiúsculos semelhantes a «et»: «etunes» (Nunes), «etabaes» (Nabais), «etabeiro» (Nabeiro), «eteves» (Neves);
+- o M maiúsculo semelhante a Q: «Qarques» (Marques), «Qodesto» (Modesto), «Qansa» (Mansa);
+- o Q maiúsculo semelhante a L: «Luitéria» (Quitéria);
+- o C maiúsculo semelhante a G: «Garreia» (Correia), «Garrilha» (Carrilha);
+- novo neste livro: o S maiúsculo semelhante a L («Labugal»). Por isso o mês dos n.os 49 a 54 é Setembro e não Outubro.
+
+«Antunes» lê-se só com o «-ntunes» completo; a forma curta é Nunes.
+
+## Celebrantes e diocese
+
+- **Presbítero Félix Gonçalves Neves («eteves»):** batiza com licença do vigário, que lavra e assina o assento, nos n.os 1, 3, 4, 5, 16, 17, 18, 50, 51, 52, 53, 58, 59, 61, 62, 63, 66 e 71. Os outros batismos são do vigário.
+- **Padrinho vigário:** o próprio vigário é padrinho nos n.os 2, 36 e 39, e no n.º 78, que está pendente.
+- **Diocese:** até ao n.º 57 os assentos dizem «Diocese de Pinhel». A partir do n.º 58 (8 de Outubro de 1882) dizem «Diocese da Guarda»; no n.º 58 a palavra está escrita por cima.
+- **N.º 70:** o assento acaba em «Era ut supra» sem a assinatura do vigário.
+
+## Pendentes
+
+| N.º | Imagem | Motivo |
+|---|---|---|
+| 26 | m0023 | Mariana, filha de Maria Robalo: o apelido do pai («Talda»? Falda? Palda? Tolda?) não se lê com segurança. |
+| 33 | m0027 | Manuel António: pai José Garcia «Tojeiro?/Fojeiro?» (F/T do vigário), como o n.º 42 do N00005. |
+| 75 | m0054 | José: pai Manuel Nunes «Tojeiro?/Fojeiro?» e Ana Martins da Teresa, o mesmo casal e os mesmos avós do n.º 42 do N00005, também pendente. |
+| 78 | m0055 | Luísa: pai Manuel Martins «Tarriel/Torriel» (Farriel? Furriel?) e Maria Gonçalves Ambrósia, o mesmo casal do N00007 (m0030, pendente) e do N00003 (m0298, pendente). O N00004 (m0012) confirmou o casal com a forma normalizada Furriel. |
+
+Os n.os 33, 75 e 78 podem confirmar-se de uma vez se se decidir a leitura de «Tojeiro» e de «Farriel/Furriel» em todos os livros. O N00008 já usa «Tojeiro» sem dúvida nalguns padrinhos (m0050, m0051). Fica para uma revisão de conjunto.
+
+## Decisões a notar
+
+- **Santos óleos:** o n.º 24 é um termo de santos óleos. Confirma-se com a data do batismo em casa (08/04) e com a data dos óleos (15/05).
+- **Nascimento omitido:**
+  - N.º 25: o dia do nascimento («vinte e nove»?) é ilegível.
+  - N.os 48 e 54: as unidades do dia («vinte e hum»? «vinte e seis»?) não se leem com segurança. Comparou-se com a grafia «vinte e hum» do vigário no N00008 (m0022).
+- **N.º 51:** o dia do batismo, pouco legível, lê-se «derasete». É o mesmo dia dos n.os 50 e 52 (17 de Setembro), que têm o mesmo celebrante e entre os quais o assento está.
+- **N.º 58:** o pai é «José Nunes Alfaiata» no corpo e na margem. O N00004 e o N00007 têm *Manuel* Nunes (Alfaiate) com a mesma Rosa Fernandes e os mesmos avós. Pode ser um lapso do vigário ou outro casal; fica como escrito, sem fusão.
+- **N.º 64:** o pai é pedreiro, natural de Castro Laboreiro, concelho de Melgaço, como no N00008 (m0003). A avó paterna lê-se aqui Prudência? Gonçalves e lá Ana Gonçalves.
+- **Homónimos que não se fundem:**
+  - João Pereira (n.os 4 e 6).
+  - Manuel Garcia dos Nabais (n.os 10 e 24).
+  - José Nunes Dias (n.os 18 e 68).
+  - José Nunes Alfaiate (n.os 58 e 69).
+  - Duas Maria Fernandes Ruça (n.os 18 e 20).
+  - Três Maria Pereira (n.os 24, 36 e 74).
+  - Duas Maria Nunes Dias (n.os 34 e 77).
+  - Duas Maria Antunes (n.os 48 e 70).
+- **Irmãos pelos avós, anotados sem ligar pessoas:**
+  - Filhos de José Lopes Pereira e Francisca Rodrigues: Isabel Lopes (n.º 45), Narciso Lopes Pereira (n.º 47), Bernardo Lopes (n.º 52) e Manuel Lopes Pereira (n.º 72).
+  - Filhos de Himídio Nunes e Maria Luís: João Nunes Himídio (n.º 51) e António Nunes (n.º 59).
+  - Filhas de Manuel João e Teresa Nunes de Marcos: Luísa João (n.º 59) e Isabel João (n.º 64).
+  - Filhos de Modesto Nunes Dias e Maria Antónia Robalo: José Nunes Dias (n.º 68) e Maria Nunes Dias (n.º 77).
+  - Filhos de Bernardo Nunes Alfaiate e Maria Nunes Meirinha: José Nunes Alfaiate (n.º 69) e Cândida Nunes Alfaiata (n.º 73).
+- **Coincidências com livros anteriores:** mais de metade dos assentos tem o mesmo casal, com os mesmos avós e às vezes os mesmos padrinhos, nos livros N00002 a N00008. Estão anotadas na nota de cada assento, sem fusão.
+- **Normalizações**, com a forma escrita guardada na nota: Izabel → Isabel, Barbora → Bárbara, Josepha → Josefa, Mattos → Matos, Piadade → Piedade, Lianor → Leonor, Russo → Ruço, Gaiona → Gaião, Alfaiata → Alfaiate (homens), Roballo → Robalo (homens). Mantêm-se como escritos «Roballa» e «Carrilha».
+- **Averbamentos:** os averbamentos marginais posteriores (casamentos, dissoluções, óbitos, «Morto», cotas «foi passada cédula em 18-7-1924») não criam eventos nem ligam pessoas.
+
+## Validação e totais
+
+- **Gerador e testes:** gerador e `--check` coerentes; 19 testes OK; design sem violações nem avisos; `git diff --check` limpo.
+- **Verificação Node** contra o `dados_s8.js` anterior:
+  - Base e S8 anterior intactos, com 10 703 pessoas S8 iguais por fonte.
+  - Os 75 assentos novos têm nome, sexo, nascimento, batismo e pais conferidos.
+  - Os 4 pendentes ficam fora da árvore.
+  - A reciprocidade e o carregamento duplo estão OK.
+
+Totais dos treze livros: **5818 entradas, 3721 confirmadas e 2097 pendentes**. Suplemento: **10 928 pessoas e 3635 núcleos**. Aplicação: **33 135 pessoas e 12 888 famílias**.
