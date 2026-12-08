@@ -4,7 +4,7 @@ Atualizado em 08/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **252 confirmadas e 713 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **255 confirmadas e 710 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1698, a partir de m0083 esquerda, 1.** Os óbitos de 1692 a junho de 1698 (m0064 direita, 1 a m0082 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1699, a partir de m0085 esquerda, 1.** Os óbitos de 1692–1698 (m0064 direita, 1 a m0084 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -434,6 +434,7 @@ Regras próprias dos óbitos:
 | 1697 (2.º lote) | m0077 e – m0078 d | 19 | 5 | 2 | 1 | 13/6 |
 | 1697 (3.º lote) | m0079 e – m0081 e | 22 | 7 | 1 | 1 | 12/10 |
 | 1698 (1.º lote) | m0081 e – m0082 d | 17 | 0 | 1 | 0 | 3/14 |
+| 1698 (2.º lote) | m0083 e – m0084 d | 17 | 5 | 3 | 2 | 8/9 |
 
 ### 1692–1693
 
@@ -620,3 +621,25 @@ Primeiro lote de 1698, de m0081 esquerda, 5 a m0082 direita, 4 (17 assentos), de
 - **Correções de leitura dos pendentes:** m0082 e-06 não é Catarina, filha de João Domingues: o corpo não dá o nome da criança, e o ano está escrito «noventa annos», sem «oito». Pais corrigidos: m0081 d-03, Domingos Jorge (e não João); m0082 e-01, Marcos Pires (e não Manuel); e-04, Manuel Nunes (e não Domingues); e-05, João Rodrigues e Maria Vaz (e não João Luís e Maria Pires); d-02, Domingos Lopes (e não João); d-03, António Vaz, o moço (e não António Nunes); d-04, Domingos Dias (e não Luís).
 
 Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9921 pessoas S8 iguais por fonte, 2 reconfirmadas só com excerto novo, 1 de assentos corrigidos ou despromovidos, +0 −0 assentos, 3 amostras, reciprocidade e carregamento duplo OK.
+
+### 1698 (m0083–m0084)
+
+Segundo lote de 1698, de m0083 esquerda, 1 a m0084 direita, 4 (17 assentos), até ao último óbito do ano (30/12/1698). A primeira leitura tomou «Setembro» por fevereiro: os termos de 02/09 a 22/09/1698 estavam dados como de fevereiro, fora da ordem do livro. No meio de m0083 direita está um visto de visitação («V[isto] em visitação, Souto 2? de 7br[o] de 1698»), sem assento. Dos 5 confirmados antes da revisão, 3 foram corrigidos e 2 despromovidos; foram promovidos 5.
+
+- **Promovidos:**
+  - m0083 d-02: Isabel Gonçalves, 02/09/1698, mulher de Domingos Martins de Barbosa. O mês corrige-se no próprio corpo («Agosto digo de Setembro»).
+  - m0083 d-04: João, 04/09/1698, filho de Lucas … (apelido e naturalidade inseguros). «Ioaõ» está antes de «filho», no lugar do nome próprio, e aqui não pode ser Vaz. A leitura anterior dava Isabel, filha de Lucas Luís.
+  - m0084 e-03: Luzia Jorge, 11/10/1698, mulher de António Nunes, o moço.
+  - m0084 d-02: Francisco Luís, 22/12/1698, marido de Leonor Martins. A leitura anterior dava Catarina Dias, mulher de Francisco. Um Manuel, solteiro, filho de Francisco Luís, o Galão, e de Leonor Martins, morreu a 08/08/1698 (m0083 e-03), sem fusão.
+  - m0084 d-04: Isabel Gonçalves, 30/12/1698, mulher de António Vaz («Vas»). A leitura anterior dava o marido como António Lopes.
+- **Corrigidos:**
+  - m0083 e-01: Francisco Gomes («Fran[cis]co»), 15/07/1698, e não Manuel Gomes.
+  - m0083 e-03: Manuel, solteiro, 08/08/1698, e não Manuel Mateus a 11/08. «Solteiro» tinha sido lido como apelido.
+  - m0084 e-01: Pedro Fernandes, 16/09/1698, e não Isabel Fernandes a 16/02.
+- **Despromovidos:**
+  - m0083 e-02: estava publicado como Francisco Caldas, 07/08/1698. O apelido escrito, «Caulos?», não tem o «d» de Caldas (Paulos? Carlos?).
+  - m0084 e-02: estava publicada como Inês Gonçalves, 22/02/1698. O corpo diz «Izabel Gonçalves q[ue] f[o]i? a Vicenta?», a 22/09, com as palavras depois do apelido de leitura e sentido inseguros (alcunha?).
+- **Pendentes com motivo concreto:** crianças sem nome próprio (m0083 e-04, e-05, d-01, d-03, m0084 e-04, d-01, d-03).
+- **Correções de leitura dos pendentes:** m0083 e-04 é filha de Francisco Manca e Maria Martins; m0083 d-03 traz a filiação na margem («de D[omingo]s M[art]i[n]z») e é de 03/09, não de fevereiro; m0084 e-04 é filha de Francisco Nabais, e não de Baltasar; m0084 d-01 é filha de Marcos? D[ia]z? e Catarina Rodrigues; m0084 d-03 é filha de Manuel Jorge, e não de Maria Pires.
+
+Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9919 pessoas S8 iguais por fonte, 5 de assentos corrigidos ou despromovidos, +5 −2 assentos, 8 amostras, reciprocidade e carregamento duplo OK.
