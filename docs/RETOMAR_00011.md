@@ -6,6 +6,8 @@ Atualizado em 08/12/2026. Comunicar em português. Batismos do Soito de 1884, re
 
 A leitura integral de 08/12/2026 leu no original os 74 termos, com a página inteira e recortes ampliados, sem OCR. Não havia leitura anterior. Resultado: **74 entradas, 71 batismos confirmados e 3 pendentes**. Todos os confirmados têm o nascimento expresso. A integração acrescentou **211 pessoas e 71 núcleos** ao suplemento S8. Dois confirmados são filhos de pai incógnito (n.os 59 e 73) e não criam pessoa paterna.
 
+**Atualização de 09/12/2026:** o n.º 69 (Joaquim Manuel) passou a confirmado com o livro 00013. O apelido que se tinha lido «Louren,» é «Loura», com o z do vigário escrito como r: Lousa. No N00013 n.º 57 o mesmo vigário escreve «Louza» com clareza, para um filho do mesmo casal, com os mesmos avós e os mesmos padrinhos. O livro fica com **72 confirmados e 2 pendentes** (n.os 38 e 41), e o suplemento ganhou mais 3 pessoas e 1 núcleo. Coincidência anotada, sem fusão. Ver [leitura do livro 00013](RETOMAR_00013.md).
+
 As imagens `m0001`–`m0006` são a capa, a guarda, o rosto, uma página em branco e o rosto com o termo de abertura do pároco (`m0005`, Souto, 1 de Janeiro de 1884, «em virtude do artigo 9.º das instruções de 4 de Novembro de 1882»). O primeiro assento começa em `m0007`. O último, n.º 74, acaba em `m0075`, com o visto do arcipreste Bernardo Nunes («Vistos. O Rev.º Parocho deve resalvar as emendas», Nave, 5 de Janeiro de 1885). `m0076`–`m0081` estão em branco (fólios até 38, rubricados «Garcia»). `m0082` tem o termo de encerramento do pároco («trinta e oito folhas rubricadas com o appellido de Garcia», 1 de Janeiro de 1884). Os termos repartidos entre imagens contam uma única vez. A `ordem` conta só os inícios novos de cada página.
 
 O intervalo do catálogo (1884-01-06 a 1884-12-25) coincide com o primeiro e o último batismo; não foi preciso `intervalo_corrigido`.
@@ -37,7 +39,6 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00010.
 |---|---|---|
 | 38 | m0040 | O último apelido da mãe, Isabel Maria «da Torre…», e do avô materno está partido entre linhas e cortado na margem (Torreira? Torreca?). |
 | 41 | m0043 | Suprimento de 1884, por ordem do bispo D. Tomás Gomes de Almeida de 17/07/1884, do batismo de Joaquim Manuel Antunes, nascido a 18/06/1882. |
-| 69 | m0069 | Joaquim Manuel, filho de Manuel Antunes «Louren,» e Mariana Gonçalves: o apelido do pai, do avô e dos padrinhos está escrito truncado, sempre seguido de vírgula (Lourenço abreviado? Louro?). Não há assentos anteriores da família. |
 
 ## Decisões a notar
 

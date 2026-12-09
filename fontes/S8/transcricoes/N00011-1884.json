@@ -1990,13 +1990,21 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 69,
-      "leitura_parcial": "N.º 69, de m0069 a m0070. Batismo solene a 07/12/1884 («aos sete dias do mez de Dezembro») de Joaquim Manuel, nascido às cinco horas da manhã de 26/11/1884. Pai «Manoel Antunes Louren,» (assim, truncado, no corpo e na margem); mãe «Marianna Gonçalves»; jornaleiros. Avós paternos José Antunes «Louren…» e Maria Rosa Pereira, maternos José Gonçalves e Ângela Lourença («Anjela Lourença»); padrinhos Joaquim Antunes «Louren…» e Maria Antunes «Lour…», solteiros, jornaleiros, que não assinam.",
-      "duvidas": [
-        "O apelido do pai (e do avô paterno e dos padrinhos) está escrito de forma truncada, «Louren,», sempre seguido de vírgula: pode ser Lourenço abreviado ou outro apelido (Louro?). Não há assentos anteriores desta família para confirmar. Fica pendente até reconferência."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "crianca": {
+        "nome": "Joaquim Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Antunes Lousa",
+      "mae": "Mariana Gonçalves",
+      "data_batismo": "07/12/1884",
+      "data_nascimento": "26/11/1884",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 26/11/1884 (ver a nota).",
+      "excerto": "Leitura normalizada: Joaquim Manuel; nascimento expresso 26/11/1884; batismo 07/12/1884; pai Manuel Antunes Lousa; mãe Mariana Gonçalves.",
+      "nota": "N.º 69, de m0069 a m0070. Batizado solenemente pelo vigário «aos sete dias do mez de Dezembro». Nasceu às cinco horas da manhã do dia vinte e seis de Novembro. Pai «Manoel Antunes Loura» no corpo e na margem, com o z deste vigário escrito como r (lido antes «Louren,»): Lousa, como o mesmo vigário escreve com clareza («Louza») no N00013 n.º 57, filho do mesmo casal, com os mesmos avós e os mesmos padrinhos; mãe «Marianna Gonçalves»; jornaleiros. Avós paternos José Antunes Lousa («Loura») e Maria Rosa Pereira, maternos José Gonçalves e Ângela Lourença («Anjela Lourença»); padrinhos Joaquim Antunes Lousa («Loura») e Maria Antunes Lousa («Loura»), solteiros, jornaleiros, que não assinam. Confirmado em 09/12/2026 com a evidência do N00013 n.º 57; coincidência anotada, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
     },
     {
       "id": "S8-N00011-m0070-e-01",
@@ -2114,7 +2122,7 @@
       "data": "2026-12-08",
       "metodo": "Leitura integral do livro 00011 (batismos de 1884), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00010. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Lianor → Leonor, Ambrozio → Ambrósio, Russo → Ruço, Roballo → Robalo nos homens, Nepto → Neto), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 71, pendentes 3."
+      "observacoes": "Confirmados 72, pendentes 2."
     }
   ]
 }
