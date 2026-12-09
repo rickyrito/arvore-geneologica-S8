@@ -127,8 +127,9 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
 8. Um óbito cria uma pessoa independente: apenas `data_obito` ocupa a data de óbito
    da ficha. `data_sepultura` conserva-se na fonte, evidência e evento GEDCOM `BURI`,
    sem inferir a morte ou o nascimento. Um casamento cria dois nubentes e um núcleo
-   com data, sem filhos ou pais inferidos. Parentes apenas mencionados nos excertos
-   não geram ligações nesta primeira leitura. Mantém-se a ausência de fusão automática.
+   com data, sem filhos inferidos; os pais dos nubentes só se criam quando o termo os
+   nomeia (ponto 14). Outros parentes apenas mencionados nos excertos (avós, cônjuges
+   anteriores, testemunhas) não geram ligações. Mantém-se a ausência de fusão automática.
    No GEDCOM, cada pessoa e casamento apontam para a fonte do respetivo assento,
    independentemente do número de pessoas criadas. O relatório inclui totais por tipo.
 
@@ -162,6 +163,15 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     correções em `intervalos_corrigidos`. A regra não serve para integrar suprimentos ou certidões
     anteriores ao livro: o intervalo corrigido acompanha os termos do próprio ano, que continuam
     a ser a única prova.
+14. Regra dos pais dos nubentes (09/12/2026). Um casamento confirmado pode trazer `pai_noivo`,
+    `mae_noivo`, `pai_noiva` e `mae_noiva`, cada um só quando o termo o nomeia e o nome é legível;
+    um progenitor não nomeado (por exemplo, num nubente viúvo) omite-se, nunca fica vazio. Cada
+    nubente com pais nomeados é filho de um núcleo próprio, sem data, com o casal ou só o progenitor
+    nomeado (o outro lado fica `-1` na página e sem `HUSB`/`WIFE` no GEDCOM). Um nome de progenitor
+    inseguro deixa o termo pendente, como nos batismos. Avós, idades, naturalidades, profissões e
+    testemunhas ficam no excerto e na nota, sem pessoas criadas. Os casais do casamento (nubentes e
+    pais de cada um, quando ambos nomeados) entram nas coincidências com a base, marcados com `casal`,
+    sem fusão. Estes campos não são aceites noutros tipos de assento.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.

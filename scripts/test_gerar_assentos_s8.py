@@ -224,6 +224,52 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_casamento_liga_nubentes_aos_pais_nomeados(self):
+        self.assentos[2].update(pai_noivo='Pai Noivo', mae_noivo='Mãe Noivo', mae_noiva='Mãe Noiva')
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        p, f = suplemento['p'], suplemento['f']
+        self.assertEqual([x[0] for x in p[4:9]],
+                         ['Noivo Teste', 'Noiva Teste', 'Pai Noivo', 'Mãe Noivo', 'Mãe Noiva'])
+        self.assertEqual([a['familia'] for a in aplicados], [0, -1, 1, -1])
+        self.assertEqual(f[1][:3] + f[1][4:], [4, 5, '04/01/1692', []])
+        self.assertIn('pais dos nubentes como no termo', f[1][3])
+        self.assertEqual(f[2][:3] + f[2][4:], [6, 7, '', [4]])
+        self.assertIn('Pais do noivo identificados no casamento', f[2][3])
+        self.assertEqual(f[3][:3] + f[3][4:], [-1, 8, '', [5]])
+        self.assertIn('Mãe da noiva identificada no casamento; o outro progenitor', f[3][3])
+        self.assertEqual([(x[6], x[7]) for x in p[4:9]], [(2, [1]), (3, [1]), (-1, [2]), (-1, [2]), (-1, [3])])
+        self.assertEqual([x[11][0]['papel'] for x in p[6:9]], ['pai do noivo', 'mãe do noivo', 'mãe da noiva'])
+        self.assertTrue(all(x[2:5] == ['', '', ''] for x in p[4:9]))  # Nenhuma data inferida.
+        for i, x in enumerate(p):
+            if x[6] >= 0:
+                self.assertIn(i, f[x[6]][4])
+            self.assertTrue(all(i in f[fi][:2] for fi in x[7]))
+        ged = s8.gerar_gedcom(suplemento, aplicados)
+        blocos = {b.split('\n', 1)[0]: b for b in ged.split('\n0 ')}
+        self.assertIn('1 FAMC @F3@\n1 FAMS @F2@', blocos['@I5@ INDI'])
+        self.assertIn('2 NOTE Papel: mãe da noiva', blocos['@I9@ INDI'])
+        self.assertEqual(blocos['@F4@ FAM'].split('\n')[1:3], ['1 WIFE @I9@', '1 CHIL @I6@'])
+        self.assertNotIn('MARR', blocos['@F3@ FAM'])
+        base = {'p': [['Noivo Teste', 'M'], ['Noiva Teste', 'F'], ['Pai Noivo', 'M'], ['Mae Noivo', 'F']],
+                'f': [[0, 1, '', '', []], [2, 3, '', '', []]]}
+        (self.raiz / 'dados.js').write_text('window.ARVORE = ' + json.dumps(base) + ';')
+        _, relatorio = s8.gerar(self.raiz)
+        self.assertEqual([(c['assento'], c['casal'], c['familia_base'])
+                          for c in relatorio['coincidencias_nao_fundidas']],
+                         [('T-3', 'nubentes', 0), ('T-3', 'pais do noivo', 1)])
+
+    def test_pais_dos_nubentes_ilegiveis_ou_fora_do_casamento_rejeitados(self):
+        original = copy.deepcopy(self.assentos[2])
+        for caso in [dict(pai_noivo=''), dict(mae_noiva='Maria [?]'), dict(pai_noiva=None)]:
+            with self.subTest(caso=caso):
+                self.assentos[2] = dict(original, **caso)
+                with self.assertRaises(ValueError):
+                    self.ler()
+        self.assentos[2] = original
+        self.assentos[0]['mae_noivo'] = 'Mãe Fora'
+        with self.assertRaises(ValueError):
+            self.ler()
+
     def test_datas_invalidas_e_tipo_desconhecido(self):
         casos = [dict(data_sepultura='03/01/1800'), dict(data_sepultura='31/02/1692'),
                  dict(data_sepultura='03/01/1692', data_obito='04/01/1692'),

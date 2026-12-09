@@ -36,6 +36,11 @@ def tipo(assento):
     return assento.get('tipo', 'batismo')
 
 
+# Pais dos nubentes num casamento: (campo, sexo, papel, nubente).
+PAIS_NUBENTES = (('pai_noivo', 'M', 'pai do noivo', 'noivo'), ('mae_noivo', 'F', 'mãe do noivo', 'noivo'),
+                 ('pai_noiva', 'M', 'pai da noiva', 'noiva'), ('mae_noiva', 'F', 'mãe da noiva', 'noiva'))
+
+
 def datas_evento(assento):
     campos = {'batismo': ('data_nascimento', 'data_batismo', 'data_santos_oleos'),
               'obito': ('data_obito', 'data_sepultura'),
@@ -85,6 +90,11 @@ def validar_confirmado(a, livro):
         nome_legivel(a['noiva'])
         if not a.get('data_casamento'):
             raise ValueError('Casamento sem data: ' + ident)
+    for campo, _, _, _ in PAIS_NUBENTES:
+        if campo in a:
+            if evento != 'casamento':
+                raise ValueError('Pais dos nubentes fora de um casamento: ' + ident)
+            nome_legivel(a[campo])  # Progenitor não nomeado no termo: omite-se o campo.
     if a.get('data_nascimento'):
         if not isinstance(a.get('evidencia_nascimento'), str) or not a['evidencia_nascimento'].strip():
             raise ValueError('Nascimento sem indicação explícita no original: ' + ident)
@@ -254,9 +264,34 @@ def construir(registos):
                     pessoas.append([a[campo], sexo, '', '', '', '', -1, [fi],
                                     'Assentos paroquiais', [], [fonte + ' Papel: ' + campo + '.'],
                                     [dict(evidencia, papel=campo)]])
+                com_pais = any(campo in a for campo, _, _, _ in PAIS_NUBENTES)
                 familias.append([i, i + 1, a['data_casamento'],
+                                 'Casamento identificado no original S8; pais dos nubentes como no '
+                                 'termo. Ligação às famílias da base por confirmar.' if com_pais else
                                  'Casamento identificado no original S8; filiações e ligação '
                                  'às famílias da base por confirmar.', []])
+                # Pais de cada nubente: um núcleo sem data, com o nubente como filho.
+                for indice, nubente in ((i, 'noivo'), (i + 1, 'noiva')):
+                    pais = [(a[campo], sexo, papel) for campo, sexo, papel, de in PAIS_NUBENTES
+                            if de == nubente and campo in a]
+                    if not pais:
+                        continue
+                    fp = len(familias)
+                    casal = [-1, -1]
+                    for nome, sexo, papel in pais:
+                        casal[sexo == 'F'] = len(pessoas)
+                        pessoas.append([nome, sexo, '', '', '', '', -1, [fp], 'Assentos paroquiais', [],
+                                        [fonte + ' Papel: ' + papel + '.'], [dict(evidencia, papel=papel)]])
+                    pessoas[indice][6] = fp
+                    if len(pais) == 2:
+                        quem = 'Pais ' + ('do noivo' if nubente == 'noivo' else 'da noiva') + \
+                               ' identificados no casamento; data do seu casamento não indicada.'
+                    else:
+                        papel = pais[0][2]
+                        quem = (papel[0].upper() + papel[1:] + ' identificad' + 'oa'[pais[0][1] == 'F'] +
+                                ' no casamento; o outro progenitor não é nomeado no termo.')
+                    familias.append(casal + ['', quem + ' Ligação às famílias da base por confirmar.',
+                                             [indice]])
         aplicados.append(dict(a, livro=livro['referencia'], ficheiro_imagem=imagem.as_posix(),
                               pessoa=i, familia=fi if evento != 'obito' else -1))
     return dict(p=pessoas, f=familias), aplicados, pendentes
@@ -374,16 +409,26 @@ def gerar(raiz):
              for p in sorted((raiz / 'fontes/S8/transcricoes').glob('*.json'))]
     base_js = (raiz / 'dados.js').read_text(encoding='utf-8')
     base = json.loads(base_js[base_js.index('{'):].strip().rstrip(';'))
+    casais_base = {}
+    for fi, f in enumerate(base['f']):
+        if f[0] >= 0 and f[1] >= 0:
+            chave = (normalizar(base['p'][f[0]][0]), normalizar(base['p'][f[1]][0]))
+            casais_base.setdefault(chave, []).append(fi)
     coincidencias = []
     for a in aplicados:
-        if tipo(a) != 'batismo' or a.get('pai_incognito'):
+        if tipo(a) == 'batismo' and not a.get('pai_incognito'):
+            casais = [(None, a['pai'], a['mae'])]
+        elif tipo(a) == 'casamento':
+            casais = [(rotulo, a.get(m), a.get(f)) for rotulo, m, f in
+                      (('nubentes', 'noivo', 'noiva'), ('pais do noivo', 'pai_noivo', 'mae_noivo'),
+                       ('pais da noiva', 'pai_noiva', 'mae_noiva')) if a.get(m) and a.get(f)]
+        else:
             continue
-        for fi, f in enumerate(base['f']):
-            if f[0] < 0 or f[1] < 0:
-                continue
-            if (normalizar(base['p'][f[0]][0]), normalizar(base['p'][f[1]][0])) == (normalizar(a['pai']), normalizar(a['mae'])):
-                coincidencias.append(dict(assento=a['id'], familia_base=fi,
-                    fundido=False, motivo='Só coincidência dos nomes do casal; identidade não demonstrada.'))
+        for rotulo, marido, mulher in casais:
+            for fi in casais_base.get((normalizar(marido), normalizar(mulher)), []):
+                coincidencias.append(dict(assento=a['id'], **({'casal': rotulo} if rotulo else {}),
+                    familia_base=fi, fundido=False,
+                    motivo='Só coincidência dos nomes do casal; identidade não demonstrada.'))
     por_tipo = {t: dict(confirmados=sum(tipo(a) == t for a in aplicados),
                         pendentes=sum(tipo(a) == t for a in pendentes))
                 for t in ('batismo', 'obito', 'casamento')}
