@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00038/registo.json",
+  "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Todos os termos são da mão do pároco António Francisco Gonçalves. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a das cerimónias: batismos em perigo de vida pelo próprio pároco (n.os 6, 7, 8, 13 e 16) e por leigas (Isabel Neta, casada, no n.º 1; Dona Luzia Sousa Carvalho, solteira, no n.º 18, batizado a 15 de agosto de 1910 e com as cerimónias supridas a 25 de março de 1911). A primeira folha está rasgada: no n.º 1 perderam-se o número e o nome da margem e parte da assinatura; no n.º 2 o dia do nascimento perdeu-se («do dia vinte e […] do mez de Dezembro» de 1910) e o nascimento fica por fixar; no n.º 3 perderam-se o nome do pai, o apelido da mãe e o dia do nascimento. Os n.os 2 e 18 são filhos naturais, de pai incógnito. Ficam pendentes o n.º 3 (pais ilegíveis no rasgão; nas imagens m0027 e m0028 há uma certidão de 1951 do Registo Civil do Sabugal que copia o assento, mas é uma cópia posterior, que fica nas dúvidas para decisão) e os n.os 4 e 6 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). O livro tem rubricas nas imagens ímpares, «k Nunes», com k = (m + 1)/2, de «1 Nunes» em m0001 (com o número perdido no rasgão, tal como quase toda a rubrica de m0003) a «9 Nunes» em m0017 e «12 Nunes» em m0023; a imagem rubricada seguinte, m0025, tem «22 Nunes», e depois vêm a certidão de 1951 (m0027 e m0028), «23 Nunes» em m0029 e «24 Nunes» em m0031; o termo do verso da última folha (m0032, Nave, 23 de dezembro de 1910) declara vinte e quatro folhas: as folhas 13 a 21 não aparecem nesta digitalização, mas ficam depois do encerramento e não afetam a sequência n.os 1 a 20. O visto do arcipreste (Nave, 31 de março de 1911) e o termo de encerramento (Soito, 1 de abril de 1911, «vinte assentos») estão em m0017. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) tem 4 linhas com o ano de 1911, todas de batismos de abril a julho de 1911, depois do fim deste livro: nenhuma corresponde a um assento do 00038 e não serviram de fonte.",
+  "revisto_em": "2026-12-10",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Primeira folha rasgada (perderam-se a margem esquerda e o fundo). Termo de abertura: «Ha-de servir este Livro para os assentos dos Baptismos, que, no anno de 1911, tiverem lugar na freguezia do Soito. Para os duplicados há outro, ambos por mim numerados e rubricados». Nave, 23 de Dezembro de 1910, assinado «O Arcipreste Bernardo Nunes»; a seguir, n.º 1; rubrica de folha «[…] Nunes» (número perdido no rasgão)."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "N.º 2 e início do n.º 3."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 3 e início do n.º 4; rubrica de folha «[…]» (quase toda perdida no rasgão)."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 4, n.º 5 e início do n.º 6."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 6 e início do n.º 7; rubrica de folha «3 Nunes»."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 7 e início do n.º 8."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 8 e início do n.º 9; rubrica de folha «4 Nunes»."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 9, n.º 10 e início do n.º 11."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 11 e início do n.º 12; rubrica de folha «5 Nunes»."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 12 e início do n.º 13."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 13 e n.º 14; rubrica de folha «6 Nunes»."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "N.º 15 e início do n.º 16."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 16 e início do n.º 17; rubrica de folha «7 Nunes»."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 17 e início do n.º 18."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 18 e início do n.º 19; rubrica de folha «8 Nunes»."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do n.º 19 e n.º 20; o resto da página em branco."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Visto do arcipreste, a seguir ao n.º 20: «Vistos. Nave 31 de Março de 1911», assinado «O Arcipreste = Bernardo Nunes»; a seguir, o termo de encerramento: «Tem este Livro vinte assentos de Baptismos por mim lavrados e assignados e que agora encerro. Soito 1 de Abril de 1911», assinado «P.e Antonio Francisco Gonçalves»; rubrica de folha «9 Nunes»; o resto da página em branco; sem assentos."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «10 Nunes»; sem assentos."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «11 Nunes»; sem assentos."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «12 Nunes»; sem assentos."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «22 Nunes»: a numeração das rubricas salta de 12 para 22, e as folhas 13 a 21 não aparecem nesta digitalização; como ficam depois do encerramento que fecha o n.º 20, não afetam a sequência dos assentos; sem assentos."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Certidão inserida no livro, primeira face: certidão de 17 de março de 1951 da Conservatória do Registo Civil do Sabugal (impresso «Certidão para fins de casamento»), cópia de teor do n.º 3 de 1911, fl. 2, «Maria da Gloria»; não é um assento e não se usa como fonte (ver as dúvidas do n.º 3); sem assentos."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "Segunda face da mesma certidão de 1951 (avós, padrinhos, fecho com o nome do pároco António Francisco Gonçalves e assinatura do conservador); sem assentos."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «23 Nunes»; sem assentos."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco; sem assentos."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Página pautada em branco, com a rubrica de folha «24 Nunes»; sem assentos."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Verso da última folha, em branco, com o termo no fundo: «Consta este livro de vinte e quatro folhas, todas por mim numeradas e rubricadas com o appellido de Nunes que uso». Nave, 23 de Dezembro de 1910, assinado «O Arcipreste Bernardo Nunes»; sem assentos."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-N00038-m0001-e-01",
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 1,
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Manuel Correia",
+      "mae": "Beatriz Gonçalves Garrido",
+      "data_batismo": "05/01/1911",
+      "data_santos_oleos": "22/01/1911",
+      "data_nascimento": "05/01/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 05/01/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: João; nascimento expresso 05/01/1911; batismo particular 05/01/1911; santos óleos 22/01/1911; pai Manuel Correia; mãe Beatriz Gonçalves Garrido.",
+      "nota": "N.º 1, de m0001; rubrica de folha «[…] Nunes» (número perdido no rasgão) em m0001. Nome «João» («= João =»); termo de santos óleos de 22/01/1911 («a quem foram por mim suppridas as cerimonias do Baptismo nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); batismo particular a 05/01/1911 por Isabel Neta, casada («Aos cinco dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito … Izabel Neta, casada, baptisou em perigo de vida um individuo do sexo masculino»); nasceu nesta freguesia a 05/01/1911 («ás onze horas da tarde do dia cinco do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Correia; mãe Beatriz Gonçalves Garrido (forma masculina do apelido, como está escrita), jornaleiros; naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos Manuel Correia (homónimo do pai, sem fusão) e Isabel Gonçalves Garrido («Izabel Gonçalves Garrido»), maternos João Gonçalves Garrido e Maria do Rosário Nunes («Maria do Rozario Nunes»); padrinhos Manuel Jorge Perloiro, jornaleiro, e madrinha Maria da Luz Correia, solteiros; o fim do termo e a assinatura estão em parte rasgados («…ancisco G…»).",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota; batizado em perigo de vida por Isabel Neta, casada, com as cerimónias supridas pelo pároco; o número e o nome da margem, e o fim do termo com a assinatura, perderam-se em parte no rasgão da primeira folha."
+    },
+    {
+      "id": "S8-N00038-m0002-e-01",
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 2,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José Augusto",
+        "sexo": "M"
+      },
+      "pai_incognito": true,
+      "mae": "Maria da Luz Correia",
+      "data_batismo": "22/01/1911",
+      "excerto": "Leitura normalizada: José Augusto; nascimento incompleto no assento (o dia perdeu-se no rasgão), não fixado; batismo 22/01/1911; pai incógnito; mãe Maria da Luz Correia.",
+      "nota": "N.º 2, de m0002. Nome «José Augusto» («= Jose Augusto =»; na margem «Jose Augusto»); batismo solene a 22/01/1911 («Aos vinte e dois dias do mez de Janeiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nascimento incompleto («e que nasceu nesta freguezia á uma hora da tarde do dia vinte e […] do mez de Dezembro do anno de mil novecentos e dez»: a palavra das unidades do dia perdeu-se no rasgão da margem direita); filho natural de Maria da Luz Correia, solteira, natural, paroquiana e moradora nesta freguesia, dona de casa, de pai incógnito («e de pae e avós paternos incognitos»). Avós maternos «Fra[…] Estevam» (nome próprio cortado no rasgão) e Isabel Correia («Izabel Correia»); padrinhos José Augusto, jornaleiro, e madrinha Maria dos Anjos, solteiros; só assina o pároco; na margem «O duplicado não leva sello, porque a mãe é pobre. P.e Gonçalves».",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme a nota; o dia do nascimento perdeu-se no rasgão da margem direita («do dia vinte e […] do mez de Dezembro» de 1910): o nascimento fica por fixar; o nome próprio do avô materno também está cortado («Fra[…] Estevam»)."
+    },
+    {
+      "id": "S8-N00038-m0002-e-02",
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 3,
+      "leitura_parcial": "N.º 3, de m0002 a m0003; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «Maria da Glória» («= Maria da Gloria =»; na margem «Maria da Gloria»); batismo solene a 05/02/1911 («Aos cinco dias do mez de Fevereiro do anno [de mil] novecentos e onze, nesta Igreja Parochial de [Nossa] Senhora da Conceição do Soito … baptisei solemnemen[te um] individuo do sexo feminino»); nascimento em parte rasgado («ás duas horas da tarde [do dia …]ze do mez de Janeiro do anno [de mil novecen]tos e onze»); pais em parte rasgados («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]», «[n]aturaes, recebidos», «neta p[aterna] … [P]ires dos S[antos]»); em m0003, padrinhos António José Nunes de Marcos («Antonio José Nunes de Marcos»), jornaleiro, solteiro, e madrinha Ana Fernandes Monteiro («Anna Fernandes Monteiro»), casada; não assinam os padrinhos; assina o pároco. Na margem, a lápis, «15-1-911». Nas imagens m0027–m0028 está uma certidão de 1951 da Conservatória do Registo Civil do Sabugal que copia este assento.",
+      "duvidas": [
+        "O rasgão da folha levou o nome do pai e o apelido da mãe («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]») e o dia do nascimento («do dia […]ze do mez de Janeiro»): os pais não se leem no corpo.",
+        "Nas imagens m0027 e m0028 está uma certidão de 17/03/1951 da Conservatória do Registo Civil do Sabugal, para fins de casamento, que copia este assento: Maria da Glória, nascida às duas horas da tarde de 15/01/1911, filha de Manuel Nunes Alfaiate e de Isabel Augusta dos Santos, jornaleiros; avós paternos Alexandre Nunes e Maria Pires dos Santos; maternos Manuel dos Santos e Quitéria Manso (leitura da cópia). Os fragmentos do original («[Al]faiate», «Izabel […]ta do[…]», «[P]ires dos S[antos]», o lápis «15-1-911» na margem e os padrinhos) são coerentes com ela, mas é uma cópia posterior e não o assento: decisão por tomar."
+      ],
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-N00038-m0003-e-01",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 4,
+      "leitura_parcial": "N.º 4, de m0003 a m0004; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «José Manuel dos Santos» («= Jose Manuel dos Santos =»); batismo solene a 12/02/1911 («Aos doze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 26/01/1911 («ás onze horas da noite do dia vinte e seis do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel»), dona de casa; naturais, paroquianos e moradores d'esta freguesia, «e recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Augusto Fernandes Monteiro («Jose Augusto Fernandes Monteiro»), barbeiro, e madrinha Maria Fernandes Monteiro, solteiros; só assina o pároco.",
+      "duvidas": [
+        "A mãe, Luísa Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+      ],
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-N00038-m0004-e-01",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 5,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Job",
+        "sexo": "M"
+      },
+      "pai": "João Martins",
+      "mae": "Maria José Martins",
+      "data_batismo": "13/02/1911",
+      "data_nascimento": "09/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 09/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Job; nascimento expresso 09/02/1911; batismo 13/02/1911; pai João Martins; mãe Maria José Martins.",
+      "nota": "N.º 5, de m0004. Nome «Job» («= Job =»); batismo solene a 13/02/1911 («Aos treze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 09/02/1911 («ás onze horas da noite do dia nove do mez de Fevereiro do anno de mil novecentos e onze»); pai João Martins; mãe Maria José Martins («Maria Jose Martins»), proprietários; naturais, recebidos, paroquianos e moradores d'esta freguesia. Avós paternos «Manuel [Mar]tins» (sílaba no rasgão) e Maria Martins, maternos «J[…] Martins» (nome próprio no rasgão) e Maria Martins; padrinhos Manuel António Martins («Manuel Antonio Martins») e madrinha sua mulher Isabel Augusta Martins («Izabel Augusta Martins»), proprietários; assinam com o pároco («Os Padrinhos = Manuel Antonio Martins = Izabel Augusta Martins»). Casal com os mesmos nomes em N00031 n.º 15 (Maria José, 28/02/1904), N00034 n.º 18 (João, 13/04/1907), N00036 n.º 15 (João José, 19/03/1909): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota; parte dos nomes dos avós perdeu-se no rasgão da margem («Manuel [Mar]tins», «J[…] Martins»), sem tocar nos campos essenciais."
+    },
+    {
+      "id": "S8-N00038-m0004-e-02",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "numero_original": 6,
+      "leitura_parcial": "N.º 6, de m0004 a m0005; rubrica de folha «3 Nunes» em m0005. Nome «Prazeres» («= Prazeres =»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 28/01/1911 («Aos vinte e oito dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito e casa da minha residencia … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 22/01/1911 («ás seis horas da manhã do dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos e paroquianos, moradores d'esta mesma freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteiros; assinam com o pároco.",
+      "duvidas": [
+        "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+      ],
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-N00038-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 7,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins da Teresa",
+      "mae": "Maria Manso Rito",
+      "data_batismo": "02/02/1911",
+      "data_santos_oleos": "26/02/1911",
+      "data_nascimento": "02/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 02/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: José; nascimento expresso 02/02/1911; batismo particular 02/02/1911; santos óleos 26/02/1911; pai Manuel Martins da Teresa; mãe Maria Manso Rito.",
+      "nota": "N.º 7, de m0005 a m0006; rubrica de folha «3 Nunes» em m0005. Nome «José» («= José =»; na margem «José»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 02/02/1911 («Aos dois dias do mez de Fevereiro do anno de mil novecentos e onze, na casa da minha residencia, nesta freguezia do Soito … baptisei em perigo de vida um individuo do sexo masculino»); nasceu nesta freguesia a 02/02/1911 («ás tres horas da manhã do dia dois do mez de Fevereiro do anno de mil novecentos e onze»); pai Manuel Martins da Teresa («Manuel Martins da Thereza»); mãe Maria Manso Rito, lavradores; naturais, recebidos, paroquianos e moradores d'esta freguesia. Avós paternos Manuel Martins da Teresa (homónimo do pai, sem fusão) e Maria Nunes Fogeiro, maternos Manuel Manso Rito e Ana Gonçalves Ambrósio («Anna Gonçalves Ambrozio», forma escrita); padrinhos José Manso Rito («Jose Manso Rito»), lavrador, e madrinha sua mulher Maria da Ascensão Carrilho («Maria d'Ascenção Carrilho»); não assinam, «porque não sabem escrever»; assina o pároco. Margem com averbamentos posteriores (casamento, óbito em 1989), ignorados. Casal com os mesmos nomes em N00035 n.º 11 (Maria, 31/01/1908): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 8,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Garcia",
+      "mae": "Isabel Maria Gonçalves de Matos",
+      "data_batismo": "17/02/1911",
+      "data_santos_oleos": "26/02/1911",
+      "data_nascimento": "10/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 10/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Maria; nascimento expresso 10/02/1911; batismo particular 17/02/1911; santos óleos 26/02/1911; pai Bernardo Garcia; mãe Isabel Maria Gonçalves de Matos.",
+      "nota": "N.º 8, de m0006 a m0007; rubrica de folha «4 Nunes» em m0007. Nome «Maria» («= Maria =»; na margem «Maria»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 17/02/1911 («Aos dezasete dias do mez de Fevereiro do anno de mil novecentos e onze, nesta freguezia do Soito … e casa da minha residencia, baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 10/02/1911 («ás quatro horas da manhã do dia dez do mez de Fevereiro do anno de mil novecentos e onze»); pai Bernardo Garcia; mãe Isabel Maria Gonçalves de Matos («Izabel Maria Gonçalves de Mattos»), jornaleiros; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia («Jose Garcia») e Maria Lopes, maternos José Alexandre Gonçalves de Matos («Jose Alexandre Gonçalves de Mattos») e Maria Rodrigues; padrinhos António José Gonçalves de Matos («Antonio Jose Gonçalves de Mattos»), jornaleiro, e madrinha Maria Augusta Gonçalves de Matos («Maria Augusta Gonçalves de Mattos»), solteiros; «só eu o assigno, porque elles não sabem escrever». Casal com os mesmos nomes em N00034 n.º 29 (Mariana, 01/05/1907): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 9,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "Manuel António",
+      "mae": "Rosária Lopes Pereira",
+      "data_batismo": "26/02/1911",
+      "data_nascimento": "16/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 16/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Maria dos Anjos; nascimento expresso 16/02/1911; batismo 26/02/1911; pai Manuel António; mãe Rosária Lopes Pereira.",
+      "nota": "N.º 9, de m0007 a m0008; rubrica de folha «4 Nunes» em m0007. Nome «Maria dos Anjos» («= Maria dos Anjos =»; na margem «Maria dos Anjos»); batismo solene a 26/02/1911 («Aos vinte e seis dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 16/02/1911 («ás dez horas da noite do dia dezaseis do mez de Fevereiro do anno de mil novecentos e onze»); pai Manuel António («Manuel Antonio»); mãe Rosária Lopes Pereira («Rozaria Lopes Pereira»), jornaleiros; naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos Manuel João e Maria Antónia Gonçalves («Maria Antonia Gonçalves»), maternos José Lopes Pereira («Jose Lopes Pereira») e Cândida Gonçalves («Candida Gonçalves»); padrinhos António Martins da Teresa («Antonio Martins da Thereza»), lavrador, e madrinha Maria dos Anjos da Teresa («Maria dos Anjos da Thereza»), solteiros; não assinam. Casal com os mesmos nomes em N00034 n.º 32 (Isabel, 22/04/1907): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 10,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José Augusto",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins Nicolau",
+      "mae": "Maria dos Anjos Soares Gandaio",
+      "data_batismo": "26/02/1911",
+      "data_nascimento": "22/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 22/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: José Augusto; nascimento expresso 22/02/1911; batismo 26/02/1911; pai Manuel Martins Nicolau; mãe Maria dos Anjos Soares Gandaio.",
+      "nota": "N.º 10, de m0008. Nome «José Augusto» («= Jose Augusto =»; na margem «Jose Augusto»); batismo solene a 26/02/1911 («Aos vinte e seis dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 22/02/1911 («ás onze horas da noite do dia vinte e dois do mez de Fevereiro do anno de mil novecentos e onze»); pai Manuel Martins Nicolau («Manuel Martins Nicolau»), sapateiro; mãe Maria dos Anjos Soares Gandaio, dona de casa; naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos Manuel Martins Nicolau (homónimo do pai, sem fusão) e Isabel Luís («Izabel Luiz»), maternos José Soares Gandaio («Jose Soares Gandaio») e Isabel Nunes Himídio («Izabel Nunes Emygdio»); padrinhos Manuel José Soares («Manuel Jose Soares») e madrinha Isabel Augusta Soares («Izabel Augusta Soares»), jornaleiros, solteiros; «só eu o assigno porque elles não sabem escrever».",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota; homónimo do n.º 11, batizado no mesmo dia, com outros pais: sem fusão."
+    },
+    {
+      "id": "S8-N00038-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 11,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José Augusto",
+        "sexo": "M"
+      },
+      "pai": "Manuel José Garcia de Carvalho",
+      "mae": "Isabel Lopes Pereira",
+      "data_batismo": "26/02/1911",
+      "data_nascimento": "23/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 23/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: José Augusto; nascimento expresso 23/02/1911; batismo 26/02/1911; pai Manuel José Garcia de Carvalho; mãe Isabel Lopes Pereira.",
+      "nota": "N.º 11, de m0008 a m0009; rubrica de folha «5 Nunes» em m0009. Nome «José Augusto» («= José Augusto =»; na margem «Jose Augusto»); batismo solene a 26/02/1911 («Aos vinte e seis dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 23/02/1911 («ás nove horas da manhã do dia vinte e tres do mez de Fevereiro do anno de mil novecentos e onze»); pai Manuel José Garcia de Carvalho («Manuel Jose Garcia de Carvalho»); mãe Isabel Lopes Pereira («Izabel Lopes Pereira»), lavradores; naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes Guicho («Maria Antonia Gomes Guicho»), maternos Manuel Lopes Pereira e Rosária Martins da Teresa («Rozaria Martins da Thereza»); padrinhos Narciso Nunes Meirinho («Narcizo Nunes Meirinho») e madrinha sua mulher Maria dos Anjos Lopes Pereira, lavradores; não assinam. Homónimo do N10, batizado no mesmo dia, com outros pais: sem fusão. Casal com os mesmos nomes em N00036 n.º 9 (Manuel, 18/02/1909): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota; homónimo do n.º 10, batizado no mesmo dia, com outros pais: sem fusão."
+    },
+    {
+      "id": "S8-N00038-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 12,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Elisa",
+        "sexo": "F"
+      },
+      "pai": "Albino Lourenço Logrado",
+      "mae": "Maria do Carmo dos Santos",
+      "data_batismo": "26/02/1911",
+      "data_nascimento": "23/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 23/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Elisa; nascimento expresso 23/02/1911; batismo 26/02/1911; pai Albino Lourenço Logrado; mãe Maria do Carmo dos Santos.",
+      "nota": "N.º 12, de m0009 a m0010; rubrica de folha «5 Nunes» em m0009. Nome «Elisa» («= Eliza =»; na margem «Eliza»); batismo solene a 26/02/1911 («Aos vinte e seis dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 23/02/1911 («ás sete horas da tarde do dia vinte e tres do mez de Fevereiro do anno de mil novecentos e onze»); pai Albino Lourenço Logrado; mãe Maria do Carmo dos Santos, jornaleiros; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Lourenço Logrado («Jose Lourenço Logrado») e Isabel Nunes de Marcos («Izabel Nunes de Marcos»), maternos Manuel Pires dos Santos e Maria de Jesus; padrinhos Joaquim Gonçalves Garrido, pedreiro, e madrinha sua mulher Mariana dos Santos; não assinam; na margem «O duplicado vae sem sello porque os paes sam pobres. P.e Gonçalves». Casal com os mesmos nomes em N00028 n.º 27 (Mariana, 10/04/1901), N00032 n.º 41 (Manuel, 15/08/1905), N00034 n.º 68 (Miguel, 03/11/1907), N00036 n.º 2 (Lucinda, 17/01/1909): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 13,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Amélia",
+        "sexo": "F"
+      },
+      "pai": "Francisco Freire",
+      "mae": "Maria de Jesus Antunes Lousa",
+      "data_batismo": "13/02/1911",
+      "data_santos_oleos": "28/02/1911",
+      "data_nascimento": "30/01/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 30/01/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Amélia; nascimento expresso 30/01/1911; batismo particular 13/02/1911; santos óleos 28/02/1911; pai Francisco Freire; mãe Maria de Jesus Antunes Lousa.",
+      "nota": "N.º 13, de m0010 a m0011; rubrica de folha «6 Nunes» em m0011. Nome «Amélia» («= Amelia =»; na margem «Amelia»); termo de santos óleos de 28/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e oito do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 13/02/1911 («Aos treze dias do mez de Fevereiro do anno de mil novecentos e onze, na casa da minha residencia d'esta freguezia do Soito … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 30/01/1911 («ás dez horas da manhã do dia trinta do mez de Janeiro do anno de mil novecentos e onze»); pai Francisco Freire, natural da freguesia de Alfaiates, concelho do Sabugal; mãe Maria de Jesus Antunes Lousa («Maria de Jesus Antunes Louza»), natural d'esta freguesia do Soito; proprietários, «recebidos na freguezia de Villa-Bôa, concelho do Sabugal», paroquianos, moradores nesta freguesia. Avós paternos António Freire («Antonio Freire») e Leonor Neves, maternos José Antunes Lousa («Jose Antunes Louza») e Luísa Gomes («Luiza Gomes»); padrinhos Manuel Freire e madrinha Leonor Neves (homónima da avó paterna, sem fusão), solteiros, filhos-família; em m0011 «os quaes todos sei serem os proprios … comigo não o vam assignar, porque não sabem escrever»; assina o pároco. Margem com averbamentos posteriores (casamento em 1929, óbito em 1996), ignorados. Casal com os mesmos nomes em N00034 n.º 27 (Manuel, 15/04/1907), N00035 n.º 45 (Leonor, 04/09/1908), N00036 n.º 74 (Glória, 16/12/1909): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 14,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Nunes Meirinho",
+      "mae": "Ana Martins da Teresa",
+      "data_batismo": "12/03/1911",
+      "data_nascimento": "02/03/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 02/03/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: José Manuel; nascimento expresso 02/03/1911; batismo 12/03/1911; pai Manuel Nunes Meirinho; mãe Ana Martins da Teresa.",
+      "nota": "N.º 14, de m0011; rubrica de folha «6 Nunes» em m0011. Nome «José Manuel» («= Jose Manuel =»; na margem «Jose Manuel»); batismo solene a 12/03/1911 («Aos doze dias do mez de Março do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 02/03/1911 («ás quatro horas da tarde do dia dois do mez de Março do anno de mil novecentos e onze»); pai Manuel Nunes Meirinho; mãe Ana Martins da Teresa («Anna Martins da Thereza»), lavradores; naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos José Nunes Meirinho («Jose Nunes Meirinho») e Ana Martins Gaiona («Anna Martins Gaiona»), maternos José Martins da Teresa («Jose Martins da Thereza») e Isabel Jorge Carrilho («Izabel Jorge Carrilho»); padrinhos António José Martins da Teresa («Antonio Jose Martins da Thereza») e madrinha Maria dos Anjos Martins da Teresa («Maria dos Anjos Martins da Thereza»), solteiros, jornaleiros; não assinam. Casal com os mesmos nomes em N00036 n.º 49 (Isabel, 18/07/1909): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 15,
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "João Gonçalves",
+      "mae": "Isabel Maria Gonçalves",
+      "data_batismo": "12/03/1911",
+      "data_nascimento": "27/02/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 27/02/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: João; nascimento expresso 27/02/1911; batismo 12/03/1911; pai João Gonçalves; mãe Isabel Maria Gonçalves.",
+      "nota": "N.º 15, de m0012. Nome «João» («= João =»; na margem «João»); batismo solene a 12/03/1911 («Aos doze dias do mez de Março do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 27/02/1911 («ás quatro horas da tarde do dia vinte e sete do mez de Fevereiro do anno de mil novecentos e onze»); pai João Gonçalves, pedreiro, «natural da freguezia de Castello Novo, concelho do Fundão, Diocese da Guarda»; mãe Isabel Maria Gonçalves («Izabel Maria Gonçalves»), de ocupação doméstica, natural d'esta freguesia do Soito, «onde se receberam e sam parochianos e moradores». Avós paternos Joaquim Gonçalves e Rosa Mendes («Roza Mendes»), maternos Domingos Gonçalves e Luísa Nunes Alfaiate («Luiza Nunes Alfaiate»); padrinhos Joaquim Gonçalves Garrido, pedreiro, e madrinha sua mulher Mariana Pires dos Santos; não assinam; na margem «O duplicado não leva sello porque os paes sam pobres. P.e Gonçalves».",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 16,
+      "duvidas": [],
+      "crianca": {
+        "nome": "José Manuel",
+        "sexo": "M"
+      },
+      "pai": "João Vaz Lavrador",
+      "mae": "Maria dos Anjos Gomes da Leonor",
+      "data_batismo": "06/03/1911",
+      "data_santos_oleos": "19/03/1911",
+      "data_nascimento": "06/03/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 06/03/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: José Manuel; nascimento expresso 06/03/1911; batismo particular 06/03/1911; santos óleos 19/03/1911; pai João Vaz Lavrador; mãe Maria dos Anjos Gomes da Leonor.",
+      "nota": "N.º 16, de m0012 a m0013; rubrica de folha «7 Nunes» em m0013. Nome «José Manuel» («= Jose Manuel =»; na margem «Jose Manuel»); termo de santos óleos de 19/03/1911 («a quem foram por mim suppridas as cerimonias do Baptismo nesta Igreja Parochial de Nossa Senhora da Conceição, no dia dezanove do mez de Março do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 06/03/1911 («Aos seis dias do mez de Março do anno de mil novecentos e onze, na casa da minha residencia nesta freguezia do Soito … baptisei em perigo de vida um individuo do sexo masculino»); nasceu nesta freguesia a 06/03/1911 («ás seis horas da tarde do dia seis do mez de Março do anno de mil novecentos e onze»); pai João Vaz Lavrador; mãe Maria dos Anjos Gomes da Leonor, jornaleiros; naturais, recebidos, paroquianos e moradores d'esta freguesia. Avós paternos José Vaz Lavrador («Jose Vaz Lavrador») e Maria Fernandes da Clara, maternos Lourenço Gomes da Leonor e Rita Gonçalves Garrido; padrinhos Narciso Gomes da Leonor («Narcizo Gomes da Leonor»), lavrador, e madrinha sua mulher Maria Luísa Gonçalves Filipe («Maria Luiza Gonçalves Felipe»); «só eu o assigno, porque elles não sabem escrever». Casal com os mesmos nomes em N00031 n.º 40 (Narciso, 12/06/1904): coincidência anotada, sem fusão.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 17,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "pai": "Manuel Garcia Fogeiro",
+      "mae": "Isabel Martins Viegas",
+      "data_batismo": "19/03/1911",
+      "data_nascimento": "08/03/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 08/03/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Maria dos Anjos; nascimento expresso 08/03/1911; batismo 19/03/1911; pai Manuel Garcia Fogeiro; mãe Isabel Martins Viegas.",
+      "nota": "N.º 17, de m0013 a m0014; rubrica de folha «7 Nunes» em m0013. Nome «Maria dos Anjos» («= Maria dos Anjos =»; na margem «Maria dos Anjos»); batismo solene a 19/03/1911 («Aos dezanove dias do mez de Março do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 08/03/1911 («á uma hora da manhã do dia oito do mez de Março do anno de mil novecentos e onze»); pai Manuel Garcia Fogeiro; mãe Isabel Martins Viegas («Izabel Martins Viegas»), jornaleiros; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia Fogeiro («Jose Garcia Fogeiro») e Maria Antónia Martins Ferrador («Maria Antonia Martins Ferrador»), maternos Domingos Martins Viegas e Maria Nunes Fogeira (forma escrita); padrinhos Manuel Vaz do Forte e madrinha sua mulher Mariana Garcia Fogeira, jornaleiros; não assinam.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 18,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Filipe José",
+        "sexo": "M"
+      },
+      "pai_incognito": true,
+      "mae": "Maria da Anunciação de Sousa Carvalho",
+      "data_batismo": "15/08/1910",
+      "data_santos_oleos": "25/03/1911",
+      "data_nascimento": "07/07/1910",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 07/07/1910 (ver a nota).",
+      "excerto": "Leitura normalizada: Filipe José; nascimento expresso 07/07/1910; batismo particular 15/08/1910; santos óleos 25/03/1911; pai incógnito; mãe Maria da Anunciação de Sousa Carvalho.",
+      "nota": "N.º 18, de m0014 a m0015; rubrica de folha «8 Nunes» em m0015. Nome «Filipe José» («= Felipe José =»; na margem «Felipe José»); termo de santos óleos de 25/03/1911 («a quem foram por mim suppridas as cerimonias do Baptismo nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e cinco do mez de Março do anno de mil novecentos e onze»); batismo particular a 15/08/1910 por Dona Luzia Sousa Carvalho, solteira («Aos quinze dias do mez de Agosto do anno de mil novecentos e dez, nesta freguezia do Soito … Dona Luzia Souza Carvalho, solteira, baptisou em perigo de vida um individuo do sexo masculino»); nasceu nesta freguesia a 07/07/1910 («á uma hora da manhã do dia sete do mez de Julho do anno de mil novecentos e dez»); filho natural de Dona Maria da Anunciação de Sousa Carvalho («Dona Maria da Annunciação de Souza Carvalho»), professora particular, solteira, natural da freguesia de Barcos, concelho de Tabuaço, Diocese de Lamego, paroquiana e moradora nesta freguesia do Soito, de pai incógnito («e de pae e avós paternos incognitos»). Avós maternos Joaquim Pereira de Carvalho e Dona Adélia de Sousa Carvalho («Dona Adelia de Souza Carvalho»); padrinhos José Peres Dias Guimarães («Jose Peres Dias Guimarães»), casado, empregado comercial, representado pelo seu bastante procurador João Carrilho, solteiro, comerciante; madrinha Dona Esperança da Silva Santos Peres Guimarães, casada, representada por sua bastante procuradora Dona Luzia Sousa Carvalho, solteira; assinam os procuradores («Os Procuradores = João Carrilho = Luzia de Souza Carvalho») com o pároco. Margem com averbamentos posteriores (perfilhação por instrumento, casamento em 1937, óbito), ignorados.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota; batizado em perigo de vida a 15/08/1910 por Dona Luzia Sousa Carvalho, solteira, com as cerimónias supridas a 25/03/1911; padrinhos por procuração; o título «Dona» da mãe não entra no nome."
+    },
+    {
+      "id": "S8-N00038-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 19,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria Elisa",
+        "sexo": "F"
+      },
+      "pai": "José Lopes Pereira",
+      "mae": "Maria do Nascimento Baptista",
+      "data_batismo": "26/03/1911",
+      "data_nascimento": "17/03/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 17/03/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Maria Elisa; nascimento expresso 17/03/1911; batismo 26/03/1911; pai José Lopes Pereira; mãe Maria do Nascimento Baptista.",
+      "nota": "N.º 19, de m0015 a m0016; rubrica de folha «8 Nunes» em m0015. Nome «Maria Elisa» («= Maria Eliza =»; na margem «Maria Eliza»); batismo solene a 26/03/1911 («Aos vinte e seis dias do mez de Março do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 17/03/1911 («ás sete horas da manhã do dia dezasete do mez de Março do anno de mil novecentos e onze»); pai José Lopes Pereira («Jose Lopes Pereira»), natural d'esta freguesia do Soito; mãe Maria do Nascimento Baptista, natural da freguesia da Malhada, concelho de Almeida, Diocese da Guarda; jornaleiros, recebidos, paroquianos e moradores d'esta mesma freguesia. Avós paternos Bernardo Lopes Pereira e Joaquina Pereira, maternos António Baptista («Antonio Baptista») e Maria Garcia; padrinhos João Maria Carrilho, comerciante, e madrinha Felismina dos Prazeres Carrilho («Felesmina dos Prazeres Carrilho»), solteiros; assinam com o pároco. Margem com averbamentos posteriores, ignorados.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    },
+    {
+      "id": "S8-N00038-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "batismo",
+      "estado": "confirmado",
+      "numero_original": 20,
+      "duvidas": [],
+      "crianca": {
+        "nome": "Eufémia",
+        "sexo": "F"
+      },
+      "pai": "Manuel Carvalho Morgado",
+      "mae": "Mariana Vaz Lavrador",
+      "data_batismo": "31/03/1911",
+      "data_nascimento": "30/03/1911",
+      "evidencia_nascimento": "Nascimento expresso no corpo do assento, lido como 30/03/1911 (ver a nota).",
+      "excerto": "Leitura normalizada: Eufémia; nascimento expresso 30/03/1911; batismo 31/03/1911; pai Manuel Carvalho Morgado; mãe Mariana Vaz Lavrador.",
+      "nota": "N.º 20, de m0016. Nome «Eufémia» («= Eufemia =»; na margem «Eufemia»); batismo solene a 31/03/1911 («Aos trinta e um dias do mez de Março do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 30/03/1911 («ás onze horas da noite do dia trinta do mez de Março do anno de mil novecentos e onze»); pai Manuel Carvalho Morgado; mãe Mariana Vaz Lavrador (forma escrita), jornaleiros; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos Manuel Carvalho Morgado (homónimo do pai, sem fusão) e Maria Robalo («Maria Roballo», confirmado em recorte), maternos Bernardo Vaz Lavrador e Eufémia Gomes («Eufemia Gomes»); padrinhos Bernardo Vaz Lavrador (homónimo do avô materno, sem fusão), jornaleiro, solteiro, e madrinha Maria Augusta Vaz Lavrador, casada; não assinam; na margem «O duplicado vae sem sello por serem pobres os paes. P.e Gonçalves». Último assento; o resto da página está em branco.",
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais e nascimento expresso fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-10",
+      "metodo": "Leitura integral do livro 00038 (batismos de 1911, de janeiro a março), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com a letra e o formulário do pároco António Francisco Gonçalves, já fixados nos livros 00033 a 00037. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Luiza/Luiz → Luísa/Luís, Anna → Ana, Rozaria → Rosária, Roza → Rosa, Thereza → Teresa, Mattos → Matos, Louza → Lousa, Ambrozia/Ambrozio → Ambrósia/Ambrósio, Emygdio → Himídio, Candida → Cândida, Eliza → Elisa, Felipe → Filipe, Roballo → Robalo, Narcizo → Narciso, Souza → Sousa, Annunciação → Anunciação, Ascenção → Ascensão, Felesmina → Felismina, Eufemia → Eufémia, Castello → Castelo, Villa-Bôa → Vila Boa), com a forma escrita na nota; nas mulheres mantêm-se as formas dos apelidos que o assento escreve (Beatriz Gonçalves Garrido, Ana Gonçalves Ambrósio, Maria Nunes Fogeira, Mariana Vaz Lavrador), e o «Baptista» fica como está escrito. O título «Dona» da mãe do n.º 18 não entra no nome. Os n.os 10 e 11, ambos José Augusto e batizados no mesmo dia, são de pais diferentes e não se fundem. Depois da leitura, cruzamento com o blog: tem 4 linhas de 1911, todas de batismos de abril a julho de 1911, posteriores ao encerramento deste livro (1 de abril de 1911); nenhuma corresponde a um dos 20 assentos, que ficam sem linha no blog, e não houve divergências a reexaminar. Ficam pendentes o n.º 3 (rasgão nos pais; a certidão de 1951 das imagens m0027 e m0028 fica nas dúvidas) e os n.os 4 e 6 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). Primeira transcrição estruturada do livro para o gerador.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 17, pendentes 3."
+    }
+  ]
+}
