@@ -62,7 +62,7 @@ Os termos a assinalar:
   - o pai da noiva escreve-se «Manoel Gonçalves Garrido» seguido de uma palavra lida «Mano» (talvez Manso), que fica só na nota;
   - a mãe da noiva escreve-se «Metildes Martins».
 - **n.os 5 e 7:** as noivas, Ana e Isabel Nunes de Marcos, são irmãs prováveis (os mesmos pais, Manuel Nunes de Marcos e Maria Antunes Neta). Têm a mesma testemunha, Hipólito Antunes («Empolito»).
-- **n.º 8:** a testemunha Bernardo lê-se «Pertoiro» ou «Perloiro» (ampliado). O apelido fica na nota como leitura insegura.
+- **n.º 8:** a testemunha Bernardo lia-se «Pertoiro» ou «Perloiro» (ampliado). Em 1877 (n.º 7 do [livro 00019](RETOMAR_C00019.md)), o mesmo par de testemunhas, Bernardo Perloiro, lavrador, e Ana Garcia, tem «Perloiro» bem legível, e a nota passou a **Perloiro**.
 - **n.º 9:** o noivo, Bernardo Lourenço da Inês, é filho de José Lourenço da Inês e Maria Clara. Os batismos S8 têm um casal Bernardo Lourenço da Inês e Maria Dias, com esses avós paternos. É homónimo do noivo do n.º 2 de 1875, filho de outro casal (sem fusão).
 - **n.º 11:**
   - o mês escreve-se «Outubro» sobre uma emenda;
@@ -103,7 +103,7 @@ O blog (`dados/casamentos.csv`) tem 12 linhas de 1876. O n.º 3 (25 de março) n
   - no n.º 1, o blog dá à mãe da noiva «Sebastiana Vaz». O termo diz **Sebastiana Jorge**, como os casamentos das irmãs prováveis em 1862 e 1864;
   - no n.º 5, o blog dá ao noivo a primeira mulher «Isabel Antão». O termo diz **Izabel Antunes**;
   - no n.º 6, o blog chama à testemunha barbeiro «Manuel Martins». O termo diz **Manoel Monteiro**, e é ele quem assina.
-- **Leitura revista:** no n.º 8, o blog escreve «Bernardo Perloiro». A primeira leitura era «Pertoiro» ou «Pereiro». Reexaminada ampliada, a palavra acaba em «-oiro», e fica «Pertoiro» ou «Perloiro».
+- **Leitura revista:** no n.º 8, o blog escreve «Bernardo Perloiro». A primeira leitura era «Pertoiro» ou «Pereiro». Reexaminada ampliada, a palavra acaba em «-oiro», e ficou «Pertoiro» ou «Perloiro»; o livro de 1877 decidiu **Perloiro**.
 - **Leituras que batem:** «da Nabaes» no n.º 9 (escrito «da etabaes», com o N de laçada) e «Quitéria Nunes» no n.º 12.
 - **Grafia:**
   - o blog escreve «Manso», «Garrido», «Lourenço», «Ambrósio», «Neto», «Russo», «Carrilho», «Escolástico» e «Robalo»;
