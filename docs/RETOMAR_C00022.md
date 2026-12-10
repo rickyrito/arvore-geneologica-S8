@@ -27,7 +27,7 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00021](RETOMAR_C000
   - os termos não têm hora nem avós e dizem «lavrei em duplicado este assento»;
   - todos se fazem «na minha prezença» e são escritos pelo vigário Manuel Nunes Garcia («Era ut supra. O Vigario Manoel Nunes Garcia»).
 - **Fim:**
-  - `m0014` tem o fim do n.º 11 e o visto: «Visto e conferido. Estão nos termos de merecerem approvação. V.ª Boa, 4 de Janeiro de 1881». A assinatura abreviada começa por «Franc.º», e o apelido parece Guerra (leitura insegura); segue-se uma rubrica;
+  - `m0014` tem o fim do n.º 11 e o visto: «Visto e conferido. Estão nos termos de merecerem approvação. V.ª Boa, 4 de Janeiro de 1881». A assinatura abreviada começa por «Franc.º», e o apelido é Guerra; segue-se uma rubrica. É o arcipreste F. R. Guerra, de Vila Boa, que abre e rubrica o livro de 1881 (ver [RETOMAR_C00023](RETOMAR_C00023.md));
   - `m0015` a `m0022` são páginas pautadas sem escrita, com as rubricas «F. 8» a «F. 11»;
   - `m0023`, com a rubrica «F. 12», tem na metade inferior o termo de encerramento: «Tem este livro doze meias folhas de papel», numeradas e rubricadas «A. G. C.», da Nave, 31 de dezembro de 1879. As rubricas, contando a da capa, são doze, como diz o encerramento;
   - `m0024` é o verso da folha 12, pautado e sem escrita.
@@ -59,7 +59,7 @@ Os termos a assinalar:
   - os dois são viúvos (34 e 44 anos), e o termo não nomeia os cônjuges anteriores;
   - o Baltasar Martins que casou em 1877 com Rosária Antunes e a Teresa Martins Viegas que casou em 1865 com Domingos Gonçalves Antão, com os mesmos pais, são provavelmente os mesmos. São primeiros casamentos prováveis, sem fusão;
   - a mãe do noivo escreve-se «Thereza do Balão»; em 1877, «Thereza Gonçalves do Baltão»;
-  - a testemunha Joaquim Garcia leva um apelido de leitura insegura: «Tofeiro», «Tojeiro» ou, com o F desta mão parecido a um T, «Fojeiro». Fica só na nota.
+  - a testemunha Joaquim Garcia leva um apelido que se lê «Tofeiro» ou «Tojeiro». É provavelmente Fogeiro: o F desta mão parece um T, e no livro de 1881 o vigário escreve «Fojeiro» e «Fajeiro» para os Garcia Fogeiro. Fica só na nota.
 - **n.º 10:**
   - o noivo é «viuvo que ficou de Izabel Gonçalves Garrida». É provavelmente o Alexandre Nunes que casou com ela em 17 de maio de 1879 (n.º 10 desse livro), com os mesmos pais e a mesma idade de 32 anos. Fica como primeiro casamento provável, sem fusão;
   - o pai escreve-se «Joze etunes Alffaiat…», sem se distinguir a última letra;
@@ -102,7 +102,7 @@ O blog (`dados/casamentos.csv`) tem 11 linhas de 1880, uma por termo. Reexaminar
   - nos n.os 8 e 10, o blog dá cônjuges anteriores. O n.º 10 nomeia a primeira mulher no próprio termo, e isso fica na nota. O n.º 8 diz só «viuvo» e «viuva», e os casamentos de 1865 e 1877 ficam como coincidências possíveis.
 - **Leituras incertas:**
   - o pai dos noivos dos n.os 1 e 10 é «Alfaiata» no blog. No n.º 1 o termo escreve «Alffaiate»; no n.º 10 a última letra não se distingue, e fica Alfaiate;
-  - para a testemunha Joaquim Garcia do n.º 8, o blog lê «Fojeiro». A leitura fica insegura, e a nota regista as três formas possíveis.
+  - para a testemunha Joaquim Garcia do n.º 8, o blog lê «Fojeiro». A leitura do original («Tofeiro» ou «Tojeiro») ficou insegura; com o livro de 1881, onde o vigário escreve «Fojeiro» e «Fajeiro» para os Garcia Fogeiro, a nota passou a dar Fogeiro como provável.
 - **Leituras que batem:** Bárbara Castanho, Isabel Nunes Ambrósio, Angélica Maria, Teresa do Balão, Luísa do Antão, Maria Gaiona, Belisanda Vaz, Maria de Jesus e Manuel Luís Tolda; também a idade de 17 anos da noiva do n.º 3.
 
 ## Validação e totais
