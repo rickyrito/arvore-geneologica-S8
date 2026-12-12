@@ -17,7 +17,7 @@ Este livro é o primeiro registo de casamentos do Souto que se conserva, na Torr
 - **Resultado:** 405 entradas, 324 confirmadas e 81 pendentes.
 - **Entram no suplemento:** 1939 pessoas e 970 núcleos.
 
-**Próximo passo:** o C1 está lido. Segue-se o C2 (`PT-TT-PRQ-PSBG34-002-C2`, 1786–1822, 102 imagens de página dupla, no mesmo repositório irmão), com uma página de retoma própria.
+**Próximo passo:** o C1 está lido. Segue-se o C2 (`PT-TT-PRQ-PSBG34-002-C2`, 1786–1822, 102 imagens de página dupla, no mesmo repositório irmão), com uma página de retoma própria: [RETOMAR_C2](RETOMAR_C2.md).
 
 - O último termo do livro, de 20/04/1785 (`m0151` esquerda; Manuel da Fonseca × Luzia Fernandes, «No mesmo dia» do termo de `m0150` direita), acaba na própria página, e o resto dela está em branco. O termo mais tardio é o de 25/04/1785 (`m0150` esquerda), escrito antes do de 20/04/1785. `m0151` direita é o termo de encerramento.
 - Desde novembro de 1748 escreve o cura Hipólito Tavares («O Cura Hippolito Tavares»), com um ou dois termos por página e margens com os nomes dos noivos.
