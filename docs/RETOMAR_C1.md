@@ -11,17 +11,17 @@ Este livro é o primeiro registo de casamentos do Souto que se conserva, na Torr
 
 ## Estado e retoma
 
-**Lido:** de `m0001` a `m0036` inclusive, de 02/05/1728 a novembro de 1741, em 11 e 12/12/2026.
+**Lido:** de `m0001` a `m0048` inclusive, de 02/05/1728 a abril de 1746, em 11 e 12/12/2026.
 
 - A leitura é visual, sem OCR. Cada página foi lida em quartos sem redução e com recortes ampliados nos nomes difíceis.
-- **Resultado:** 93 entradas, 72 confirmadas e 21 pendentes.
-- **Entram no suplemento:** 428 pessoas e 214 núcleos.
+- **Resultado:** 122 entradas, 93 confirmadas e 29 pendentes.
+- **Entram no suplemento:** 554 pessoas e 277 núcleos.
 
-**Próximo passo:** continuar em `m0037`.
+**Próximo passo:** continuar em `m0049`.
 
-- O último termo lido, de 28/11 (`m0036` direita, folha 37), acaba na própria página.
-- Desde setembro de 1738, as páginas do cura Escobar têm dois ou três termos cada.
-- Os scripts de trabalho (`build_tc1.py` com os termos, `cas_lib.py`, `c1_lib.py`, `recc.py`, `verificar_cas.js`, `s8grep.py`) estão em `/Users/ricardorito/dev/leitura-c1-trabalho`, fora do repositório. Não os guardar no scratchpad do /tmp: foi apagado a 12/12/2026 e os scripts tiveram de ser reconstruídos a partir dos transcritos.
+- O último termo lido, de 30/04/1746 (`m0048` direita, folha 49), acaba no alto de `m0049` esquerda, já lido. Segue-se nessa página um termo de junho de 1746 (Afonso Martins, «filho de outro» e de Ana Martins, × Maria Fernandes, filha de Francisco Fernandes e de Teresa João), que continua em `m0049` direita.
+- Desde agosto de 1745 escreve o cura Domingos Luís, com dois ou três termos por página.
+- Os scripts de trabalho (`build_tc1.py` com os termos, `cas_lib.py`, `c1_lib.py`, `recc.py`, `crop.py`, `verificar_cas.js`, `s8grep.py`) estão em `/Users/ricardorito/dev/leitura-c1-trabalho`, fora do repositório. Não os guardar no scratchpad do /tmp: foi apagado a 12/12/2026 e os scripts tiveram de ser reconstruídos a partir dos transcritos.
 - A partir de `m0021`, as páginas trazem a tarja «Tinta transpassada»: a tinta do verso atravessa o papel e obriga a recortes ampliados.
 - Fazer lotes de cerca de uma dúzia de imagens. Em cada lote, atualizar esta página, a linha do README, os totais e a versão de `dados_s8.js` no `index.html`.
 
@@ -47,8 +47,9 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 - `m0024` esquerda: «em Souto», 25/04/1736 (assinatura «Tavares»?).
 - `m0029` esquerda: «Mayo 28 de 1737», assinado «Garcez».
 - `m0033` esquerda: «Vi em Souto 23 de Abril de 1739».
+- `m0045` esquerda: «… em vizitaçam [no] Souto, 31 de Mayo de 1745», com uma assinatura por ler.
 
-**Folhas:** a numeração salta da folha 29 (`m0030` direita, em branco) para a 32 (`m0031` direita), e não há termos entre 17/09/1737 e setembro de 1738. Também não há termos entre 25/02/1740 e 15/09/1740.
+**Folhas:** a numeração salta da folha 29 (`m0030` direita, em branco) para a 32 (`m0031` direita), e não há termos entre 17/09/1737 e setembro de 1738. Também não há termos entre 25/02/1740 e 15/09/1740, entre 04/02/1742 e 13/08/1742, nem entre 16/12/1743 e 18/10/1744. Em `m0047` direita há o começo riscado de um termo de 1746, com a nota «Risquei em tempo».
 
 ## Mãos
 
@@ -59,7 +60,10 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 | Agosto de 1731 a 1732 | Cura Francisco Fernandes, letra clara. Abre com o título «Livro de Casamentos» |
 | Dezembro de 1732 a 1737 | Cura Manuel Pereira de Almeida. Nabais escreve ainda dois termos de 1736 (`m0026` direita, `m0027` esquerda) |
 | Setembro de 1737 | Cura Francisco Barbosa |
-| Desde setembro de 1738 | Cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» |
+| Setembro de 1738 a fevereiro de 1742 | Cura Manuel da Fonseca Escobar, que assina «P.e Cura M.el da Fon.ca EsCobar» |
+| Agosto de 1742 a dezembro de 1743 | Cura Paulo Antunes Monteiro, que assina «Cura Paulo Ant.s Mont.ro» e escreve «em presença da maior parte do povo» |
+| Outubro de 1744 a junho de 1745 | Cura Francisco Nabais, de novo («P.e Fran.co Nabais», «Cura Fran.co Nabais») |
+| Desde agosto de 1745 | Cura Domingos Luís («Cura Dom.os Luiz»). Em 02/11/1745 celebra, com licença dele, o padre Manuel da Fonseca |
 
 - Quando Fernandes está doente, Nabais celebra com a licença dele. O padre António Segura também celebra com licença do cura.
 - Almeida escreve depois dos pais do noivo «… e casou com …», que parece «e Calhar», «Calvo» ou «labra». É fórmula, não é nome.
@@ -96,10 +100,13 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
   | «Vas» | Vaz |
 
   Escobar omite às vezes o nome próprio da mãe da noiva («e de sua mulher Fernandes»): o termo fica pendente.
+- **Formas de Monteiro (1742–43):** «Septe», «Coarenta»; «Illena» é Helena e «Mança» é Mansa.
+- **Formas de Nabais (1744–45):** «dezoitto», «coatro», «sinco», «corenta»; «se desobrigou a quaresma proxima passada».
+- **Formas de Domingos Luís (desde 1745):** «filho de outro» quer dizer filho de um pai com o mesmo nome (`m0048-e-02`). O dia «dezee»? de `m0048-e-01` fica por resolver (dez? doze?).
 
 ## Regras próprias deste livro
 
-- **Lado e ordem:** cada termo fica no lado onde começa, e a ordem conta só os termos que começam nesse lado. Os termos que passam para a página seguinte dizem-no na nota. Há termos lançados fora de ordem (`m0013` esquerda, `m0018` direita); a nota diz-o.
+- **Lado e ordem:** cada termo fica no lado onde começa, e a ordem conta só os termos que começam nesse lado. Os termos que passam para a página seguinte dizem-no na nota. Há termos lançados fora de ordem (`m0013` esquerda, `m0018` direita, `m0038` direita e os dois de 02/11/1745 em `m0048`, escritos depois de um de janeiro de 1746); com a data clara, ficam confirmados e a nota diz-o.
 - **Abreviaturas:** «Alz» desenvolve-se em Alves, e «Ioanz», «Ioam» ou «Joas» em Joanes. «Joas» sozinho fica duvidoso.
 - **«Joam» em mulheres:** «Maria Joam» lê-se Maria Joanes (`m0015` esquerda, `m0018` direita, `m0024` esquerda), mesmo onde o S8 escreve «Maria João». Nos homens, «Domingos Joam» fica Domingos João.
 - **Normalizações com apoio no S8:**
@@ -114,11 +121,14 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
   | «Lianor» | Leonor | Forma corrente do S8 |
   | «Rebalo» | Rebelo | José, João e Manuel Lopes Rebelo |
   | «Brizida» | Brízida | José Luís e Brízida Martins (batismos de 1750 e 1754) |
+  | «Hieronimo» | Jerónimo | Jerónimo João e Maria Antunes |
+  | «Feliza» | Felisa | O S8 escreve Felipa ou Felícia Antunes (mãe de Francisco Manso, `m0048-d-01`) |
+  | «Vas», «Vaz» | Vaz | António Vaz, filho de José Vaz e Helena Antunes (`m0046-d-01`) |
 
   A grafia lida fica entre aspas na nota.
 - **Alcunhas e apelidos:**
   - «Alferes» fica no campo do nome, como no B2. João Nunes Alferes é pai em quatro termos deste livro (`m0008-d-01`, `m0013-d-01`, `m0021-d-01` e `m0022-e-01`).
-  - Os apelidos extra incertos ficam fora do campo e só na nota: «Sigas»? (`m0009-d-02`), «Gidra»? (`m0010-d-02`), «Sagoz»? (`m0015-d-01`), «guenles»? (`m0019-e-01`; o S8 tem Domingos Martins Grande e Catarina Lopes como avós), «de Maceo»? (`m0021-e-01`), «Monte?ra» (`m0034-e-02`, a mãe do noivo) e «da Cor-valho»? (`m0035-e-02`, o noivo).
+  - Os apelidos extra incertos ficam fora do campo e só na nota: «Sigas»? (`m0009-d-02`), «Gidra»? (`m0010-d-02`), «Sagoz»? (`m0015-d-01`), «guenles»? (`m0019-e-01`; o S8 tem Domingos Martins Grande e Catarina Lopes como avós), «de Maceo»? (`m0021-e-01`), «Monte?ra» (`m0034-e-02`, a mãe do noivo), «da Cor-valho»? (`m0035-e-02`, o noivo), «Seixas»? (`m0037-e-03`, o noivo), «Per-/eira»? (`m0039-e-01`), «de Andam»? (`m0046-e-01`, o pai da noiva), «villa» (`m0046-d-01`, a noiva e a mãe; talvez a alcunha Vila) e «Louceiro»? (`m0048-e-02`, o pai da noiva).
   - Quando o termo dá um apelido a mais do que o S8, a comparação dos filhos usa a forma do S8: João Martins de Amaral Gaião (`m0012-e-01`) compara-se como João Martins Gaião.
 - **Furriel/Forriel:** num nubente ou num pai, deixa o termo pendente; numa testemunha, não pesa.
 - **Coincidências com o S8:** as frases «têm como pais um casal …» comparam só os nomes exatos com os batismos e casamentos S8 já lidos, sem fusão. A janela vai de 60 anos antes a 25 depois para os pais, e até 35 anos depois para os filhos do casal.
@@ -157,15 +167,23 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 | `S8-C1-m0036-e-03` | 27/10/1741 | Sebastião Rodrigues × Catarina Alves. O termo omite o nome próprio da mãe da noiva («e de sua mulher Fernandes»; o S8 dá Ana Fernandes) |
 | `S8-C1-m0036-d-01` | 17/11/1741 | Manuel Pereira × Helena Fernandes. O nome da mãe da noiva está quase apagado («Tereza»?; o S8 dá Teresa João) |
 | `S8-C1-m0036-d-02` | 28/11, ano «quarenta» | Domingos Martins Manso × Ana Afonso. O ano está escrito «quarenta» depois de termos de 1741, e o nome próprio da mãe da noiva não é seguro (o S8 dá Isabel Esteves) |
+| `S8-C1-m0037-e-01` | 30/11/1741 | Manuel Martins × «Barela»? Fernandes. O nome próprio da noiva não é seguro (o S8 lê «Bar-/bera»? ou «Be-/vera»?) |
+| `S8-C1-m0037-e-02` | 30/11/1741 | Batista de «Souta»? × Maria Gonçalves. O apelido do noivo e os nomes dos pais dele não se leem com segurança |
+| `S8-C1-m0038-e-02` | 20/12/1742 | Manuel Lopes × Maria Martins. O pai do noivo lê-se «Joam»? Lopes, e o S8 dá José Lopes |
+| `S8-C1-m0039-d-01` | fevereiro de 1743 | Manuel Gonçalves (Balão) × Ana Nabais. O dia («vinte e c…») não é seguro |
+| `S8-C1-m0041-d-01` | 16/12/1743 | José Nunes × Maria Afonso. O pai do noivo é «Manuel Nunes Furriel» (regra Furriel/Forriel) |
+| `S8-C1-m0043-d-01` | 01/03/1745 | Tomás Antunes × Maria Antunes. O apelido do pai do noivo («Grigos»?) não é seguro |
+| `S8-C1-m0048-e-01` | janeiro de 1746 | João de Proença × Maria Nunes. O dia («dezee»?) não é seguro |
+| `S8-C1-m0048-d-02` | 19/02/1746 | José Martins × Isabel Antunes. O termo não diz a filiação dos noivos |
 
 ## Verificação
 
 Em 12/12/2026, a verificação deu estes resultados:
 
-- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6520 assentos integrados e 2256 pendentes, com 21 898 pessoas e 8203 núcleos no suplemento.
+- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6541 assentos integrados e 2264 pendentes, com 22 024 pessoas e 8266 núcleos no suplemento.
 - **Testes e validação:** os testes do gerador passam, e `validar_design.py` dá 0 violações.
 - **Conferência do explorador:**
-  - as 21 756 pessoas anteriores ficam iguais e entram 142 novas, todas do C1;
-  - as famílias passam de 17 385 para 17 456;
-  - os 72 confirmados e os seus 284 pais batem com o JSON;
+  - as 21 898 pessoas anteriores ficam iguais e entram 126 novas, todas do C1;
+  - as famílias passam de 17 456 para 17 519;
+  - os 93 confirmados e os seus 368 pais batem com o JSON;
   - a única falha é o aviso de reciprocidade já conhecido (874).
