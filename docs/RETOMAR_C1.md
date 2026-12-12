@@ -11,15 +11,15 @@ Este livro é o primeiro registo de casamentos do Souto que se conserva, na Torr
 
 ## Estado e retoma
 
-**Lido:** de `m0001` a `m0096` inclusive, de 02/05/1728 a 08/02/1764, em 11 e 12/12/2026.
+**Lido:** de `m0001` a `m0108` inclusive, de 02/05/1728 a 23/07/1768, em 11 e 12/12/2026.
 
 - A leitura é visual, sem OCR. Cada página foi lida em quartos sem redução e com recortes ampliados nos nomes difíceis.
-- **Resultado:** 251 entradas, 198 confirmadas e 53 pendentes.
-- **Entram no suplemento:** 1184 pessoas e 592 núcleos.
+- **Resultado:** 280 entradas, 225 confirmadas e 55 pendentes.
+- **Entram no suplemento:** 1346 pessoas e 673 núcleos.
 
-**Próximo passo:** continuar em `m0097`.
+**Próximo passo:** continuar em `m0109`.
 
-- O último termo lido, de 08/02/1764 (`m0096` direita, folha 97; Domingos Dias × Isabel Martins), acaba no alto de `m0097` esquerda, com as testemunhas José Nunes e Manuel Gonçalves Balão e a assinatura. O termo seguinte, a ordem 1 de `m0097` esquerda, começa a seguir. Os quartos de `m0097` a `m0108` já estão gerados em `tc1/`.
+- O último termo lido, de 23/07/1768 (`m0108` direita, folha 109; João Domingues × Teodora Nunes), acaba no alto de `m0109` esquerda. O termo seguinte, a ordem 1 de `m0109` esquerda, de 10/09/1768 (José Pires × Ana Jorge), começa a seguir. Os quartos de `m0109` já estão gerados em `tc1/`; os seguintes geram-se com `recc.py`.
 - Desde novembro de 1748 escreve o cura Hipólito Tavares («O Cura Hippolito Tavares»), com um ou dois termos por página e margens com os nomes dos noivos.
 - Nos lados em que o termo anterior acaba no alto da página, o termo seguinte é a ordem 1 desse lado. Contar só os termos que começam no lado; a nota de margem do termo de 09/06/1747 está em `m0051` esquerda, mas o termo começa em `m0050` direita.
 - Os scripts de trabalho (`build_tc1.py` com os termos, `cas_lib.py`, `c1_lib.py`, `recc.py`, `crop.py`, `verificar_cas.js`, `s8grep.py`) estão em `/Users/ricardorito/dev/leitura-c1-trabalho`, fora do repositório. Não os guardar no scratchpad do /tmp: foi apagado a 12/12/2026 e os scripts tiveram de ser reconstruídos a partir dos transcritos.
@@ -54,8 +54,10 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 - `m0067` esquerda: «Visto em visita», Souto, 14 de junho de 1753 (assinatura «Crasto»?).
 - `m0077` direita: «V… em v.am …», 30 de julho de 1757, com uma rubrica; o termo de 15/06/1757 vem escrito depois dele.
 - `m0087` esquerda: «Visto em v.am Souto 25 de Mayo de 1760», assinado «Monteyro»; o termo de 23/07/1760 vem escrito depois dele.
+- `m0098` direita: «Visto em v.am Soutto 18? de Junho de 1764».
+- `m0108` direita: «Visto em Cor.am? Souto 14 de Mayo de 1768».
 
-**Folhas:** a numeração salta da folha 29 (`m0030` direita, em branco) para a 32 (`m0031` direita), e não há termos entre 17/09/1737 e setembro de 1738. Também não há termos entre 25/02/1740 e 15/09/1740, entre 04/02/1742 e 13/08/1742, entre 16/12/1743 e 18/10/1744, entre 20/11/1746 e 09/06/1747, entre 25/05/1748 e 03/11/1748, entre 10/05/1751 e 20/09/1751, entre 07/08/1753 e 30/11/1753, entre 26/02/1754 e 27/07/1754, entre 27/07/1754 e 20/01/1755, entre 22/10/1755 e 26/02/1756, entre 01/03/1756 e 25/07/1756, entre 22/01/1757 e 02/05/1757, entre 02/08/1758 e 21/11/1758, entre 26/02/1759 e 15/07/1759, entre 27/08/1759 e 23/07/1760, entre 29/09/1760 e 12/07/1761, entre 22/11/1761 e 20/04/1762, nem entre 15/08/1762 e 17/01/1763. De 1761 a 1764 há ainda intervalos de dois a três meses, ditos nas notas de página. Em `m0047` direita há o começo riscado de um termo de 1746, com a nota «Risquei em tempo».
+**Folhas:** a numeração salta da folha 29 (`m0030` direita, em branco) para a 32 (`m0031` direita), e não há termos entre 17/09/1737 e setembro de 1738. Também não há termos entre 25/02/1740 e 15/09/1740, entre 04/02/1742 e 13/08/1742, entre 16/12/1743 e 18/10/1744, entre 20/11/1746 e 09/06/1747, entre 25/05/1748 e 03/11/1748, entre 10/05/1751 e 20/09/1751, entre 07/08/1753 e 30/11/1753, entre 26/02/1754 e 27/07/1754, entre 27/07/1754 e 20/01/1755, entre 22/10/1755 e 26/02/1756, entre 01/03/1756 e 25/07/1756, entre 22/01/1757 e 02/05/1757, entre 02/08/1758 e 21/11/1758, entre 26/02/1759 e 15/07/1759, entre 27/08/1759 e 23/07/1760, entre 29/09/1760 e 12/07/1761, entre 22/11/1761 e 20/04/1762, entre 15/08/1762 e 17/01/1763, entre 21/07/1764 e 13/02/1765, entre 27/01/1766 e 14/04/1766, entre 20/10/1766 e 09/02/1767, nem entre 26/11/1767 e 19/04/1768. De 1761 a 1768 há ainda intervalos de dois a três meses, ditos nas notas de página. Em `m0047` direita há o começo riscado de um termo de 1746, com a nota «Risquei em tempo».
 
 ## Mãos
 
@@ -128,13 +130,17 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
   | «Anm» | Ana |
   | «Uas», «Vas» | Vaz |
   | «Jullo» (dois l altos), «Junlo» (um só) | julho, junho |
-  | «doſe», «catorze», «De[za]seis» | doze, catorze, dezasseis |
+  | «doſe», «dole», «catorze», «De[za]seis», «trese» | doze, doze, catorze, dezasseis, treze |
+  | «seſenta», «Seſenta» (s longo) | sessenta |
   | «Angera» | Ângela |
   | «Baltesar» | Baltasar |
+  | c parecido com l («Lolleiro», «Loulleiro», «Eſcolaſtica») | Louceiro, Escolástica |
+  | lh escrito ll e a fechado como o («Ramolloso», «Corrillo», «Carrillo», «torriſlo») | Ramalhoso (`m0101-d-01`), Carrilho (`m0103-d-02`, `m0106-d-02`, `m0107-e-01`, `m0108-d-01`) |
   | lh escrito ll e a fechado como o («de Coruallo») | de Carvalho (`m0096-e-01`, no corpo e na margem; o B2 tem Manuel de Carvalho e Maria João). As testemunhas «Manuel Pereira de L…» e «João Gracia de Corrucho» de `m0094` direita são «de Carvalho» |
   | a e o finais iguais («Mario») | Maria; por isso «Mon[ſ]a» (`m0086-e-01`) e «Ma[n]ſo» (`m0094-d-01`) ficam por resolver (Mansa? Manso? Monha?) |
   | S alto e F iguais («de ?eitas», «de ?iqueira», «de ?eixas») | por resolver: Freitas ou Seitas, Sequeira ou Figueira (`m0090-d-01`) |
   | P alto, parecido com ff («Pires») | P; a inicial de «?alos» (`m0069`, `m0070`) não é igual e fica por resolver (Galos? Palos?) |
+  | P com laço, como em «Padre» (`m0097` direita) | P: no corpo de «José Rodrigues Pais» (`m0099-d-01`), onde a margem tem o P claro. Com isso, o pai da noiva de `m0078-e-02` («Manoel ?ais») lê-se Pais, e o termo passou a confirmado no lote de `m0097` a `m0108`. Em `m0089-d-01` («João ?ais») a inicial é um traço só, sem laço, e o termo continua pendente |
 
   Ficam por resolver o dia de `m0060-d-01` («2[8]?to», com «to» sobrescrito) e o de `m0066-e-01` («deis»: dois? dez?).
 
@@ -160,14 +166,15 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
   | «Vas», «Vaz», «Vaas» | Vaz | António Vaz, filho de José Vaz e Helena Antunes (`m0046-d-01`); Isabel Vaz, mulher de Francisco Martins Grencho (`m0068-d-01`) |
   | «Bastiam» | Bastião | O S8 chama-lhe Sebastião Martins (`m0049-d-01`); a comparação dos filhos usa Sebastião |
   | «Nabaes», «Navays» | Nabais | Forma corrente do S8 |
-  | «carrillo» | Carrilho | Corpo e margem de `m0081-e-01` |
+  | «carrillo», «Corrillo», «torriſlo» | Carrilho | Corpo e margem de `m0081-e-01`; «Luis Corrillo» e «Carrillo» por extenso em `m0106-d-02` e `m0107-e-01`; o B2 tem o casal Luís Carrilho e Isabel Nabais, com os filhos Miguel (1738) e José (1740) |
   | «Foyos» | Foios | Lugar dos Foios |
+  | «gueyona», «gayona», «guayona» | Gaiona | Maria Antónia Martins Gaiona; mulher de João Martins Gaião («gueyão») |
 
   A grafia lida fica entre aspas na nota.
 - **Alcunhas e apelidos:**
   - «Alferes» fica no campo do nome, como no B2. João Nunes Alferes é pai em quatro termos deste livro (`m0008-d-01`, `m0013-d-01`, `m0021-d-01` e `m0022-e-01`).
   - Os apelidos extra incertos ficam fora do campo e só na nota: «Sigas»? (`m0009-d-02`), «Gidra»? (`m0010-d-02`), «Sagoz»? (`m0015-d-01`), «guenles»? (`m0019-e-01`; o S8 tem Domingos Martins Grande e Catarina Lopes como avós), «de Maceo»? (`m0021-e-01`), «Monte?ra» (`m0034-e-02`, a mãe do noivo), «da Cor-valho»? (`m0035-e-02`, o noivo), «Seixas»? (`m0037-e-03`, o noivo), «Per-/eira»? (`m0039-e-01`), «de Andam»? (`m0046-e-01`, o pai da noiva), «villa» (`m0046-d-01`, a noiva e a mãe; talvez a alcunha Vila) «Louceiro»? (`m0048-e-02`, o pai da noiva), «Grencho»? (`m0050-e-02`, o pai do noivo; o S8 lê Grande ou Grendo), «Pes Louro»? (`m0051-d-02`, a mãe da noiva), «de Páscoa»? (`m0057-d-01` e `m0064-e-01`, o pai da noiva), «Del»? (`m0068-e-01`, o pai da noiva, talvez riscado), «de Antão» (`m0072-e-01`, o pai do noivo), «Monla»? (`m0075-d-01`, a mãe da noiva), «R?im» (`m0079-d-01`, o pai do noivo; Rocim?), «do Sagrado»? e «Sagrada»? (`m0080-e-01`, os pais da noiva), «Ba-/rroso»? (`m0083-e-02`, o pai do noivo) e as formas de Tavares «grenclo» (Grencho; `m0063-d-01`, `m0068-d-01`, `m0070-d-02`, `m0092-e-01`) e «canloto» (Canhoto; `m0068-d-01`).
-  - As alcunhas claras ficam no campo: Quinteiro, Vigário e Vigária (`m0051-d-01`), Vinagre (`m0055-e-01`), Jacinto (`m0056-d-01`), Lavrador, Caçador (`m0065-e-01`) e Claro (`m0068-e-02`, como no S8). Também ficam os apelidos escritos no corpo e na margem: Penha (`m0069-d-01`), «de Lima» (`m0069-d-01`, o pai da noiva) e Manso (`m0072-e-02`, com o corpo borrado e a margem clara). No lote de `m0073` a `m0084` ficam também Lucas (Domingos Gonçalves Lucas, forma do S8), Garrido, Balão, Correia, Frade, Dias (Francisco Martins Dias) e Robalo (`m0084-d-02`, no corpo e na margem; José Robalo já casa em 1752). No lote de `m0085` a `m0096` ficam Barroso (`m0087-e-01`, no corpo e na margem), Farinha e Cordeira (`m0091-d-01`), Rebelo (`m0094-e-01`, no corpo e na margem) e «de Páscoa» (`m0092-d-01`, duas vezes no corpo e na margem; em `m0057-d-01` e `m0064-e-01` ficou fora por incerto).
+  - As alcunhas claras ficam no campo: Quinteiro, Vigário e Vigária (`m0051-d-01`), Vinagre (`m0055-e-01`), Jacinto (`m0056-d-01`), Lavrador, Caçador (`m0065-e-01`) e Claro (`m0068-e-02`, como no S8). Também ficam os apelidos escritos no corpo e na margem: Penha (`m0069-d-01`), «de Lima» (`m0069-d-01`, o pai da noiva) e Manso (`m0072-e-02`, com o corpo borrado e a margem clara). No lote de `m0073` a `m0084` ficam também Lucas (Domingos Gonçalves Lucas, forma do S8), Garrido, Balão, Correia, Frade, Dias (Francisco Martins Dias) e Robalo (`m0084-d-02`, no corpo e na margem; José Robalo já casa em 1752). No lote de `m0085` a `m0096` ficam Barroso (`m0087-e-01`, no corpo e na margem), Farinha e Cordeira (`m0091-d-01`), Rebelo (`m0094-e-01`, no corpo e na margem) e «de Páscoa» (`m0092-d-01`, duas vezes no corpo e na margem; em `m0057-d-01` e `m0064-e-01` ficou fora por incerto). No lote de `m0097` a `m0108` ficam Gaiona, «de Páscoa» (`m0099-e-01`), Vigário (`m0101-e-01`, pendente por outra razão), Ramalhoso (`m0101-d-01`), Balão (`m0104-e-01`), Louceiro, «do Reduto» (`m0105-e-01`, duas vezes no corpo), Quinteira e Quinteiro (`m0105-d-01`, `m0107-e-01`), Robalo e Ruço (`m0106-e-01`) e Carrilho. Ficam fora «grenclo» (`m0100-d-01`, o pai da noiva) e «Sograda»? (`m0108-d-01`, o pai da noiva).
   - Quando a margem diverge de um corpo claro, fica o nome do corpo, com nota: 09/06/1747 (`m0050-d-02`) e 25/07/1756 (`m0075-e-01`, margem «M.a G.lz» para a noiva Catarina).
   - Quando o termo dá um apelido a mais do que o S8, a comparação dos filhos usa a forma do S8: João Martins de Amaral Gaião (`m0012-e-01`) compara-se como João Martins Gaião.
 - **Furriel/Forriel:** num nubente ou num pai, deixa o termo pendente; numa testemunha, não pesa.
@@ -185,7 +192,8 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
   - Belmonte (a «quinta da quaia»?, bispado da Guarda), a cidade de Braga (freguesia de S. «Pedro»?), Ponte de Lima (arcebispado de Braga), «Vidadão»?, o «Teixoso»? e a «Rapoula»? (bispado da Guarda);
   - Vale de Prazeres («Val de Pralerres», bispado da Guarda), «Val de Espinho» (Valdespino?), Aldeia do Bispo, a freguesia das Águas e a da «Moita»? (bispado da Guarda);
   - Navasfrias («Navas Frias», reino de Castela, bispado de Cidade Rodrigo), os Forcalhos («Forca-/llos») e a Nave («Naue»);
-  - a freguesia de «Al-/dom»? e a dos «Meios»? (bispado da Guarda), sem certeza.
+  - a freguesia de «Al-/dom»? e a dos «Meios»? (bispado da Guarda), sem certeza;
+  - no lote de `m0097` a `m0108`: a vila de Alfaiates (`m0099-d-01`), «Val de Espinho» (`m0100-e-01`, `m0106-d-01`, `m0108-e-01`), os Foios (`m0102-d-01`, `m0108-d-02`), o Seixo do Côa («Seixo de Coa», bispado da Guarda, `m0104-d-01`) e Quadrazais («Coadrazais», `m0105-e-01`, com o sítio «Lotas? do Vendo»; em `m0108-e-01` uma testemunha é das «Ca?as do Vu-/ende»?), sem certeza nos sítios.
 - O livro diz «bispado de Lamego» para o Souto.
 
 ## Pendentes
@@ -238,22 +246,24 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 | `S8-C1-m0070-d-01` | 20/01/1755 | Manuel Lopes × Catarina Nunes. Um borrão cobre a inicial do apelido da mãe da noiva («?alos») |
 | `S8-C1-m0072-d-01` | 08/06/1755 | António Lourenço Quinteiro × Ana Antunes. O apelido do pai da noiva («Joze ?leuas»: Alves? Lucas?) não é seguro; o S8 casa Helena Antunes com Gabriel Alves |
 | `S8-C1-m0078-e-01` | 05/07/1757 | Manuel Nunes × Isabel Vaz. A mãe do noivo está escrita «Anna Fonso» (Afonso sem o A?), e o apelido da mãe da noiva («Seq?ira») não é seguro; um batismo do S8 de 1758 dá Isabel Lourença |
-| `S8-C1-m0078-e-02` | 06/07/1757 | Domingos Martins × Ana Martins. O apelido do pai da noiva («?ais»: Pais? Gais/Góis?) não é seguro |
 | `S8-C1-m0086-e-01` | 09/08/1759 | José Fernandes × Catarina Gracia. O apelido da mãe do noivo («Isabel Mon[ſ]a»: Mansa? Monha?) não é seguro; em 1757 o mesmo cura escreve Manuel Fernandes e Isabel Mansa |
 | `S8-C1-m0087-d-01` | 17/09/1760 | António Gracia × Ana Marques. O nome próprio do pai do noivo («Bem…» Dias: Bento?) não é seguro; o C1 tem Francisco Dias e Maria Gracia como pais de dois Manuéis |
-| `S8-C1-m0089-d-01` | 20/04/1762 | António Martins × Ana Nunes. O apelido do pai da noiva («João ?ais»: Pais? Góis?) não é seguro, como em `m0078-e-02` |
+| `S8-C1-m0089-d-01` | 20/04/1762 | António Martins × Ana Nunes. O apelido do pai da noiva («João ?ais»: Pais? Góis?) não é seguro: a inicial é um traço só, sem o laço do P que dá Pais em `m0078-e-02` e `m0099-d-01` |
 | `S8-C1-m0090-d-01` | 15/08/1762 | Manuel Ferreira × Ângela Gonçalves «de ?eitas». O S alto e o F confundem-se: Freitas ou Seitas, e a mãe da noiva «de ?iqueira» (Sequeira? Figueira?) |
 | `S8-C1-m0091-e-01` | 17/01/1763 | Domingos Nunes × Maria Mendes. O apelido da mãe da noiva («Maria Lag?ena») não é seguro; em 1757 António Manso Frade aparece casado com Maria Lourença |
 | `S8-C1-m0094-d-01` | 09/01/1764 | Manuel Fernandes Farinha × Maria João. O apelido da mãe da noiva («Maria Ma[n]ſo»: Mansa? Manso?) não é seguro, com o mesmo traçado de `m0086-e-01` |
+| `S8-C1-m0101-e-01` | 29/10/1765 | João Gonçalves Vigário × Isabel Gonçalves. O apelido da mãe do noivo («Maria rronius lo», com o N de laço) é provavelmente Nunes, mas as letras não o dão com segurança, e o «lo» fica por explicar |
+| `S8-C1-m0101-d-02` | 19/01/1766 | João Fernandes × Maria Gonçalves. A mãe do noivo está escrita numa só palavra, «Arnaas» ou «Annaes», sem nome próprio nem apelido seguros |
+| `S8-C1-m0108-e-01` | 19/04/1768 | Manuel Afonso × Maria Martins. A mãe do noivo é «Iu-/lana» Gonçalves (Juliana? Luciana?) e a mãe da noiva «Mo?a» Nunes (Maria? Marta?); o B2 tem um casal Baltasar Martins e Maria Nunes, com uma filha Maria, nos anos 1740 |
 
 ## Verificação
 
 Em 12/12/2026, a verificação deu estes resultados:
 
-- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6646 assentos integrados e 2288 pendentes, com 22 654 pessoas e 8581 núcleos no suplemento.
+- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6673 assentos integrados e 2290 pendentes, com 22 816 pessoas e 8662 núcleos no suplemento.
 - **Testes e validação:** os testes do gerador passam, e `validar_design.py` dá 0 violações.
 - **Conferência do explorador:**
-  - as 22 528 pessoas anteriores ficam iguais e entram 126 novas, todas do C1;
-  - as famílias passam de 17 771 para 17 834;
-  - os 198 confirmados e os seus 788 pais batem com o JSON;
+  - as 22 654 pessoas anteriores ficam iguais e entram 162 novas, todas do C1;
+  - as famílias passam de 17 834 para 17 915;
+  - os 225 confirmados e os seus 896 pais batem com o JSON;
   - a única falha é o aviso de reciprocidade já conhecido (874).
