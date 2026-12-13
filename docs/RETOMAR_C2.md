@@ -1,6 +1,6 @@
 # Casamentos C2 — leitura em curso
 
-Atualizado em 12/12/2026. Comunicar em português.
+Atualizado em 13/12/2026. Comunicar em português.
 
 Este livro é o segundo registo de casamentos do Souto na Torre do Tombo e continua o [C1](RETOMAR_C1.md). O catálogo dá 1786 a 1822. Cada imagem mostra uma página dupla.
 
@@ -11,25 +11,26 @@ Este livro é o segundo registo de casamentos do Souto na Torre do Tombo e conti
 
 ## Estado e retoma
 
-**Lido:** de `m0001` a `m0024`, de 27/05/1785 a 02/05/1793, em 12/12/2026.
+**Lido:** de `m0001` a `m0036`, de 27/05/1785 a 06/08/1797, em 12 e 13/12/2026.
 
 - **Lote 1** (`m0001` a `m0012`): 27 entradas, 23 confirmadas e 4 pendentes; entraram 138 pessoas e 69 núcleos.
 - **Lote 2** (`m0013` a `m0024`): 34 entradas, 24 confirmadas e 10 pendentes; entraram 140 pessoas e 70 núcleos.
-- **Total:** 61 entradas, 47 confirmadas e 14 pendentes.
+- **Lote 3** (`m0025` a `m0036`): 32 entradas, 24 confirmadas e 8 pendentes; entraram 143 pessoas e 72 núcleos.
+- **Total:** 93 entradas, 71 confirmadas e 22 pendentes.
 - A leitura é visual, sem OCR. Cada página foi lida em quartos sem redução e com recortes ampliados nos nomes e nas datas difíceis.
 
-**Próximo passo:** continuar em `m0025`, com o lote 3 (cerca de `m0025` a `m0036`).
+**Próximo passo:** continuar em `m0037`, com o lote 4 (cerca de `m0037` a `m0048`).
 
-- O alto de `m0025` esquerda é o fim do termo de 02/05/1793 (`m0024-d-02`, já lido) e a assinatura de Aguiar e Silva.
-- Segue-se o primeiro termo novo, de 10/06/1793 (Manuel Gonçalves × Luísa Gonçalves). Os quartos de `m0025` já existem.
+- O alto de `m0037` esquerda é o fim do termo de 06/08/1797 (`m0036-d-01`, já lido), com o fecho «mez dia era ut supra», e a assinatura do cura Alexandre Francisco Rodrigues.
+- Segue-se o primeiro termo novo, de 12/08/1797 («Aos dole [doze] dias do mez de Agosto»): Gabriel Nunes, filho legítimo de Gabriel Nunes…; margem «Gabriel / Nunes / e Isabel…». Os quartos de `m0037` já existem.
 - Os scripts de trabalho estão em `/Users/ricardorito/dev/leitura-c1-trabalho`, fora do repositório:
-  - `build_tc2.py`, com os termos e as notas de página do lote 1, que importa os do lote 2 de `tc2_lote2.py`;
+  - `build_tc2.py`, com os termos e as notas de página do lote 1, que importa os do lote 2 de `tc2_lote2.py` e os do lote 3 de `tc2_lote3.py`;
   - `cas_lib.py`, que tem agora o parâmetro `hoje` para a data de revisão; o C1 mantém a sua;
   - `c1_lib.py`;
   - `recc.py C2 quartos N`, `crop.py C2 M nome x0 y0 x1 y1 [escala]` e `cropeq.py` (os mesmos argumentos, com equalização, para a tinta desbotada);
   - `verificar_cas.js C2 C2-1786-1822.json`;
   - `s8grep.py` e `casal.py`, que procuram casais exatos no S8 e no C1.
-- As leituras estão em `c2_lote1_notas.md` e `c2_lote2_notas.md`. Não guardar scripts no scratchpad do /tmp.
+- As leituras estão em `c2_lote1_notas.md`, `c2_lote2_notas.md` e `c2_lote3_notas.md`. Não guardar scripts no scratchpad do /tmp.
 - Desde `m0002`, as páginas trazem a tarja «Páginas manchadas».
 - Fazer lotes de cerca de uma dúzia de imagens. Em cada lote, atualizar esta página, a linha do README, os totais e a versão de `dados_s8.js` no `index.html`.
 
@@ -41,7 +42,7 @@ Seguem-se as regras do [C1](RETOMAR_C1.md), com as diferenças abaixo. Não repe
 - `m0002` direita é o termo de abertura, de «P[inhel]? 10 de Dezembro de 1784», assinado «Ferrão».
   - O texto diz primeiro que o livro é para a freguesia de «Lageosa?».
   - Uma declaração a seguir, também assinada «Ferrão», diz que é para a freguesia do Souto e para os casamentos («batizados digo Casam.tos»).
-- As folhas têm a rubrica «Ferrão» no canto da página direita. `m0006` direita é a folha numerada 3 e `m0024` direita a 23. `m0015` direita tem o carimbo da Torre do Tombo.
+- As folhas têm a rubrica «Ferrão» no canto da página direita. `m0006` direita é a folha numerada 3, `m0024` direita a 23 e `m0035` direita a 34. `m0015`, `m0025` e `m0035` direitas têm o carimbo da Torre do Tombo.
 - **Intervalo:** o primeiro casamento é de 27/05/1785, antes do catálogo («Aos vinte e sete dias do mes de maio de mil setecentos outenta e seis digo outenta e cinco»). Seguem-se outros cinco de 1785. Por isso a transcrição usa `intervalo_corrigido` de 1785-05-27 a 1822-12-31; o registo do catálogo não muda.
 - **Notas de visita:**
   - «Foi visto em [vi]zita? 4 de Junho de 1786», rubricada «Ferrão» (`m0006` direita);
@@ -88,6 +89,14 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
   - Na margem dá os nubentes, a data e a rubrica «Ag.ar e S.a». Indica a hora do casamento e diz se é primeiro, segundo ou terceiro matrimónio.
   - Chama «padrinhos» ou «testemunhas» às testemunhas. Tem emendas com «digo» e rubrica as emendas na margem com «Ag.ar».
   - Na sua ausência casaram o R.do Bernardo de Carvalho (`m0018-e-01`) e o R.do Bernardo Dias (`m0023-d-01`).
+  - O seu último termo é o de 10/06/1793 (`m0025-e-01`).
+- **Cura António Lopes** («O Cura Antonio Lopes S…», com rubrica; o apelido final não se lê com segurança), de 04/09/1793 (`m0025-d-01`) a 04/03/1794 (`m0028-e-01`).
+  - A fórmula é «se receberão in facie Ecclesiae na minha presença, e de muita gente desta freguesia, avendo primeiro toque de sinos, banhos corridos, alcançado licença do ordinario de Pinhel».
+  - Diz se os nubentes são solteiros ou viúvos e separa «padrinhos» de «testemunhas». Escreve «Sima Coa» e «treȝ».
+- **Cura Alexandre Francisco Rodrigues** («O Cura Alex.e Fr.co Roiz»), desde julho de 1794 (`m0028-d-01`). Escreve também os batismos do B3 destes anos.
+  - Letra grossa e irregular, com tinta borrada. Faz o «z» como um «l»: «dole» = doze, «dilasete» = dezassete, «Rola» = Roza, «Luila» = Luiza.
+  - Escreve «garlia»/«Guarlia» por Garcia e «coatto» por quatro.
+  - Fecha com «e para constar fiz este termo que assino dia mez era ut supra» e às vezes omite o ano no corpo (`m0034-d-01`).
 
 ## Regras próprias deste livro
 
@@ -97,7 +106,11 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 - **Margem e corpo:**
   - quando a margem diverge de um corpo claro, fica o nome do corpo, com nota: Luísa Antunes, e não «Luiza Nunes» (`m0020-e-01`); Maria Lourença, e não «Maria Gra-» (`m0024-d-02`);
   - quando o dia, o mês ou o ano do corpo e da margem divergem, o termo fica pendente (`m0015-d-01`, `m0021-d-01`);
-  - quando o corpo omite um nubente e só a margem o nomeia, o termo fica pendente, como no C1 `m0063-d-01` (`m0023-e-01`).
+  - quando o corpo omite um nubente e só a margem o nomeia, o termo fica pendente, como no C1 `m0063-d-01` (`m0023-e-01`);
+  - Maria Dias no corpo e «M.a Pires» na margem: fica Maria Dias (`m0030-d-02`).
+- **Ano omitido no corpo:** quando o fecho diz «era ut supra», toma-se o ano do termo anterior e o termo fica confirmado, como no C1 `m0032` (`m0034-d-01`, 17/11/1796).
+- **Revalidação:** o casamento de Domingos Robalo × Maria Gonçalves de 14/01/1797 (`m0035-e-01`, confirmado) foi repetido em abril de 1797 (`m0035-d-02`), depois da dispensa do impedimento de consanguinidade que tinham ocultado. A repetição fica pendente para não duplicar o casamento, como no C1 `m0145-d-02`.
+- **Termo e batismo do S8 divergentes:** quando o termo dá claramente um pai ou uma mãe diferente do que o batismo do S8 dá como avô ou avó, fica o nome do termo, com nota da divergência: Brízida Nunes, e não Nabais (`m0031-e-01`); Teodora Afonso, e não Gonçalves (`m0031-d-01`); Maria Gonçalves, e não Maria Lourença (`m0030-d-02`); Maria Jorge, e não Páscoa Gonçalves (`m0036-e-01`); Maria Lopes, e não Maria Martins (`m0036-d-01`).
 - **Complementos duvidosos ou variáveis ficam fora do campo, na nota:**
   - «Sogrado»/Logrado (`m0004-e-01`), que Dias escreve «Logrado» e fica no campo em `m0007-e-02`;
   - «de Lora/Laro/Loro» (`m0004-d-01`);
@@ -107,7 +120,8 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
   - «de Guimar» (`m0012-e-01`; o S8 B2 escreve de Guiomar);
   - «do lugar da Sord.a»? (`m0011-e-01`);
   - «dos Focos»? (`m0014-e-02`; o S8 B3 chama ao noivo Paulo Nunes Fogeiro);
-  - «Balote»?/«Balozo»? (`m0014-d-02`, `m0020-e-01`).
+  - «Balote»?/«Balozo»? (`m0014-d-02`, `m0020-e-01`);
+  - «Sapiás»?/«Sopáis»? (`m0027-e-01`), «per Loura» (`m0027-d-01`), «da Lianor»? (`m0028-d-02`), «Bernardo»? (`m0030-e-01`), «Rz»? (`m0030-d-02`), «Meitelo»? e «Caguenita»? (`m0033-d-01`), «Baldeijo»? (`m0034-d-02`), «Quinteira» só da margem (`m0035-e-01`), «Canna Mora»? (`m0036-e-01`) e «Daniel»? (`m0036-d-01`).
 - **Formas escritas que se mantêm:**
   - «Pallos» → Palos, com P claro (`m0007-d-01`), embora o S8 tenha o casal José Galos × Maria Jorge;
   - Balona/Balão (`m0012-d-02`), Sagaz, Robala;
@@ -122,7 +136,10 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
   - o pai da noiva em `m0012-e-01`, pelo S8 B2 e pelo batismo B3 `m0033-d`, com os mesmos padrinhos;
   - a noiva e o pai em `m0012-d-02`, pelo S8 B2, pelo C1 e pelo B3 `m0098`;
   - o apelido Lavrador do pai da noiva em `m0019-d-02`, pelo casal exato do S8 B2 `m0185` e `m0197`;
-  - a mãe da noiva, sob mancha, em `m0016-e-01`, pelo S8 B2 `m0244` e pelo C1 `m0083`.
+  - a mãe da noiva, sob mancha, em `m0016-e-01`, pelo S8 B2 `m0244` e pelo C1 `m0083`;
+  - a mãe do noivo («Maria e Nabays»?) e a da noiva («Luiza Mar…a Mansa») em `m0028-d-02`, pelos casais exatos do S8 B2 `m0244`, do C1 `m0083` e do C1 `m0119-d-01`;
+  - o pai da noiva («J.e Rz? Dias») em `m0030-d-02`, pelo batismo S8 B3 `m0113-e-01`;
+  - a noiva «Elena» em `m0036-e-01`, Helena Gonçalves como no batismo S8 B3 `m0098-e-03`.
 - **Corroboração que não basta:** nos pendentes `m0020-d-01` e `m0023-e-01`, o B3 (`m0062`, `m0099`) tem o casal, mas o termo deixa por ler um nome ou omite a noiva no corpo; fica registado nas dúvidas e na leitura parcial.
 
 ## Pendentes
@@ -143,15 +160,23 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 | `S8-C2-m0023-e-01` | 16/06/1792 | João Gracia × Maria Martins. O corpo não nomeia a noiva, que só a margem dá, sem pais |
 | `S8-C2-m0024-e-01` | 15/09/1792 | Manuel Manso × Ana Nunes. O apelido do pai da noiva («N…hes») e o nome da mãe («Maria Igres»?) não são seguros |
 | `S8-C2-m0024-d-01` | 02/03/1793 | Domingos Martins do Reduto × Catarina Esteves. A mãe do noivo está emendada e borrada («Maria M…»?), e o C1 `m0105-e-01` dá Catarina Fernandes |
+| `S8-C2-m0026-d-01` | 23/10/1793 | Manuel Gonçalves Balão × Francisca Fernandes. O pai do noivo tem o nome do padrinho (Manuel Gonçalves Correia) e a mãe foi emendada com «digo»; o C1 `m0104-e-01` dá José Gonçalves Balão e Maria Afonso |
+| `S8-C2-m0028-d-01` | 07 ou 17/07/1794 | José Francisco × Maria Robalo. O corpo diz «sette» e o fecho «1?»; o pai do noivo (António Gonçalves, sem mãe) diverge do B3 `m0078-e-02` (Pedro André e Ana Francisca) |
+| `S8-C2-m0029-e-01` | 04/10/1794 | Manuel Fernandes Claro × Luísa Nunes. O nome do pai do noivo está sob uma mancha e os pais da noiva não se leem com segurança |
+| `S8-C2-m0029-d-01` | 03/02/1795 | Manuel Lopes de Amaral × Angélica Martins. A noiva foi emendada de Maria Fernandes, mas os pais ficaram Manuel Fernandes e Maria Nunes; o B3 `m0093-e-01` dá outros pais |
+| `S8-C2-m0029-d-02` | maio de 1795 | José Marques × Luísa Gonçalves. O dia («treȝ») está escrito por cima de outra palavra, com outra na entrelinha |
+| `S8-C2-m0032-d-01` | 29/05/1796 | Luís Martins × Bernarda Nabais. A mãe do noivo («Anna de Matta»?) não é segura e o B3 dá outras leituras |
+| `S8-C2-m0033-e-01` | julho de 1796 | Luís Lourenço × Luísa Martins. O dia não se lê («seteȝ»?) |
+| `S8-C2-m0035-d-02` | abril de 1797 | Domingos Robalo × Maria Gonçalves. Revalidação, depois da dispensa, do casamento de 14/01/1797 (`m0035-e-01`); o dia está emendado |
 
 ## Verificação
 
-Em 12/12/2026, com o lote 2, a verificação deu estes resultados:
+Em 13/12/2026, com o lote 3, a verificação deu estes resultados:
 
-- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6819 assentos integrados e 2330 pendentes, com 23 687 pessoas e 9098 núcleos no suplemento.
+- **Gerador do suplemento:** `gerar_assentos_s8.py` e `--check` dão 6843 assentos integrados e 2338 pendentes, com 23 830 pessoas e 9170 núcleos no suplemento.
 - **Testes e validação:** os testes do gerador passam, e `validar_design.py` dá 0 violações.
 - **Conferência do explorador:**
-  - as 23 547 pessoas anteriores ficam iguais e entram 140 novas, todas do C2;
-  - as famílias passam de 18 281 para 18 351;
-  - os 47 confirmados e os seus 184 pais batem com o JSON;
+  - as 23 687 pessoas anteriores ficam iguais e entram 143 novas, todas do C2;
+  - as famílias passam de 18 351 para 18 423;
+  - os 71 confirmados e os seus 279 pais batem com o JSON;
   - a única falha é o aviso de reciprocidade já conhecido (874), que vem da base `dados.js` e é igual antes e depois.
