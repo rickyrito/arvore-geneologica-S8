@@ -1,4 +1,4 @@
-# Óbitos 00003 — leitura em curso
+# Óbitos 00003 — leitura integral concluída
 
 Atualizado em 14/12/2026. Comunicar em português.
 
@@ -8,14 +8,15 @@ Atualizado em 14/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Vai em lotes de cerca de 12 imagens.
+A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliados, sem OCR, em três lotes de cerca de 12 imagens. Está concluída: as 32 imagens foram vistas.
 
 - **Lote 1 (m0001–m0012, 14/12/2026):** título e abertura do livro e n.os 1 a 18 de 1864, de 14/01 a 04/08. São 18 óbitos, todos confirmados.
 - **Lote 2 (m0013–m0022, 14/12/2026):** n.os 19 a 37 de 1864, de 06/08 a 15/11. São 19 óbitos, todos confirmados.
+- **Lote 3 (m0023–m0032, 14/12/2026):** n.os 38 a 49 de 1864, de 24/11 a 31/12, e o fecho do livro (visto, encerramento e duas páginas em branco). São 12 óbitos, todos confirmados.
 
-**Resultado até m0022:** 37 entradas, 37 confirmadas e nenhuma pendente. Entram no suplemento 37 pessoas, sem núcleos.
+**Resultado final:** 49 entradas, 49 confirmadas e nenhuma pendente. Entram no suplemento 49 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0023.** A `m0023` (folha 12) começa com o n.º 38 (24/11/1864, Maria Martins da Josefa, solteira, de 16 anos, filha de José Martins da Josefa e de Faustina Gonçalves). Pela vista geral, os termos vão até à `m0029`, onde está o visto; a `m0030` tem o encerramento, a `m0031` parece em branco e a `m0032` é a contracapa. Tudo isto está por confirmar na leitura.
+**Leitura concluída.** O livro não tem mais termos depois do n.º 49 de 1864 (m0029). O livro seguinte de óbitos é o 00004 (`PT/ADGRD/PRQ/PSBG33/003/00004`).
 
 ## Regras aplicadas
 
@@ -34,8 +35,9 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Princípio:** não há capa. A `m0001` (folha 1, rubrica «1 Galliano») traz o título «Duplicado / Soito / 1864 / Fallecidos» e o termo de abertura: «Este Livro hade servir para nelle se escreverem os assentos dos Fallecidos da Freguezia do Soito deste Arciprestado do Sabugal, o qual por Commissão do Ex.mo Snr. Vigario Geral da Diocese, por mim vai numerado e rubricado com o meu apellido — Galliano — de que uso, e no fim leva o competente Termo de encerramento.» É de Villa Bôa, 24 de janeiro de 1864, e assina o arcipreste Manuel Marques da Cunha Galliano. A `m0002` é o verso, em branco.
-- **Folhas:** as imagens ímpares têm a rubrica «N Galliano» no canto superior direito (m0003 = folha 2, m0005 = 3, …, m0013 = 7).
-- **Datas:** o n.º 1 (14/01/1864) é anterior à abertura (24/01/1864). Entre o n.º 3 (31/03) e o n.º 4 (18/05) não há termos.
+- **Folhas:** as imagens ímpares têm a rubrica «N Galliano» no canto superior direito (m0003 = folha 2, m0005 = 3, …, m0029 = 15).
+- **Datas:** o n.º 1 (14/01/1864) é anterior à abertura (24/01/1864). Entre o n.º 3 (31/03) e o n.º 4 (18/05) não há termos. O último é o n.º 49 (31/12/1864).
+- **Fecho:** a `m0029` (folha 15) tem o n.º 49 e o visto do arcipreste (Villa Bôa, 20 de maio de 1865, «M.el Marques da C.ª Galliano»). O visto diz que o pároco não declarou, salvo no segundo assento, a profissão dos pais dos falecidos e que há uma emenda não ressalvada; no mais, os assentos estão conformes ao Decreto de 2 de abril de 1862 e ao duplicado. A `m0030`, verso da folha 15, tem em baixo o termo de encerramento: «Tem este Livro quinze meias folhas de papel, que todas por mim ficão numeradas e rubricadas» (Villa Bôa, 24 de janeiro de 1864; «Termos e rubricas — 230 réis»). A `m0031` e a `m0032` estão em branco.
 - **Assentos:** são todos do vigário João António Monteiro, que assina «O Vigario João Antonio Monteiro». A margem traz «N.º X» e o nome do falecido. O corpo segue uma fórmula fixa:
   - a hora e a casa, só com o número e sem a rua;
   - «desta freguezia do Soito, concelho do Sabugal, Diocese de Pinhel»;
@@ -44,14 +46,14 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
   - o testamento, os filhos e a sepultura no cemitério público.
 
   Ao contrário de 1860–1863, não dá os avós.
-- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Em geral começam dois termos por página; na `m0004`, na `m0008` e na `m0014` começa só um, e o resto da página fica em branco.
+- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Em geral começam dois termos por página; na `m0004`, na `m0008`, na `m0014` e na `m0026` começa só um, e o resto da página fica em branco. Na `m0029` começa só o n.º 49, seguido do visto.
 
 ## Leitura
 
 A mão é a do vigário Monteiro, como no [O00002](RETOMAR_O00002.md):
 
-- o z parece um r: «der» é dez, «dore» é doze, «trere» é treze, «quinre» é quinze, «onri» é onze, «trirentos» é trezentos, «Ambrorinha» é Ambrozinha, «Ambrorio» é Ambrósio, «Luriana» é Luziana (Luciana) e «Rora» é Roza (Rosa);
-- o d às vezes desfaz-se em «ol»: «olois» é dois (casa 102 do n.º 24);
+- o z parece um r: «der» é dez, «dore» é doze, «trere» é treze, «quinre» é quinze, «onri» é onze, «trirentos» é trezentos, «Ambrorinha» é Ambrozinha, «Ambrorio» é Ambrósio, «Luriana» é Luziana (Luciana), «Rora» é Roza (Rosa), «Roraria» é Rozaria (Rosária) e «durentos» é duzentos;
+- o d às vezes desfaz-se em «ol»: «olois» é dois (casa 102 do n.º 24); no n.º 47 «des annos» é dez anos;
 - o s inicial tem o mesmo laço que o de «setenta»: «setenta e seis» (casa 76 do n.º 26);
 - o C inicial sai como l: «lara» é casa e «lartaiço» é Cartaiço (leitura provável);
 - o J maiúsculo sai como T: «Tunho» é junho e «Tulho» é julho.
@@ -87,6 +89,18 @@ Casos do lote 2:
 - **n.º 34:** António Pereira, tecelão, de 68 anos, casado com Ana Lourença. O C2 m0098 (1819) casa um António Pereira com Ana Lourença, mas dá ao noivo a mãe Joaquina Nunes, e aqui a mãe é Maria Nunes; fica anotado, sem fusão.
 - **n.º 37:** José Martins Escolástico, de um mês. A margem e o pai têm o apelido, que o S8 conhece; o batismo é o do N00002 m0305 (nascido a 07/09/1864).
 
+Casos do lote 3:
+
+- **n.º 38:** Maria Martins da Josefa, solteira, de 16 anos. O nome vem da margem, com o apelido do pai (C00001 m0086, 1846). Morre na casa 199, a da Isabel do n.º 5 de 1861 (O00002), filha dos mesmos pais.
+- **n.os 39, 40 e 41:** são três óbitos no mesmo dia, 29/11. O António Martins (n.º 39) e o Lourenço Garcia (n.º 40), ambos de um mês, têm o apelido da margem, que é o do pai. O Lourenço é o do batismo do N00002 m0314, nascido a 23/10/1864. O Joaquim Pereira (n.º 41), jornaleiro, de 52 anos, morre «quasi de repente». É tio do Manuel Pereira do n.º 18. A mãe, emendada no termo, é Maria Nunes, como no casamento (C00001 m0046, 1838).
+- **n.os 41 e 42:** as idades (52 e 68 anos) dariam nascimento antes do casamento dos pais no C2 (1814 e 1797). Fica anotado, sem corrigir o termo.
+- **n.º 42:** Maria Robala é a viúva de Modesto Dias (C00001 m0017, 1825). Não é a mulher do Modesto Nunes Dias do n.º 25 de 1862 (O00002), que tinha outros pais.
+- **n.º 44:** António Nunes Alfaiate, jornaleiro, casado com Prudência Dias, é o pai do Manuel António do n.º 8. O casal batiza um António a 06/08/1865 (N00002 m0350), já depois deste óbito.
+- **n.º 45:** Maria do Carmo, de dois meses, filha de Baltasar Nunes e de Luísa Lourença Lograda. O único batismo destes pais em 1864 é o de uma Maria do Rosário (N00002 m0309, nascida a 24/09/1864): a idade bate, o nome não. Fica a divergência, sem fusão.
+- **n.os 46 e 47:** a Isabel Soares, de 73 anos, viúva de João Luís (C2 m0091, 1815), morre a 16/12. O neto, José Gonçalves Filipe, de dez anos, morre a 21/12; é filho da filha dela, Quitéria Luís (C00001 m0093, 1848). No termo da avó a mãe é «Rosária Mansa»; o casamento de 1815 dá Rosária Rodrigues.
+- **n.º 48:** outra Isabel Soares, de quatro anos, filha de Lourenço Soares e de Ana Nunes. O batismo não está no S8.
+- **Visto:** o arcipreste aponta uma emenda não ressalvada, mas o número do assento, no começo da linha, não se lê com segurança.
+
 ## Verificação
 
 `node verificar_obi.js O00003 O00003-1864.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -95,4 +109,4 @@ Casos do lote 2:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 18 pessoas novas e no lote 2 mais 19, todas do O00003, e o número de famílias não mudou (18 900). Em ambos dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+No lote 1 entraram 18 pessoas novas, no lote 2 mais 19 e no lote 3 mais 12, todas do O00003, e o número de famílias não mudou (18 900). Em todos dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00003/registo.json",
-  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00003 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00003_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral desde a folha 1 (m0001), que traz o título «Duplicado / Soito / 1864 / Fallecidos» e o termo de abertura do arcipreste Manuel Marques da Cunha Galliano, por comissão do vigário-geral da diocese (Villa Bôa, 24 de janeiro de 1864, rubricas «Galliano»); o verso (m0002) está em branco e os termos começam na m0003, com o n.º 1 de 14/01/1864, anterior à abertura. Leitura em curso: lidas as imagens m0001 a m0022 (n.os 1 a 37, de 14/01 a 15/11/1864). Os termos são do vigário João António Monteiro, que assina «O Vigário», em fórmula fixa: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número, sem a rua), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a naturalidade e a morada, a filiação com a naturalidade dos pais, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l («lara» = casa), o z como r («trere» = treze, «quinre» = quinze, «trirentos» = trezentos, «Rora» = Roza), o d às vezes como «ol» («olois» = dois) e o J como T («Tunho» = junho, «Tulho» = julho). Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Luiza→Luísa); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00003 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00003_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral desde a folha 1 (m0001), que traz o título «Duplicado / Soito / 1864 / Fallecidos» e o termo de abertura do arcipreste Manuel Marques da Cunha Galliano, por comissão do vigário-geral da diocese (Villa Bôa, 24 de janeiro de 1864, rubricas «Galliano»); o verso (m0002) está em branco e os termos começam na m0003, com o n.º 1 de 14/01/1864, anterior à abertura. Leitura integral concluída: 49 óbitos (n.os 1 a 49, de 14/01 a 31/12/1864) nas imagens m0003 a m0029; na m0029 o visto do arcipreste (Villa Bôa, 20 de maio de 1865), na m0030 o termo de encerramento («quinze meias folhas») e m0031-m0032 em branco. Os termos são do vigário João António Monteiro, que assina «O Vigário», em fórmula fixa: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número, sem a rua), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a naturalidade e a morada, a filiação com a naturalidade dos pais, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l («lara» = casa), o z como r («trere» = treze, «quinre» = quinze, «trirentos» = trezentos, «Rora» = Roza), o d às vezes como «ol» («olois» = dois) e o J como T («Tunho» = junho, «Tulho» = julho). Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Luiza→Luísa); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
   "revisto_em": "2026-12-14",
   "imagens_examinadas": [
     "m0001",
@@ -25,7 +25,17 @@
     "m0019",
     "m0020",
     "m0021",
-    "m0022"
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032"
   ],
   "notas_pagina": [
     {
@@ -137,6 +147,56 @@
       "imagem": "m0022",
       "lado": "esquerda",
       "nota": "Fim do N.º 35, N.º 36 (29/10/1864) e N.º 37 (15/11/1864)."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 12 (rubrica «12 Galliano»). N.º 38 (24/11/1864) e N.º 39 (29/11/1864)."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "N.º 40 (29/11/1864) e início do N.º 41 (29/11/1864)."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 13 (rubrica «13 Galliano»). Fim do N.º 41, N.º 42 (01/12/1864) e início do N.º 43 (05/12/1864)."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 43 e N.º 44 (06/12/1864); o fundo da página está em branco."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Folha 14 (rubrica «14 Galliano»). N.º 45 (15/12/1864) e N.º 46 (16/12/1864)."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "N.º 47 (21/12/1864) e N.º 48 (30/12/1864)."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Folha 15 (rubrica «15 Galliano»). N.º 49 (31/12/1864), último do ano, e o visto do arcipreste: o pároco não declarou, salvo no segundo assento, a profissão dos pais dos falecidos, e há uma emenda não ressalvada num assento cujo número, no começo da linha, não se lê com segurança; no mais, os assentos estão conformes ao Decreto de 2 de abril de 1862 e ao duplicado. Villa Bôa, 20 de maio de 1865, arcipreste Manuel Marques da Cunha Galliano («M.el Marques da C.ª Galliano»)."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Verso da folha 15: em cima em branco; em baixo o termo de encerramento: «Tem este Livro quinze meias folhas de papel, que todas por mim ficão numeradas e rubricadas», Villa Bôa, 24 de janeiro de 1864, arcipreste Manuel Marques da Cunha Galliano; «Termos e rubricas — 230 réis»."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Em branco; última imagem do livro."
     }
   ],
   "assentos": [
@@ -805,6 +865,222 @@
       "excerto": "Leitura normalizada: óbito 15/11/1864; falecido José Martins Escolástico; de um mês, filho legítimo de José Martins Escolástico e de Antónia Pires.",
       "nota": "N.º 37 de 1864. Margem «José Martins Escolastico»; o corpo diz «José Martins» e o pai «José Martins Escolastico»; o apelido é conhecido no S8 (Martins Escolástico, Martins da Escolástica). Às sete da manhã, na casa 91. Natural e morador na freguesia. O N00002 (m0305) batiza a 18/09/1864 José, nascido a 07/09/1864, filho de José Martins Escolástico e de Antónia Pires; o C00001 (m0120, 07/11/1853) casa José Martins com Antónia Pires (margem «J.e M.ez da Escolastica»). Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0023-e-01",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "38",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Martins da Josefa",
+        "sexo": "F"
+      },
+      "data_obito": "24/11/1864",
+      "excerto": "Leitura normalizada: óbito 24/11/1864; falecida Maria Martins da Josefa; solteira, de 16 anos, filha legítima de José Martins da Josefa e de Faustina Gonçalves.",
+      "nota": "N.º 38 de 1864. Margem «Maria Martins da Josefa»; o corpo diz «Maria Martins», e o pai «José Martins da Josefa», por isso fica o nome da margem. À uma hora depois da meia-noite, na casa 199 («cento noventa e nove»), a mesma casa onde morre a Isabel do n.º 5 de 1861 do O00002, filha de José Martins e de Faustina Gonçalves. Só recebeu a extrema-unção. Natural e moradora na freguesia; pais naturais da freguesia. O C00001 (m0086, 15/08/1846) casa José Martins da Josefa, filho de António Martins da Josefa e de Quitéria Martins, com Faustina de Matos, filha de Paulo Gonçalves de Matos e de Ana Gonçalves do Luís. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0023-e-02",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "39",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Martins",
+        "sexo": "M"
+      },
+      "data_obito": "29/11/1864",
+      "excerto": "Leitura normalizada: óbito 29/11/1864; falecido António Martins; de um mês, filho legítimo de José Martins e de Maria Nunes.",
+      "nota": "N.º 39 de 1864. Margem «Antonio Martins»; o corpo dá só «Antonio» e o pai é José Martins, por isso fica o nome da margem. Às sete da manhã, na casa 131 («cento e trinta e um»). A idade escreve-se «de idade de hum mes» (leitura provável). Natural e morador na freguesia; pais naturais da freguesia. Sem menção de sacramentos. O batismo não está no S8. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0024-e-01",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "40",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Lourenço Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "29/11/1864",
+      "excerto": "Leitura normalizada: óbito 29/11/1864; falecido Lourenço Garcia; de um mês, filho legítimo de Bernardo Garcia e de Eufémia Gonçalves.",
+      "nota": "N.º 40 de 1864. Margem «Lourenço Garcia»; o corpo dá só «Lourenço» e o pai é Bernardo Garcia, por isso fica o nome da margem. A unidade do dia («nove») está escrita por cima de outra palavra. Às quatro da manhã, na casa 365 («trerentos sessenta e cinco»). Natural e morador na freguesia. O N00002 (m0314) batiza a 02/11/1864 Lourenço, nascido a 23/10/1864, filho de Bernardo Garcia e de Eufémia Gonçalves Garrida; o mesmo casal batiza outro Lourenço a 28/12/1865 (m0373). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0024-e-02",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "41",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquim Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "29/11/1864",
+      "excerto": "Leitura normalizada: óbito 29/11/1864; falecido Joaquim Pereira; jornaleiro, de 52 anos, casado com Luísa Antunes, filho legítimo de Domingos Pereira e de Maria Nunes.",
+      "nota": "N.º 41 de 1864. Margem «Joaquim Pereira». Às três da manhã, na casa 97 («noventa e sete»); acaba no alto da m0025. Só recebeu a confissão, «por morrer quasi de repente». A mãe está emendada, com «Nunes» escrito por cima. Natural e morador na freguesia. Sem testamento; deixou filhos. O C00001 (m0046, 21/02/1838) casa Joaquim Pereira, filho de Domingos Pereira, já defunto, e de Maria Nunes, com Luísa Antunes, filha de Pedro Antunes e de Quitéria Gomes; irmão de Manuel Pereira (C00001 m0144, 1858), pai do n.º 18. O C2 (m0087, 26/05/1814) casa Domingos Pereira com Maria Nunes: os 52 anos dariam nascimento por 1812, antes desse casamento; divergência anotada. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0025-e-01",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "42",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Robala",
+        "sexo": "F"
+      },
+      "data_obito": "01/12/1864",
+      "excerto": "Leitura normalizada: óbito 01/12/1864; falecida Maria Robala; de 68 anos, viúva de Modesto Dias, filha legítima de Domingos Robalo e de Maria Gonçalves.",
+      "nota": "N.º 42 de 1864. Margem e corpo escrevem «Roballa», e o pai «Roballo». Às três da tarde, na casa 188 («cento oitenta e oito»). Recebeu os sacramentos. Natural e moradora na freguesia. Sem testamento; deixou filhos. O C00001 (m0017, 22/08/1825) casa Modesto Dias, filho de Manuel Dias e de Maria Lourença, com Maria Robalo, filha de Domingos Robalo e de Maria Gonçalves; não é o Modesto Nunes Dias do n.º 25 de 1862 do O00002, que tem outros pais. O C2 (m0035, 14/01/1797) casa Domingos Robalo com Maria Gonçalves: os 68 anos dariam nascimento por 1796, antes desse casamento; divergência anotada. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0025-e-02",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "43",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "05/12/1864",
+      "excerto": "Leitura normalizada: óbito 05/12/1864; falecido José Carrilho; solteiro, lavrador, de 21 anos, filho legítimo de Domingos Carrilho e de Ana Fernandes.",
+      "nota": "N.º 43 de 1864. Margem «José Carrilho». Às duas da noite, na casa 266 («duzentos sessenta e seis»); acaba na m0026. Não recebeu os sacramentos, por morrer de repente. Natural e morador na freguesia; pais naturais da freguesia. O C00001 (m0066, 14/01/1843) casa Domingos Carrilho Quinteiro, viúvo, com Ana Fernandes Monteira, filha de Joaquim Fernandes Monteiro e de Rosa Lourença; o mesmo casal tem o António José do n.º 31 de 1860 do O00002. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0026-e-01",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "44",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Nunes Alfaiate",
+        "sexo": "M"
+      },
+      "data_obito": "06/12/1864",
+      "excerto": "Leitura normalizada: óbito 06/12/1864; falecido António Nunes Alfaiate; jornaleiro, casado com Prudência Dias, filho legítimo de José Nunes Alfaiate e de Teresa Fernandes.",
+      "nota": "N.º 44 de 1864. Margem «Antonio Nunes Alffaiata»; o corpo «Antonio Nunes Alffaiata», e o pai «José Nunes Alffaiata». A mulher escreve-se «Prodencia» (leitura provável). Às três da manhã, na casa 372 («trerentos setenta e dois»). Só recebeu a extrema-unção. Sem idade. Natural e morador na freguesia. Sem testamento; deixou filhos. É o pai do Manuel António do n.º 8 de 1864. O C00001 (m0016, 20/10/1824) casa José Nunes, filho de José Nunes Alfaiate, com Teresa Fernandes. O N00002 (m0350) batiza a 06/08/1865 António, nascido a 22/07/1865, filho de António Nunes Alfaiate e de Prudência Dias, já depois deste óbito. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0027-e-01",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "45",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria do Carmo",
+        "sexo": "F"
+      },
+      "data_obito": "15/12/1864",
+      "excerto": "Leitura normalizada: óbito 15/12/1864; falecida Maria do Carmo; de dois meses, filha legítima de Baltasar Nunes e de Luísa Lourença Lograda.",
+      "nota": "N.º 45 de 1864. Margem «Maria do Carmo». Às oito da manhã, na casa 204 («durentos e quatro»). Natural e moradora na freguesia; pais naturais e moradores na freguesia. O N00002 (m0309) batiza a 02/10/1864 Maria do Rosário, nascida a 24/09/1864, filha de Baltasar Nunes e de Luísa Lourença Lograda; a idade bate, mas o nome não; divergência anotada, sem fusão. O C00002 (m0009, 05/05/1860) casa Baltasar Nunes com Luísa Lourença. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0027-e-02",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "46",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Soares",
+        "sexo": "F"
+      },
+      "data_obito": "16/12/1864",
+      "excerto": "Leitura normalizada: óbito 16/12/1864; falecida Isabel Soares; de 73 anos, viúva de João Luís, filha legítima de António Soares e de Rosária Mansa.",
+      "nota": "N.º 46 de 1864. Margem «Isabel Soares». Às duas da manhã, na casa 252 («durentos cincoenta e dois»). Recebeu os sacramentos. Natural e moradora na freguesia. Sem testamento; deixou filhos. A mãe escreve-se «Roraria Mansa» (Rosária). O C2 (m0091, 14/10/1815) casa João Luís com Isabel Soares, filha de António Soares e de Rosária Rodrigues; o apelido da mãe diverge. Filhas casadas no C00001: Quitéria Luís (m0093, 1848), mãe do José do n.º 47, e Isabel Luís (m0147, 1858). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0028-e-01",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "47",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Gonçalves Filipe",
+        "sexo": "M"
+      },
+      "data_obito": "21/12/1864",
+      "excerto": "Leitura normalizada: óbito 21/12/1864; falecido José Gonçalves Filipe; de dez anos, filho legítimo de Martinho Gonçalves Filipe e de Quitéria Luís.",
+      "nota": "N.º 47 de 1864. Margem «José G.lz Filippe»; o corpo dá só «José» e o pai é Martinho Gonçalves Filipe, por isso fica o nome da margem. A idade escreve-se «des annos» (dez). Às onze da manhã, na casa 404. Natural e morador na freguesia (escrito «morador morador»); pais naturais e moradores na freguesia. O C00001 (m0093, 11/01/1848) casa Martinho Gonçalves Filipe com Quitéria Luís, filha de João Luís e de Isabel Soares, a do n.º 46: é neto dela, morto cinco dias depois. Irmãs batizadas no N00002: Maria (m0014, 1860) e Isabel (m0188, 1862). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0028-e-02",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "48",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Soares",
+        "sexo": "F"
+      },
+      "data_obito": "30/12/1864",
+      "excerto": "Leitura normalizada: óbito 30/12/1864; falecida Isabel Soares; de quatro anos, filha legítima de Lourenço Soares e de Ana Nunes.",
+      "nota": "N.º 48 de 1864. Margem «Isabel Soares». Às seis da manhã, na casa 191 («cento e noventa e um»). Natural e moradora na freguesia; pais naturais e moradores na freguesia. Assinado abreviado «O Vigr.º João Ant.º Mont.º». O N00002 (m0357) batiza a 17/09/1865 Isabel Maria, filha de Lourenço Soares e de Ana Nunes Dias; o batismo desta Isabel, de cerca de 1860, não está no S8. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00003-m0029-e-01",
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "49",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquina Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "31/12/1864",
+      "excerto": "Leitura normalizada: óbito 31/12/1864; falecida Joaquina Gonçalves; solteira, de 23 anos, filha legítima de Manuel Gonçalves e de Maria de Matos.",
+      "nota": "N.º 49 de 1864, o último do ano. Margem «Joaquina Gonçalves». Às quatro da manhã, na casa 339 («trerentos e trinta e nove»). Só recebeu a confissão. Natural e moradora na freguesia; pais naturais e moradores na freguesia. Não há no S8 casamento de Manuel Gonçalves com Maria de Matos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     }
   ],
   "revisoes": [
@@ -812,7 +1088,7 @@
       "data": "2026-12-14",
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 37, pendentes 0."
+      "observacoes": "Confirmados 49, pendentes 0."
     }
   ]
 }
