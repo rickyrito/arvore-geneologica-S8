@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00002/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00002 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00002_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura em curso desde o termo de abertura (m0003, Villa Boa, 1.º de janeiro de 1860, rubricas «Galliano»). Os termos são do presbítero João António Monteiro, em fórmula fixa: na margem «N.º / Dia / Mez / Anno»; no corpo a hora, a casa e a rua (primeira, segunda ou terceira), o nome do falecido seguido do ofício, a idade, o estado, a filiação e os avós, o testamento, os filhos, os sacramentos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem; o número original vem da margem, que às vezes está na imagem seguinte. Nesta letra o «Esc» inicial sai como um «Cl» («Clodeiro» = Escudeiro) e o «F» maiúsculo como um «T». Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Luiza→Luísa, Lianor→Leonor); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, avós, idade, casa e filhos ficam no excerto e na nota. O ofício escrito a seguir ao nome e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "revisto_em": "2026-12-14",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa do livro. Sem assentos."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Verso da capa / guarda. Sem assentos."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Folha 1, termo de abertura: «1860 / Soito / Falecidos / Despachado. Este Livro ha de servir para nelle se lançarem os Assentos dos fallecidos da Freguesia de Soito deste Arciprestado do Sabugal, o qual vai por mim numerado e rubricado com o meu apellido = Galliano = de que uso, e no fim leva o competente Termo de encerramento. Villa Boa 1.º de Jan.º de 1860», assinado pelo arcipreste «M.el Marques da C.a Galliano» (Manuel Marques da Cunha Galliano, como no C00002). Rubrica «1 Galliano». Sem assentos."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Verso da folha 1, em branco (só a tinta da m0003 por transparência)."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 2 (rubrica «2 Galliano»). N.º 1 (08/01/1860) e início do N.º 2 (10/01/1860). Letra do presbítero João António Monteiro; margem com «N.º / Dia / Mez / Anno»."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 2 e N.º 3 (05/02/1860)."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 3. N.º 4 (05/02/1860) e início do N.º 5 (18/02/1860)."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 5 (fecho com «de Lavrador», talvez ressalva) e N.º 6 (18/03/1860), que acaba na m0009."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 4. Fim do N.º 6 e N.º 7 (21/03/1860); metade inferior em branco."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "N.º 8 (24/03/1860) e início do N.º 9 (10/04/1860), cujo número está na margem da m0011."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 5. Fim do N.º 9 e N.º 10 (02/05/1860), que acaba na m0012."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 10, N.º 11 (04/05/1860) e início do N.º 12 (26/05/1860)."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 6. Fim do N.º 12 e N.º 13 (26/05/1860)."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "N.º 14 (03/07/1860) e início do N.º 15 (08/07/1860)."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 7. Fim do N.º 15, N.º 16 (18/07/1860) e início do N.º 17 (20/07/1860)."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 17, N.º 18 (20/07/1860) e início do N.º 19 (23/07/1860), que acaba na m0017."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00002-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "08/01/1860",
+      "excerto": "Leitura normalizada: óbito 08/01/1860; falecido João; de um ano, filho legítimo de Manuel Escudeiro e de Maria Ana.",
+      "nota": "N.º 1. Às oito da noite, na casa 302 da rua terceira; «de idade d'um anno». Pai escrito «Manoel Clodeiro»: nesta letra o «Esc» inicial sai como um «Cl», e o C00001 m0071-e-02 (22/11/1843) casa Manuel Fernandes Escudeiro, filho de José Fernandes Escudeiro, com Ana Maria, filha de Domingos Nunes Dias e de Francisca Martins. Avós paternos José «Clodeiro» (Escudeiro) e Bárbara? Peres?; maternos Domingos Dias e Francisca Martins. O pai morre a 05/02/1860 na mesma casa (N.º 4). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "10/01/1860",
+      "excerto": "Leitura normalizada: óbito 10/01/1860; falecido José; de três anos, filho legítimo de Domingos Antunes e de Maria Pereira.",
+      "nota": "N.º 2. Às seis da manhã, na casa 310 da rua segunda; acaba na m0006. Avós paternos Bernardo Antunes e Bárbara «Ta-/nnos»?; maternos Manuel Pereira e Josefa Gonçalves. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Gabriel Gonçalves",
+        "sexo": "M"
+      },
+      "data_obito": "05/02/1860",
+      "excerto": "Leitura normalizada: óbito 05/02/1860; falecido Gabriel Gonçalves; jornaleiro, de 56 anos, viúvo de Quitéria Fernandes.",
+      "nota": "N.º 3. Às oito da manhã, na casa 315? da rua terceira. Filho de António Gonçalves e de Maria «da Bris…»?; avós ignorados. Sem testamento; deixou três filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "05/02/1860",
+      "excerto": "Leitura normalizada: óbito 05/02/1860; falecido Manuel; de 42 anos, casado com Ana Maria.",
+      "nota": "N.º 4. Às sete da manhã, na casa 302 da rua terceira, a mesma do N.º 1. O corpo diz «Manoel Ferreiro»: a fórmula põe o ofício logo a seguir ao nome (N.os 3, 5 e 6), e por isso «Ferreiro» fica fora do nome. Filho de José «Clodeiro» (Escudeiro) e de Maria Pires?; avós ignorados. Sem testamento; deixou três filhos; só recebeu a Extrema-Unção. Pela casa, pela mulher e pelo pai é o Manuel Fernandes Escudeiro do C00001 m0071-e-02 (1843) e o pai do João do N.º 1. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Nunes de Marcos",
+        "sexo": "F"
+      },
+      "data_obito": "18/02/1860",
+      "excerto": "Leitura normalizada: óbito 18/02/1860; falecida Maria Nunes de Marcos; de 78 anos, viúva de Domingos Vaz.",
+      "nota": "N.º 5. Às oito da manhã, na casa 190? da rua primeira; acaba na m0008. Depois do nome vem «Lavrador» (ofício), e o fecho termina «Era ut supra, de Lavrador», talvez uma ressalva. «Nunes de Marcos» é apelido corrente no Soito. Viúva de Domingos Vaz, lavrador; filiação ignorada. Sem testamento; deixou quatro filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "18/03/1860",
+      "excerto": "Leitura normalizada: óbito 18/03/1860; falecido Manuel Carrilho; lavrador, de 76 anos, viúvo de Luísa Martins.",
+      "nota": "N.º 6. Às dez da manhã, na casa 194? da rua segunda; acaba na m0009. Filiação ignorada. Sem testamento; deixou quatro filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bárbara Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "21/03/1860",
+      "excerto": "Leitura normalizada: óbito 21/03/1860; falecida Bárbara Garcia; mendiga, de 73 anos, viúva de Manuel Lourenço.",
+      "nota": "N.º 7. Às quatro da tarde, na casa 52 da rua primeira. Filiação ignorada. Sem testamento; deixou três filhos; só recebeu a Comunhão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Leonor Viegas",
+        "sexo": "F"
+      },
+      "data_obito": "24/03/1860",
+      "excerto": "Leitura normalizada: óbito 24/03/1860; falecida Leonor Viegas; de 44 anos, casada com José Nunes Meirinho, filha legítima de Francisco Viegas e de Ângela Nunes.",
+      "nota": "N.º 8. Escrito «Lianor». Às onze da noite, na casa 269 da rua terceira. Avós ignorados. Sem testamento e sem filhos; não recebeu os sacramentos por morrer de um acidente repentino. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Justina Fernandes",
+        "sexo": "F"
+      },
+      "data_obito": "10/04/1860",
+      "excerto": "Leitura normalizada: óbito 10/04/1860; falecida Justina Fernandes; solteira, de 45 anos, filha de Paulo Fernandes e de Maria Vaz.",
+      "nota": "N.º 9 (o número está na margem da m0011). Às quatro da tarde, na casa 8 da primeira rua; começa no fundo da m0010. Avós paternos Manuel Fernandes e Maria Martins; maternos Manuel Vaz e Luísa «Rota»?. Sem testamento; só recebeu a Extrema-Unção. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Nunes",
+        "sexo": "F"
+      },
+      "data_obito": "02/05/1860",
+      "excerto": "Leitura normalizada: óbito 02/05/1860; falecida Luísa Nunes; de 50 anos, casada com Domingos Dias, filha de Manuel Nunes e de Ana Martins.",
+      "nota": "N.º 10. Às quatro da tarde, na casa 144 da rua primeira; acaba na m0012. Depois do nome vem uma palavra que se lê «teeduira»; nesta mão o c parece um e e o «ei» um u, o que dá o ofício tecedeira, que fica fora do nome, como nos N.os 3 a 6. Avós ignorados. Sem testamento; deixou cinco filhos; recebeu os sacramentos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "04/05/1860",
+      "excerto": "Leitura normalizada: óbito 04/05/1860; falecido João; inocente de dois meses, filho de José Fernandes e de Luísa Antunes.",
+      "nota": "N.º 11. Às sete da manhã, na casa 20 da rua primeira. Avós paternos Paulo Fernandes e Maria Vaz (os pais da Justina do N.º 9); maternos António Antunes e Jacinta Fernandes. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "26/05/1860",
+      "excerto": "Leitura normalizada: óbito 26/05/1860; falecido João; menor de dois anos, filho de Lourenço Gomes e de Luísa Fernandes.",
+      "nota": "N.º 12 (o número está na margem da m0013). Às cinco da tarde, na casa 298 da rua terceira; começa no fundo da m0012. Avós paternos Manuel Gomes e Maria Lourenço; maternos José Fernandes e Bárbara Gonçalves. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "26/05/1860",
+      "excerto": "Leitura normalizada: óbito 26/05/1860; falecida Isabel; inocente de ano e meio, filha de José Vaz e de Luísa Martins.",
+      "nota": "N.º 13. Às cinco da manhã, na casa 255 da rua terceira. Avós paternos Gabriel Vaz e Ana da Fonseca; maternos Manuel Martins e Ana «da Torre»?. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "03/07/1860",
+      "excerto": "Leitura normalizada: óbito 03/07/1860; falecido António; inocente de um ano, filho legítimo de Modesto Nunes Dias e de Maria Antónia.",
+      "nota": "N.º 14. Às seis da manhã, na casa 270 da rua terceira. Avós paternos Manuel Nunes Dias e Maria Gomes; maternos Paulo Robalo e Maria Gonçalves. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0014-e-02",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "08/07/1860",
+      "excerto": "Leitura normalizada: óbito 08/07/1860; falecida Maria; de três anos, filha de José Marques Nunes e de Isabel Marques.",
+      "nota": "N.º 15. Às cinco da tarde, na casa 115 da rua primeira; acaba na m0015. Avós paternos José Nunes e Maria Nunes; maternos Luís Marques e Quitéria Carrilha. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "18/07/1860",
+      "excerto": "Leitura normalizada: óbito 18/07/1860; falecido Manuel; de dois anos, filho de Manuel Lopes e de Maria Lourenço.",
+      "nota": "N.º 16. Às sete da manhã, na casa 300 da rua terceira. Avós paternos Manuel Lopes e Isabel «Ambrozinha»?; maternos Manuel Lourenço e Isabel Martins. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0015-e-02",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia",
+        "sexo": "F"
+      },
+      "data_obito": "20/07/1860",
+      "excerto": "Leitura normalizada: óbito 20/07/1860; falecida Maria Antónia; de ano e meio, filha de Bernardo Antunes e de Maria Luís.",
+      "nota": "N.º 17. Às sete da manhã, na casa 89 da rua primeira; acaba na m0016. Avós paternos José Antunes e Quitéria Garcia; maternos Bernardo Luís e Maria Fernandes. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "20/07/1860",
+      "excerto": "Leitura normalizada: óbito 20/07/1860; falecida Ana; de um ano, filha de José Alves.",
+      "nota": "N.º 18. Às sete da manhã, na casa 393 da terceira rua. Mãe Maria «Freira»? (Pereira?). Avós paternos José Alves e Luísa Jorge; maternos Manuel Carrilho e Ana Jorge. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "23/07/1860",
+      "excerto": "Leitura normalizada: óbito 23/07/1860; falecido João; inocente de dez meses, filho de Domingos Pereira e de Maria José.",
+      "nota": "N.º 19 (o número está na margem da m0017). Às quatro da tarde, na casa 264 da rua segunda; começa no fundo da m0016 e acaba na m0017. Pai escrito «Pireira». Avós paternos Bernardo Pereira e Isabel Luís; maternos José Nunes e Joaquina Garcia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-14",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 19, pendentes 0."
+    }
+  ]
+}
