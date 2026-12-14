@@ -15,10 +15,11 @@ A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliad
 - **Lote 3 (m0029–m0040, 14/12/2026):** encerramento e capas entre 1860 e 1861, abertura de 1861 e n.os 1 a 10 de 1861, de 10/01 a 19/02. São 10 óbitos, todos confirmados.
 - **Lote 4 (m0041–m0052, 14/12/2026):** n.os 11 a 31 de 1861, de 23/02 a 05/06. São 21 óbitos, todos confirmados.
 - **Lote 5 (m0053–m0064, 14/12/2026):** n.os 32 a 51 de 1861, de 22/06 a 01/11. São 20 óbitos, todos confirmados: a margem repete o n.º 45 e não há n.º 46.
+- **Lote 6 (m0065–m0076, 14/12/2026):** n.os 52 a 58 de 1861, de 03/11 a 28/12, e o fecho do caderno de 1861 (visto, sentença e folhas em branco). São 7 óbitos, todos confirmados.
 
-**Resultado até m0064:** 83 entradas, 83 confirmadas e nenhuma pendente. Entram no suplemento 83 pessoas, sem núcleos.
+**Resultado até m0076:** 90 entradas, 90 confirmadas e nenhuma pendente. Entram no suplemento 90 pessoas, sem núcleos.
 
-**Retomar na m0065.** O alto da m0065 é o fim do n.º 51 de 1861, já lido; segue-se o n.º 52 (03/11/1861), uma Isabel de um ano, filha de João Antunes e Maria Gomes.
+**Retomar na m0077.** O caderno de 1861 acabou: a m0076 é o verso da folha 22, em branco. Espera-se o encerramento de 1861 ou a capa do caderno de 1862.
 
 ## Regras aplicadas
 
@@ -48,6 +49,7 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
   - `m0030` (verso da folha 14) tem o termo de encerramento: «Tem este Livro quatorze meias folhas de papel…», Villa Bôa, 1.º de janeiro de 1860;
   - `m0031` é a contracapa.
 - **Caderno de 1861:** `m0032` é a capa; `m0033` (folha 1) tem a abertura, «Livro dos Obitos desta freguezia do Soito do anno de 1861 / Duplicado», feita «em conformidade com as prescripções do Decreto de 19 d’Agosto de 1859»; `m0034` está em branco; os termos começam na `m0035` (folha 2). Papel pautado, com a mesma mão de Monteiro; aparece a «rua do meio» (n.os 5 e 6).
+- **Fim do caderno de 1861:** o n.º 58 acaba no alto da `m0069` (folha 19). Segue-se o visto do arcipreste (Villa Bôa, 22 de fevereiro de 1862). Aponta a falta da paroquialidade em 26 assentos, os avós «ignorados» de uma criança de um ano (n.º 26), papel em branco a mais entre termos, a falta do número da casa no n.º 57 e o uso de «filiação» para os ascendentes. Acha o livro conforme ao decreto, mas diferente do duplicado: nos n.os 12, 22 e 27 o outro livro põe o óbito em 1860, no n.º 30 noutro ano, e no n.º 41 dá quatro avós maternos. A `m0070` (verso) tem a cópia da sentença do vigário-geral João José Vaz («Vai encerrado este Livro a f. 19 v.º», Pinhel, 16 de agosto de 1862) e o cumpra-se do arcipreste (15 de dezembro de 1862). As folhas 20 a 22 (`m0071`–`m0076`) só têm a rubrica.
 - **Assentos:** todos são do presbítero João António Monteiro, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
 - **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19 de 1860; n.os 4, 14, 21, 35, 38, 43 e o segundo 45 de 1861). Em 1861 a margem repete o n.º 45 (m0061 e m0062) e salta o 46; os dois termos ficam com `numero_original` 45, e a nota do segundo explica a repetição.
 
@@ -92,6 +94,10 @@ Casos de 1861:
 - **n.os 32 e 33:** na casa 115 morrem Maria do Ferrador, tecedeira, e, dois dias depois, a filha Isabel Nunes, de 23 anos. O nome da mãe é só «Maria do Ferrador», como o da avó; o pai da Maria é «Bernardo Nunes Luís» no n.º 32 e «Luís Nunes» no n.º 33.
 - **n.º 35:** Maria Martins, de 93 anos, viúva de José Rodrigues, tem os nomes dos pais da Francisca Rodrigues do n.º 22.
 - **n.º 37:** Leonardo Gonçalves Lucas, de 84 anos, viúvo de Bárbara Esteves, casada com ele em 1829 (C00001 m0030).
+- **Margem e corpo com dias diferentes:** no n.º 55 o corpo diz «Seis» e a margem «Dia 7»; no n.º 57 o corpo diz «vinte e seis» e a margem «Dia 25». Fica a data do corpo, como no C00001 m0091-e-02, e a margem vai para a nota.
+- **n.os 55 e 56:** na casa 182 da rua segunda morrem José Vaz (06/12) e, dois dias depois, a mulher, Luísa Gonçalves Martelo. A alcunha do marido, «das Furriellas», não é segura e fica na nota.
+- **n.º 57:** Maria, de 73 anos, solteira; depois do nome há uma emenda borrada e o termo não dá apelido.
+- **n.º 58:** Manuel Martins da Luzia, casado com Teresa Gonçalves, o casal que batiza um filho em 1841 (B4 m0314).
 
 ## Verificação
 
@@ -101,4 +107,4 @@ Casos de 1861:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10 no lote 4 mais 21 e no lote 5 mais 20, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). Nos lotes 4 e 5 dá só o erro de reciprocidade («FALHOU 1»).
+No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10 no lote 4 mais 21, no lote 5 mais 20 e no lote 6 mais 7, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). Nos lotes 4 a 6 dá só o erro de reciprocidade («FALHOU 1»).
