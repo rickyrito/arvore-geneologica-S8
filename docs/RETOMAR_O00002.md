@@ -11,10 +11,11 @@ Atualizado em 14/12/2026. Comunicar em português.
 A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Vai em lotes de cerca de 12 imagens.
 
 - **Lote 1 (m0001–m0016, 14/12/2026):** n.os 1 a 19 de 1860, de 08/01 a 23/07. São 19 óbitos, todos confirmados.
+- **Lote 2 (m0017–m0028, 14/12/2026):** n.os 20 a 32 de 1860, de 04/08 a 29/12, e o fecho do caderno de 1860. São 13 óbitos, todos confirmados.
 
-**Resultado até m0016:** 19 entradas, 19 confirmadas e nenhuma pendente. Entram no suplemento 19 pessoas, sem núcleos.
+**Resultado até m0028:** 32 entradas, 32 confirmadas e nenhuma pendente. Entram no suplemento 32 pessoas, sem núcleos.
 
-**Retomar na m0017.** O n.º 19 começa no fundo da m0016 e acaba no alto da m0017; já está lido e não se repete. Na m0017 começa o n.º 20, de 4 de agosto de 1860.
+**Retomar na m0029.** O caderno de 1860 acabou na m0027 e a m0028 está em branco. Espera-se a abertura de 1861.
 
 ## Regras aplicadas
 
@@ -35,7 +36,11 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
   - `m0002` é o verso da capa;
   - `m0003` (folha 1) tem o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Boa, 1.º de janeiro de 1860), com o título «1860 / Soito / Falecidos / Despachado»;
   - `m0004` está em branco.
-- **Folhas:** as folhas ímpares têm a rubrica «N Galliano» no canto superior direito (m0005 = folha 2, m0007 = 3, …, m0015 = 7).
+- **Folhas:** as folhas ímpares têm a rubrica «N Galliano» no canto superior direito (m0005 = folha 2, m0007 = 3, …, m0027 = 13).
+- **Fim do caderno de 1860:**
+  - `m0026` tem o fim do n.º 32 e o visto do arcipreste (Villa Bôa, 24 de abril de 1861). O visto acha os assentos conformes com o decreto, salvo pequenas alterações, e com o duplicado;
+  - segue-se a cópia da sentença do vigário-geral João José Vaz («Approvo o visto … Vai encerrado este livro…», Pinhel, abril de 1861), que acaba na `m0027` com o cumpra-se do arcipreste (Villa Bôa, 1861);
+  - `m0028` está em branco.
 - **Assentos:** todos são do presbítero João António Monteiro, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
 - **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19).
 
@@ -54,7 +59,11 @@ Casos deste lote:
 - **n.º 5:** Maria Nunes de Marcos, viúva de Domingos Vaz, lavrador. Ao nome segue-se «Lavrador», e o fecho termina «de Lavrador», talvez uma ressalva. «Nunes de Marcos» é apelido corrente no Soito.
 - **n.º 8:** escrito «Lianor», normalizado Leonor. Morreu de acidente repentino, sem sacramentos.
 - **n.os 9 e 11:** a Justina Fernandes, solteira, e o João, de dois meses, neto de Paulo Fernandes e Maria Vaz, são tia e sobrinho.
-- **n.º 10:** Luísa Nunes, tecedeira, casada com Domingos Dias.
+- **n.º 10:** Luísa Nunes, tecedeira, casada com Domingos Dias. A filha Isabel morre em agosto (n.º 21), com os mesmos avós maternos.
+- **n.os 25 e 32:** «teedeira», como no n.º 10: é o ofício (tecedeira) e fica na nota.
+- **n.º 22:** Bernardo, filho de José Parada; o avô paterno é Benito Parada.
+- **n.º 24:** escrito «Rorária», normalizado Rosária; o pai é «Himidio» (Emídio) Nunes.
+- **n.º 32:** Maria Lourenço, filha de Manuel Lourenço; a vogal final do apelido não é segura, e fica a forma do pai.
 
 ## Verificação
 
@@ -64,4 +73,4 @@ Casos deste lote:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 19 pessoas novas, todas do O00002, e o número de famílias não mudou (18 900). O único erro é a reciprocidade 874, que já existia na base `dados.js`.
+No lote 1 entraram 19 pessoas novas e no lote 2 mais 13, todas do O00002; as anteriores não mudaram e o número de famílias também não (18 900). O único erro é a reciprocidade 874, que já existia na base `dados.js`.
