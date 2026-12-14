@@ -18,10 +18,11 @@ A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliad
 - **Lote 6 (m0065–m0076, 14/12/2026):** n.os 52 a 58 de 1861, de 03/11 a 28/12, e o fecho do caderno de 1861 (visto, sentença e folhas em branco). São 7 óbitos, todos confirmados.
 - **Lote 7 (m0077–m0100, 14/12/2026):** folhas 23 a 30 de 1861 em branco, encerramento de 1861, abertura do caderno de 1862 e n.os 1 a 12 de 1862, de 01/02 a 26/08. São 12 óbitos, todos confirmados.
 - **Lote 8 (m0101–m0132, 14/12/2026):** n.os 13 a 26 de 1862, de 02/09 a 20/12, e o fecho do caderno de 1862 (visto, folhas em branco e encerramento). São 14 óbitos, todos confirmados.
+- **Lote 9 (m0133–m0144, 14/12/2026):** capa e abertura do caderno de 1863 e n.os 1 a 16 de 1863, de 10/01 a 06/08. São 16 óbitos, todos confirmados.
 
-**Resultado até m0132:** 116 entradas, 116 confirmadas e nenhuma pendente. Entram no suplemento 116 pessoas, sem núcleos.
+**Resultado até m0144:** 132 entradas, 132 confirmadas e nenhuma pendente. Entram no suplemento 132 pessoas, sem núcleos.
 
-**Retomar na m0133.** O caderno de 1862 acabou na m0132. A m0133 é a capa do caderno de 1863 («Soito / 1863 / Livro dos obitos»); seguem-se a abertura e os termos de 1863.
+**Retomar na m0145.** O alto da m0145 (folha 6 de 1863) é o fim do n.º 16 de 1863, já lido. Segue-se o n.º 17 (10/08/1863): Maria, de três anos, filha de José Vaz da Furriela e de Luísa Martins, na casa 322 da rua terceira; margem «Maria Vaz Inn.te». No fundo da página há uma declaração depois da assinatura («Declaro que…»).
 
 ## Regras aplicadas
 
@@ -31,7 +32,8 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
 - **Pessoa criada:** cada óbito confirmado cria só a pessoa falecida (nome, sexo e data do óbito), sem núcleo.
 - **Excerto e nota:** pais, cônjuge, avós, idade, casa, testamento e filhos ficam no excerto normalizado e na nota. Os parentes citados não criam ligações.
 - **Nome próprio:** basta quando o corpo só dá esse nome, como nas crianças.
-- **Nome da margem (1862):** quando o corpo dá só o nome próprio e a margem dá o nome completo, fica o da margem, se o apelido bate com o dos pais. A nota diz que o nome vem da margem.
+- **Nome da margem (desde 1862):** quando o corpo dá só o nome próprio e a margem dá o nome completo, fica o da margem, se o apelido bate com o dos pais. A nota diz que o nome vem da margem.
+- **Declaração depois da assinatura (1863):** quando o corpo não dá o nome e o vigário o declara a seguir à assinatura («Declaro que se chamava Felismina. Era ut supra. Monteiro»), vale essa declaração, que é do mesmo punho e faz parte do termo.
 - **Crianças sem nome próprio:** o termo fica pendente com «Criança sem nome próprio no assento.», como no B1.
 - **Ofício e apelidos incertos:** a fórmula põe o ofício logo a seguir ao nome («Gabriel Gonçalves, jornaleiro», «Manoel Carrilho Lavrador»). O ofício e os apelidos incertos ficam fora do nome e vão para a nota.
 - **Dúvidas:** nome, sexo ou data duvidosos deixam o termo pendente, com as dúvidas concretas.
@@ -44,7 +46,7 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
   - `m0003` (folha 1) tem o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Boa, 1.º de janeiro de 1860), com o título «1860 / Soito / Falecidos / Despachado»;
   - `m0004` está em branco.
 - **Folhas:** as folhas ímpares têm a rubrica «N Galliano» no canto superior direito (m0005 = folha 2, m0007 = 3, …, m0027 = 13).
-- **Cadernos:** cada ano é um caderno próprio, com termo de abertura do arcipreste (e capa em 1860 e 1861) e numeração a recomeçar no n.º 1. Os IDs não repetem, porque levam a imagem; o `numero_original` repete-se de ano para ano, e a nota diz «N.º X de 1861».
+- **Cadernos:** cada ano é um caderno próprio, com termo de abertura do arcipreste (e capa em 1860, 1861 e 1863) e numeração a recomeçar no n.º 1. Os IDs não repetem, porque levam a imagem; o `numero_original` repete-se de ano para ano, e a nota diz «N.º X de 1861».
 - **Fim do caderno de 1860:**
   - `m0026` tem o fim do n.º 32 e o visto do arcipreste (Villa Bôa, 24 de abril de 1861). O visto acha os assentos conformes com o decreto, salvo pequenas alterações, e com o duplicado;
   - segue-se a cópia da sentença do vigário-geral João José Vaz («Approvo o visto … Vai encerrado este livro…», Pinhel, abril de 1861), que acaba na `m0027` com o cumpra-se do arcipreste (Villa Bôa, 1861);
@@ -55,7 +57,8 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
 - **Fim do caderno de 1861:** o n.º 58 acaba no alto da `m0069` (folha 19). Segue-se o visto do arcipreste (Villa Bôa, 22 de fevereiro de 1862). Aponta a falta da paroquialidade em 26 assentos, os avós «ignorados» de uma criança de um ano (n.º 26), papel em branco a mais entre termos, a falta do número da casa no n.º 57 e o uso de «filiação» para os ascendentes. Acha o livro conforme ao decreto, mas diferente do duplicado: nos n.os 12, 22 e 27 o outro livro põe o óbito em 1860, no n.º 30 noutro ano, e no n.º 41 dá quatro avós maternos. A `m0070` (verso) tem a cópia da sentença do vigário-geral João José Vaz («Vai encerrado este Livro a f. 19 v.º», Pinhel, 16 de agosto de 1862) e o cumpra-se do arcipreste (15 de dezembro de 1862). As folhas 20 a 30 (`m0071`–`m0091`) só têm a rubrica, e os versos estão em branco. A `m0092` (verso da folha 30) tem o encerramento: «Tem este Livro trinta meias folhas de papel…», Villa Bôa, 1.º de janeiro de 1861, com «Termos e rubricas — 380».
 - **Caderno de 1862:** não tem capa. A `m0093` (folha 1) traz o título «1862 / Soito / Duplicado / Livro dos obitos desta freguezia do Soito do anno de 1862» e a abertura do arcipreste (Villa Bôa, 27 de fevereiro de 1862), segundo o Decreto de 19 de agosto de 1859. A `m0094` está em branco. Os termos começam na `m0095` (folha 2), a 01/02/1862, antes da data da abertura. A margem dos n.os 1 a 4 traz «N.º / Dia / Mez / Anno»; do n.º 5 em diante traz o número e o nome do falecido. Entre o n.º 4 (27/02) e o n.º 5 (08/07) não há termos.
 - **Fim do caderno de 1862:** o n.º 26 (20/12/1862) é o último, na `m0108`. A `m0109` (folha 9) tem o visto do arcipreste (Villa Bôa, 4 de maio de 1863), que aprova os assentos sem reparos, conforme os decretos de 19 de agosto de 1859 e de abril de 1862. As folhas 10 a 20 (`m0111`–`m0131`) só têm a rubrica, e os versos estão em branco. A `m0132` (verso da folha 20) tem o encerramento: «Tem este Livro vinte meias folhas…», Villa Bôa, 27 de fevereiro de 1862, com «Termos e rubricas — 280».
-- **Assentos:** todos são do presbítero João António Monteiro, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
+- **Caderno de 1863:** a `m0133` é a capa («Soito / 1863 / Livro dos obitos») e a `m0134` está em branco. A `m0135` (folha 1, rubrica «1 Galliano») traz «1863 / Duplicado / Livro dos obitos» e a abertura do arcipreste Galliano, por comissão do vigário-geral do bispado, «em conformidade com o Decreto de 2 d’Abril de 1862»; é o decreto citado no visto de 1862. A abertura está datada de Villa Bôa, a 5 (dia provável) de janeiro de 1864, já depois do ano. A `m0136` está em branco, e os termos começam na `m0137` (folha 2). A margem traz o número, o nome e, nos adultos, o estado («Solteiro», «casado», «viúva»); nas crianças, «Inn.te» (inocente). Monteiro assina agora «O Vigário». Entre o n.º 10 (09/03) e o n.º 11 (06/06) não há termos.
+- **Assentos:** todos são de João António Monteiro, que assina «O Presbítero» em 1862 e «O Vigário» em 1863, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
 - **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19 de 1860; n.os 4, 14, 21, 35, 38, 43 e o segundo 45 de 1861). Em 1861 a margem repete o n.º 45 (m0061 e m0062) e salta o 46; os dois termos ficam com `numero_original` 45, e a nota do segundo explica a repetição.
 
 ## Leitura
@@ -66,8 +69,8 @@ A mão é a do vigário Monteiro, a mesma dos [casamentos 00002](RETOMAR_C00002.
 - o F maiúsculo parece um T;
 - o c parece um e, e o «ei» parece um u: «teeduira» é **tecedeira**;
 - o z parece um r: «Luira» é Luísa;
-- o J maiúsculo também pode sair como um T: «Maria do Jesus» é Maria de Jesus, como o «Maria do Jerus» do C00001 m0088 (1846);
-- o C inicial sai muitas vezes como um l: «lara» é casa, «larrilha» é Carrilha, e é assim que se lê a Clara do n.º 26 de 1861;
+- o J maiúsculo também pode sair como um T: «Maria do Jesus» é Maria de Jesus, como o «Maria do Jerus» do C00001 m0088 (1846), e «Tunho» é junho (n.º 11 de 1863);
+- o C inicial sai muitas vezes como um l: «lara» é casa, «larrilha» é Carrilha, «loa» é Côa (n.º 4 de 1863), e é assim que se lê a Clara do n.º 26 de 1861;
 - «desazeis» e «de saseis» são dezasseis (casa 16 no n.º 19 de 1861, idade 16 no n.º 31);
 - o d pode desfazer-se em «ol»: «Talola» é Tolda (n.º 45 de 1861).
 
@@ -122,6 +125,18 @@ Casos de 1862:
 - **n.º 25:** Modesto Nunes Dias, casado com Maria «Robola» (Robala, com o a fechado), o casal do C00007 m0015 (1865).
 - **n.º 26:** José Gonçalves Antão, viúvo de Isabel Nunes, «alienado», filho de Manuel Gonçalves e de Maria Perloura.
 
+Casos de 1863:
+
+- **n.º 1:** José Manso da Bonita, almocreve, casado com Luísa Luís. O filho Manuel Manso da Bonita casa em 1873 (C00015 m0016).
+- **n.º 4:** Manuel Gonçalves, lavrador, solteiro, de 22 anos, «foi encontrado morto na ribeira do Côa» («loa»), limite de Malcata.
+- **n.º 5:** os pais, José Martins e Faustina Gonçalves, parecem o casal José Martins da Josefa e Faustina (Gonçalves) de Matos (C00001 m0086, 1846). A alcunha não está no termo e fica só na nota.
+- **n.º 8:** José Vaz, de três meses, filho de Manuel Vaz da Furriela e de Ana Jorge. O N00002 m0187 batiza um José destes pais, nascido a 21/11/1862; fica anotado, sem fusão.
+- **n.º 9 de 1863 e n.º 8 de 1862:** na casa 207 da rua segunda morrem Margarida Antunes, «casada com Manuel Pires», filha de Gabriel Antunes e de Domingas Martins (09/08/1862, nome emendado no corpo), e o Manuel, de nove meses, filho de Manuel Pires e de Belisanda Antunes (02/03/1863). O C00003 m0020 (1861) casa Manuel Pires com Belisanda Antunes, dos mesmos pais. Pode ser a mesma mulher; fica nas duas notas, sem fusão.
+- **n.º 11:** «Alffaiate» vem na criança de três meses e no pai, António Nunes Alfaiate. É o apelido de família Nunes Alfaiate do S8, não ofício, e fica no nome.
+- **n.º 14:** o corpo diz só «Manuel»; o nome é o da margem, «Manuel G.es Balão Inn.te», com o apelido do pai, José Gonçalves Balão. O pai é o José Gonçalves, cardador, casado com Ângela Lourença, que assina «Balão» no C00002 m0009 (1860).
+- **n.º 15:** o corpo não dá o nome («uma individua do sexo feminino»); depois da assinatura Monteiro declara «que se chamava Felismina». O apelido Vaz da Furriela é o da margem e o do pai, Matias Vaz da Furriela.
+- **n.º 16:** Manuel José, pastor, solteiro, de 45 anos. O dia, «seis», está reescrito, e antes do nome há uma palavra emendada. A margem acrescenta «G.es», que não está no corpo e fica na nota.
+
 ## Verificação
 
 `node verificar_obi.js O00002 O00002-1860-1863.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -130,4 +145,4 @@ Casos de 1862:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10, no lote 4 mais 21, no lote 5 mais 20, no lote 6 mais 7, no lote 7 mais 12 e no lote 8 mais 14, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). Nos lotes 4 a 7 dá só o erro de reciprocidade («FALHOU 1»). No lote 8 dá «FALHOU 3», porque corrige de propósito, só na nota, as pessoas dos n.os 6 e 7 de 1862 (`S8-O00002-m0097-e-02` e `S8-O00002-m0098-e-01`).
+No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10, no lote 4 mais 21, no lote 5 mais 20, no lote 6 mais 7, no lote 7 mais 12, no lote 8 mais 14 e no lote 9 mais 16, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). Nos lotes 4 a 7 dá só o erro de reciprocidade («FALHOU 1»). No lote 8 dá «FALHOU 3», porque corrige de propósito, só na nota, as pessoas dos n.os 6 e 7 de 1862 (`S8-O00002-m0097-e-02` e `S8-O00002-m0098-e-01`). No lote 9 volta a dar só o erro de reciprocidade («FALHOU 1»).
