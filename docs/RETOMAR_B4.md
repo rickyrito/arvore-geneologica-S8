@@ -4,13 +4,13 @@
 
 Atualizado em 14/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1221 confirmadas e 630 pendentes**.
+O B4 tem 1851 entradas: **1226 confirmadas e 625 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
 **Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Na parte já revista confirmou-se m0016-d-02 (Maria, filha de Isabel Gonçalves, solteira, 17/08/1805, por remissão a m0016-d-01). Nos lotes seguintes a regra aplica-se na leitura.
 
-Retomar em m0032 esquerda, depois da Margarida de 31/08/1807 (m0031-d-02), cujo fecho está no alto dessa página. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0035 esquerda, depois do Hilário de 10/01/1808 (m0034-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -28,6 +28,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1806 | m0023 e – m0025 d | 12 | 0 | 9 | 3 | 9/3 |
 | 1806–1807 | m0026 e – m0028 d | 14 | 1 | 10 (2 reconfirmados) | 0 | 13/1 |
 | 1807 | m0029 e – m0031 d | 13 | 4 | 8 | 0 | 12/1 |
+| 1807–1808 | m0032 e – m0034 d | 13 | 7 | 4 | 2 | 11/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -304,6 +305,32 @@ São promovidos 4:
 Continua pendente 1:
 
 - Maria (m0031-d-01), 02/08/1807 («Aoz dous diaz»), não 10/08. O pai é José «Pa[c]he[…]» (talvez Pacheco), não José Rodrigues; o apelido não se fixa no corpo nem na margem. A mãe, Maria [Martins?], está sob manchas.
+
+### 1807–1808 (m0032–m0034)
+
+13 assentos, de setembro de 1807 a janeiro de 1808, de m0032 esquerda, 1 a m0034 direita, 2. Revistos em 14/12/2026, todos do cura que assina «O Cura Alex.e Vaz Roiz». Em m0033-d-02 o cura emenda o pai com «digo»: «de Nicolau Martins digo de Paulo Martins». Nicolau é o avô paterno. Em m0034-d-01 batiza, «de minha licença», o reverendo Manuel Martins Vaz, e em m0033-d-03 o padre Bernardo Dias, cura de Valdespinho. A última linha de m0033 direita está rasgada.
+
+São corrigidos 4:
+
+- Ana (m0032-e-01), filha de José Gonçalves e Maria Fernandes, 20/09/1807. Estava como filha de José Gonçalves Dias e Maria Antunes. O corpo diz que o pai é «da parte delle de Segundo matrimonio».
+- Francisca (m0032-d-02), filha de José Rodrigues Penha e Maria Martins, 04/10/1807. Estava como José, filho de José Antunes e Maria Nunes.
+- João (m0033-e-01), filho de Manuel Gonçalves e Isabel Lopes, 18/10/1807. Estava como Francisco, filho de Manuel Lopes e Isabel Gonçalves. O complemento do pai, «[Lez?]butana», não se fixa e fica de fora.
+- Maria (m0034-e-02), filha de Bernardo Nunes e Maria Nunes, 25/12/1807 («vinte e Cinco»). Estava como filha de Manuel Nunes, de 29/12.
+
+São promovidos 7:
+
+- Manuel (m0032-e-02), filho de Domingos Lourenço e Maria Vaz, 26/09/1807. Estava pendente como filho de José Gonçalves, com a mãe de apelido Viegas.
+- Maurícia (m0032-d-01), filha de Francisco Barrolo e Isabel Gonçalves, 26/09/1807. Estava pendente como Maria, de 22/09. É o casal de m0017-d-02, com os mesmos avós; as pessoas não se fundem.
+- Maria (m0033-e-02), filha de José da Fonseca e Isabel Pereira, 20/10/1807. No corpo falta a palavra «legitima».
+- Luísa (m0033-d-01), filha de Isabel Nunes, solteira, «e de pai incognito», no mesmo dia (20/10/1807). Fica com `pai_incognito` e com a data por remissão ao termo anterior.
+- José (m0033-d-02), filho de Paulo Martins e Maria Martins, 28/10/1807. Estava pendente como filho de Manuel Martins e Catarina Gonçalves.
+- Luísa (m0034-e-01), filha de António Martins e Ana Lourença, 13/12/1807. Estava pendente como Manuel, de 12/12.
+- Luísa (m0034-d-01), filha de José Antunes e Maria Lourença, 01/01/1808 («Em o primeiro dia»). Estava pendente, de 09/01.
+
+São despromovidos 2:
+
+- Clara (m0033-d-03), 03/11/1807, filha de Isabel Nabais (não Luísa Fernandes). O nome do pai está na última linha de m0033 direita, que está rasgada, e a margem só dá «J.e? Ferr.a?». A leitura anterior dava António Gonçalves Ferreira.
+- Hilário (m0034-d-02), 10/01/1808, filho de B[…] Nunes e Isabel Gonçalves. Estava como Helena, filha de Brás Gonçalves e Maria Gonçalves. As fórmulas do termo são masculinas. Fica pendente porque o nome próprio do pai, partido entre duas linhas e sob a margem, pode ser Brás ou Bernardo.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
