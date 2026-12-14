@@ -4,13 +4,13 @@
 
 Atualizado em 14/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1217 confirmadas e 634 pendentes**.
+O B4 tem 1851 entradas: **1221 confirmadas e 630 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
 **Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Na parte já revista confirmou-se m0016-d-02 (Maria, filha de Isabel Gonçalves, solteira, 17/08/1805, por remissão a m0016-d-01). Nos lotes seguintes a regra aplica-se na leitura.
 
-Retomar em m0029 esquerda, depois do José de 21/04/1807 (m0028-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0032 esquerda, depois da Margarida de 31/08/1807 (m0031-d-02), cujo fecho está no alto dessa página. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -27,6 +27,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1806 | m0020 e – m0022 d | 13 | 1 | 8 | 3 | 9/4 |
 | 1806 | m0023 e – m0025 d | 12 | 0 | 9 | 3 | 9/3 |
 | 1806–1807 | m0026 e – m0028 d | 14 | 1 | 10 (2 reconfirmados) | 0 | 13/1 |
+| 1807 | m0029 e – m0031 d | 13 | 4 | 8 | 0 | 12/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -277,6 +278,32 @@ São reconfirmados 2: Domingos (m0026-d-02), filho de Domingos Dias e Maria Lope
 Continua pendente 1:
 
 - Maria (m0027-d-03). São santos óleos no mesmo dia que m0027-d-02 (31/01/1807), e o termo acaba no alto de m0028 esquerda. Não é uma criança exposta, como dizia a leitura anterior. Fica pendente por duas dúvidas: o complemento do pai, Manuel Jorge «de Paz?», é incerto; e o nome da mãe está sob um borrão no corpo, enquanto a margem só dá «Rita M.iz».
+
+### 1807 (m0029–m0031)
+
+13 assentos, de abril a agosto de 1807, de m0029 esquerda, 1 a m0031 direita, 2. Revistos em 14/12/2026, todos do cura que assina «O Cura Alex.e Vaz Roiz». Nesta mão, «Junho» tem um só traço alto (o h) e «Julho» tem dois (lh): é assim que se separam os termos de m0030 esquerda (junho) dos de m0030 direita (julho). O z deste cura parece um l: em «Luzia» o z alto vem antes do i com ponto, em «Luiza» o i com ponto vem antes do z. Usa z final em «Aoz», «diaz» e «Seiz». Corrige no corpo com «digo» (m0029-e-03: «José Lo-/grado digo Lourenço Logrado»). Três termos são de santos óleos a crianças batizadas em casa por perigo de vida: dois no mesmo dia do termo anterior (m0029-e-02 e m0029-d-02) e um com dia próprio (m0030-d-01). m0031 esquerda tem manchas extensas.
+
+São corrigidos 8:
+
+- Alexandre (m0029-e-01), filho de José Pires Robalo e Maria Lopes, 25/04/1807. Estava como Maria, filha de Francisco Martins Cardo e Maria Dias.
+- José (m0029-e-02), filho de João Gonçalves Gaião e Maria Vaz. São santos óleos no dia do termo anterior (25/04/1807), confirmado, e confirma-se pela regra dos santos óleos. Estava como filho de Francisco Gonçalves e Maria Gonçalves, com o batismo a 25/04.
+- João (m0029-e-03), filho de José Lourenço Logrado e Ana Jorge, 04/05/1807. Estava com o pai «Legado».
+- Luísa (m0029-d-01), filha de José Francisco e Maria Robalo (no corpo «Robala»), 07/06/1807. Estava como Sebastião, filho de José Lopes e Isabel Gonçalves Barbosa.
+- Maria (m0029-d-02), filha de António Correia e Maria Pires. São santos óleos no dia do termo anterior (07/06/1807). Estava como filha de António Rodrigues e Maria Gonçalves, com o batismo a 07/06.
+- Luísa (m0030-d-01), filha de José Antunes e Quitéria Nunes. São santos óleos com dia próprio, 07/07/1807. Estava como filha de Catarina Nunes, com o batismo a 07/07.
+- Maria (m0030-d-02), filha de Domingos de Matos e Maria Martins, 18/07/1807. Estava como Manuel, filho de Domingos Nabais.
+- Margarida (m0031-d-02), filha de José Carrilho e Maria Gonçalves, 31/08/1807 («trinta e hum»). Estava como Maria, filha de António Gonçalves e Mariana Gonçalves, de 30/08.
+
+São promovidos 4:
+
+- João (m0030-e-01), filho de Manuel Logrado e Bárbara Nabais, 17/06/1807 («Junho»). Estava pendente como Joana, entre junho e julho. A margem chama ao pai Manuel Lourenço Logrado; segue-se o corpo.
+- Manuel (m0030-e-02), filho de João Rodrigues Penha e Maria Nunes, 20/06/1807. Estava pendente como Maria, filha de João Rodrigues Cambra.
+- Maria (m0031-e-01), filha de Manuel Lopes e Angélica Martins, 26/07/1807 («vinte [e] Seiz»). Estava pendente com a abertura lida «trinta dias».
+- Luzia (m0031-e-02), filha de Paulo Nunes e Maria Gonçalves, 02/08/1807. Estava pendente entre Luísa e Lúcia; a margem tem uma segunda forma, muito riscada.
+
+Continua pendente 1:
+
+- Maria (m0031-d-01), 02/08/1807 («Aoz dous diaz»), não 10/08. O pai é José «Pa[c]he[…]» (talvez Pacheco), não José Rodrigues; o apelido não se fixa no corpo nem na margem. A mãe, Maria [Martins?], está sob manchas.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
