@@ -615,23 +615,33 @@
     },
     {
       "imagem": "m0035",
+      "lado": "esquerda",
+      "nota": "Dois termos de 18/01/1808, ambos batizados «de minha licença» pelo Reverendo Manuel Martins Vaz, capelão; o segundo por remissão ao primeiro."
+    },
+    {
+      "imagem": "m0035",
       "lado": "direita",
-      "nota": "Cerimónia do primeiro termo celebrada por outro padre com licença; nomes essenciais por conferir."
+      "nota": "Dois termos: Manuel, 20/01/1808, batizado com licença pelo mesmo Reverendo Manuel Martins Vaz, e Margarida, 31/01/1808."
+    },
+    {
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "nota": "Dois termos: 06/02/1808 e 13/02/1808."
     },
     {
       "imagem": "m0036",
       "lado": "direita",
-      "nota": "Datas fora da sequência cronológica conservadas como escritas, sem inferências."
+      "nota": "Dois termos, em sequência: 14/02/1808 e 18/02/1808 («deloito»); a leitura anterior dava 07/02 ao segundo."
     },
     {
       "imagem": "m0037",
       "lado": "esquerda",
-      "nota": "Primeira redação interrompida, sem assinatura; mantém-se pendente sem a fundir com o termo seguinte."
+      "nota": "Primeira redação de 27/02/1808, riscada e interrompida em «neto pa-», sem margem nem assinatura; seguem-se o termo completo de Ana do mesmo dia e o de José, 06/03/1808, cujo fecho está no alto da direita."
     },
     {
       "imagem": "m0037",
       "lado": "direita",
-      "nota": "Topo termina José da esquerda; último termo prossegue na m0038."
+      "nota": "No alto, padrinhos e fecho do termo de José (06/03/1808). Seguem-se Maria, 17/03/1808, e Manuel, 18/03/1808, cujo fim passa para o alto de m0038 esquerda."
     },
     {
       "imagem": "m0038",
@@ -6430,13 +6440,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel, dezoito de janeiro de 1808; Manuel Luís Martins e Joana Nabais como leitura provisória. A zona que sucede ao nome paterno cruza a transição para a naturalidade; não foi possível decidir se contém o complemento Legado da revisão anterior ou se pertence à fórmula de naturalidade.",
-      "duvidas": [
-        "Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos."
-      ],
-      "leitura_anterior": "Manuel, filho/a de Manuel Luís Martins [...] e Joana Nabais. Batismo em 18/01/1808. Conferir nome completo paterno. Avós paternos Francisco Martins Juncal e Maria Martins; maternos Manuel Martins Caçador e Maria Nabais, provisório. Padrinhos Manuel Nunes e Maria José, provisório.",
-      "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 14/12/2026, com a dúvida: Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins Logrado",
+      "mae": "Ana Nabais",
+      "data_batismo": "18/01/1808",
+      "excerto": "«Aos dezoito dias do mez de Janeiro / de mil outo centos e outo annos Ba-/tizou Solemnemente de minha li-/cença o Reverendo Manoel Martins / Vaz natural de Al[…] a Manoel nacido de parto simplez filho le-/gitimo de Manoel Martins L[o]grado / e de Anna Nabais neto paterno / de Francisco Martins Furriel e de / Maria Martins L[…]grada materno / de Manoel Martins Caçador e de Anna / Nabais […]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Batiza, «de minha licença», o Reverendo Manuel Martins Vaz, capelão desta freguesia: o nome dele não é filiação. Era pendente, com os pais lidos Manuel Luís Martins e Joana Nabais. O pai é Manuel Martins Logrado (a segunda letra do apelido parece um e, como no feminino «L[…]grada» da avó paterna; normaliza-se como em S8-B4-m0029-e-03) e a mãe Ana Nabais, com a avó materna do mesmo nome. Padrinhos Manuel Nunes e sua mulher Maria […]. Avós e padrinhos não criam ligações genealógicas. Pendente até 14/12/2026, com a dúvida: Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0035-e-02",
@@ -6444,13 +6460,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Assento por remissão ao mesmo dia, mês e ano de m0035-e-01, 18/01/1808; Alexandre Nunes e Maria Gonçalves. Nova ampliação do nome da criança continua a favorecer Alexandra, mas há tinta sobreposta no início e no segmento central. As variantes anteriores Josefa/Joana ficam no histórico.",
-      "duvidas": [
-        "Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem."
-      ],
-      "leitura_anterior": "Josefa, filho/a de Alexandre Nunes e Maria Gonçalves. No mesmo dia, mês e ano acima, 18/01/1808. Pai desta freguesia; mãe natural de [...]. Avós paternos Manuel João Martins [...] e Maria Gonçalves; maternos Manuel Lopes e Luísa Gonçalves, provisório. Padrinhos Manuel [...] e Maria Martins, provisório.",
-      "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 14/12/2026, com a dúvida: Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "João Martins Lopes",
+      "mae": "Ana Vaz",
+      "data_batismo": "18/01/1808",
+      "data_por_remissao": "S8-B4-m0035-e-01",
+      "excerto": "«Em o mesmo dia mez e anno acima Ba-/tizou Solemnemente de minha licença / o Reverendo Manoel Martins Vaz Ca-/pelam desta freguesia natural de / Aldea […] a Maria nacida de / parto simplez filha legitima de / João Martins Lopes e de Anna Vaz esta / natural da Nave neta paterna de / Manoel Lopes e de Theodora Gonçalves / natural de Aldea do Bispo materna / de Francisco […] e de […] Vaz am-/bos do lugar da Nave […]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Batiza, «de minha licença», o Reverendo Manuel Martins Vaz, capelão desta freguesia: o nome dele não é filiação. Era pendente, com os pais lidos Alexandre Nunes e Maria Gonçalves e a criança entre Alexandra, Josefa e Joana. A criança é Maria («nacida», «filha»), e os pais João Martins Lopes e Ana Vaz, esta natural da Nave. A data vem do termo anterior, confirmado (S8-B4-m0035-e-01, 18/01/1808). Padrinhos José, solteiro, filho de Manuel Lopes e de Teodora Gonçalves, e Maria Martins, mulher de Domingos Dias. A margem está em parte sob a encadernação. Avós e padrinhos não criam ligações genealógicas. Pendente até 14/12/2026, com a dúvida: Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0035-d-01",
@@ -6458,19 +6481,13 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "José Martins",
-      "mae": "Isabel de Jesus",
-      "data_batismo": "20/01/1808",
-      "leitura_anterior": "Manuel, filho/a de José Martins e Isabel de Jesus. Batismo em 20/01/1808. Conferir nome materno e redação da cerimónia, celebrada com licença por Manuel Martins. Avós paternos Gabriel Martins e Luísa Martins; maternos Manuel Gonçalves e Catarina Nunes, provisório. Padrinhos Manuel Gonçalves Luís e Maria Antunes, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Martins; mãe Isabel de Jesus; batismo 20/01/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Batiza, «de minha licença», o Reverendo Manuel Martins Vaz, capelão desta freguesia: o nome dele não é filiação. Manuel (margem «M.el de José M.iz e de Luiza Nunes he de p.to Simples»). «Aos vinte dias do mez de Janeiro / de mil outo centos e outo annos Ba-/tizou de minha licença Solemnemen-/te o Reverendo Manoel Martins / Vaz […] a Manoel nacido de parto Simplez / filho legitimo de José Martins na-/tural de Aldea Velha e de Lu[iz]a [de?] / Je[z]us? desta freguezia neto paterno / de Francisco Martins e de […] Martins / ambos de Aldea Velha materno de / Manoel Gonçalves e de Luiza Nunes […]». A criança, o pai José Martins e a data confirmam-se; a mãe não é Isabel de Jesus, como dizia a leitura confirmada anterior, porque o nome próprio é Luísa (o i com ponto antes do z). Padrinhos Manuel Gonçalves […] e sua mulher Isabel […]. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Manuel, filho de José Martins e Isabel de Jesus, 20/01/1808.",
+      "leitura_anterior": "Publicado até 14/12/2026 como Manuel, filho de José Martins e Isabel de Jesus, 20/01/1808.",
+      "duvidas": [
+        "Apelido da mãe: no corpo «Lu[iz]a [de?] / Je[z]us?», com o z deste cura parecido com um l; na margem «Luiza Nunes», que é também o nome da avó materna. Não se decide."
+      ],
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0035-d-02",
@@ -6479,18 +6496,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Maria, filha de Manuel Dias e Maria Martins Rabelo, 31/01/1808.",
       "duvidas": [],
       "crianca": {
-        "nome": "Maria",
+        "nome": "Margarida",
         "sexo": "F"
       },
-      "pai": "Manuel Dias",
-      "mae": "Maria Martins Rabelo",
+      "pai": "Manuel Nunes",
+      "mae": "Ana Martins Robala",
       "data_batismo": "31/01/1808",
-      "leitura_anterior": "Maria, filho/a de Manuel Dias e Maria Martins Rabelo. Batismo em 31/01/1808. Avós paternos Gabriel Dias e Maria [...]; maternos Manuel Gonçalves e Antónia Martins, provisório. Padrinhos José Gonçalves [...] e Maria Martins Dias, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Dias; mãe Maria Martins Rabelo; batismo 31/01/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos trinta e hum dia do mez de Janeiro / de mil outo Centos e outo annos Ba-/tizei Solemnemente a Margarida / nacida de parto simplez filha legiti-/ma de Manoel Nunes e de Anna / Martins Rob[o]la neta paterna de / Gabriel Nunes e de Anna Lourença / materna de Antonio Martins Fu-/rriel e de Luiza Rob[…]ala […]»; margem «Marga-/rida de M.el Nunes e de Anna M.iz R[o]bala he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Só a data se mantém: a criança é Margarida, não Maria, e os pais Manuel Nunes e Ana Martins Robala, não Manuel Dias e Maria Martins Rabelo. O apelido da mãe lê-se melhor na margem («R[o]bala»); no corpo a vogal do meio parece um o. Robala é forma corrente nos livros S8, e Luísa Robala aparece no B3; não há fusão. Padrinhos José Gonçalves Abrantes? e sua mulher Maria Martins. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Maria, filha de Manuel Dias e Maria Martins Rabelo, 31/01/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0036-e-01",
@@ -6499,6 +6516,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Manuel, filho de Domingos Correia e Quitéria Martins, 06/02/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
@@ -6507,10 +6525,9 @@
       "pai": "Domingos Correia",
       "mae": "Quitéria Martins",
       "data_batismo": "06/02/1808",
-      "leitura_anterior": "Manuel, filho/a de Domingos Correia e Quitéria Martins. Batismo em 06/02/1808. Avós paternos Manuel Correia e Maria Gonçalves Correia; maternos Manuel Martins Juncal e Luísa Martins, provisório. Padrinhos Sebastião [...] e Luísa Gonçalves, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Domingos Correia; mãe Quitéria Martins; batismo 06/02/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Seiz dias do mez de Fevereiro / de mil outo centos e outo annos Ba-/tizei Solemnemente a Manoel / nacido de parto Simplez filho / legitimo de Domingos Correia e de / Quiteria Martins neto paterno / de Manoel Correia e de Maria / Gonçalves Correia materno de / Manoel Martins […] e de Maria Mar-/tins […]»; margem «M.el de D.os Correia e de Quiteria M.iz he de parto Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Os campos essenciais confirmam-se. Padrinhos Sebastião do Amaral e sua mulher Luísa Pereira. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Manuel, filho de Domingos Correia e Quitéria Martins, 06/02/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0036-e-02",
@@ -6519,18 +6536,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Maria, filha de António Lopes Vaz e Maria Legado, 13/02/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "António Lopes Vaz",
-      "mae": "Maria Legado",
+      "pai": "António Nunes",
+      "mae": "Maria Fernandes",
       "data_batismo": "13/02/1808",
-      "leitura_anterior": "Maria, filho/a de António Lopes Vaz e Maria Legado. Batismo em 13/02/1808. Conferir complemento materno. Avós paternos Manuel Vaz e Maria Gonçalves; maternos Domingos Fernandes [...] e Luísa Dias, provisório. Padrinhos Domingos Dias [...] e Maria Gonçalves, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Lopes Vaz; mãe Maria Legado; batismo 13/02/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos treze dias do mez de Fevereiro de / mil outo centos e outo annos Batizei / Solemnemente a Maria nacida de / parto Simplez filha legitima de An-/tonio Nunes e de Maria Fernandes / neta paterna de Manoel Nunes / de […] e de Izabel Vaz materna / de Domingos Fernandes […] e de Lu[…] / Vaz […]»; margem «M.a de Ant.o Nunes e de M.a Frz he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A criança e a data mantêm-se; os pais são António Nunes e Maria Fernandes, no corpo e na margem, não António Lopes Vaz e Maria Legado. Padrinhos Domingos Vaz, lavrador, e sua mulher Maria Martins. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Maria, filha de António Lopes Vaz e Maria Legado, 13/02/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0036-d-01",
@@ -6539,18 +6556,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Domingos, filho de António Viegas e Maria Viegas, 14/02/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "Domingos",
         "sexo": "M"
       },
       "pai": "António Viegas",
-      "mae": "Maria Viegas",
+      "mae": "Ângela Nunes",
       "data_batismo": "14/02/1808",
-      "leitura_anterior": "Domingos, filho/a de António Viegas e Maria Viegas. Batismo em 14/02/1808. Pai natural de Souto da Casa; mãe desta freguesia. Avós paternos João Gonçalves e Teresa Nunes; maternos Domingos Dias e Isabel Mendes, provisório. Padrinhos Domingos Bernardo e Luísa Antunes, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai António Viegas; mãe Maria Viegas; batismo 14/02/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos quatorze dias do mez de / Fevereiro de mil outo centos e / outo Batizei Solemnemente / a Domingos nacido de parto Sim-/plez filho legitimo de Antonio / Viegas natural de […] / e de Angela Nunes desta fregue-/zia neto paterno de João Viegas e / de Maria […] naturaes da […] / materno de Domingos […] e de / Maria Mendes naturaes desta / freguezia […]»; margem «Domingos de Ant.o Viegas e de Angela Nunes he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A criança, o pai e a data mantêm-se; a mãe é Ângela Nunes, no corpo e na margem, não Maria Viegas. Padrinhos Domingos […] e sua mulher Luísa Antunes. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Domingos, filho de António Viegas e Maria Viegas, 14/02/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0036-d-02",
@@ -6559,18 +6576,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como José, filho de António Rodrigues e Isabel Antunes, 07/02/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
         "sexo": "M"
       },
-      "pai": "António Rodrigues",
-      "mae": "Isabel Antunes",
-      "data_batismo": "07/02/1808",
-      "leitura_anterior": "José, filho/a de António Rodrigues e Isabel Antunes. Batismo em 07/02/1808. Avós paternos José Rodrigues e Maria Nunes; maternos José Rodrigues e Luísa Martins [...], provisório. Padrinhos Luísa Nabais e José António [...], provisório. Data anterior à do termo precedente conservada.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai António Rodrigues; mãe Isabel Antunes; batismo 07/02/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Pedro Antunes",
+      "mae": "Quitéria Rodrigues",
+      "data_batismo": "18/02/1808",
+      "excerto": "«Aos deloito dias do mez de Fevereiro / de mil outo centos e outo annos Ba-/tizei Solemnemente a José nacido / de parto Simplez filho legitimo de / Pedro Antunes e de Quiteria / Rodrigues neto paterno de Manoel / Antunes e de Maria Nunes e / materno de José Rodrigues e / de Luiza Martins Oliveira […]»; margem «José de P.o Ant.z e de Quiteria Roiz he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A criança mantém-se; os pais são Pedro Antunes e Quitéria Rodrigues, não António Rodrigues e Isabel Antunes, e o dia é «deloito» (18, com o z deste cura), não 7. Com isso as datas da página ficam em sequência. Padrinhos Luísa Martins Oliveira e seu filho José […]. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: José, filho de António Rodrigues e Isabel Antunes, 07/02/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0037-e-01",
@@ -6579,12 +6596,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Ana, vinte e sete de fevereiro de 1808; abertura interrompida com filha ilegítima e nome materno, antes lido Catarina Carvalho, sob traços e borrão. A redação termina sem fecho nem assinatura próprios. Conferido o termo autónomo seguinte de Ana, sem o usar para preencher este fragmento.",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Primeira redação, riscada com traços verticais e interrompida, sem margem nem assinatura: «Aos vinte sete dias do mez de / Fevereiro de mil outo centos e / outo annos Batizei Solemne-/mente a Anna nacida de parto / Simplez filho ligitimo de Ma-/noel Joam […] / neto pa-». Não se lê aqui a «filha de Catarina Carvalho, solteira» da leitura anterior. O termo completo que se segue (S8-B4-m0037-e-02) é da mesma Ana e do mesmo dia, mas com o pai escrito «Manoel José»; não se funde. Avós e padrinhos não criam ligações genealógicas. Pendente até 14/12/2026, com a dúvida: Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte.",
+      "leitura_anterior": "Pendente até 14/12/2026, com a dúvida: Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte.",
       "duvidas": [
-        "Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte."
+        "Redação riscada e interrompida, sem mãe: parece a primeira tentativa do termo seguinte, não um assento autónomo; não se confirma nem se funde."
       ],
-      "leitura_anterior": "Ana, filho/a de [não indicado na redação interrompida] e Catarina Carvalho. Redação interrompida, marcada com sinal na margem, de 27/02/1808: começa Ana, filha de Catarina Carvalho, solteira. Não há assinatura própria; não integrar nem presumir identidade com o termo seguinte.",
-      "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte."
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0037-e-02",
@@ -6593,6 +6610,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Ana, filha de Manuel José e Maria Martins, 27/02/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "Ana",
@@ -6601,10 +6619,9 @@
       "pai": "Manuel José",
       "mae": "Maria Martins",
       "data_batismo": "27/02/1808",
-      "leitura_anterior": "Ana, filho/a de Manuel José e Maria Martins. Batismo em 27/02/1808. Avós paternos Manuel João e Isabel Antunes; maternos José Carvalho e Ana Luísa, provisório. Padrinhos Manuel João e Maria de Oliveira, provisório. Não fundir com a redação interrompida anterior.",
-      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel José; mãe Maria Martins; batismo 27/02/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte sete dias do mez de / Fevereiro de mil outo centos e outo / Batizei Solemnemente a Anna / nacida de parto Simplez filha / ligitima de Manoel Jo[z]é e / de Maria Martins neta paterna / de Manoel Joam natural dos Co-/[…] e de Maria Martins […] ma-/terna de José Carvalho e de Anna / de Oliveira […]»; margem «Anna de M.el Jo[z]é e de M.a M.iz he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Os campos essenciais confirmam-se. O nome do pai escreve-se «Jo[z]é», com o z deste cura parecido com um l, no corpo e na margem, e distingue-se do «Joam» do avô paterno na linha seguinte. A redação riscada anterior (S8-B4-m0037-e-01) começava «Ma-/noel Joam»; prevalece o termo completo. Padrinhos Manuel João e sua mulher Luísa de Oliveira. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Ana, filha de Manuel José e Maria Martins, 27/02/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0037-e-03",
@@ -6613,18 +6630,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como José, filho de Manuel Martins Juncal e Maria Nunes, 06/03/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
         "sexo": "M"
       },
-      "pai": "Manuel Martins Juncal",
+      "pai": "Manuel Martins Furriel",
       "mae": "Maria Nunes",
       "data_batismo": "06/03/1808",
-      "leitura_anterior": "José, filho/a de Manuel Martins Juncal e Maria Nunes. Batismo em 06/03/1808. Continua no topo da direita. Avós paternos António Martins Juncal e Luísa Nabais; maternos António Martins Juncal e Isabel Nunes, provisório. Padrinhos Domingos Martins Juncal e Maria Martins, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Martins Juncal; mãe Maria Nunes; batismo 06/03/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Seiz dias do mez de Março de / mil outo centos e outo annos Batizei / Solemnemente a José nacido de parto / Simplez filho legitimo de Manoel / Martins Furriel e de Maria Nunes / neto paterno de Antonio Martins / Furriel e de Anna Nunes materno / de Manoel Gonçalves e de Izabel / Nunes […]»; margem «José de M.el M.iz Fur-/riel e de M.a Nunes he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A criança, a mãe e a data mantêm-se; o apelido do pai é Furriel, não Juncal. Padrinhos Domingos Martins Furriel e sua mulher Maria Martins, no alto de m0037 direita. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: José, filho de Manuel Martins Juncal e Maria Nunes, 06/03/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0037-d-01",
@@ -6633,18 +6650,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 14/12/2026 como Maria, filha de António Martins Fernandes e Rosa Lourença, 07/03/1808.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "António Martins Fernandes",
-      "mae": "Rosa Lourença",
-      "data_batismo": "07/03/1808",
-      "leitura_anterior": "Maria, filho/a de António Martins Fernandes e Rosa Lourença. Batismo em 07/03/1808. Avós paternos Manuel Martins Fernandes e Isabel Martins; maternos Francisco Carvalho e Maria Martins, provisório. Padrinhos Manuel Jorge Dias e Luísa Gonçalves, provisório.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Martins Fernandes; mãe Rosa Lourença; batismo 07/03/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "Domingos Martins Furriel",
+      "mae": "Maria Martins",
+      "data_batismo": "17/03/1808",
+      "excerto": "«Aos delasete dias do mez de Março de / mil outo centos e outo annos Batizei / Solemnemente a Maria nacida de / parto Simplez filha legitima de legitimo / matrimonio de entre ambos de Domingos / Martins Furriel e de Maria Martins / neta paterna de Antonio Martins Fu-/rriel e de Anna Nunes materna / de Francisco Carvalho e de Maria / Martins […]»; margem «M.a de D.os M.iz Furriel e de M.a M.iz he de p.to Simples». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Só a criança se mantém: os pais são Domingos Martins Furriel e Maria Martins, não António Martins Fernandes e Rosa Lourença, e o dia é «delasete» (17, com o z deste cura), não 7. São os padrinhos do termo de S8-B4-m0037-e-03, e os avós paternos são os mesmos; não há fusão. Padrinhos Manuel Jorge […] e sua mulher Luísa Martins. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Maria, filha de António Martins Fernandes e Rosa Lourença, 07/03/1808.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0037-d-02",
@@ -6652,19 +6669,13 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Manuel",
-        "sexo": "M"
-      },
-      "pai": "José Martins",
-      "mae": "Francisca Antunes",
-      "data_batismo": "18/04/1808",
-      "leitura_anterior": "Manuel, filho/a de José Martins e Francisca Antunes. Batismo em 18/04/1808. Avós paternos Manuel Luís Cardo e Brízida Martins; maternos António Fernandes e Maria Gonçalves, provisório. Padrinhos António Martins e Maria [...], provisório. Final prossegue no topo da m0038.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Martins; mãe Francisca Antunes; batismo 18/04/1808.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Manuel (margem «M.el de José Marques de Ant.a Roiz he de p.to Simples»). «Aos deloito dias do mez de Março de / mil outo centos e outo annos Batizei / Solemnemente a Manoel nacido / de parto Simplez filho legitimo de / […] dentre ambos / […] e de […] Rodri-/gues […] neto paterno / de José Marques e de Brizida Martins e / materno de Antonio Soarez natural / de Quadrazais e de Maria Rodrigues forão / padrinhos […] dito Antonio Soarez / e sua mulher Maria Rodrigues todos […]». O dia é 18 de março, não de abril, e a filiação não é a da leitura confirmada anterior (José Martins e Francisca Antunes). O fim do termo passa para o alto de m0038 esquerda. Avós e padrinhos não criam ligações genealógicas. Publicado até 14/12/2026 como confirmado: Manuel, filho de José Martins e Francisca Antunes, 18/04/1808.",
+      "leitura_anterior": "Publicado até 14/12/2026 como Manuel, filho de José Martins e Francisca Antunes, 18/04/1808.",
+      "duvidas": [
+        "As linhas dos pais no corpo não se leem («[…] dentre ambos», «[…] e de […] Rodri-/gues»); só a margem dá José Marques e Antónia Rodrigues, e o nome do pai coincidiria com o do avô paterno."
+      ],
+      "nota_revisao": "14/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0038-e-01",
@@ -68629,6 +68640,306 @@
         }
       ],
       "observacoes": "Batismos de setembro de 1807 a janeiro de 1808 (m0032 esquerda, 1 a m0034 direita, 2), da letra do cura que assina «O Cura Alex.e Vaz Roiz». 13 assentos. Corrigidos 4: Ana, filha de José Gonçalves (sem Dias) e Maria Fernandes (não Antunes), 20/09/1807; Francisca (não José), filha de José Rodrigues Penha e Maria Martins (não José Antunes e Maria Nunes), 04/10; João (não Francisco), filho de Manuel Gonçalves e Isabel Lopes (não Manuel Lopes e Isabel Gonçalves), 18/10; Maria, filha de Bernardo (não Manuel) Nunes e Maria Nunes, 25 (não 29) de dezembro. Promovidos 7: Manuel, filho de Domingos Lourenço e Maria Vaz, 26/09; Maurícia, filha de Francisco Barrolo e Isabel Gonçalves, 26/09; Maria, filha de José da Fonseca e Isabel Pereira, 20/10; Luísa, filha de Isabel Nunes, solteira, e de pai incógnito, no mesmo dia; José, filho de Paulo Martins e Maria Martins, 28/10; Luísa (não Manuel), filha de António Martins e Ana Lourença, 13/12; Luísa, filha de José Antunes e Maria Lourença, 01/01/1808 (não 09/01). Despromovidos 2: Clara, 03/11/1807, filha de Isabel Nabais (não Luísa Fernandes), porque o nome do pai está numa linha rasgada; e Hilário (não Helena), 10/01/1808, filho de B[…] Nunes e Isabel Gonçalves, porque o nome próprio do pai não se decide entre Brás e Bernardo."
+    },
+    {
+      "data": "2026-12-14",
+      "imagens": [
+        "m0035",
+        "m0036",
+        "m0037"
+      ],
+      "metodo": "Revisão integral dos batismos de 1808 (m0035–m0037): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 2, corrigidos 6, despromovidos 2, reconfirmados 2, pendentes revistos 1, acrescentados 0.",
+      "assentos_revistos": [
+        "S8-B4-m0035-e-01",
+        "S8-B4-m0035-e-02",
+        "S8-B4-m0035-d-01",
+        "S8-B4-m0035-d-02",
+        "S8-B4-m0036-e-01",
+        "S8-B4-m0036-e-02",
+        "S8-B4-m0036-d-01",
+        "S8-B4-m0036-d-02",
+        "S8-B4-m0037-e-01",
+        "S8-B4-m0037-e-02",
+        "S8-B4-m0037-e-03",
+        "S8-B4-m0037-d-01",
+        "S8-B4-m0037-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0035-e-01",
+        "S8-B4-m0035-e-02",
+        "S8-B4-m0035-d-01",
+        "S8-B4-m0035-d-02",
+        "S8-B4-m0036-e-01",
+        "S8-B4-m0036-e-02",
+        "S8-B4-m0036-d-01",
+        "S8-B4-m0036-d-02",
+        "S8-B4-m0037-e-01",
+        "S8-B4-m0037-e-02",
+        "S8-B4-m0037-e-03",
+        "S8-B4-m0037-d-01",
+        "S8-B4-m0037-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0035-e-01",
+        "S8-B4-m0035-e-02"
+      ],
+      "corrigidos": [
+        "S8-B4-m0035-d-02",
+        "S8-B4-m0036-e-02",
+        "S8-B4-m0036-d-01",
+        "S8-B4-m0036-d-02",
+        "S8-B4-m0037-e-03",
+        "S8-B4-m0037-d-01"
+      ],
+      "despromovidos": [
+        "S8-B4-m0035-d-01",
+        "S8-B4-m0037-d-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0035-e-01",
+          "imagem": "m0035",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, dezoito de janeiro de 1808; Manuel Luís Martins e Joana Nabais como leitura provisória. A zona que sucede ao nome paterno cruza a transição para a naturalidade; não foi possível decidir se contém o complemento Legado da revisão anterior ou se pertence à fórmula de naturalidade.",
+          "duvidas": [
+            "Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos."
+          ],
+          "leitura_anterior": "Manuel, filho/a de Manuel Luís Martins [...] e Joana Nabais. Batismo em 18/01/1808. Conferir nome completo paterno. Avós paternos Francisco Martins Juncal e Maria Martins; maternos Manuel Martins Caçador e Maria Nabais, provisório. Padrinhos Manuel Nunes e Maria José, provisório.",
+          "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Extensão do nome paterno e separação da naturalidade ainda por resolver; não anexar Legado por analogia com outros termos."
+        },
+        {
+          "id": "S8-B4-m0035-e-02",
+          "imagem": "m0035",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Assento por remissão ao mesmo dia, mês e ano de m0035-e-01, 18/01/1808; Alexandre Nunes e Maria Gonçalves. Nova ampliação do nome da criança continua a favorecer Alexandra, mas há tinta sobreposta no início e no segmento central. As variantes anteriores Josefa/Joana ficam no histórico.",
+          "duvidas": [
+            "Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem."
+          ],
+          "leitura_anterior": "Josefa, filho/a de Alexandre Nunes e Maria Gonçalves. No mesmo dia, mês e ano acima, 18/01/1808. Pai desta freguesia; mãe natural de [...]. Avós paternos Manuel João Martins [...] e Maria Gonçalves; maternos Manuel Lopes e Luísa Gonçalves, provisório. Padrinhos Manuel [...] e Maria Martins, provisório.",
+          "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Nome da criança ainda sem traçado independente suficientemente seguro; não o escolher por semelhança com o nome do pai ou só pela margem."
+        },
+        {
+          "id": "S8-B4-m0035-d-01",
+          "imagem": "m0035",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Martins",
+          "mae": "Isabel de Jesus",
+          "data_batismo": "20/01/1808",
+          "leitura_anterior": "Manuel, filho/a de José Martins e Isabel de Jesus. Batismo em 20/01/1808. Conferir nome materno e redação da cerimónia, celebrada com licença por Manuel Martins. Avós paternos Gabriel Martins e Luísa Martins; maternos Manuel Gonçalves e Catarina Nunes, provisório. Padrinhos Manuel Gonçalves Luís e Maria Antunes, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Martins; mãe Isabel de Jesus; batismo 20/01/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0035-d-02",
+          "imagem": "m0035",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Manuel Dias",
+          "mae": "Maria Martins Rabelo",
+          "data_batismo": "31/01/1808",
+          "leitura_anterior": "Maria, filho/a de Manuel Dias e Maria Martins Rabelo. Batismo em 31/01/1808. Avós paternos Gabriel Dias e Maria [...]; maternos Manuel Gonçalves e Antónia Martins, provisório. Padrinhos José Gonçalves [...] e Maria Martins Dias, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Manuel Dias; mãe Maria Martins Rabelo; batismo 31/01/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0036-e-01",
+          "imagem": "m0036",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Domingos Correia",
+          "mae": "Quitéria Martins",
+          "data_batismo": "06/02/1808",
+          "leitura_anterior": "Manuel, filho/a de Domingos Correia e Quitéria Martins. Batismo em 06/02/1808. Avós paternos Manuel Correia e Maria Gonçalves Correia; maternos Manuel Martins Juncal e Luísa Martins, provisório. Padrinhos Sebastião [...] e Luísa Gonçalves, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Domingos Correia; mãe Quitéria Martins; batismo 06/02/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0036-e-02",
+          "imagem": "m0036",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Lopes Vaz",
+          "mae": "Maria Legado",
+          "data_batismo": "13/02/1808",
+          "leitura_anterior": "Maria, filho/a de António Lopes Vaz e Maria Legado. Batismo em 13/02/1808. Conferir complemento materno. Avós paternos Manuel Vaz e Maria Gonçalves; maternos Domingos Fernandes [...] e Luísa Dias, provisório. Padrinhos Domingos Dias [...] e Maria Gonçalves, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Lopes Vaz; mãe Maria Legado; batismo 13/02/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0036-d-01",
+          "imagem": "m0036",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Domingos",
+            "sexo": "M"
+          },
+          "pai": "António Viegas",
+          "mae": "Maria Viegas",
+          "data_batismo": "14/02/1808",
+          "leitura_anterior": "Domingos, filho/a de António Viegas e Maria Viegas. Batismo em 14/02/1808. Pai natural de Souto da Casa; mãe desta freguesia. Avós paternos João Gonçalves e Teresa Nunes; maternos Domingos Dias e Isabel Mendes, provisório. Padrinhos Domingos Bernardo e Luísa Antunes, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai António Viegas; mãe Maria Viegas; batismo 14/02/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0036-d-02",
+          "imagem": "m0036",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "António Rodrigues",
+          "mae": "Isabel Antunes",
+          "data_batismo": "07/02/1808",
+          "leitura_anterior": "José, filho/a de António Rodrigues e Isabel Antunes. Batismo em 07/02/1808. Avós paternos José Rodrigues e Maria Nunes; maternos José Rodrigues e Luísa Martins [...], provisório. Padrinhos Luísa Nabais e José António [...], provisório. Data anterior à do termo precedente conservada.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai António Rodrigues; mãe Isabel Antunes; batismo 07/02/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0037-e-01",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Ana, vinte e sete de fevereiro de 1808; abertura interrompida com filha ilegítima e nome materno, antes lido Catarina Carvalho, sob traços e borrão. A redação termina sem fecho nem assinatura próprios. Conferido o termo autónomo seguinte de Ana, sem o usar para preencher este fragmento.",
+          "duvidas": [
+            "Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte."
+          ],
+          "leitura_anterior": "Ana, filho/a de [não indicado na redação interrompida] e Catarina Carvalho. Redação interrompida, marcada com sinal na margem, de 27/02/1808: começa Ana, filha de Catarina Carvalho, solteira. Não há assinatura própria; não integrar nem presumir identidade com o termo seguinte.",
+          "nota_revisao": "28/11/2026: nova passagem visual dos casos difíceis, com recortes ampliados e contraste; Redação interrompida e nome materno por fixar; não integrar nem fundir automaticamente com o termo seguinte."
+        },
+        {
+          "id": "S8-B4-m0037-e-02",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Manuel José",
+          "mae": "Maria Martins",
+          "data_batismo": "27/02/1808",
+          "leitura_anterior": "Ana, filho/a de Manuel José e Maria Martins. Batismo em 27/02/1808. Avós paternos Manuel João e Isabel Antunes; maternos José Carvalho e Ana Luísa, provisório. Padrinhos Manuel João e Maria de Oliveira, provisório. Não fundir com a redação interrompida anterior.",
+          "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel José; mãe Maria Martins; batismo 27/02/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0037-e-03",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel Martins Juncal",
+          "mae": "Maria Nunes",
+          "data_batismo": "06/03/1808",
+          "leitura_anterior": "José, filho/a de Manuel Martins Juncal e Maria Nunes. Batismo em 06/03/1808. Continua no topo da direita. Avós paternos António Martins Juncal e Luísa Nabais; maternos António Martins Juncal e Isabel Nunes, provisório. Padrinhos Domingos Martins Juncal e Maria Martins, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Martins Juncal; mãe Maria Nunes; batismo 06/03/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0037-d-01",
+          "imagem": "m0037",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Martins Fernandes",
+          "mae": "Rosa Lourença",
+          "data_batismo": "07/03/1808",
+          "leitura_anterior": "Maria, filho/a de António Martins Fernandes e Rosa Lourença. Batismo em 07/03/1808. Avós paternos Manuel Martins Fernandes e Isabel Martins; maternos Francisco Carvalho e Maria Martins, provisório. Padrinhos Manuel Jorge Dias e Luísa Gonçalves, provisório.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Martins Fernandes; mãe Rosa Lourença; batismo 07/03/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0037-d-02",
+          "imagem": "m0037",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Martins",
+          "mae": "Francisca Antunes",
+          "data_batismo": "18/04/1808",
+          "leitura_anterior": "Manuel, filho/a de José Martins e Francisca Antunes. Batismo em 18/04/1808. Avós paternos Manuel Luís Cardo e Brízida Martins; maternos António Fernandes e Maria Gonçalves, provisório. Padrinhos António Martins e Maria [...], provisório. Final prossegue no topo da m0038.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Martins; mãe Francisca Antunes; batismo 18/04/1808.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "16/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        }
+      ],
+      "observacoes": "Batismos de janeiro a março de 1808 (m0035 esquerda, 1 a m0037 direita, 2), da letra do cura que assina «O Cura Alex.e Vaz Roiz»; os três primeiros celebrados com licença pelo Reverendo Manuel Martins Vaz. 13 assentos. Promovidos 2: Manuel, filho de Manuel Martins Logrado e Ana Nabais, 18/01/1808; e Maria, filha de João Martins Lopes e Ana Vaz, no mesmo dia (não Alexandra, filha de Alexandre Nunes e Maria Gonçalves). Corrigidos 6: Margarida (não Maria), filha de Manuel Nunes e Ana Martins Robala (não Manuel Dias e Maria Martins Rabelo), 31/01; Maria, filha de António Nunes e Maria Fernandes (não António Lopes Vaz e Maria Legado), 13/02; Domingos, filho de António Viegas e Ângela (não Maria Viegas) Nunes, 14/02; José, filho de Pedro Antunes e Quitéria Rodrigues (não António Rodrigues e Isabel Antunes), 18 (não 7) de fevereiro; José, filho de Manuel Martins Furriel (não Juncal) e Maria Nunes, 06/03; Maria, filha de Domingos Martins Furriel e Maria Martins (não António Martins Fernandes e Rosa Lourença), 17 (não 7) de março. Reconfirmados 2: Manuel, filho de Domingos Correia e Quitéria Martins, 06/02; Ana, filha de Manuel José e Maria Martins, 27/02. Despromovidos 2: Manuel, 20/01, filho de José Martins, porque a mãe é Luísa (não Isabel) e o apelido diverge entre corpo e margem; e Manuel, 18 de março (não de abril), porque só a margem dá os pais, José Marques e Antónia Rodrigues. Continua pendente a redação riscada de 27/02."
     }
   ],
   "imagens_duplicadas": [

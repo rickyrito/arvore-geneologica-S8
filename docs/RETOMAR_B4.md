@@ -10,7 +10,7 @@ O B4 tem 1851 entradas: **1226 confirmadas e 625 pendentes**.
 
 **Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Na parte já revista confirmou-se m0016-d-02 (Maria, filha de Isabel Gonçalves, solteira, 17/08/1805, por remissão a m0016-d-01). Nos lotes seguintes a regra aplica-se na leitura.
 
-Retomar em m0035 esquerda, depois do Hilário de 10/01/1808 (m0034-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0038 esquerda, no fim do termo de Manuel de 18/03/1808 (m0037-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -29,6 +29,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1806–1807 | m0026 e – m0028 d | 14 | 1 | 10 (2 reconfirmados) | 0 | 13/1 |
 | 1807 | m0029 e – m0031 d | 13 | 4 | 8 | 0 | 12/1 |
 | 1807–1808 | m0032 e – m0034 d | 13 | 7 | 4 | 2 | 11/2 |
+| 1808 | m0035 e – m0037 d | 13 | 2 | 8 (2 reconfirmados) | 2 | 10/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -331,6 +332,33 @@ São despromovidos 2:
 
 - Clara (m0033-d-03), 03/11/1807, filha de Isabel Nabais (não Luísa Fernandes). O nome do pai está na última linha de m0033 direita, que está rasgada, e a margem só dá «J.e? Ferr.a?». A leitura anterior dava António Gonçalves Ferreira.
 - Hilário (m0034-d-02), 10/01/1808, filho de B[…] Nunes e Isabel Gonçalves. Estava como Helena, filha de Brás Gonçalves e Maria Gonçalves. As fórmulas do termo são masculinas. Fica pendente porque o nome próprio do pai, partido entre duas linhas e sob a margem, pode ser Brás ou Bernardo.
+
+### 1808 (m0035–m0037)
+
+13 assentos, de janeiro a março de 1808, de m0035 esquerda, 1 a m0037 direita, 2. Revistos em 14/12/2026, todos da letra do cura que assina «O Cura Alex.e Vaz Roiz». Os três primeiros (m0035-e-01, m0035-e-02 e m0035-d-01) foram batizados «de minha licença» pelo reverendo Manuel Martins Vaz, capelão. O z deste cura parece um l: «deloito» é dezoito, «delasete» é dezassete e «Jo[z]é» é José. Os totais do B4 não mudam, porque dois promovidos compensam dois despromovidos.
+
+São promovidos 2:
+
+- Manuel (m0035-e-01), filho de Manuel Martins Logrado e Ana Nabais, 18/01/1808. Estava pendente, com os pais lidos Manuel Luís Martins e Joana Nabais.
+- Maria (m0035-e-02), filha de João Martins Lopes e Ana Vaz, esta natural da Nave, no mesmo dia, por remissão. Estava pendente como Alexandra (ou Josefa, ou Joana), filha de Alexandre Nunes e Maria Gonçalves.
+
+São corrigidos 6:
+
+- Margarida (m0035-d-02), filha de Manuel Nunes e Ana Martins Robala, 31/01/1808. Estava como Maria, filha de Manuel Dias e Maria Martins Rabelo. O apelido da mãe lê-se melhor na margem; Robala é forma corrente nos livros S8.
+- Maria (m0036-e-02), filha de António Nunes e Maria Fernandes, 13/02/1808. Estava como filha de António Lopes Vaz e Maria Legado.
+- Domingos (m0036-d-01), filho de António Viegas e Ângela Nunes, 14/02/1808. A mãe estava como Maria Viegas.
+- José (m0036-d-02), filho de Pedro Antunes e Quitéria Rodrigues, 18/02/1808 («deloito»). Estava como filho de António Rodrigues e Isabel Antunes, de 07/02; com a data certa, a página fica em sequência.
+- José (m0037-e-03), filho de Manuel Martins Furriel e Maria Nunes, 06/03/1808. O apelido do pai estava como Juncal.
+- Maria (m0037-d-01), filha de Domingos Martins Furriel e Maria Martins, 17/03/1808 («delasete»). Estava como filha de António Martins Fernandes e Rosa Lourença, de 07/03. Os pais são os padrinhos de m0037-e-03, e os avós paternos os mesmos; as pessoas não se fundem.
+
+São reconfirmados 2: Manuel (m0036-e-01), filho de Domingos Correia e Quitéria Martins, 06/02/1808; e Ana (m0037-e-02), filha de Manuel José e Maria Martins, 27/02/1808. Neste último, o pai escreve-se «Jo[z]é» no corpo e na margem e distingue-se do «Joam» do avô paterno.
+
+São despromovidos 2:
+
+- Manuel (m0035-d-01), 20/01/1808, filho de José Martins. A mãe é Luísa, não Isabel de Jesus. O apelido diverge: no corpo lê-se «Lu[iz]a [de?] / Je[z]us?», na margem «Luiza Nunes», que é também o nome da avó materna.
+- Manuel (m0037-d-02), 18/03/1808. Estava como filho de José Martins e Francisca Antunes, de 18/04. As linhas dos pais no corpo não se leem; só a margem dá José Marques e Antónia Rodrigues. Os avós são José Marques e Brízida Martins (paternos) e António Soares, de Quadrazais, e Maria Rodrigues (maternos). O fim do termo passa para m0038.
+
+Continua pendente m0037-e-01, uma primeira redação de 27/02/1808, riscada e interrompida em «neto pa-». Começa «filho ligitimo de Ma-/noel Joam […]» e não traz a «filha de Catarina Carvalho, solteira» da leitura anterior. Não se funde com o termo completo seguinte.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
