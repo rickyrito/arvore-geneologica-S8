@@ -14,10 +14,11 @@ A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliad
 - **Lote 2 (m0017–m0028, 14/12/2026):** n.os 20 a 32 de 1860, de 04/08 a 29/12, e o fecho do caderno de 1860. São 13 óbitos, todos confirmados.
 - **Lote 3 (m0029–m0040, 14/12/2026):** encerramento e capas entre 1860 e 1861, abertura de 1861 e n.os 1 a 10 de 1861, de 10/01 a 19/02. São 10 óbitos, todos confirmados.
 - **Lote 4 (m0041–m0052, 14/12/2026):** n.os 11 a 31 de 1861, de 23/02 a 05/06. São 21 óbitos, todos confirmados.
+- **Lote 5 (m0053–m0064, 14/12/2026):** n.os 32 a 51 de 1861, de 22/06 a 01/11. São 20 óbitos, todos confirmados: a margem repete o n.º 45 e não há n.º 46.
 
-**Resultado até m0052:** 63 entradas, 63 confirmadas e nenhuma pendente. Entram no suplemento 63 pessoas, sem núcleos.
+**Resultado até m0064:** 83 entradas, 83 confirmadas e nenhuma pendente. Entram no suplemento 83 pessoas, sem núcleos.
 
-**Retomar na m0053.** A m0052 acaba com o n.º 31 de 1861 completo; o termo seguinte deve ser o n.º 32 de 1861.
+**Retomar na m0065.** O alto da m0065 é o fim do n.º 51 de 1861, já lido; segue-se o n.º 52 (03/11/1861), uma Isabel de um ano, filha de João Antunes e Maria Gomes.
 
 ## Regras aplicadas
 
@@ -48,7 +49,7 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
   - `m0031` é a contracapa.
 - **Caderno de 1861:** `m0032` é a capa; `m0033` (folha 1) tem a abertura, «Livro dos Obitos desta freguezia do Soito do anno de 1861 / Duplicado», feita «em conformidade com as prescripções do Decreto de 19 d’Agosto de 1859»; `m0034` está em branco; os termos começam na `m0035` (folha 2). Papel pautado, com a mesma mão de Monteiro; aparece a «rua do meio» (n.os 5 e 6).
 - **Assentos:** todos são do presbítero João António Monteiro, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
-- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19 de 1860; n.os 4, 14 e 21 de 1861).
+- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19 de 1860; n.os 4, 14, 21, 35, 38, 43 e o segundo 45 de 1861). Em 1861 a margem repete o n.º 45 (m0061 e m0062) e salta o 46; os dois termos ficam com `numero_original` 45, e a nota do segundo explica a repetição.
 
 ## Leitura
 
@@ -60,7 +61,8 @@ A mão é a do vigário Monteiro, a mesma dos [casamentos 00002](RETOMAR_C00002.
 - o z parece um r: «Luira» é Luísa;
 - o J maiúsculo também pode sair como um T: «Maria do Jesus» é Maria de Jesus, como o «Maria do Jerus» do C00001 m0088 (1846);
 - o C inicial sai muitas vezes como um l: «lara» é casa, «larrilha» é Carrilha, e é assim que se lê a Clara do n.º 26 de 1861;
-- «desazeis» e «de saseis» são dezasseis (casa 16 no n.º 19 de 1861, idade 16 no n.º 31).
+- «desazeis» e «de saseis» são dezasseis (casa 16 no n.º 19 de 1861, idade 16 no n.º 31);
+- o d pode desfazer-se em «ol»: «Talola» é Tolda (n.º 45 de 1861).
 
 Casos deste lote:
 
@@ -86,6 +88,10 @@ Casos de 1861:
 - **n.º 27:** à primeira vista lê-se «Tomador», mas é Ferrador, com o F em forma de T. O José Martins Ferrador, lavrador, casado com Maria Pereira, filho de José Martins Ferrador, é o noivo de 1826 do C00001 m0019-e-03; aí a mãe é Isabel Gonçalves e aqui Isabel Martins, e fica na nota. Como o pai tem o mesmo nome, Ferrador é apelido de família e fica no nome.
 - **n.º 29:** Maria Nunes de Marcos, casada com Lourenço Gomes, é homónima da falecida do n.º 5 de 1860.
 - **n.º 31:** João, de 16 anos, só recebeu a extrema-unção «por ser demente».
+- **Alcunhas de família no nome:** quando o pai tem a mesma alcunha e o S8 já a conhece como apelido, ela fica no nome. É o caso de José Nunes Foiqueiro (n.º 34, «Toigeiro», normalizado como a família Nunes Foiqueiro), Manuel Nunes do Gabriel (n.º 42), Domingos Martins Gonçalo (n.º 43), Felícia Luís Tolda (n.º 45, casada em 1843 no C00001 m0067) e Isabel Martins Furriel (o segundo n.º 45). Os ofícios (almocreve, alfaiate, tecedeira) continuam na nota.
+- **n.os 32 e 33:** na casa 115 morrem Maria do Ferrador, tecedeira, e, dois dias depois, a filha Isabel Nunes, de 23 anos. O nome da mãe é só «Maria do Ferrador», como o da avó; o pai da Maria é «Bernardo Nunes Luís» no n.º 32 e «Luís Nunes» no n.º 33.
+- **n.º 35:** Maria Martins, de 93 anos, viúva de José Rodrigues, tem os nomes dos pais da Francisca Rodrigues do n.º 22.
+- **n.º 37:** Leonardo Gonçalves Lucas, de 84 anos, viúvo de Bárbara Esteves, casada com ele em 1829 (C00001 m0030).
 
 ## Verificação
 
@@ -95,4 +101,4 @@ Casos de 1861:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10 e no lote 4 mais 21, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). No lote 4 volta a dar só o erro de reciprocidade («FALHOU 1»).
+No lote 1 entraram 19 pessoas novas, no lote 2 mais 13, no lote 3 mais 10 no lote 4 mais 21 e no lote 5 mais 20, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes). Nos lotes 4 e 5 dá só o erro de reciprocidade («FALHOU 1»).
