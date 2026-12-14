@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00002/registo.json",
-  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00002 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00002_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura em curso desde o termo de abertura (m0003, Villa Boa, 1.º de janeiro de 1860, rubricas «Galliano»). O caderno de 1860 (m0003 a m0027) tem termo de abertura, visto do arcipreste (24/04/1861), cópia da sentença do vigário-geral e cumpra-se do arcipreste. Os termos são do presbítero João António Monteiro, em fórmula fixa: na margem «N.º / Dia / Mez / Anno»; no corpo a hora, a casa e a rua (primeira, segunda ou terceira), o nome do falecido seguido do ofício, a idade, o estado, a filiação e os avós, o testamento, os filhos, os sacramentos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem; o número original vem da margem, que às vezes está na imagem seguinte. Nesta letra o «Esc» inicial sai como um «Cl» («Clodeiro» = Escudeiro) e o «F» maiúsculo como um «T»; o c parece um e, o «ei» um u e o z um r («teeduira» = tecedeira, «Rorária» = Rosária). Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Luiza→Luísa, Lianor→Leonor, Himidio→Emídio, Roballo→Robalo); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, avós, idade, casa e filhos ficam no excerto e na nota. O ofício escrito a seguir ao nome e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00002 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00002_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura em curso desde o termo de abertura (m0003, Villa Boa, 1.º de janeiro de 1860, rubricas «Galliano»). Cada ano lido até agora é um caderno próprio, com capa, termo de abertura do arcipreste e numeração dos termos a recomeçar no n.º 1: o de 1860 vai de m0001 a m0031 (abertura em m0003, visto do arcipreste de 24/04/1861, cópia da sentença do vigário-geral e cumpra-se em m0026–m0027, encerramento em m0030) e o de 1861, «Duplicado», começa na capa m0032 (abertura em m0033, Decreto de 19 de agosto de 1859). Os termos são do presbítero João António Monteiro, em fórmula fixa: na margem «N.º / Dia / Mez / Anno»; no corpo a hora, a casa e a rua (primeira, segunda ou terceira), o nome do falecido seguido do ofício, a idade, o estado, a filiação e os avós, o testamento, os filhos, os sacramentos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem; o número original vem da margem, que às vezes está na imagem seguinte. Nesta letra o «Esc» inicial sai como um «Cl» («Clodeiro» = Escudeiro) e o «F» maiúsculo como um «T»; o c parece um e, o «ei» um u e o z um r («teeduira» = tecedeira, «Rorária» = Rosária). Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Luiza→Luísa, Lianor→Leonor, Himidio→Emídio, Roballo→Robalo); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, avós, idade, casa e filhos ficam no excerto e na nota. O ofício escrito a seguir ao nome e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
   "revisto_em": "2026-12-14",
   "imagens_examinadas": [
     "m0001",
@@ -31,7 +31,19 @@
     "m0025",
     "m0026",
     "m0027",
-    "m0028"
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032",
+    "m0033",
+    "m0034",
+    "m0035",
+    "m0036",
+    "m0037",
+    "m0038",
+    "m0039",
+    "m0040"
   ],
   "notas_pagina": [
     {
@@ -162,7 +174,7 @@
     {
       "imagem": "m0026",
       "lado": "esquerda",
-      "nota": "Fim do N.º 32. Visto do arcipreste: «Visto. Estão conformes os assentos deste Livro com o Decreto de … d’Agosto de 185?, á excepção de pequenas alterações, que me parece inutil notar; e estão conformes com os do Duplicado. Villa Bôa 24 d’Abril de 1861. Arcip.te, M.el Marques da C.a Galliano». Segue a «Copia da Sentença lavrada pelo Ex.mo Snr. Vigario Geral da Diocese no Duplicado deste Livro: Approvo o visto do M.to R.do Arcipreste. Vai encerrado este livro…», que continua na m0027."
+      "nota": "Fim do N.º 32. Visto do arcipreste: «Visto. Estão conformes os assentos deste Livro com o Decreto de 19 d’Agosto de 1859 (data lida com clareza na abertura de 1861, m0033), á excepção de pequenas alterações, que me parece inutil notar; e estão conformes com os do Duplicado. Villa Bôa 24 d’Abril de 1861. Arcip.te, M.el Marques da C.a Galliano». Segue a «Copia da Sentença lavrada pelo Ex.mo Snr. Vigario Geral da Diocese no Duplicado deste Livro: Approvo o visto do M.to R.do Arcipreste. Vai encerrado este livro…», que continua na m0027."
     },
     {
       "imagem": "m0027",
@@ -173,6 +185,66 @@
       "imagem": "m0028",
       "lado": "esquerda",
       "nota": "Verso da folha 13, em branco."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Folha 14 do caderno de 1860 (rubrica «14 Galliano»), em branco."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Verso da folha 14, com o termo de encerramento do caderno de 1860: «Tem este Livro quatorze meias folhas de papel, que todas ficão por mim numeradas e rubricadas. E para constar fiz este Termo. Villa Bôa 1.º de Jan.ro de 1860», arcipreste Manuel Marques da Cunha Galliano; «Termos e Rubricas» com a importância paga e nova rubrica «Galliano»."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Contracapa do caderno de 1860. Sem assentos."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Capa do caderno de 1861. Sem assentos."
+    },
+    {
+      "imagem": "m0033",
+      "lado": "esquerda",
+      "nota": "Folha 1 do caderno de 1861 (rubrica «1 Galliano»), papel pautado e manchado. Termo de abertura: «Soito / Duplicado 1861 / Livro dos Obitos desta freguezia do Soito do anno de 1861 / Duplicado. Este Livro he destinado para nelle se escreverem os Assentos dos fallecidos da Freg.a do Soito deste Arcipr.to do Sabugal em conformidade com as prescripções do Decreto de 19 d’Agosto de 1859, o qual vai por mim numerado e rubricado com o meu apellido — Galliano — de que uzo, e no fim leva o competente Termo de encerramento. Villa Bôa 1.º? de Jan.ro de 1861», arcipreste Manuel Marques da Cunha Galliano. Sem assentos."
+    },
+    {
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "nota": "Verso da folha 1 de 1861, em branco."
+    },
+    {
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "nota": "Folha 2 de 1861. N.º 1 (10/01/1861) e início do N.º 2 (13/01/1861). A numeração recomeça em cada ano; a mão continua a ser a do presbítero João António Monteiro."
+    },
+    {
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 2, N.º 3 (13/01/1861) e início do N.º 4 (18/01/1861), cujo número está na margem da m0037."
+    },
+    {
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "nota": "Folha 3 de 1861. Fim do N.º 4, N.º 5 (18/01/1861) e início do N.º 6 (09/02/1861)."
+    },
+    {
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 6 e N.º 7 (09/02/1861), que acaba na m0039."
+    },
+    {
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "nota": "Folha 4 de 1861. Fim do N.º 7, N.º 8 (19/02/1861) e início do N.º 9 (19/02/1861)."
+    },
+    {
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 9 e N.º 10 (19/02/1861), cujo fecho acaba na m0041."
     }
   ],
   "assentos": [
@@ -695,7 +767,7 @@
       },
       "data_obito": "27/11/1860",
       "excerto": "Leitura normalizada: óbito 27/11/1860; falecido Manuel; de três anos, filho de António Nunes e de Prudência Dias.",
-      "nota": "N.º 29. Às quatro da tarde, na casa 100? da rua terceira. Avós paternos José Nunes e «Thereza»? Fernandes; maternos Manuel Dias e Luísa Francisca. Parentes citados não criam ligações genealógicas.",
+      "nota": "N.º 29. Às quatro da tarde, na casa 100? da rua terceira. Avós paternos José Nunes e Teresa Fernandes (escrita «Thereza» com clareza no N.º 2 de 1861, a irmã Maria Rosa); maternos Manuel Dias e Luísa Francisca (no N.º 2 de 1861, «Luiza da Guarda»). Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     },
     {
@@ -751,6 +823,186 @@
       "excerto": "Leitura normalizada: óbito 29/12/1860; falecida Maria Lourenço; de 65 anos, casada com Manuel Gomes, filha de Manuel Lourenço e de Bárbara Martins.",
       "nota": "N.º 32, o último de 1860. Às três da tarde, na casa 243 da rua terceira; acaba na m0026. A vogal final do apelido (Lourenço/Lourença) não é segura; o pai é Manuel Lourenço. A seguir ao nome vem o ofício, tecedeira, como nos N.os 10 e 25. Avós ignorados. Sem testamento; deixou cinco filhos; recebeu os sacramentos. Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0035-e-01",
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Lourença",
+        "sexo": "F"
+      },
+      "data_obito": "10/01/1861",
+      "excerto": "Leitura normalizada: óbito 10/01/1861; falecida Maria Lourença; fiandeira, de 75 anos, viúva.",
+      "nota": "N.º 1 de 1861. Às oito da manhã, na casa 253 da rua terceira. O termo não nomeia o marido. Filiação ignorada. Sem testamento e sem filhos; recebeu os sacramentos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0035-e-02",
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Rosa",
+        "sexo": "F"
+      },
+      "data_obito": "13/01/1861",
+      "excerto": "Leitura normalizada: óbito 13/01/1861; falecida Maria Rosa; de um ano, filha legítima de António Nunes e de Prudência Dias.",
+      "nota": "N.º 2 de 1861. Escrito «Maria Roza». Às seis da tarde, na casa 311 da rua terceira; acaba na m0036. Avós paternos José Nunes e Teresa («Thereza») Fernandes; maternos Manuel Dias e Luísa «da Guarda» (no N.º 29 de 1860, do mesmo casal de pais, a avó materna é «Luiza Francisca»). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0036-e-01",
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Martins",
+        "sexo": "M"
+      },
+      "data_obito": "13/01/1861",
+      "excerto": "Leitura normalizada: óbito 13/01/1861; falecido Domingos Martins; pastor, de 67 anos, viúvo de Maria Pires.",
+      "nota": "N.º 3 de 1861. Às duas da noite, na casa 280 da rua terceira. Filiação ignorada. Sem testamento; deixou quatro filhos; só foi confessado e não recebeu os sacramentos por o acharem morto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0036-e-02",
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Vicente",
+        "sexo": "M"
+      },
+      "data_obito": "18/01/1861",
+      "excerto": "Leitura normalizada: óbito 18/01/1861; falecido Vicente; de um ano, filho de Maria Martins.",
+      "nota": "N.º 4 de 1861 (o número está na margem da m0037). Às oito da manhã, na casa 280 da rua terceira, a mesma do N.º 3; começa no fundo da m0036. Mãe «Maria Martins Galheira»? (o último apelido não é seguro). «neto de Pai incognito», e materno de Domingos Martins e Maria Pires: é neto do pastor do N.º 3, morto cinco dias antes na mesma casa. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0037-e-01",
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "18/01/1861",
+      "excerto": "Leitura normalizada: óbito 18/01/1861; falecida Isabel; de quatro meses, filha legítima de José Martins e de Faustina Gonçalves.",
+      "nota": "N.º 5 de 1861. Às seis da manhã, na casa 199 da «rua do meio». Avós paternos António Martins e Quitéria Garcia; maternos Paulo Gonçalves e Ana Lopes. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0037-e-02",
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Josefa",
+        "sexo": "F"
+      },
+      "data_obito": "09/02/1861",
+      "excerto": "Leitura normalizada: óbito 09/02/1861; falecida Josefa; de 33 anos, casada com Manuel Nunes, filha de Manuel de Carvalho e de Luísa Dias.",
+      "nota": "N.º 6 de 1861. Escrito «Jorefa» (nesta mão o z parece r; o f alto separa Josefa de Teresa). Às sete da noite, na casa 288 da «rua do meio»; acaba na m0038. A seguir ao nome vem o ofício, tecedeira. Avós ignorados. Sem testamento e sem filhos; recebeu os sacramentos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0038-e-01",
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Carvalha",
+        "sexo": "F"
+      },
+      "data_obito": "09/02/1861",
+      "excerto": "Leitura normalizada: óbito 09/02/1861; falecida Maria Carvalha; de 44 anos, casada com Domingos Gonçalves, filha de Manuel Carvalho e de Luísa Martins.",
+      "nota": "N.º 7 de 1861. Às duas da noite, na casa 241 da rua terceira; acaba na m0039. Avós ignorados. Sem testamento e sem filhos; só recebeu a Extrema-Unção, porque não se lhe pôde dar a confissão nem a comunhão por estar demente. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0039-e-01",
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Emídio Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "19/02/1861",
+      "excerto": "Leitura normalizada: óbito 19/02/1861; falecido Emídio Nunes; lavrador, de 56 anos, casado com Maria Luís, filho de Gabriel Nunes e de Isabel Gonçalves.",
+      "nota": "N.º 8 de 1861. Escrito «Himidio». Às nove da manhã, na casa 378 da rua terceira. Avós ignorados. Sem testamento; deixou nove filhos; recebeu os sacramentos. A Rosária do N.º 24 de 1860 é filha de «Himidio Nunes» e Maria Luís, com avós paternos Gabriel Nunes e «Isabel Martins». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0039-e-02",
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antunes",
+        "sexo": "F"
+      },
+      "data_obito": "19/02/1861",
+      "excerto": "Leitura normalizada: óbito 19/02/1861; falecida Maria Antunes; fiandeira, de 45 anos, casada com José Vaz, filha de Manuel Antunes e de Maria Robala.",
+      "nota": "N.º 9 de 1861. Às sete da manhã, na casa 42 da primeira rua; começa no fundo da m0039. Escrito «fiadeira». Avós ignorados. Sem testamento; deixou quatro filhos; recebeu os sacramentos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00002-m0040-e-01",
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "19/02/1861",
+      "excerto": "Leitura normalizada: óbito 19/02/1861; falecido José Lourenço; jornaleiro, de 57 anos, filho de Manuel Lourenço Lagrado e de Bárbara Martins.",
+      "nota": "N.º 10 de 1861. Às oito da noite, na casa 118 da rua primeira; o fecho acaba na m0041. O termo não diz o estado. Avós ignorados. Sem testamento; deixou seis filhos; recebeu os sacramentos. A Maria Lourenço do N.º 32 de 1860 é filha de Manuel Lourenço e de Bárbara Martins. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "14/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     }
   ],
   "revisoes": [
@@ -758,7 +1010,7 @@
       "data": "2026-12-14",
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 32, pendentes 0."
+      "observacoes": "Confirmados 42, pendentes 0."
     }
   ]
 }

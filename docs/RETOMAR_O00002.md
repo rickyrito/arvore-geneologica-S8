@@ -12,10 +12,11 @@ A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliad
 
 - **Lote 1 (m0001–m0016, 14/12/2026):** n.os 1 a 19 de 1860, de 08/01 a 23/07. São 19 óbitos, todos confirmados.
 - **Lote 2 (m0017–m0028, 14/12/2026):** n.os 20 a 32 de 1860, de 04/08 a 29/12, e o fecho do caderno de 1860. São 13 óbitos, todos confirmados.
+- **Lote 3 (m0029–m0040, 14/12/2026):** encerramento e capas entre 1860 e 1861, abertura de 1861 e n.os 1 a 10 de 1861, de 10/01 a 19/02. São 10 óbitos, todos confirmados.
 
-**Resultado até m0028:** 32 entradas, 32 confirmadas e nenhuma pendente. Entram no suplemento 32 pessoas, sem núcleos.
+**Resultado até m0040:** 42 entradas, 42 confirmadas e nenhuma pendente. Entram no suplemento 42 pessoas, sem núcleos.
 
-**Retomar na m0029.** O caderno de 1860 acabou na m0027 e a m0028 está em branco. Espera-se a abertura de 1861.
+**Retomar na m0041.** O alto da m0041 é o fecho do n.º 10 de 1861, já lido; o termo seguinte é o n.º 11 de 1861.
 
 ## Regras aplicadas
 
@@ -37,10 +38,14 @@ As regras são as do B1 e as da [ARCHITECTURE](ARCHITECTURE.md), §7–8.
   - `m0003` (folha 1) tem o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Boa, 1.º de janeiro de 1860), com o título «1860 / Soito / Falecidos / Despachado»;
   - `m0004` está em branco.
 - **Folhas:** as folhas ímpares têm a rubrica «N Galliano» no canto superior direito (m0005 = folha 2, m0007 = 3, …, m0027 = 13).
+- **Cadernos:** cada ano é um caderno próprio, com capa, termo de abertura do arcipreste e numeração a recomeçar no n.º 1. Os IDs não repetem, porque levam a imagem; o `numero_original` repete-se de ano para ano, e a nota diz «N.º X de 1861».
 - **Fim do caderno de 1860:**
   - `m0026` tem o fim do n.º 32 e o visto do arcipreste (Villa Bôa, 24 de abril de 1861). O visto acha os assentos conformes com o decreto, salvo pequenas alterações, e com o duplicado;
   - segue-se a cópia da sentença do vigário-geral João José Vaz («Approvo o visto … Vai encerrado este livro…», Pinhel, abril de 1861), que acaba na `m0027` com o cumpra-se do arcipreste (Villa Bôa, 1861);
-  - `m0028` está em branco.
+  - `m0028` está em branco e `m0029` é a folha 14, só com a rubrica;
+  - `m0030` (verso da folha 14) tem o termo de encerramento: «Tem este Livro quatorze meias folhas de papel…», Villa Bôa, 1.º de janeiro de 1860;
+  - `m0031` é a contracapa.
+- **Caderno de 1861:** `m0032` é a capa; `m0033` (folha 1) tem a abertura, «Livro dos Obitos desta freguezia do Soito do anno de 1861 / Duplicado», feita «em conformidade com as prescripções do Decreto de 19 d’Agosto de 1859»; `m0034` está em branco; os termos começam na `m0035` (folha 2). Papel pautado, com a mesma mão de Monteiro; aparece a «rua do meio» (n.os 5 e 6).
 - **Assentos:** todos são do presbítero João António Monteiro, em fórmula fixa. Na margem vem «N.º / Dia / Mez / Anno». O corpo dá a hora, a casa com número e a rua (primeira, segunda ou terceira) e depois «falleceu NOME, ofício, de idade de …». Segue-se o estado (filho legítimo de …, casado com …, viúvo que ficou de …), os avós (ou «ignora-se»), o testamento, os filhos e os sacramentos. Fecha com a sepultura no cemitério público, «lavrei este assento em duplicado que assignei. Era ut supra».
 - **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. O número da margem às vezes está na imagem seguinte (n.os 9, 12 e 19).
 
@@ -65,6 +70,14 @@ Casos deste lote:
 - **n.º 24:** escrito «Rorária», normalizado Rosária; o pai é «Himidio» (Emídio) Nunes.
 - **n.º 32:** Maria Lourenço, filha de Manuel Lourenço; a vogal final do apelido não é segura, e fica a forma do pai.
 
+Casos de 1861:
+
+- **n.º 2:** Maria Rosa, irmã do Manuel do n.º 29 de 1860. Escreve com clareza «Thereza Fernandes», a avó paterna, o que fixou a nota de 1860. A avó materna é «Luiza da Guarda», e em 1860 era «Luiza Francisca»; fica nas duas notas.
+- **n.os 3 e 4:** na casa 280 morrem o pastor Domingos Martins (13/01) e, cinco dias depois, o neto Vicente, filho de Maria Martins e de pai incógnito.
+- **n.º 6:** «Jorefa» é Josefa; o f alto separa-a de Teresa.
+- **n.º 8:** Emídio («Himidio») Nunes, lavrador, casado com Maria Luís, é o pai da Rosária do n.º 24 de 1860. A avó paterna é Isabel Gonçalves aqui e Isabel Martins em 1860; fica nas notas.
+- **n.º 10:** José Lourenço, filho de Manuel Lourenço Lagrado e Bárbara Martins, irmão provável da Maria Lourenço do n.º 32 de 1860.
+
 ## Verificação
 
 `node verificar_obi.js O00002 O00002-1860-1863.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -73,4 +86,4 @@ Casos deste lote:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-No lote 1 entraram 19 pessoas novas e no lote 2 mais 13, todas do O00002; as anteriores não mudaram e o número de famílias também não (18 900). O único erro é a reciprocidade 874, que já existia na base `dados.js`.
+No lote 1 entraram 19 pessoas novas, no lote 2 mais 13 e no lote 3 mais 10, todas do O00002; o número de famílias não mudou (18 900). O erro de reciprocidade 874 já existia na base `dados.js`. No lote 3 o verificador dá «FALHOU 2», porque além disso muda de propósito a pessoa do n.º 29 de 1860 (`S8-O00002-m0023-e-01`), só na nota (avó Teresa Fernandes).
