@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1305 confirmadas e 546 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0119 esquerda (o alto acaba m0118-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0122 esquerda (o alto acaba m0121-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -59,6 +59,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1817 e acrescentos | m0110 e – m0112 d | 14 | 3 | 6 (2 reconfirmados) | 0 | 9/5 |
 | 1817 | m0113 e – m0115 d | 14 | 4 | 9 (7 reconfirmados) | 0 | 13/1 |
 | 1817 | m0116 e – m0118 d | 15 | 1 | 14 (5 reconfirmados) | 0 | 15/0 |
+| 1817–1818 | m0119 e – m0121 d | 15 | 0 | 15 (8 reconfirmados) | 0 | 15/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1075,6 +1076,24 @@ São corrigidos 9:
 São reconfirmados 5: José (m0116-e-01), filho de Manuel Garcia e Maria Pires, 03/07/1817; Bernardino (m0117-e-01), filho de José Gonçalves Ambrósio e Maria Martins, 26/09/1817; José Narciso (m0117-e-02), filho de Paulo Nunes e Luísa de Oliveira, 10/10/1817; Manuel (m0117-e-03), filho de Manuel Nunes e Ana Martins, 19/10/1817; Metildes (m0117-d-02), filha de João Nunes e Maria Gonçalves, 26/10/1817.
 
 Ficam por rever mais adiante: m0133-e-02, Bernardo, filho de Francisco Garcia e «Maria Mendes» (ver se é Maria Esteves); m0134-d-01, filho de «André Santos e Maria Jorge» (ver se é André Soares e Maria José).
+
+### 1817–1818 (m0119–m0121)
+
+15 assentos, de dezembro de 1817 a abril de 1818, de m0119 esquerda, 1 a m0121 direita, 3. Revistos em 15/12/2026, da letra do cura Joaquim Afonso. Na margem de m0119 direita, «Fim do anno de 1817»; em m0121 direita, selo da Caixa Pública de 10 réis. O último termo acaba no alto de m0122 esquerda.
+
+São corrigidos 7:
+
+- Narciso (m0119-e-02; «Narlizo»), não Baltasar, filho de Manuel Gonçalves de Antão («de Antam»; não «de Antas») e Isabel Lopes, 28/12/1817 (S8-C2-m0057-e-01).
+- Luísa (m0119-d-02), não Lúcia, filha de Gabriel Antunes e Domingas Martins, 06/01/1818 (S8-C2-m0085-e-02).
+- Maria (m0120-d-01), não «Maria Rita», filha de Matias Dias e Isabel Nunes, 03/02/1818 (S8-C2-m0073-d-02).
+- Anastácia (m0121-e-03), filha de João Luís e Isabel Soares (não Isabel Nunes), 15/03/1818 (S8-C2-m0091-d-02).
+- Baltasar (m0121-d-01), filho de Paulo Robalo e Maria Gonçalves (não Bernardo Robalo e Luísa Gonçalves), 22/03/1818, do terceiro casamento do pai (S8-C2-m0086-d-01).
+- Alexandra (m0121-d-02), não Fernando, filha de Bernardo Gomes e Maria de Jesus, 22/03/1818 (S8-C2-m0088-d-01).
+- Manuel (m0121-d-03), filho de Manuel Martins e Maria Lourença (não Maria Joaquina), 03/04/1818 (S8-C2-m0080-e-01). Acaba no alto de m0122.
+
+São reconfirmados 8: Domingos (m0119-e-01), filho de José Jorge e Isabel Esteves, 21/12/1817; António (m0119-d-01), filho de Pedro Antunes e Quitéria Gomes, 28/12/1817; Domingos (m0120-e-01), filho de Manuel Nunes e Ana Mansa (corpo «Anna Fernandes Mansa»), 16/01/1818, que a margem dá como morto; Bernardo (m0120-e-02), filho de José Garcia e Maria Pereira, 18/01/1818; Isabel (m0120-e-03), filha de Luís Marques e Quitéria Gonçalves, 02/02/1818; Isabel (m0120-d-02), filha de Manuel Nunes Ambrósio e Maria Antunes, 11/02/1818; António (m0121-e-01), filho de António Correia e Ana Afonso, 24/02/1818; Gregório (m0121-e-02), filho de Manuel Lourenço e Bárbara Garcia, 27/02/1818.
+
+Fica por conferir mais adiante: Manuel Nunes × Ana Mansa/Ana Fernandes (filha de Manuel Fernandes Manso e Maria Gedra) em m0148-d-01 («Queimado»), m0178-e-01 («Repartilha») e m0255-d-02.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
