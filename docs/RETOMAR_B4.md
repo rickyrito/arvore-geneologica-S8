@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1263 confirmadas e 588 pendentes**.
+O B4 tem 1851 entradas: **1264 confirmadas e 587 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1263 confirmadas e 588 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0080 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0083 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -46,6 +46,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1813 | m0071 e – m0073 d | 13 | 1 | 9 (2 reconfirmados) | 0 | 10/3 |
 | 1813 | m0074 e – m0076 d | 14 | 4 | 8 | 2 | 12/2 |
 | 1814 | m0077 e – m0079 d | 14 | 4 | 4 | 2 | 8/6 |
+| 1814 | m0080 e – m0082 d | 8 | 2 | 5 (1 reconfirmado) | 1 | 7/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -756,6 +757,28 @@ Continuam pendentes 4, com leitura nova:
 - m0078-d-01: José, filho de Manuel Garcia e Isabel Martins, de 1814, com o dia e o mês sob a tinta transpassada.
 - m0078-d-03: primeira redação, emendada («digo de Maria Nabais») e interrompida em «e materno», dos santos óleos de m0079-e-01; fica pendente para não duplicar a criança.
 - m0079-d-02: cópia tardia, entre os batismos de abril de 1814, do batismo de Luísa, filha de Manuel Jorge e Maria Antónia, de fevereiro de 179[5/6], que é S8-B3-m0081-d-01 (28/02/1796), com os mesmos avós e padrinhos; fica pendente para não duplicar a criança.
+
+### 1814 (m0080–m0082)
+
+8 assentos, de maio a agosto de 1814, de m0080 esquerda, 1 a m0082 direita, 2. Revistos em 15/12/2026, do cura que assina «O Cura Alex.e Vaz Roiz». Com licença do cura batizam Dom Estêvão («Dom Estevam»), natural de Valverde, Reino de Castela, capelão da freguesia (m0080-e-01, m0080-e-02, m0081-e-01), e o padre Manuel Martins Vaz (m0080-d-01). Em m0080 direita há uma nota de visitação de 7 de junho de 1814. Em m0082 esquerda está colada uma certidão em francês, de Ciboure (diocese de Bayonne), cujo verso é m0081 direita. Neste cura também «linlo» = cinco, «delaſeiz» = dezasseis, «Thealora» = Teodora, «gayam» = Gaião.
+
+São corrigidos 4:
+
+- Manuel (m0080-e-01), filho de Manuel Gaião e Maria Robala, 25/05/1814 («Vinte e linlo»). Estava como filho de Manuel Gaspar e Maria Rabelo, de 21/07.
+- João (m0080-d-01), filho de José Pires e Maria Martins, 10/06/1814. Estava como filho de Manuel Martins, o nome do padre que batizou. É o casal de m0071-d-01 e de S8-C2-m0079-d-01.
+- Luísa (m0081-e-02), filha de José Garcia e Maria Pereira, 16/07/1814, de segundo matrimónio de ambos. Estava como Lúcia, filha de José Gonçalves Luís e Maria Luísa Fernandes, de 17/07. É o casal de S8-C2-m0083-d-01.
+- Ana (m0082-d-02), filha de Manuel Martins e Maria Dias, 07/08/1814, de terceiro matrimónio de ambos. Estava como Ana Maria, filha de José Francisco, de 22/08. A margem dá «Jo.e M.z», o avô paterno; fica o corpo, com o casal de S8-C2-m0084-e-01.
+
+É reconfirmado 1: Isabel (m0081-e-01), filha de Manuel Jorge e Maria Antónia, 19/06/1814 («delanove»), batizada por Dom Estêvão.
+
+São promovidos 2:
+
+- Maria (m0080-e-02), filha de Manuel Gonçalves de Antão e Isabel Lopes, 31/05/1814. Estava pendente, como filha de João Gonçalves e Isabel Rodrigues, com o dia por resolver. É o casal de S8-C2-m0057-e-01.
+- Sebastião (m0082-e-01), filho de Matias Dias e Isabel Nunes, batizado em Ciboure a 02/04/1814 (certidão de 07/04/1814). Estava pendente pela grafia francesa do pai («Mathias Dies portugais»); a margem portuguesa dá «Mathias Dias». O nascimento («né hier») fica só na nota. É o casal de S8-C2-m0073-d-02.
+
+É despromovido 1:
+
+- m0082-d-01: Bernardino, filho de Luís José, natural da Castinheira, e de Mariana, natural de Madrid (não Luís José Gonçalves e Maria Nunes Ramos), de agosto de 1814; o apelido da mãe («Albe-ber»?) e o dia («Cutro», quatro?) não se leem com segurança.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
