@@ -194,6 +194,33 @@ class AssentosS8Test(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.ler()
 
+    def test_suprimento_de_batismo_anterior_ao_livro(self):
+        self.assentos[0].update(data_batismo='15/01/1686')
+        with self.assertRaises(ValueError):
+            self.ler()
+        self.assentos[0]['suprimento'] = 'Escrevi este assento por mandado do Provisor.'
+        suplemento, aplicados, _ = s8.construir(self.ler())
+        self.assertEqual(suplemento['p'][0][3], '15/01/1686')
+        ged = s8.gerar_gedcom(suplemento, aplicados)
+        self.assertIn('1 BAPM\n2 DATE 15 JAN 1686', ged)
+        self.assertIn('1 NOTE Suprimento: Escrevi este assento por mandado do Provisor.', ged)
+
+    def test_suprimento_incoerente_rejeitado(self):
+        original = copy.deepcopy(self.assentos[0])
+        casos = [dict(original, suprimento=''), dict(original, suprimento=True),
+                 dict(original, data_batismo='15/01/1706', suprimento='Por mandado do Provisor.'),
+                 dict({k: v for k, v in original.items() if k != 'data_batismo'},
+                      data_santos_oleos='05/01/1692', suprimento='Por mandado do Provisor.')]
+        for caso in casos:
+            with self.subTest(caso=caso):
+                self.assentos[0] = caso
+                with self.assertRaises(ValueError):
+                    self.ler()
+        self.assentos[0] = original
+        self.assentos[1]['suprimento'] = 'Por mandado do Provisor.'
+        with self.assertRaises(ValueError):
+            self.ler()
+
     def test_pai_incognito_so_com_mae(self):
         self.assentos[0].pop('pai')
         self.assentos[0]['pai_incognito'] = True

@@ -172,6 +172,15 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     testemunhas ficam no excerto e na nota, sem pessoas criadas. Os casais do casamento (nubentes e
     pais de cada um, quando ambos nomeados) entram nas coincidências com a base, marcados com `casal`,
     sem fusão. Estes campos não são aceites noutros tipos de assento.
+15. Regra dos suprimentos (15/12/2026). Um batismo lançado tarde num livro, por ordem escrita
+    (por exemplo, «Escrevi este assento por mandado do […] Provisor deste Bispado»), pode ter
+    `data_batismo` anterior ao intervalo do livro, se trouxer `suprimento`: o texto da ordem citado
+    do termo. Nunca pode ser posterior ao fim do livro. Os campos essenciais têm de ser legíveis
+    como em qualquer batismo, e o batismo não pode estar já registado noutro livro: uma cópia
+    tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original.
+    O GEDCOM junta à fonte uma nota «Suprimento: …». O campo só é aceite num batismo com
+    `data_batismo`; vazio, noutro tipo de assento ou só com santos óleos, o termo é recusado.
+    Primeiro caso: S8-B4-m0073-d-02, batismo de 15/01/1786 lançado no B4 por mandado do Provisor.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.

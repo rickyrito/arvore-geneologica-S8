@@ -4,7 +4,7 @@ import argparse
 import json
 import re
 import unicodedata
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -73,6 +73,10 @@ def validar_confirmado(a, livro):
     incognito = a.get('pai_incognito')
     if incognito not in (None, True) or (incognito and (evento != 'batismo' or 'pai' in a)):
         raise ValueError('Pai incógnito só num batismo e sem nome de pai: ' + ident)
+    suprimento = a.get('suprimento')
+    if suprimento is not None and (evento != 'batismo' or not a.get('data_batismo') or
+                                   not isinstance(suprimento, str) or not suprimento.strip()):
+        raise ValueError('Suprimento só num batismo datado e com a ordem citada: ' + ident)
     if evento == 'batismo':
         for valor in (a['crianca']['nome'], a['mae']) + (() if incognito else (a.get('pai'),)):
             nome_legivel(valor)
@@ -113,8 +117,10 @@ def validar_confirmado(a, livro):
             continue  # O nascimento explícito pode ser anterior ao intervalo do livro de batismos.
         if campo == 'data_batismo' and a.get('data_santos_oleos'):
             continue  # Lançado no dia dos santos óleos; o batismo em casa pode ser anterior ao livro.
-        if not (datetime.fromisoformat(livro['data_inicial']).date() <= dia <=
-                datetime.fromisoformat(livro['data_final']).date()):
+        inicio = datetime.fromisoformat(livro['data_inicial']).date()
+        if campo == 'data_batismo' and suprimento:
+            inicio = date.min  # Suprimento: assento lançado tarde, por ordem escrita, de um batismo anterior.
+        if not (inicio <= dia <= datetime.fromisoformat(livro['data_final']).date()):
             raise ValueError('Data fora do livro: ' + ident)
     if a.get('data_obito') and a.get('data_sepultura'):
         if data(a['data_sepultura']) < data(a['data_obito']):
@@ -398,6 +404,8 @@ def gerar_gedcom(suplemento, aplicados):
         nota(1, a['excerto'])
         if a.get('data_nascimento'):
             nota(1, a['evidencia_nascimento'])
+        if a.get('suprimento'):
+            nota(1, 'Suprimento: ' + a['suprimento'])
         if a.get('nota'):
             nota(1, a['nota'])
     return '\n'.join(linhas + ['0 TRLR', ''])
