@@ -4,17 +4,17 @@
 
 Atualizado em 14/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1244 confirmadas e 607 pendentes**.
+O B4 tem 1851 entradas: **1248 confirmadas e 603 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
 **Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Na parte já revista confirmou-se m0016-d-02 (Maria, filha de Isabel Gonçalves, solteira, 17/08/1805, por remissão a m0016-d-01). Nos lotes seguintes a regra aplica-se na leitura.
 
-Retomar em m0059 esquerda, que abre com o fim do termo da Luísa de 21/09/1810 (m0058-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0062 esquerda; o último termo de m0061 direita acaba nessa página. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
-Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»). Escreve o apelido Carrilho «Carvilho» (no feminino «Carvilha»), com o «rr» parecido com «rv»: não é Carvalho (a margem do casamento S8-C2-m0066-d-02, da mesma mão, abrevia «Carr.o»; ver o lote de m0047–m0049). Do mesmo modo escreve Barroso «Barrolo», com o z parecido com um l («trele» = treze, «Jole» = José): ver o lote de m0050–m0052. Pela mesma razão, «dole» é doze, «onle» onze, «dloito» dezoito e «dlanove» dezanove; e escreve Nabais «Mabay» (margem «Na-/bais»; ver o lote de m0053–m0055). O s longo parece um l: «Rola» é Rosa. Depois de José Fernandes, marido de Maria Carrilha, escreve um complemento «Le[…]» (Leão?) que não se fixa e fica de fora (ver o lote de m0056–m0058).
+Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»). Escreve o apelido Carrilho «Carvilho» (no feminino «Carvilha»), com o «rr» parecido com «rv»: não é Carvalho (a margem do casamento S8-C2-m0066-d-02, da mesma mão, abrevia «Carr.o»; ver o lote de m0047–m0049). Do mesmo modo escreve Barroso «Barrolo», com o z parecido com um l («trele» = treze, «Jole» = José): ver o lote de m0050–m0052. Pela mesma razão, «dole» é doze, «onle» onze, «dloito» dezoito e «dlanove» dezanove; e escreve Nabais «Mabay» (margem «Na-/bais»; ver o lote de m0053–m0055). O s longo parece um l: «Rola» é Rosa. Depois de José Fernandes, marido de Maria Carrilha, escreve um complemento «Le[…]» (Leão?) que não se fixa e fica de fora (ver o lote de m0056–m0058). O c e o z parecem l: «Narlilo» é Narciso (ver o lote de m0059–m0061).
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
@@ -37,6 +37,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1809 | m0050 e – m0052 d | 14 | 5 | 8 (1 reconfirmado), mais 2 fora do lote | 1 | 13/1 |
 | 1809–1810 | m0053 e – m0055 d | 13 | 4, mais 1 fora do lote | 9 (2 reconfirmados) | 0 | 13/0 |
 | 1810 | m0056 e – m0058 d | 15 | 3 | 12 (2 reconfirmados), mais 1 fora do lote | 0 | 15/0 |
+| 1810 | m0059 e – m0061 d (m0060 d e m0061 e em branco) | 11 | 4 | 6 (2 reconfirmados) | 0 | 10/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -557,6 +558,32 @@ São promovidos 3:
 - Santos óleos de Ana (m0058-d-02), filha de Domingos Gonçalves Luís e Maria Martins, 19/09/1810 («dilanove»). Estava como António.
 
 Fora do lote corrige-se Luísa (m0044-e-02, 10/11/1808): o pai passa de José Fernandes Luís a José Fernandes.
+
+### 1810 (m0059–m0061)
+
+11 assentos, de setembro a dezembro de 1810, de m0059 esquerda, 1 a m0061 direita, 3. Revistos em 15/12/2026, todos do cura que assina «O Cura Alex.e Vaz Roiz». É o tempo da terceira invasão francesa. Em m0059-d-03 o cura declara, a 16/10/1810, que uma criança foi batizada em Castela, onde os pais estavam retirados por causa dos «inimigos Francezes». Depois do fim do termo de 28/10/1810, m0060 direita e m0061 esquerda ficaram em branco («Branca», «Brancas»). Os três termos de m0061 direita são santos óleos de 26/12/1810 a crianças batizadas antes em casa ou no campo, «por Cautela dos Francezes». No primeiro deles o ano está escrito «Nove», por lapso; pela ordem do livro é 1810.
+
+**Narciso.** Este cura escreve Narciso «Narci[z]o», com o c e o z parecidos com l («Narlilo»). Há dois Narcisos neste lote, m0060-e-01, filho de Paulo Nunes, e m0061-d-01, filho de Gabriel Nunes, ambos com os avós paternos Gabriel Nunes e Ana Lourença; não se identificam as pessoas.
+
+São corrigidos 4:
+
+- Gabriel (m0059-e-02), filho de Domingos Robalo e Maria Gonçalves, 06/10/1810. O pai estava como Domingos Rabelo. O casamento S8-C2-m0035-e-01 (1797) tem os mesmos avós.
+- Manuel (m0059-d-02), filho de Bernardo Nunes Alfaiate e Maria Nunes, 07/10/1810, por remissão. A mãe estava como Isabel Nunes.
+- Narciso (m0060-e-01), filho de Paulo Nunes e Luísa de Oliveira, 10/10/1810. Estava como Manuel, filho de Maria Gonçalves Pereira. O casamento S8-C2-m0074-e-01 (1809) tem os mesmos avós; a margem parece escrever «Iza-/bel», e prevalece o corpo.
+- Manuel (m0060-e-03), filho de José Nunes e Maria Nunes, 28/10/1810. Estava como Maria.
+
+São reconfirmados 2: Domingos (m0059-e-01), filho de Manuel Nunes e Maria Ramos, 21/09/1810, por remissão ao termo da Luísa (m0058-d-03); e Miguel (m0059-d-01), filho de Domingos Garcia e Maria Gonçalves, 07/10/1810.
+
+São promovidos 4, todos de santos óleos:
+
+- Manuel (m0060-e-02), filho de José Robalo e Isabel Dias, 19/10/1810 («dlanove»). Estava como filho de José Rabelo e Isabel Lourença. A margem diz «Izabel Lourença», mas o corpo e o casamento S8-C2-m0075-e-02 (20/01/1810) dão Isabel Dias, filha de Manuel Dias e Maria Lourença.
+- Narciso (m0061-d-01), filho de Gabriel Nunes e Isabel Martins, 26/12/1810, com o ano escrito «Nove». Estava como Basílio. O casamento S8-C2-m0037-e-01 (1797) tem os mesmos avós.
+- Maria (m0061-d-02), filha de Luís Carrilho («Carvilho») e Maria Nunes, 26/12/1810, por remissão; foi batizada no campo. Estava como filha de Luís Carrito e Lúcia Nunes. O casamento S8-C2-m0071-e-01 (1809) tem os mesmos avós.
+- Maria (m0061-d-03), filha de Manuel Jorge e Luísa Martins, 26/12/1810, por remissão. A mãe estava como Isabel Martins; o complemento do pai («de […]») fica de fora, como em m0046-e-01.
+
+Fica pendente a declaração de m0059-d-03: Maria, filha de Manuel Martins do Logrado e Ana Nabais, batizada em «Val[…]», no Reino de Castela, sem o dia do batismo. A leitura anterior (Legado, Joana Martins Nabais, padres missionários, Sabugal) não se encontra na página.
+
+A verificar adiante: os pais lidos «Rabelo» em m0090-d-01, m0103-e-02 e m0138-d-03 podem ser Robalo, como em m0059-e-02 e m0060-e-02. O pai lido Luís Carrito ou Luís Carvalho, casado com Maria Nunes, em m0070-d-03, m0084-e-04, m0108-d-02 e m0123-d-03, pode ser Luís Carrilho, como em m0061-d-02.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
