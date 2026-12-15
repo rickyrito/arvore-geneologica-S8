@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1264 confirmadas e 587 pendentes**.
+O B4 tem 1851 entradas: **1267 confirmadas e 584 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1264 confirmadas e 587 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0083 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0086 esquerda (o alto acaba m0085-d-04). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -47,6 +47,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1813 | m0074 e – m0076 d | 14 | 4 | 8 | 2 | 12/2 |
 | 1814 | m0077 e – m0079 d | 14 | 4 | 4 | 2 | 8/6 |
 | 1814 | m0080 e – m0082 d | 8 | 2 | 5 (1 reconfirmado) | 1 | 7/1 |
+| 1814 | m0083 e – m0085 d | 18 | 4 | 13 (3 reconfirmados) | 1 | 17/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -779,6 +780,36 @@ São promovidos 2:
 É despromovido 1:
 
 - m0082-d-01: Bernardino, filho de Luís José, natural da Castinheira, e de Mariana, natural de Madrid (não Luís José Gonçalves e Maria Nunes Ramos), de agosto de 1814; o apelido da mãe («Albe-ber»?) e o dia («Cutro», quatro?) não se leem com segurança.
+
+### 1814 (m0083–m0085)
+
+18 assentos, de agosto a novembro de 1814, de m0083 esquerda, 1 a m0085 direita, 4. Revistos em 15/12/2026. Até m0083 esquerda escreve o cura Alexandre Vaz Rodrigues; m0083-e-02 é de outra letra, assinada por ele, e o batismo foi feito pelo reverendo Francisco Gonçalves Salgado. A partir de m0083 direita escreve e assina o cura Joaquim Afonso («O Cura Joaq.m Affonso»), antes capelão, que faz o c como l: «Gralia» = Garcia, «nalido» = nacido, «Lulas» = Lucas, «Louleiro» = Louceiro. Placa «Tinta transpassada» em m0083 e m0084.
+
+São corrigidos 10:
+
+- Maria (m0083-e-01), filha de Francisco Garcia e Maria Esteves, 14/08/1814. O corpo diz «Maria Mansa ou Esteves»; fica Esteves, como em S8-C2-m0061-e-02. Estava como filha de Maria Rodrigues.
+- Manuel (m0083-d-01), filho de Bernardo Garcia e Bárbara Martins, 22/08/1814. Estava como Francisco Albino, filho de Brízida Martins. É o casal de S8-C2-m0074-d-02.
+- Maria (m0083-d-02), filha de Luís Gonçalves Garrido («Luiz Garrido») e Maria Vaz, 19/09/1814. Estava como Lúcia, filha de Luís Gonçalves. É o casal de S8-C2-m0085-d-01.
+- Maria (m0084-e-02), filha de Luís Marques e Quitéria Gonçalves (corpo e margem), 30/09/1814. Estava como filha de Quitéria Rodrigues. O casamento S8-C2-m0064-e-01 escreve Quitéria «Carvalha», da letra que faz «Carvilho» = Carrilho; aqui o avô lê-se «Carrilho»?.
+- Maria (m0084-e-04), filha de Luís Carrilho e Maria Nunes, 02/10/1814. Estava como Ana, filha de Luís Carvalho. É o casal de S8-C2-m0071-e-01.
+- Manuel (m0084-d-01), filho de Luís Gonçalves Loureiro e Luísa Nunes, 02/10/1814, na forma dos outros termos do casal (corpo «Louleiro», Louceiro?; o C2 m0039-e-02 escreve «Louceiro»).
+- Manuel (m0084-d-02), filho de Bernardo Pereira (não Peixoto) e Isabel Luís, 02/10/1814. É o casal de S8-C2-m0078-e-01.
+- José (m0085-d-01), filho de José Antunes e Maria Robala, 23/10/1814. Estava como filho de Manuel Luís Madeira e Maria Rabelo. É o casal de S8-C2-m0073-e-02.
+- Maria (m0085-d-03), filha de Paulo Gonçalves e Luísa Dias, 09/11/1814 (não de dezembro). É o casal de S8-C2-m0082-e-03.
+- Luís (m0085-d-04), filho de Sebastião Vaz («Vaz Fazendas») e Luísa Rodrigues («Fortuna»), 12/11/1814, de terceiro matrimónio do pai. Estava como Isabel, de 12/12. Acaba no alto de m0086 esquerda.
+
+São reconfirmados 3: Luísa (m0084-e-03), filha «spuria» de Bernardo Gonçalves «Gaiam» e Luísa Dias, solteiros, 30/09/1814 (casaram em 1815, S8-C2-m0090-e-01); Manuel (m0085-e-01), filho de Manuel Manso e Luísa Dias, 17/10/1814; Manuel (m0085-e-03), filho de Domingos Garcia e Maria Dias, 19/10/1814.
+
+São promovidos 4:
+
+- Manuel (m0083-e-02), filho de José Fernandes («Fr.z Ruelo»?, complemento fora) e Bárbara Gonçalves, 25/08/1814, de segundo matrimónio do pai. Estava pendente, como filho de José Gonçalves Luís e Domingas Rodrigues. É o casal de S8-C2-m0084-d-01.
+- Maria (m0083-d-03), santos óleos a 19/09/1814 por remissão para m0083-d-02, filha de Gabriel Antunes e Domingas Martins (S8-C2-m0085-e-02). Estava como filha de Gabriel Nunes.
+- Rita (m0084-e-01), santos óleos a 19/09/1814 por remissão para m0083-d-03, filha de Manuel Nunes e Maria Ramos.
+- Maria (m0085-e-02), santos óleos a 17/10/1814 por remissão para m0085-e-01, filha de António Correia e Ana Afonso.
+
+É despromovido 1:
+
+- m0085-d-02: Joaquim, filho de Domingos Correia e Maria Nunes, de outubro de 1814; o dia está escrito por cima de outra palavra («vinte e nove» sobre «deza…»?), e a data antiga (14/10) não se confirma.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
