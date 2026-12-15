@@ -1041,17 +1041,32 @@
     {
       "imagem": "m0077",
       "lado": "esquerda",
-      "nota": "No alto conclui Margarida da m0076-direita."
+      "nota": "Fim de S8-B4-m0076-d-03 no alto, margem «1814» e dois batismos de janeiro de 1814, o primeiro com o dia emendado."
+    },
+    {
+      "imagem": "m0077",
+      "lado": "direita",
+      "nota": "Batismo de 14/01/1814 e dois de um mesmo dia de janeiro que não se lê com segurança. Selo de 10 réis no alto."
+    },
+    {
+      "imagem": "m0078",
+      "lado": "esquerda",
+      "nota": "Batismos de 23/01 e 07/02/1814."
     },
     {
       "imagem": "m0078",
       "lado": "direita",
-      "nota": "Três termos com tinta transpassada; último continua na m0079. As hipóteses não são usadas como factos."
+      "nota": "Tinta transpassada (placa do arquivo). Batismo de 1814 com o dia e o mês ilegíveis, batismo de 06/03/1814 pelo cura da Ruvina e começo de uns santos óleos do mesmo dia, interrompidos no alto de m0079 esquerda. Selo de 10 réis no alto."
     },
     {
       "imagem": "m0079",
       "lado": "esquerda",
-      "nota": "No alto termina o último termo da m0078-direita. Tinta transpassada em ambas as páginas."
+      "nota": "Tinta transpassada (placa do arquivo). Fim interrompido de S8-B4-m0078-d-03, santos óleos refeitos do mesmo dia 06/03/1814 e batismo de 03/04/1814."
+    },
+    {
+      "imagem": "m0079",
+      "lado": "direita",
+      "nota": "Tinta transpassada. Batismo de 07/04/1814 e cópia tardia de um batismo de fevereiro de 1796, já lançado no B3. Selo de 10 réis no alto."
     },
     {
       "imagem": "m0080",
@@ -10416,19 +10431,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Maria",
-        "sexo": "F"
-      },
-      "pai": "José Gonçalves Viegas",
-      "mae": "Isabel Nunes",
-      "data_batismo": "16/01/1814",
-      "leitura_anterior": "Maria, filho/a de José Gonçalves Viegas e Isabel Nunes. Batismo em 16/01/1814. Avós paternos João Viegas e Maria Martins Dinis; maternos Domingos Nunes e Maria Mendes. Padrinhos Domingos Jorge Barba e Quitéria Martins. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves Viegas; mãe Isabel Nunes; batismo 16/01/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Aos dez dias digo a[…]le dias do mez de Janeiro de mil oito Centos e quatorze Batizei Solemnemente a Maria nacida de parto Simplez filha Legitima de Francisco Viegas natural da Nave e de sua mulher Angela Nunez neta paterna de João Viegas e de sua mulher […] Martins ambos do lugar da Nave e materna de Domingos […] da Nave e de sua mulher Maria Mendez forão padrinhos Domingos Jorge Barrolo e sua mulher Luiza Antunez todos […] desta freguezia […]»; margem «M.a de Fr.co Viegas e de Angela Nunes». A criança é filha de Francisco Viegas e Ângela Nunes, não de José Gonçalves Viegas e Isabel Nunes. É o casal de S8-B4-m0018-d-02 (Manuel, 1805) e de S8-B4-m0058-d-01 (José, 1810, aí Angélica) (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de José Gonçalves Viegas e Isabel Nunes, 16/01/1814.",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de José Gonçalves Viegas e Isabel Nunes, 16/01/1814.",
+      "duvidas": [
+        "O dia está emendado: «Aos dez dias digo a[…]le dias»; a forma depois de «digo» (a onze? a sete?) não se lê com segurança, e a data antiga (16/01) não se confirma. O termo seguinte é de 13 de janeiro."
+      ],
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0077-e-02",
@@ -10437,18 +10446,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Margarida, filha de José Gonçalves e Isabel Martins, 17/01/1814.",
       "duvidas": [],
       "crianca": {
         "nome": "Margarida",
         "sexo": "F"
       },
-      "pai": "José Gonçalves",
-      "mae": "Isabel Martins",
-      "data_batismo": "17/01/1814",
-      "leitura_anterior": "Margarida, filho/a de José Gonçalves e Isabel Martins. Batismo em 17/01/1814. Avós paternos João Gonçalves Jorge e Maria Martins; maternos João Gonçalves Juncal e Maria Martins André. Padrinhos Domingos Nunes e Quitéria Isabel [...]. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Margarida; pai José Gonçalves; mãe Isabel Martins; batismo 17/01/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "pai": "José Gonçalves Ambrósio",
+      "mae": "Maria Martins",
+      "data_batismo": "13/01/1814",
+      "excerto": "«Aos trele dias do mez de Janeiro de mil oito Centos e quatorze annos Batizei Solemnemente a Margarida nacida de parto Simplez filha Legitima de Jo.e Gonçalves Ambrolio e de sua mulher Maria Martins neta paterna de Jo.e Gonçalves Ambrolio e de sua mulher Izabel Martins e materna de Antonio Martins Furriel e de Luiza Roballa forão padrinhos […] e sua mulher […] todos sam naturaes desta freguezia […]»; margem «Margarida de Jo.e Gon.s Ambrozio e de M.a M.iz». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. O pai é José Gonçalves Ambrósio («Ambrolio», com o s deste cura como l; a margem dá «Ambrozio»), e a mãe Maria Martins, não Isabel Martins, que é a avó paterna; o dia é treze («trele»), não 17. É o casal de S8-B4-m0015-d-02 (Manuel, 1805) e de S8-C2-m0054-d-02 (casamento de 1804, a noiva filha de António Martins Furriel) (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Margarida, filha de José Gonçalves e Isabel Martins, 17/01/1814.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0077-d-01",
@@ -10457,18 +10466,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de António Rodrigues e Joaquina Carvalho, 14/01/1814.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "António Rodrigues",
-      "mae": "Joaquina Carvalho",
+      "pai": "Luís Pereira",
+      "mae": "Luísa Carvalha",
       "data_batismo": "14/01/1814",
-      "leitura_anterior": "Maria, filho/a de António Rodrigues e Joaquina Carvalho. Batismo em 14/01/1814. Avós paternos Manuel Rodrigues e Joaquina Esteves; maternos António Gonçalves e Isabel Martins. Padrinhos Francisco Martins Carvalho e Maria Martins. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Rodrigues; mãe Joaquina Carvalho; batismo 14/01/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos quatorze dias do mez de Janeiro de mil oito Centos e quatorze […] Batizei Solemnemente a Maria filha […] de Luiz Pereira […] de Luiza Carvalha neta paterna de Antonio Pereira e de sua mulher Joaquina A[…] e materna de Jo.e Carvalho e de sua mulher Luiza Fernandez forão padrinhos […] Fernandez e sua mulher Maria Carvalha todos […] naturaes desta freguezia […]»; margem «M.a de Luiz P.ra e de Luiza Carv.a». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. O selo de 10 réis cobre o meio das primeiras linhas, sem tapar o dia nem os pais. Os pais são Luís Pereira e Luísa Carvalha, não António Rodrigues e Joaquina Carvalho. É o casal de S8-C2-m0079-e-02 (casamento de 11/02/1812) (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de António Rodrigues e Joaquina Carvalho, 14/01/1814.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0077-d-02",
@@ -10476,19 +10485,13 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "confirmado",
-      "duvidas": [],
-      "crianca": {
-        "nome": "Isabel",
-        "sexo": "F"
-      },
-      "pai": "Manuel Nunes",
-      "mae": "Isabel Gonçalves",
-      "data_batismo": "10/01/1814",
-      "leitura_anterior": "Isabel, filho/a de Manuel Nunes e Isabel Gonçalves. Batismo em 10/01/1814. Avós paternos Gabriel Nunes e Teresa Lourença; maternos Miguel Carvalho e Maria Gonçalves. Padrinhos Domingos Rodrigues, viúvo, e Maria Nunes [?]. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Manuel Nunes; mãe Isabel Gonçalves; batismo 10/01/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "estado": "pendente",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Aos delo[…] dias do mez de Janeiro de mil oito Centos e quatorze Batizei Solemnemente a Izabel nacida de parto Singela filha Legitima de Manoel Nunez e de sua mulher Maria de Oliveira neta paterna de […] Nunez e de sua mulher Maria Dias e materna de […] e de sua mulher Maria […] forão padrinhos […] e sua mulher […] todos naturaes desta freguezia […]»; margem «Izabel de M.el Nunes e de M.a de Oliveira». A mãe é Maria de Oliveira, não Isabel Gonçalves. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Isabel, filha de Manuel Nunes e Isabel Gonçalves, 10/01/1814.",
+      "leitura_anterior": "Publicado até 15/12/2026 como Isabel, filha de Manuel Nunes e Isabel Gonçalves, 10/01/1814.",
+      "duvidas": [
+        "O dia começa «delo-i…» (com o z deste cura como l), o que só serve a dezoito, mas o fim da palavra perde-se num traço da linha de baixo e não se lê com segurança. A data antiga (10/01) não se confirma."
+      ],
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; deixa de estar confirmado pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0077-d-03",
@@ -10497,12 +10500,12 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Ana, no mesmo dia acima, dezasseis de janeiro de 1814; Manuel Nunes Brito e Maria Nunes. Santos óleos depois de batismo em casa por José Nunes Cabral.",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Em o mesmo dia mez e era Supra Batizei Solemnemente a Anna nacida de parto Singelo filha Legitima de Manoel de Mattos e de Bernarda Nunez neta paterna de Antonio de […] e de Maria Fernandez e materna de Manoel Nunez e de Maria Gonçalvez forão padrinhos Luiz Gonçalvez […] e sua mulher Luiza […] todos desta freguezia […]»; margem «Anna de M.el de Mattos e de Bernarda Nunes». É um batismo solene de Ana, filha de Manuel de Matos e Bernarda Nunes, e não santos óleos a uma filha de Manuel Nunes Brito. É o casal de S8-B4-m0049-e-02 e S8-B4-m0058-e-01 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Data do batismo particular anterior não declarada com segurança.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Data do batismo particular anterior não declarada com segurança.",
       "duvidas": [
-        "Data do batismo particular anterior não declarada com segurança."
+        "«Em o mesmo dia mez e era supra» remete para S8-B4-m0077-d-02, cujo dia não se lê com segurança; a data fica por fixar."
       ],
-      "leitura_anterior": "Ana, filho/a de Manuel Nunes Brito e Maria Nunes. No mesmo dia, santos óleos após batismo em casa pelo padre José Nunes Cabral, sem data anterior recuperada. Menções provisórias; filiação por conferir.",
-      "nota_revisao": "21/11/2026: Ana, no mesmo dia acima, dezasseis de janeiro de 1814; Manuel Nunes Brito e Maria Nunes. Santos óleos depois de batismo em casa por José Nunes Cabral."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0078-e-01",
@@ -10511,18 +10514,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Isabel, filha de Bernardo Nunes e Quitéria Nunes, 23/01/1814.",
       "duvidas": [],
       "crianca": {
-        "nome": "Isabel",
-        "sexo": "F"
+        "nome": "Manuel",
+        "sexo": "M"
       },
       "pai": "Bernardo Nunes",
-      "mae": "Quitéria Nunes",
+      "mae": "Maria Nunes",
       "data_batismo": "23/01/1814",
-      "leitura_anterior": "Isabel, filho/a de Bernardo Nunes e Quitéria Nunes. Batismo em 23/01/1814. Avós paternos Manuel Nunes e Catarina Fernandes; maternos Manuel Nabais e Catarina Nunes. Padrinhos Miguel Carvalho e Maria Luísa Gonçalves. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Bernardo Nunes; mãe Quitéria Nunes; batismo 23/01/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Vinte e tres dias do mez de Janeiro de mil oito Centos e quatorze Batizei Solemnemente a Manoel nacido de parto Simplez filho Legitimo de Bernardo Nunez e de Maria Nunez neto paterno de Manoel Nunez Alfaiate e de Maria Fernandez e materno de Manoel Nabais e de […] Nunez forão padrinhos Miguel Carvalho e sua Irmã Luiza Carvalha Solteiros todos sam naturaes desta freguezia […]»; margem «M.el de Bernardo Nunes e de M.a Nunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A criança é Manuel, não Isabel, e a mãe Maria Nunes, não Quitéria Nunes. É o casal de S8-B4-m0004-e-01, m0034-e-02 e m0059-d-02 (aí Bernardo Nunes Alfaiate) (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Isabel, filha de Bernardo Nunes e Quitéria Nunes, 23/01/1814.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0078-e-02",
@@ -10531,18 +10534,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Manuel, filho de Joaquim Fernandes e Rita Sebastiana, 07/02/1814.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
       },
       "pai": "Joaquim Fernandes",
-      "mae": "Rita Sebastiana",
+      "mae": "Rita Lourença",
       "data_batismo": "07/02/1814",
-      "leitura_anterior": "Manuel, filho/a de Joaquim Fernandes e Rita Sebastiana. Batismo em 07/02/1814. Avós paternos Manuel Fernandes e Maria Martins; maternos Manuel Lourenço e Bárbara Nunes. Menções a naturalidade de Monforte e padrinhos com escrita fraca. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Joaquim Fernandes; mãe Rita Sebastiana; batismo 07/02/1814.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Sete dias do mez de Fevereiro de mil oito Centos e quatorze Batizei Solemnemente a Manoel nacido de parto Simplez […] filho Legitimo de Joaquim Fernandez natural da Villa de Alfaiates e de sua mulher Rita Lourenla natural desta freguezia neto paterno de Manoel Fernandez e de sua mulher Madalena Fernandez ambos naturaes da Villa de Alfaiates e materno de Manoel Lourenço e de sua mulher Barbora Nunez naturaes desta freguezia forão padrinhos Antonio Fernandez e Madalena Fernandez […] naturaes da Villa de Alfaiates […]»; margem «M.el de Joaq.m Fr.z e de Rita Lourença». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A mãe é Rita Lourença («Lourenla», com o ç deste cura como l), não Rita Sebastiana. É o casal de S8-B4-m0062-d-01 (Joaquina, 1811) e de S8-C2-m0068-e-02 (casamento de 10/05/1808) (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Manuel, filho de Joaquim Fernandes e Rita Sebastiana, 07/02/1814.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0078-d-01",
@@ -10551,12 +10554,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Primeiro termo atravessado por tinta; criança possivelmente José, Manuel Martins e Isabel Gonçalves na filiação, ainda hipóteses. Janeiro de 1814, dia não fixado.",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Aos […] dias do mez de […] de mil oito Centos e quatorze Batizei Solemnemente a Jo.e nacido de parto Singelo filho Legitimo de Manoel Garcia e de Izabel Martins neto paterno de […]»; margem «Jo.e de M.el Garcia e de Izabel M.iz». A tinta da outra face atravessa todo o termo. A criança é José; os pais, Manuel Garcia e Isabel Martins, leem-se no corpo e na margem, e não Manuel Martins e Isabel Gonçalves. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Nome, filiação e dia inseguros; manter hipóteses sem integração.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Nome, filiação e dia inseguros; manter hipóteses sem integração.",
       "duvidas": [
-        "Nome, filiação e dia inseguros; manter hipóteses sem integração."
+        "O dia e o mês estão sob a tinta transpassada e um borrão: o dia parece «onze» ou «doze», e no princípio da segunda linha há uma palavra borrada (o mês?); pela página é posterior a 07/02/1814, mas não se fixa. Os avós e padrinhos não se leem."
       ],
-      "leitura_anterior": "José [?], filho/a de Manuel Martins [?] e Isabel Gonçalves [?]. Tinta transpassada sobre o primeiro termo; nome da criança, filiação e data não suficientemente resolvidos. Leituras são hipóteses.",
-      "nota_revisao": "21/11/2026: Primeiro termo atravessado por tinta; criança possivelmente José, Manuel Martins e Isabel Gonçalves na filiação, ainda hipóteses. Janeiro de 1814, dia não fixado."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0078-d-02",
@@ -10564,13 +10567,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Segundo termo com tinta transpassada, criança possivelmente Ana; João Fernandes e Maria Rodrigues são hipóteses parentais. Há referência a administração posterior a batismo.",
-      "duvidas": [
-        "Data, filiação e natureza exata da administração ainda por resolver."
-      ],
-      "leitura_anterior": "Ana [?], filho/a de João Fernandes [?] e Maria Rodrigues [?]. Termo com tinta transpassada, aparentemente de óleos após batismo anterior. Dia, filiação e natureza do evento por resolver.",
-      "nota_revisao": "21/11/2026: Segundo termo com tinta transpassada, criança possivelmente Ana; João Fernandes e Maria Rodrigues são hipóteses parentais. Há referência a administração posterior a batismo."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Data, filiação e natureza exata da administração ainda por resolver.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "pai": "Domingos Carvalho",
+      "mae": "Maria Dias",
+      "data_batismo": "06/03/1814",
+      "excerto": "«Aos Seis dias do mez de Marlo de mil oito Centos e quatorze Batizou Solemnemente de minha licença o Reverendo Padre Francisco […] Cura actual no Lugar da Ruvina a Anna nacida de parto Simplez filha Legitima de Domingos Carvalho e de sua mulher Maria Dias neta paterna de Antonio […] e de sua mulher Maria Nunez e materna de […] Dias e de sua mulher Izabel Dias forão padrinhos Domingos Fernandez […] desta freguezia e Maria […] Solteira natural de […] para constar fiz este termo que assinei»; margem «Anna de D.os Carvalho e de M.a Dias». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A tinta da outra face atravessa o termo, sem tapar os nomes nem a data. O mês é março («Marlo», com o ç deste cura como l, sem o y de «Mayo»). Batizou-a, com licença do cura, o padre Francisco […], cura da Ruvina, que no mesmo dia pôs os santos óleos de S8-B4-m0079-e-01. Era pendente, com João Fernandes e Maria Rodrigues por hipótese. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Data, filiação e natureza exata da administração ainda por resolver.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0078-d-03",
@@ -10579,12 +10588,12 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Terceiro termo, no mesmo dia acima; nome parece Manuel, Domingos Fernandes e Maria Martins são leituras provisórias sob tinta. Continuação no alto de m0079-e consultada, sem resolver os campos essenciais.",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «Em o mesmo dia mez e anno acima […] o mesmo Padre Francisco […] os Santos oleos a […] nacido de parto Simplez filho Legitimo de Domingos Nunez […] e de Maria Martins [no alto de m0079 esquerda:] digo de Maria Nabais neto paterno de Joaquim […] e de […] Maria Nabais e materno» — e para aqui, sem fecho nem assinatura. É uma primeira redação, emendada e interrompida, dos santos óleos refeitos logo a seguir em S8-B4-m0079-e-01 (Manuel, filho de Domingos Nunes Martinho e Maria Nabais), onde Joaquim […] e Maria Nabais são os avós maternos. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Nome, data e filiação ainda não suficientemente seguros.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Nome, data e filiação ainda não suficientemente seguros.",
       "duvidas": [
-        "Nome, data e filiação ainda não suficientemente seguros."
+        "Termo interrompido em «e materno», sem fecho nem assinatura, e repetido completo em S8-B4-m0079-e-01; fica pendente para não duplicar a criança."
       ],
-      "leitura_anterior": "Manuel [?], filho/a de Domingos Fernandes [?] e Maria Martins [?]. No mesmo dia acima, nome parece Manuel. Data e filiação inseguras por tinta transpassada. Continua na m0079.",
-      "nota_revisao": "21/11/2026: Terceiro termo, no mesmo dia acima; nome parece Manuel, Domingos Fernandes e Maria Martins são leituras provisórias sob tinta. Continuação no alto de m0079-e consultada, sem resolver os campos essenciais."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0079-e-01",
@@ -10592,13 +10601,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Termo de santos óleos em janeiro de 1814, dia e nome da criança sob tinta transpassada; possível José Nunes no campo paterno, sem segurança.",
-      "duvidas": [
-        "Nome da criança, filiação completa e data do batismo particular por fixar."
-      ],
-      "leitura_anterior": "[nome por resolver], filho/a de José Nunes [?] e [por resolver]. Termo de santos óleos com tinta transpassada. Falta recuperar nome da criança, filiação completa e data do batismo privado. Menções a Manuel Nunes e Joaquim [...]/Maria Nabais, sem atribuição segura.",
-      "nota_revisao": "21/11/2026: Termo de santos óleos em janeiro de 1814, dia e nome da criança sob tinta transpassada; possível José Nunes no campo paterno, sem segurança."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Nome da criança, filiação completa e data do batismo particular por fixar.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Domingos Nunes Martinho",
+      "mae": "Maria Nabais",
+      "data_santos_oleos": "06/03/1814",
+      "data_por_remissao": "S8-B4-m0078-d-02",
+      "excerto": "«Em o mesmo dia acima declarado […] o mesmo Padre Francisco […] pos os Santos oleos a Manoel nacido de parto Simplez que foi baptizado […] filho Legitimo de Domingos Nunez Martinho e de Maria Nabais neto paterno de Manoel Nunez Martinho e de […] e materno de Joaquim […] e de Maria Nabais todos naturaes desta desta freguezia para constar fiz este termo que assinei»; margem «M.el de D.os Nunes Martinho e de M.a Nabais». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos santos óleos, e o batismo fica datado como anterior a ela. A tinta da outra face atravessa o termo, sem tapar os nomes nem a data. «Em o mesmo dia acima declarado» remete para S8-B4-m0078-d-02 (06/03/1814), confirmado; entre os dois fica a primeira redação interrompida destes santos óleos (S8-B4-m0078-d-03). Pôs os óleos o padre Francisco, cura da Ruvina. É o casal de S8-C2-m0082-e-01 (casamento de fevereiro de 1813, pendente: Domingos Nunes, filho de Manuel Nunes Martinho, com Maria Nabais, filha de Joaquim […] e de Maria Nabais) (sem fusão). Era pendente, como santos óleos de janeiro. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Nome da criança, filiação completa e data do batismo particular por fixar.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0079-e-02",
@@ -10606,13 +10622,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Isabel, dezassete de abril de 1814, leitura provisória; Francisco Gonçalves e Isabel Gonçalves ainda sob tinta transpassada.",
-      "duvidas": [
-        "Filiação completa e data exigem leitura mais segura; não promover por concordância com hipótese anterior."
-      ],
-      "leitura_anterior": "Isabel, filho/a de Francisco Gonçalves [?] e Isabel Gonçalves [?]. Batismo aparentemente em 17 de abril de 1814. Tinta transpassada sobre filiação e avós; não integrar hipóteses. Padrinhos Francisco Luís e Bárbara Gonçalves [?].",
-      "nota_revisao": "21/11/2026: Isabel, dezassete de abril de 1814, leitura provisória; Francisco Gonçalves e Isabel Gonçalves ainda sob tinta transpassada."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Filiação completa e data exigem leitura mais segura; não promover por concordância com hipótese anterior.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Francisco Jorge Barroso",
+      "mae": "Isabel Gonçalves",
+      "data_batismo": "03/04/1814",
+      "excerto": "«Aos Trez dias do mez de Abril de mil oito Centos e quatorze Batizei Solemnemente a Maria nacida de parto Simplez filha Legitima de Francisco Jorge Barrolo e de sua mulher Izabel Gonçalvez neta paterna de Domingos Jorge Barrolo e de sua mulher […] e materna de Miguel Carvalho e de Maria Gonçalvez forão padrinhos […] e sua Irmã Maria Gonçalvez […] filhos de João Gonçalvez Lucas e de Barbora Gonçalvez todos sam naturaes desta freguezia […]»; margem «M.a de Fr.co Jorge Barrozo e de Izabel Gon.s». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. A tinta da outra face atravessa o termo, sem tapar os nomes nem a data. Era pendente, como Isabel de 17 de abril, filha de Francisco Gonçalves e Isabel Gonçalves. O pai é Francisco Jorge Barroso («Barrolo», com o s deste cura como l), com os avós de S8-B4-m0050-d-02 e m0068-e-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Filiação completa e data exigem leitura mais segura; não promover por concordância com hipótese anterior.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0079-d-01",
@@ -10620,13 +10642,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria, dezassete de março de 1814; Francisco Nunes Brito e Maria Martins, leitura materna sob tinta.",
-      "duvidas": [
-        "Filiação materna ainda não inteiramente segura."
-      ],
-      "leitura_anterior": "Maria, filho/a de Francisco Nunes Brito e Maria Martins [?]. Batismo aparentemente em 17 de março de 1814. Avós paternos Manuel Nunes e Isabel Pires [?]; maternos Pedro [...] e Maria Martins. Parte da filiação sob tinta transpassada.",
-      "nota_revisao": "21/11/2026: Maria, dezassete de março de 1814; Francisco Nunes Brito e Maria Martins, leitura materna sob tinta."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Filiação materna ainda não inteiramente segura.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Nunes",
+      "mae": "Bárbara Dias",
+      "data_batismo": "07/04/1814",
+      "excerto": "«Aos Sete dias do mez de Abril de mil oito Centos e quatorze Batizei Solemnemente a Maria nacida de parto Simplez filha Legitima de Jo.e Nunez […] e de Barbora Dias neta paterna de Manoel Nunez […] e de Luiza Lop[ez]? e materna de Mathias Dias e de Maria Jorge forão padrinhos […] Martins e sua mulher […] Dias todos sam naturaes desta freguezia […]»; margem «M.a de Jo.e Nunes […] e de Barbora Dias». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. O selo de 10 réis cobre o meio das primeiras linhas, e a tinta da outra face atravessa o termo, sem tapar a data nem os pais. A data é sete de abril, não dezassete de março, e os pais José Nunes e Bárbara Dias, não Francisco Nunes Brito e Maria Martins. O complemento do apelido do pai e do avô paterno («Triste»?) não se fixa e fica fora. Os avós coincidem com os de S8-C2-m0072-d-01 (José Nunes Alfaiate, filho de Manuel Nunes Alfaiate e Luísa Lopes, com Bárbara Dias, filha de Matias Dias e Maria Jorge), casal de S8-B4-m0052-e-01 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Filiação materna ainda não inteiramente segura.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0079-d-02",
@@ -10635,12 +10663,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Lúcia, vinte e oito de fevereiro de 1814; filiação e expressão filha natural cruzadas por tinta. Jorge Lopes e Maria Antunes continuam hipóteses, com menção de Domingos Jorge e do escrivão.",
+      "leitura_parcial": "Punho do cura que assina «O Cura Alex.e Vaz Roiz», com a fórmula «Batizei solemnemente a N. nacido de parto simples filho legitimo de…»; a margem dá o nome, a filiação e «he de parto simples», sem data. «No dia vinte e […] de Fevereiro de mil e Sete Centos e noventa e […] Batizei Solemnemente a Luiza filha Legitima de Manoel Jorge e de Maria Antonia neta paterna de Domingos Jorge e de Maria N[…] e materna de Manoel Gonçalvez Lucas e de sua mulher Izabel Garcia forão padrinhos Pedro Garcia e sua mulher Luiza de Oliveira todos desta freguezia […]»; margem «Luiza de M.el Jorge e de M.a Antonia». É um batismo do século XVIII lançado tarde, entre os de abril de 1814, sem ordem escrita citada; as últimas linhas, que explicam o lançamento, não se leem com segurança. É o batismo de S8-B3-m0081-d-01 (Luísa, filha de Manuel Jorge e Maria Antónia, 28/02/1796), com os mesmos avós paternos e padrinhos. Não é Lúcia, filha de Jorge Lopes e Maria Antunes. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Sintaxe e atribuição dos nomes por esclarecer; não criar relações incertas.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Sintaxe e atribuição dos nomes por esclarecer; não criar relações incertas.",
       "duvidas": [
-        "Sintaxe e atribuição dos nomes por esclarecer; não criar relações incertas."
+        "Cópia tardia de um batismo já registado no livro anterior (S8-B3-m0081-d-01, 28/02/1796); fica pendente para não duplicar a criança. O dia e o fim do ano («vinte e …», «noventa e …», que parece cinco) não se leem com segurança."
       ],
-      "leitura_anterior": "Lúcia, filho/a de Jorge Lopes [?] e Maria Antunes. Termo de 28 de fevereiro de 1814, designação aparentemente filha natural. Pai parece Jorge Lopes, naturalidade por conferir; há referência a Domingos Jorge e Maria Antunes. Menção a Manuel Gonçalves Laranjeira e atribuição do nome por escrivão [?], por resolver. Não criar relações incertas.",
-      "nota_revisao": "21/11/2026: Lúcia, vinte e oito de fevereiro de 1814; filiação e expressão filha natural cruzadas por tinta. Jorge Lopes e Maria Antunes continuam hipóteses, com menção de Domingos Jorge e do escrivão."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0080-e-01",
@@ -73666,6 +73694,298 @@
         }
       ],
       "observacoes": "Batismos de agosto a dezembro de 1813 (m0074 esquerda, 1 a m0076 direita, 3), da letra do cura que assina «O Cura Alex.e Vaz Roiz», com um termo escrito e assinado pelo capelão Joaquim Afonso. 14 assentos. Corrigidos 8, promovidos 4 (três santos óleos e um batismo por remissão). Despromovidos 2, de novembro de 1813: um com o mês emendado e outro com o dia debaixo de um borrão."
+    },
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "m0077",
+        "m0078",
+        "m0079"
+      ],
+      "metodo": "Revisão integral dos batismos de 1814 (m0077–m0079): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 4, corrigidos 4, despromovidos 2, reconfirmados 0, pendentes revistos 4, acrescentados 0.",
+      "assentos_revistos": [
+        "S8-B4-m0077-e-01",
+        "S8-B4-m0077-e-02",
+        "S8-B4-m0077-d-01",
+        "S8-B4-m0077-d-02",
+        "S8-B4-m0077-d-03",
+        "S8-B4-m0078-e-01",
+        "S8-B4-m0078-e-02",
+        "S8-B4-m0078-d-01",
+        "S8-B4-m0078-d-02",
+        "S8-B4-m0078-d-03",
+        "S8-B4-m0079-e-01",
+        "S8-B4-m0079-e-02",
+        "S8-B4-m0079-d-01",
+        "S8-B4-m0079-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0077-e-01",
+        "S8-B4-m0077-e-02",
+        "S8-B4-m0077-d-01",
+        "S8-B4-m0077-d-02",
+        "S8-B4-m0077-d-03",
+        "S8-B4-m0078-e-01",
+        "S8-B4-m0078-e-02",
+        "S8-B4-m0078-d-01",
+        "S8-B4-m0078-d-02",
+        "S8-B4-m0078-d-03",
+        "S8-B4-m0079-e-01",
+        "S8-B4-m0079-e-02",
+        "S8-B4-m0079-d-01",
+        "S8-B4-m0079-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0078-d-02",
+        "S8-B4-m0079-e-01",
+        "S8-B4-m0079-e-02",
+        "S8-B4-m0079-d-01"
+      ],
+      "corrigidos": [
+        "S8-B4-m0077-e-02",
+        "S8-B4-m0077-d-01",
+        "S8-B4-m0078-e-01",
+        "S8-B4-m0078-e-02"
+      ],
+      "despromovidos": [
+        "S8-B4-m0077-e-01",
+        "S8-B4-m0077-d-02"
+      ],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0077-e-01",
+          "imagem": "m0077",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "José Gonçalves Viegas",
+          "mae": "Isabel Nunes",
+          "data_batismo": "16/01/1814",
+          "leitura_anterior": "Maria, filho/a de José Gonçalves Viegas e Isabel Nunes. Batismo em 16/01/1814. Avós paternos João Viegas e Maria Martins Dinis; maternos Domingos Nunes e Maria Mendes. Padrinhos Domingos Jorge Barba e Quitéria Martins. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José Gonçalves Viegas; mãe Isabel Nunes; batismo 16/01/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0077-e-02",
+          "imagem": "m0077",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Margarida",
+            "sexo": "F"
+          },
+          "pai": "José Gonçalves",
+          "mae": "Isabel Martins",
+          "data_batismo": "17/01/1814",
+          "leitura_anterior": "Margarida, filho/a de José Gonçalves e Isabel Martins. Batismo em 17/01/1814. Avós paternos João Gonçalves Jorge e Maria Martins; maternos João Gonçalves Juncal e Maria Martins André. Padrinhos Domingos Nunes e Quitéria Isabel [...]. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Margarida; pai José Gonçalves; mãe Isabel Martins; batismo 17/01/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0077-d-01",
+          "imagem": "m0077",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "António Rodrigues",
+          "mae": "Joaquina Carvalho",
+          "data_batismo": "14/01/1814",
+          "leitura_anterior": "Maria, filho/a de António Rodrigues e Joaquina Carvalho. Batismo em 14/01/1814. Avós paternos Manuel Rodrigues e Joaquina Esteves; maternos António Gonçalves e Isabel Martins. Padrinhos Francisco Martins Carvalho e Maria Martins. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai António Rodrigues; mãe Joaquina Carvalho; batismo 14/01/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0077-d-02",
+          "imagem": "m0077",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "Manuel Nunes",
+          "mae": "Isabel Gonçalves",
+          "data_batismo": "10/01/1814",
+          "leitura_anterior": "Isabel, filho/a de Manuel Nunes e Isabel Gonçalves. Batismo em 10/01/1814. Avós paternos Gabriel Nunes e Teresa Lourença; maternos Miguel Carvalho e Maria Gonçalves. Padrinhos Domingos Rodrigues, viúvo, e Maria Nunes [?]. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Manuel Nunes; mãe Isabel Gonçalves; batismo 10/01/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0077-d-03",
+          "imagem": "m0077",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Ana, no mesmo dia acima, dezasseis de janeiro de 1814; Manuel Nunes Brito e Maria Nunes. Santos óleos depois de batismo em casa por José Nunes Cabral.",
+          "duvidas": [
+            "Data do batismo particular anterior não declarada com segurança."
+          ],
+          "leitura_anterior": "Ana, filho/a de Manuel Nunes Brito e Maria Nunes. No mesmo dia, santos óleos após batismo em casa pelo padre José Nunes Cabral, sem data anterior recuperada. Menções provisórias; filiação por conferir.",
+          "nota_revisao": "21/11/2026: Ana, no mesmo dia acima, dezasseis de janeiro de 1814; Manuel Nunes Brito e Maria Nunes. Santos óleos depois de batismo em casa por José Nunes Cabral."
+        },
+        {
+          "id": "S8-B4-m0078-e-01",
+          "imagem": "m0078",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "Bernardo Nunes",
+          "mae": "Quitéria Nunes",
+          "data_batismo": "23/01/1814",
+          "leitura_anterior": "Isabel, filho/a de Bernardo Nunes e Quitéria Nunes. Batismo em 23/01/1814. Avós paternos Manuel Nunes e Catarina Fernandes; maternos Manuel Nabais e Catarina Nunes. Padrinhos Miguel Carvalho e Maria Luísa Gonçalves. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai Bernardo Nunes; mãe Quitéria Nunes; batismo 23/01/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0078-e-02",
+          "imagem": "m0078",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "Joaquim Fernandes",
+          "mae": "Rita Sebastiana",
+          "data_batismo": "07/02/1814",
+          "leitura_anterior": "Manuel, filho/a de Joaquim Fernandes e Rita Sebastiana. Batismo em 07/02/1814. Avós paternos Manuel Fernandes e Maria Martins; maternos Manuel Lourenço e Bárbara Nunes. Menções a naturalidade de Monforte e padrinhos com escrita fraca. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai Joaquim Fernandes; mãe Rita Sebastiana; batismo 07/02/1814.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0078-d-01",
+          "imagem": "m0078",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Primeiro termo atravessado por tinta; criança possivelmente José, Manuel Martins e Isabel Gonçalves na filiação, ainda hipóteses. Janeiro de 1814, dia não fixado.",
+          "duvidas": [
+            "Nome, filiação e dia inseguros; manter hipóteses sem integração."
+          ],
+          "leitura_anterior": "José [?], filho/a de Manuel Martins [?] e Isabel Gonçalves [?]. Tinta transpassada sobre o primeiro termo; nome da criança, filiação e data não suficientemente resolvidos. Leituras são hipóteses.",
+          "nota_revisao": "21/11/2026: Primeiro termo atravessado por tinta; criança possivelmente José, Manuel Martins e Isabel Gonçalves na filiação, ainda hipóteses. Janeiro de 1814, dia não fixado."
+        },
+        {
+          "id": "S8-B4-m0078-d-02",
+          "imagem": "m0078",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Segundo termo com tinta transpassada, criança possivelmente Ana; João Fernandes e Maria Rodrigues são hipóteses parentais. Há referência a administração posterior a batismo.",
+          "duvidas": [
+            "Data, filiação e natureza exata da administração ainda por resolver."
+          ],
+          "leitura_anterior": "Ana [?], filho/a de João Fernandes [?] e Maria Rodrigues [?]. Termo com tinta transpassada, aparentemente de óleos após batismo anterior. Dia, filiação e natureza do evento por resolver.",
+          "nota_revisao": "21/11/2026: Segundo termo com tinta transpassada, criança possivelmente Ana; João Fernandes e Maria Rodrigues são hipóteses parentais. Há referência a administração posterior a batismo."
+        },
+        {
+          "id": "S8-B4-m0078-d-03",
+          "imagem": "m0078",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Terceiro termo, no mesmo dia acima; nome parece Manuel, Domingos Fernandes e Maria Martins são leituras provisórias sob tinta. Continuação no alto de m0079-e consultada, sem resolver os campos essenciais.",
+          "duvidas": [
+            "Nome, data e filiação ainda não suficientemente seguros."
+          ],
+          "leitura_anterior": "Manuel [?], filho/a de Domingos Fernandes [?] e Maria Martins [?]. No mesmo dia acima, nome parece Manuel. Data e filiação inseguras por tinta transpassada. Continua na m0079.",
+          "nota_revisao": "21/11/2026: Terceiro termo, no mesmo dia acima; nome parece Manuel, Domingos Fernandes e Maria Martins são leituras provisórias sob tinta. Continuação no alto de m0079-e consultada, sem resolver os campos essenciais."
+        },
+        {
+          "id": "S8-B4-m0079-e-01",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Termo de santos óleos em janeiro de 1814, dia e nome da criança sob tinta transpassada; possível José Nunes no campo paterno, sem segurança.",
+          "duvidas": [
+            "Nome da criança, filiação completa e data do batismo particular por fixar."
+          ],
+          "leitura_anterior": "[nome por resolver], filho/a de José Nunes [?] e [por resolver]. Termo de santos óleos com tinta transpassada. Falta recuperar nome da criança, filiação completa e data do batismo privado. Menções a Manuel Nunes e Joaquim [...]/Maria Nabais, sem atribuição segura.",
+          "nota_revisao": "21/11/2026: Termo de santos óleos em janeiro de 1814, dia e nome da criança sob tinta transpassada; possível José Nunes no campo paterno, sem segurança."
+        },
+        {
+          "id": "S8-B4-m0079-e-02",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Isabel, dezassete de abril de 1814, leitura provisória; Francisco Gonçalves e Isabel Gonçalves ainda sob tinta transpassada.",
+          "duvidas": [
+            "Filiação completa e data exigem leitura mais segura; não promover por concordância com hipótese anterior."
+          ],
+          "leitura_anterior": "Isabel, filho/a de Francisco Gonçalves [?] e Isabel Gonçalves [?]. Batismo aparentemente em 17 de abril de 1814. Tinta transpassada sobre filiação e avós; não integrar hipóteses. Padrinhos Francisco Luís e Bárbara Gonçalves [?].",
+          "nota_revisao": "21/11/2026: Isabel, dezassete de abril de 1814, leitura provisória; Francisco Gonçalves e Isabel Gonçalves ainda sob tinta transpassada."
+        },
+        {
+          "id": "S8-B4-m0079-d-01",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria, dezassete de março de 1814; Francisco Nunes Brito e Maria Martins, leitura materna sob tinta.",
+          "duvidas": [
+            "Filiação materna ainda não inteiramente segura."
+          ],
+          "leitura_anterior": "Maria, filho/a de Francisco Nunes Brito e Maria Martins [?]. Batismo aparentemente em 17 de março de 1814. Avós paternos Manuel Nunes e Isabel Pires [?]; maternos Pedro [...] e Maria Martins. Parte da filiação sob tinta transpassada.",
+          "nota_revisao": "21/11/2026: Maria, dezassete de março de 1814; Francisco Nunes Brito e Maria Martins, leitura materna sob tinta."
+        },
+        {
+          "id": "S8-B4-m0079-d-02",
+          "imagem": "m0079",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Lúcia, vinte e oito de fevereiro de 1814; filiação e expressão filha natural cruzadas por tinta. Jorge Lopes e Maria Antunes continuam hipóteses, com menção de Domingos Jorge e do escrivão.",
+          "duvidas": [
+            "Sintaxe e atribuição dos nomes por esclarecer; não criar relações incertas."
+          ],
+          "leitura_anterior": "Lúcia, filho/a de Jorge Lopes [?] e Maria Antunes. Termo de 28 de fevereiro de 1814, designação aparentemente filha natural. Pai parece Jorge Lopes, naturalidade por conferir; há referência a Domingos Jorge e Maria Antunes. Menção a Manuel Gonçalves Laranjeira e atribuição do nome por escrivão [?], por resolver. Não criar relações incertas.",
+          "nota_revisao": "21/11/2026: Lúcia, vinte e oito de fevereiro de 1814; filiação e expressão filha natural cruzadas por tinta. Jorge Lopes e Maria Antunes continuam hipóteses, com menção de Domingos Jorge e do escrivão."
+        }
+      ],
+      "observacoes": "Batismos de janeiro a abril de 1814 (m0077 esquerda, 1 a m0079 direita, 2), da letra do cura que assina «O Cura Alex.e Vaz Roiz», com um batismo e uns santos óleos pelo cura da Ruvina. 14 assentos. Corrigidos 4, promovidos 4 (um deles santos óleos). Despromovidos 2, de janeiro: um com o dia emendado e outro com o dia por ler. Ficam pendentes mais 4: um que remete para esse dia, um sob a tinta transpassada, uma primeira redação interrompida e a cópia tardia de um batismo de 1796 que já está no B3."
     }
   ],
   "imagens_duplicadas": [
