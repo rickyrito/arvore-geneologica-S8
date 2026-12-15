@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1304 confirmadas e 547 pendentes**.
+O B4 tem 1851 entradas: **1305 confirmadas e 546 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1304 confirmadas e 547 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0116 esquerda (o alto acaba m0115-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0119 esquerda (o alto acaba m0118-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -58,6 +58,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1816 | m0107 e – m0109 d | 13 | 5 | 8 (2 reconfirmados) | 0 | 13/0 |
 | 1817 e acrescentos | m0110 e – m0112 d | 14 | 3 | 6 (2 reconfirmados) | 0 | 9/5 |
 | 1817 | m0113 e – m0115 d | 14 | 4 | 9 (7 reconfirmados) | 0 | 13/1 |
+| 1817 | m0116 e – m0118 d | 15 | 1 | 14 (5 reconfirmados) | 0 | 15/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1052,6 +1053,28 @@ São corrigidos 2:
 São reconfirmados 7: Margarida (m0113-e-02), filha de António Antunes e Jacinta Fernandes, 03/05/1817; Bernardo (m0113-e-03), filho de Manuel Pereira e Teresa Garcia, 10/05/1817; Lourenço (m0114-e-01), filho de Manuel Gomes e Maria Lourença, 22/05/1817 (S8-C2-m0094-e-02); José (m0114-e-02), filho de José Robalo e Sebastiana Vaz, e Isabel (m0114-e-03), filha de António Nunes e Maria Dias, 31/05/1817; Manuel (m0115-e-01), filho de Paulo Gonçalves e Luísa Dias, 18/06/1817; José (m0115-e-02), filho de Bernardo Robalo e Luísa Gonçalves, 21/06/1817.
 
 Fica pendente 1: Maria Lopes (m0114-d-02), acrescento do batismo pelo padre Hipólito Tavares (não Hipólito Nunes), em casa, em outubro de 1775 «pouco mais ou menos», filha de Manuel Lopes e Catarina Nunes; noiva de S8-C2-m0095-e-01 (14/06/1817). Não há livro de batismos de 1775.
+
+### 1817 (m0116–m0118)
+
+15 assentos, de julho a dezembro de 1817, de m0116 esquerda, 1 a m0118 direita, 3. Revistos em 15/12/2026, da letra do cura Joaquim Afonso. O Manuel de 19/10/1817 (m0117-e-03) foi batizado pelo padre Sebastião, superior do convento da Sacaparte, com licença do cura. O último termo acaba no alto de m0119 esquerda.
+
+É promovido 1: Manuel (m0118-d-02), 26/11/1817, filho de Luísa Luís e de pai incógnito.
+
+São corrigidos 9:
+
+- Ana (m0116-e-02), filha de Manuel Jorge e Maria Antónia (corpo «Maria Antonia Gonsalvez»), 19/08/1817 (não 15/08), como S8-C2-m0025-d-01.
+- Manuel (m0116-d-01), filho de Manuel Martins Furriel (corpo «Manoel Martins, de Antam»; não «de Antas») e Maria Nunes, 19/08/1817, como m0095-e-02.
+- Maria (m0116-d-02), filha de Manuel Soares (não Manuel Nunes, que é o padrinho) e Quitéria Gonçalves, 10/09/1817 (S8-C2-m0093-d-01).
+- Margarida (m0117-d-01), filha de António Martins da Josefa e Quitéria Garcia (não Quitéria Nunes), 25/10/1817, como m0094-d-02.
+- Manuel (m0118-e-01), filho de Manuel Carvalho (corpo «Manoel de Carvalho») e Luísa Martins, 29/10/1817 (S8-C2-m0088-e-01).
+- João (m0118-e-02), filho de André Soares e Maria José (não André Santos e Maria Jorge), 05/11/1817, como m0099-e-02.
+- Leonor (m0118-e-03), filha de Bernardo Garcia e Bárbara Martins (corpo «Barbora Marquez»), 11/11/1817, forma do casamento S8-C2-m0074-d-02.
+- Manuel (m0118-d-01), filho de Manuel Luís (corpo «Manoel Luiz da Gal…», complemento mal legível) e Maria Dias, 11/11/1817 (S8-C2-m0091-e-01).
+- Ana (m0118-d-03), filha de Francisco Garcia e Maria Esteves (corpo e margem «Maria Mansa»; não Maria Mendes), 07/12/1817, forma do casamento S8-C2-m0061-e-02.
+
+São reconfirmados 5: José (m0116-e-01), filho de Manuel Garcia e Maria Pires, 03/07/1817; Bernardino (m0117-e-01), filho de José Gonçalves Ambrósio e Maria Martins, 26/09/1817; José Narciso (m0117-e-02), filho de Paulo Nunes e Luísa de Oliveira, 10/10/1817; Manuel (m0117-e-03), filho de Manuel Nunes e Ana Martins, 19/10/1817; Metildes (m0117-d-02), filha de João Nunes e Maria Gonçalves, 26/10/1817.
+
+Ficam por rever mais adiante: m0133-e-02, Bernardo, filho de Francisco Garcia e «Maria Mendes» (ver se é Maria Esteves); m0134-d-01, filho de «André Santos e Maria Jorge» (ver se é André Soares e Maria José).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
