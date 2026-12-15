@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1852 entradas: **1324 confirmadas e 528 pendentes**.
+O B4 tem 1852 entradas: **1328 confirmadas e 524 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1852 entradas: **1324 confirmadas e 528 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0137 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0140 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -65,6 +65,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1818–1819 | m0128 e – m0130 d | 15 | 3 | 12 (7 reconfirmados) | 0 | 15/0 |
 | 1819 e suprimentos | m0131 e – m0133 d (+2 retroativas) | 18 + 2 | 7 | 12 (3 reconfirmados) | 0 | 18/0 (+1 pendente retroativo) |
 | 1819–1820 e suprimentos | m0134 e – m0136 d | 18 + 1 | 4 + 1 acrescentado | 14 (4 reconfirmados) | 0 | 19/0 |
+| 1820 e suprimentos | m0137 e – m0139 d (+1 retroativa) | 14 + 1 | 4 | 8 (2 reconfirmados) | 0 | 12/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1224,7 +1225,26 @@ São corrigidos 10:
 
 Reconfirmados 4: m0134-e-03 (Manuel, de João Nunes e Maria Gonçalves), m0134-d-02 (João, de Domingos Nunes e Francisca Martins, de Vale de Espinho), m0135-e-03 (Ana, de António Garcia e Maria Nunes) e m0135-d-02 (José, de Manuel Luís e Maria Dias).
 
-Retomar em m0137 esquerda: no alto acaba Belisandra (m0136-d-03) e segue-se outro acrescento «Em virtude de hum Capitullo de Vizitação».
+### 1820 e cinco suprimentos (m0137–m0139)
+
+14 assentos, de fevereiro a maio de 1820, de m0137 esquerda, 1 a m0139 direita, 2, e uma correção retroativa só de nota (m0103-d-02). Revistos em 15/12/2026. Folhas 147 a 149. O cura João Baptista Gonçalves lança, entre os batismos do ano, seis acrescentos «Em virtude de hum Capitullo de Vizita» (de 1814), com o testemunho de pessoas de bom crédito ou dos padrinhos, de batismos de 1773 a 1796; num deles, de 1787, diz que os termos «nam Existem por rezão da guerra anterior». As leituras antigas destes acrescentos estavam muito erradas: anos, nomes, padres e mães trocados («Alexandre Valadão», «Hipólito Pires/Nunes»). Os padres antigos são Hipólito Tavares (cura até junho de 1786; B3 m0006) e Alexandre Vaz Rodrigues.
+
+São promovidos 4:
+
+- José (m0137-d-02), 27/02/1820, filho de Manuel de Oliveira e Luísa Carrilha (não «Lucita»; S8-C2-m0089-e-02).
+- Bernardo (m0138-e-01), 20/02/1795, filho de Nicolau Gonçalves e Ana de Frias (não Ana Freire, 1786): o B3 tem termos de 17, 20 e 23/02/1795, mas não este.
+- José (m0139-e-02), 13/11/1787, filho de Manuel de Oliveira e Ana Robala (casamento S8-C1-m0122-e-01, 1776; não Inácio Gonçalves): o B3 passa de 14/10 a 01/12/1787.
+- João (m0139-d-01), 24/06/1796, dia de São João Baptista, filho de Manuel Rodrigues Cunha («Canha») e Joaquina Nunes (casamento S8-C2-m0010-d-02, os mesmos avós; não José, 28/06).
+
+São corrigidos 6: m0137-e-02 (Luísa, de Sebastião Vaz e Luísa Rodrigues, sem o «Fortuna» no pai), m0137-d-01 (Félix José: a mãe é Isabel Nunes, não Paula; S8-C2-m0097-d-02), m0138-e-02 (João, não José, de Bernardo Robalo e Luísa Gonçalves), m0138-d-02 (a mãe é Isabel Soares, não Isabel Nunes), m0138-d-03 (Paulo Robalo, não Rabelo) e m0139-e-03 (Isabel, 03/05/1820, não 10/05). Reconfirmado m0139-e-01 (Luís, de Luís Pereira e Luísa Carvalha, batizado com licença pelo padre Joaquim Afonso).
+
+Ficam pendentes 3 acrescentos, com leitura nova:
+
+- m0137-e-01: Manuel, filho de João Nunes (de Ambrósio) e Teresa Fernandes, 25/03/1795. **Provável duplicado de m0103-d-02** (Manuel, dos mesmos pais e avós, 25/03/1793, acrescentado por Joaquim Afonso), com outro ano, outro padre e padrinhos parecidos. O termo lançado primeiro mantém-se confirmado, com uma nota nova a remeter para este.
+- m0138-d-01: Bernardo, filho de Gabriel Nunes e Ana Lourença, 03/05/1775, «legítimo», mas os pais só casaram a 02/09/1775 (S8-C1-m0120-e-01).
+- m0139-d-02: José Jorge, 23/02/1773, «filho legítimo de Domingos Jorge de Páscoa e de Maria Fernandes», com «Maria Fernandes» também como avó paterna e materna; o C1 não tem esse casamento (Domingos Jorge de Páscoa casou em 1764 com Maria Afonso e em 1769 com Maria Lourença).
+
+Retomar em m0140 esquerda: no alto acaba m0139-d-02 (padrinhos José Gomes e Maria de Oliveira, lançado a 30/05/1820) e segue-se um batismo de 18/06/1820 (João, de Bernardo Gomes e Maria de Jesus).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
