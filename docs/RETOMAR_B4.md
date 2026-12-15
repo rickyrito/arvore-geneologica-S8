@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1305 confirmadas e 546 pendentes**.
+O B4 tem 1851 entradas: **1308 confirmadas e 543 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1305 confirmadas e 546 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0122 esquerda (o alto acaba m0121-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0125 esquerda (o alto acaba m0124-d-03). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -60,6 +60,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1817 | m0113 e – m0115 d | 14 | 4 | 9 (7 reconfirmados) | 0 | 13/1 |
 | 1817 | m0116 e – m0118 d | 15 | 1 | 14 (5 reconfirmados) | 0 | 15/0 |
 | 1817–1818 | m0119 e – m0121 d | 15 | 0 | 15 (8 reconfirmados) | 0 | 15/0 |
+| 1818 | m0122 e – m0124 d | 17 | 3 | 14 (4 reconfirmados) | 0 | 17/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1094,6 +1095,35 @@ São corrigidos 7:
 São reconfirmados 8: Domingos (m0119-e-01), filho de José Jorge e Isabel Esteves, 21/12/1817; António (m0119-d-01), filho de Pedro Antunes e Quitéria Gomes, 28/12/1817; Domingos (m0120-e-01), filho de Manuel Nunes e Ana Mansa (corpo «Anna Fernandes Mansa»), 16/01/1818, que a margem dá como morto; Bernardo (m0120-e-02), filho de José Garcia e Maria Pereira, 18/01/1818; Isabel (m0120-e-03), filha de Luís Marques e Quitéria Gonçalves, 02/02/1818; Isabel (m0120-d-02), filha de Manuel Nunes Ambrósio e Maria Antunes, 11/02/1818; António (m0121-e-01), filho de António Correia e Ana Afonso, 24/02/1818; Gregório (m0121-e-02), filho de Manuel Lourenço e Bárbara Garcia, 27/02/1818.
 
 Fica por conferir mais adiante: Manuel Nunes × Ana Mansa/Ana Fernandes (filha de Manuel Fernandes Manso e Maria Gedra) em m0148-d-01 («Queimado»), m0178-e-01 («Repartilha») e m0255-d-02.
+
+### 1818 (m0122–m0124)
+
+17 assentos, de abril a julho de 1818, de m0122 esquerda, 1 a m0124 direita, 3, e uma correção retroativa. Revistos em 15/12/2026, da letra do cura Joaquim Afonso. As folhas 128 a 130 (páginas da direita) têm selo da Caixa Pública de 10 réis. O José de 09/05/1818 (m0122-e-03) foi batizado, com licença do cura, por um reitor de nome Eusébio. O último termo acaba no alto de m0125 esquerda.
+
+São promovidos 3:
+
+- Manuel (m0122-e-02), santos óleos a 26/04/1818 («No mesmo dia vinte seis de Abril»), batizado antes em casa por perigo de vida, filho de José Nunes (corpo «Alfaiatto») e Bárbara Dias (S8-C2-m0072-d-01; S8-B4-m0079-d-01, m0100-e-02).
+- Luísa (m0124-e-01), 14/06/1818, filha de José Luís e Luísa Antónia, natural de Vilar Maior (S8-C2-m0071-e-02). A margem emenda os padrinhos: António Luís e Bárbara Mansa.
+- Maria (m0124-d-03), 19/07/1818, filha de Domingos Martins, natural das Casas do Ozendo, e Maria Pereira. O corpo está desbotado no apelido da mãe, que se lê na margem («M.a P.ra»); os avós, no alto de m0125, são os do casamento S8-C2-m0096-d-01.
+
+São corrigidos 10:
+
+- Isabel (m0122-e-01), filha de Manuel Fernandes Sancho (não «Santos») e Isabel Gonçalves (corpo «Izabel Joaquina Gonsalvez»), 26/04/1818, como S8-B4-m0063-e-01 e m0093-e-01.
+- José (m0122-e-03), não José António, filho de José Nunes e Joaquina Garcia (não Maria Joaquina Garcia), 09/05/1818 (não 02/05) (S8-C2-m0082-d-01).
+- Maria (m0122-d-01), filha de Miguel Carrilho (não «Carrito») e Ana Esteves, 10/05/1818 (S8-C2-m0093-e-02).
+- Manuel (m0123-e-03), filho de António Garcia (corpo «Garlia Foigeiro?»; não «Tojeiro») e Maria Nunes, 30/05/1818 (S8-C2-m0081-e-01).
+- Bernardo (m0123-d-01), filho de Sebastião Vaz e Luísa Rodrigues (corpo «Sabastião Vaz Fazenda» e «Luiza Rodriguez Fortuna»), 30/05/1818, do terceiro casamento do pai, como S8-B4-m0054-e-01, m0085-d-04 e m0099-e-01.
+- Domingos (m0123-d-03), filho de Luís Carrilho (não «Carrito») e Maria Nunes, 08/06/1818 (S8-C2-m0071-e-01).
+- Paulino (m0124-e-02), filho de Bernardo Robalo e Luísa Gonçalves, 17/06/1818 (não 16/06).
+- Francisco (m0124-e-03), filho de Paulo de Matos e Ana Gonçalves (corpo e margem «Anna Lopez»), 17/06/1818: os avós maternos, Domingos Lopes e Maria Gonçalves, são os da noiva de S8-C2-m0074-d-01.
+- Domingos (m0124-d-01), filho de Manuel Manso (corpo «Manoel Manso Ritto») e Luísa Dias, 01/07/1818, como S8-B4-m0070-e-02, m0085-e-01 e m0112-d-01.
+- Maria (m0124-d-02), filha de José Nunes de Marcos («de Marlos», o c como l; não «de Matos») e Maria Nunes, 19/07/1818.
+
+São reconfirmados 4: Bernardo (m0122-d-02), filho de Manuel Gonçalves Garrido e Maria Martins, 15/05/1818 (S8-C2-m0095-d-02); Luísa (m0123-e-01), filha de Manuel Martins André e Maria Nunes, 21/05/1818; Justina (m0123-e-02), filha de Paulo Fernandes Farinha e Maria Alves, 27/05/1818 (S8-C2-m0095-e-02); Ana (m0123-d-02), filha de Gabriel Nunes e Isabel Martins, 04/06/1818 (S8-C2-m0037-e-01).
+
+Correção retroativa: em S8-B4-m0100-d-01 (José, 14/02/1816) o pai é José Nunes de Marcos («de Marlos» no corpo e na margem), não «de Matos»; é o casal de m0072-d-02 e m0124-d-02.
+
+Fica por conferir mais adiante se outros termos deste casal estão lidos «de Matos» (por exemplo m0161-d-02 e m0181-e-02).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
