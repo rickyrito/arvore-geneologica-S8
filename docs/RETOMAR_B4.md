@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1283 confirmadas e 568 pendentes**.
+O B4 tem 1851 entradas: **1286 confirmadas e 565 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1283 confirmadas e 568 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0101 esquerda (o alto acaba m0100-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0104 esquerda (o alto acaba m0103-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -53,6 +53,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1815 | m0092 e – m0094 d | 13 | 2 | 10 (3 reconfirmados) | 0 | 12/1 |
 | 1815 | m0095 e – m0097 d | 12 | 8 | 4 (1 reconfirmado) | 0 | 12/0 |
 | 1815–1816 | m0098 e – m0100 d | 12 | 2 | 10 (3 reconfirmados) | 0 | 12/0 |
+| 1816 | m0101 e – m0103 d | 12 | 3 | 9 (4 reconfirmados) | 0 | 12/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -934,6 +935,28 @@ São corrigidos 7:
 São reconfirmados 3: Metildes (m0098-e-01), filha de Francisco Lourenço e Maria Gonçalves Garrida, 08/12/1815; José (m0100-d-01), filho de José Nunes de Matos e Maria Nunes, 14/02/1816; José (m0100-d-02), filho de Paulo Gonçalves e Ana Lopes, 18/02/1816.
 
 Não fica nenhum pendente.
+
+### 1816 (m0101–m0103)
+
+12 assentos, de fevereiro a abril de 1816, de m0101 esquerda, 1 a m0103 direita, 2. Revistos em 15/12/2026, da letra do cura Joaquim Afonso.
+
+São promovidos 3:
+
+- José (m0101-d-02), santos óleos no mesmo dia 17/03/1816, filho de António Correia e Ana Afonso, natural dos Foios, como m0085-e-02.
+- Manuel (m0103-d-01), santos óleos de 10/04/1816 (termo fora de ordem, depois dos de 13 e 14/04), filho de Manuel Vaz e Ana Dias (S8-C2-m0082-e-02).
+- Manuel (m0103-d-02), batizado a 25/03/1793 pelo cura António Lopes, filho de João Nunes e Teresa Fernandes Clara (não «Teodora Fernandes Gorda»; S8-C2-m0022-d-01). O cura lança-o «Em virtude de hum Capitullo da Vezita proxima passada do anno de mil outto centos e catorze», com padrinhos e três testemunhas; o B3 salta de 17/02 a 02/10/1793 (m0070) e não o tem. Confirma-se pela regra dos suprimentos. Deve ser o noivo de S8-C2-m0092-d-02 (04/05/1816), sem ligação criada.
+
+São corrigidos 5:
+
+- Maria (m0101-e-02), filha de Bernardo Garcia e Bárbara Martins (corpo «Barbora Marquez», com o apelido do pai dela), 29/02/1816 (S8-C2-m0074-d-02), como m0083-d-01.
+- Manuel (m0102-e-01), filho de Manuel Vaz e Ana Robala (não Ana Rabelo), 28/03/1816 (S8-C2-m0085-d-02).
+- Francisco (m0102-e-02), filho de Francisco Jorge Barroso e Isabel Gonçalves (não «Barrozo» e «Isabel Carrita»; margem «Izabel Carr.a»), 01/04/1816, como m0050-d-02, m0068-e-02 e m0079-e-02.
+- Maria (m0102-d-02), filha de Manuel Garcia (corpo «Gralia», não Manuel Gaspar) e Isabel Gonçalves (corpo «Vallona»), 10/04/1816 (S8-C2-m0076-e-01).
+- Manuel (m0103-e-02), filho de Bernardo Robalo (não Rabelo) e Luísa Gonçalves, 14/04/1816 (S8-C2-m0090-e-02).
+
+São reconfirmados 4: Luísa (m0101-e-01), filha de Manuel Gonçalves de Matos e Bernarda Nunes, 18/02/1816; Isabel (m0101-d-01), filha de António Luís e Bárbara Fernandes, 17/03/1816; Manuel (m0102-d-01), filho de Francisco Antunes e Maria Gonçalves, 03/04/1816; Bernardo (m0103-e-01), filho de José Nunes e Joaquina Garcia, 13/04/1816.
+
+Não fica nenhum pendente. O «Barrozo … Isabel Carrilha» de m0169-e-01 deve passar a Francisco Jorge Barroso e Isabel Gonçalves quando lá se chegar.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
