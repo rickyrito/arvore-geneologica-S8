@@ -4,17 +4,17 @@
 
 Atualizado em 14/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1248 confirmadas e 603 pendentes**.
+O B4 tem 1851 entradas: **1256 confirmadas e 595 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
 **Regra do pai incógnito (06/12/2026).** Um batismo com pai declarado incógnito, ou não declarado num filho natural, confirma-se só com a mãe (`pai_incognito`), sem criar pessoa paterna, se a criança, o sexo, a mãe e a data forem legíveis. Os expostos sem pais continuam pendentes. Na parte já revista confirmou-se m0016-d-02 (Maria, filha de Isabel Gonçalves, solteira, 17/08/1805, por remissão a m0016-d-01). Nos lotes seguintes a regra aplica-se na leitura.
 
-Retomar em m0062 esquerda; o último termo de m0061 direita acaba nessa página. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0065 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
-Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»). Escreve o apelido Carrilho «Carvilho» (no feminino «Carvilha»), com o «rr» parecido com «rv»: não é Carvalho (a margem do casamento S8-C2-m0066-d-02, da mesma mão, abrevia «Carr.o»; ver o lote de m0047–m0049). Do mesmo modo escreve Barroso «Barrolo», com o z parecido com um l («trele» = treze, «Jole» = José): ver o lote de m0050–m0052. Pela mesma razão, «dole» é doze, «onle» onze, «dloito» dezoito e «dlanove» dezanove; e escreve Nabais «Mabay» (margem «Na-/bais»; ver o lote de m0053–m0055). O s longo parece um l: «Rola» é Rosa. Depois de José Fernandes, marido de Maria Carrilha, escreve um complemento «Le[…]» (Leão?) que não se fixa e fica de fora (ver o lote de m0056–m0058). O c e o z parecem l: «Narlilo» é Narciso (ver o lote de m0059–m0061).
+Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»). Escreve o apelido Carrilho «Carvilho» (no feminino «Carvilha»), com o «rr» parecido com «rv»: não é Carvalho (a margem do casamento S8-C2-m0066-d-02, da mesma mão, abrevia «Carr.o»; ver o lote de m0047–m0049). Do mesmo modo escreve Barroso «Barrolo», com o z parecido com um l («trele» = treze, «Jole» = José): ver o lote de m0050–m0052. Pela mesma razão, «dole» é doze, «onle» onze, «dloito» dezoito e «dlanove» dezanove; e escreve Nabais «Mabay» (margem «Na-/bais»; ver o lote de m0053–m0055). O s longo parece um l: «Rola» é Rosa. Depois de José Fernandes, marido de Maria Carrilha, escreve um complemento «Le[…]» (Leão?) que não se fixa e fica de fora (ver o lote de m0056–m0058). O c e o z parecem l: «Narlilo» é Narciso (ver o lote de m0059–m0061). O S maiúsculo parece um P: «Pagas» é Sagas, que se escreve Sagaz como em m0012-e-01; e o s ou z parece l em «Therela», Teresa (ver o lote de m0062–m0064).
 
 | Ano | Imagens | Assentos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
@@ -38,6 +38,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1809–1810 | m0053 e – m0055 d | 13 | 4, mais 1 fora do lote | 9 (2 reconfirmados) | 0 | 13/0 |
 | 1810 | m0056 e – m0058 d | 15 | 3 | 12 (2 reconfirmados), mais 1 fora do lote | 0 | 15/0 |
 | 1810 | m0059 e – m0061 d (m0060 d e m0061 e em branco) | 11 | 4 | 6 (2 reconfirmados) | 0 | 10/1 |
+| 1810–1812 | m0062 e – m0064 d | 18 | 8 | 9 (2 reconfirmados), mais 1 fora do lote | 0 | 17/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -584,6 +585,39 @@ São promovidos 4, todos de santos óleos:
 Fica pendente a declaração de m0059-d-03: Maria, filha de Manuel Martins do Logrado e Ana Nabais, batizada em «Val[…]», no Reino de Castela, sem o dia do batismo. A leitura anterior (Legado, Joana Martins Nabais, padres missionários, Sabugal) não se encontra na página.
 
 A verificar adiante: os pais lidos «Rabelo» em m0090-d-01, m0103-e-02 e m0138-d-03 podem ser Robalo, como em m0059-e-02 e m0060-e-02. O pai lido Luís Carrito ou Luís Carvalho, casado com Maria Nunes, em m0070-d-03, m0084-e-04, m0108-d-02 e m0123-d-03, pode ser Luís Carrilho, como em m0061-d-02.
+
+### 1810–1812 (m0062–m0064)
+
+18 assentos, de dezembro de 1810 a janeiro de 1812, de m0062 esquerda, 1 a m0064 direita, 3. Revistos em 15/12/2026, todos do cura que assina «O Cura Alex.e Vaz Roiz». Nove são santos óleos a crianças batizadas antes em casa, seis deles «Em o mesmo dia» de um termo confirmado. O último termo é o primeiro de 1812 («mil e oito Centos e dole annos»). A leitura anterior trocava muitos nomes: duas Ritas estavam como Quitéria, uma Teresa como Vitória, uma Águeda como Margarida e um Manuel como Maria.
+
+São corrigidos 7 no lote:
+
+- Isabel (m0062-e-02), filha de Sebastião de Amaral e Luísa Pereira, 02/01/1811. A mãe estava como Luísa Conceição Lourença; o corpo diz «Luiza Pereira a Correia» e a margem «Luiza Corr.a». O casamento S8-C2-m0039-d-01 é deste casal.
+- Manuel (m0062-e-03), filho de Manuel Rodrigues e Isabel Carvalha, 03/01/1811. Estava como Maria. A margem dá o pai como José Rodrigues, o nome do avô; prevalece o corpo.
+- Joaquina (m0062-d-01), filha de Joaquim Fernandes, de Alfaiates, e Rita Lourença, 02/03/1811. A mãe estava como Rita Sebastiana. O casamento S8-C2-m0068-e-02 é deste casal.
+- António (m0063-e-01), filho de Manuel Fernandes Sancho e Isabel Gonçalves, 17/04/1811. O pai estava como Manuel Fernandes Juncal.
+- Rita (m0064-e-01), filha de José Martins Caçador e Maria Martins, 15/10/1811. Estava como Quitéria, filha de Manuel Martins Caçador, o avô. A mãe vem como «Maria Martins Legrada» e fica Maria Martins, como nos outros termos do casal.
+- Manuel (m0064-e-03), filho de José Fernandes e Maria Carrilha («Carvilha»), 27/11/1811. Estava como filho de José Fernandes Carvalho e Margarida Carrito. O complemento «Le[…]» fica de fora, como em m0044-e-02 e m0056-d-01.
+- Rita (m0064-d-03), filha de Manuel Martins André e Maria Martins, 12/01/1812. Estava como Quitéria.
+
+Fora do lote corrige-se Josefa (m0040-d-01, 14/06/1808): a mãe é Maria Garrida, não Maria Garcia, e o pai fica Domingos Sagaz. É o casal de m0012-e-01, com os mesmos avós maternos, Francisco Gonçalves Garrido e Maria Vaz.
+
+São reconfirmados 2: Bárbara (m0063-e-03), filha de António Nunes e Maria Martins, 22/07/1811; e João (m0063-d-02), filho de Manuel Gonçalves e Isabel Gonçalves, 26/08/1811, «do segundo matrimónio da parte do pai».
+
+São promovidos 8, todos de santos óleos:
+
+- Maria (m0062-e-01), filha de António Antunes e Jacinta Fernandes, 26/12/1810, por remissão ao último termo de m0061. Estava como filha de António Martins e Joana Fernandes.
+- Isabel (m0062-d-02), filha de Manuel Jorge e Maria Antónia, 16/03/1811 («delaseis»). O complemento do pai («de […]») fica de fora.
+- Maria (m0062-d-03), filha de José Carrilho («Carvilho») e Maria Gonçalves, 16/03/1811, por remissão. Estava como filha de João Domingos Carvalho.
+- Águeda (m0063-e-02), filha de Domingos Sagaz («Pagas», com o S parecido com P) e Maria Garrida, 18/05/1811. Estava como Margarida, filha de Manuel Jorge e Maria Gonçalves.
+- Bárbara (m0063-d-01), filha de António Correia («Correja») e Maria Pires, 22/07/1811, por remissão a m0063-e-03 (não 22/06). O casamento S8-C2-m0056-d-01 é deste casal.
+- Domingos (m0063-d-03), filho de Domingos Martins Furriel e Maria Martins, 26/08/1811, por remissão. Estava como filho de Domingos Martins Juncal e Maria Nunes.
+- José (m0064-d-01), filho de Luís Gonçalves Loureiro e Luísa Nunes, 27/11/1811, por remissão. Estava como filho de Luís Martins Carvalho. O casal tem outro José em m0044-d-02 (1808).
+- Teresa (m0064-d-02), filha de António Nunes e Maria Gonçalves, 27/11/1811, por remissão. Estava como Vitória; a margem escreve «Therela».
+
+Fica pendente m0064-e-02: Maria, filha de José «Lagarito»? e Maria Gonçalves Ambrósia, santos óleos de 15/10/1811. O apelido do pai não se fixa, e sem ele o pai seria só José. Não é José Carrito e Luísa Nunes.
+
+A verificar adiante: o pai lido Francisco Gonçalves Juncal em m0086-d-02; neste lote «Juncal» era Sancho (m0063-e-01) ou Furriel (m0063-d-03), como em m0076-e-02.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
