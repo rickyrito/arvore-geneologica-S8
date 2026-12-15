@@ -1250,18 +1250,33 @@
     },
     {
       "imagem": "m0098",
+      "lado": "esquerda",
+      "nota": "Batismos de 08 e 10/12/1815; o último acaba no alto de m0098 direita."
+    },
+    {
+      "imagem": "m0098",
       "lado": "direita",
-      "nota": "O topo conclui a fórmula final de Manuel iniciado na esquerda, sem nova entrada."
+      "nota": "Folha 102, papel selado (selo de 10 réis). No alto acaba S8-B4-m0098-e-02 (Manuel); batismos de 17 e 25/12/1815, este com a nota «Fim deste anno» por cima, e que acaba no alto de m0099 esquerda."
     },
     {
       "imagem": "m0099",
       "lado": "esquerda",
-      "nota": "Topo continua Manuel da m0098; não é nova entrada. Nota marginal princípio de 1816 contrasta com ano 1815 no primeiro termo."
+      "nota": "No alto acaba S8-B4-m0098-d-02 (Manuel); batismos de 07/01/1816 (o corpo diz 1815 por lapso; margem «Principio do anno de 1816») e 14/01/1816, que acaba no alto de m0099 direita."
+    },
+    {
+      "imagem": "m0099",
+      "lado": "direita",
+      "nota": "Folha 103, papel selado. No alto acaba S8-B4-m0099-e-02 (Maria); batismos de 23 e 24/01/1816, o último acaba no alto de m0100 esquerda."
     },
     {
       "imagem": "m0100",
       "lado": "esquerda",
-      "nota": "Topo continua Rita da m0099 e conserva retificação do nome da madrinha."
+      "nota": "No alto acaba S8-B4-m0099-d-02 (Rita); batismos de 28/01 e 02/02/1816, o último acaba no alto de m0100 direita."
+    },
+    {
+      "imagem": "m0100",
+      "lado": "direita",
+      "nota": "Folha 104, papel selado. No alto acaba S8-B4-m0100-e-02 (Luísa); batismos de 14 e 18/02/1816, o fecho do último continua na m0101."
     },
     {
       "imagem": "m0101",
@@ -12313,6 +12328,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Metildes, filha de Francisco Lourenço e Maria Gonçalves Garrida, 08/12/1815.",
       "duvidas": [],
       "crianca": {
         "nome": "Metildes",
@@ -12321,10 +12337,9 @@
       "pai": "Francisco Lourenço",
       "mae": "Maria Gonçalves Garrida",
       "data_batismo": "08/12/1815",
-      "leitura_anterior": "Metildes, filho/a de Francisco Lourenço e Maria Gonçalves Garrida. Batismo em 08/12/1815. Avós paternos Manuel Lourenço e Bárbara Nunes; maternos Manuel Gonçalves Garrido e Maria Alves. Padrinhos Luís Gonçalves Garrido e Maria Vaz. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Metildes; pai Francisco Lourenço; mãe Maria Gonçalves Garrida; batismo 08/12/1815.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Segunda leitura confirma Metildes e filiação; a linha principal abrevia a mãe a Maria Garrida, com Gonçalves também indicado na margem."
+      "excerto": "«Aos outto dias do mez de Dezembro de mil outto centos e quinze na Igreja Matriz desta Freguezia Baptizei Solemnemente a Metildes nalida de parto Simplez do primeiro Matrimonio filha legitima de Francisco Lourenço e de Sua mulher Maria Garrida Nepta paterna de Manoel Lourenço e de Barbora Nunes E materna de Manoel Gonsalves Garrido e de Maria Affonso forão Padrinhos Luiz Gonsalves Garrido e de Maria Vaz todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Metildes f.a de Fran.co Lour.co e de M.a G.lz Garrida». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. A criança, os pais e a data confirmam-se; o corpo diz «Maria Garrida» e a margem «M.a G.lz Garrida». É o casal de S8-B4-m0086-d-02 (1814), com os mesmos avós; fica essa forma (sem fusão). Os padrinhos são Luís Gonçalves Garrido e Maria Vaz, o casal de S8-C2-m0085-d-01. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Metildes, filha de Francisco Lourenço e Maria Gonçalves Garrida, 08/12/1815.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0098-e-02",
@@ -12333,18 +12348,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Manuel, filho de António Antunes e Jacinta Antunes, 10/12/1815.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
       },
       "pai": "António Antunes",
-      "mae": "Jacinta Antunes",
+      "mae": "Jacinta Fernandes",
       "data_batismo": "10/12/1815",
-      "leitura_anterior": "Manuel, filho/a de António Antunes e Jacinta Antunes. Batismo em 10/12/1815. Avós paternos António Fernandes e Maria Nunes Alfaiate; maternos Manuel Jorge e Bernarda Fernandes. Padrinhos José Robalto e Sebastiana Vaz. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai António Antunes; mãe Jacinta Antunes; batismo 10/12/1815.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos dez dias do mez de Dezembro de mil outto centos e quinze na Igreja Matriz desta Freguezia do Soutto Baptizei Solemnemente a Manoel nalido de parto Simplez do primeiro Matrimonio entre ambos filho legitimo de Antonio Antunes e de Sua mulher Jacinta Fernandes Nepto paterno de Antunes [sic] e de Maria Nunes Affoata E materno de Manoel João e de Bernarda Fernandes forão Padrinhos Joze Roballo e Sua mulher Sebastiana Vaz todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «M.el f.o de Ant.o Antunes e de Jacinta Fr.z». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. O fecho acaba no alto da m0098 direita. A mãe é Jacinta Fernandes, não Jacinta Antunes. O cura omite o nome próprio do avô paterno (Manuel Antunes em S8-B4-m0044-d-01 e m0098-d-01). É o casal de S8-B4-m0062-e-01, m0074-d-02 e m0113-e-02, com os mesmos avós maternos (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Manuel, filho de António Antunes e Jacinta Antunes, 10/12/1815.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0098-d-01",
@@ -12353,18 +12368,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de José António e Manuela Robalta, 17/12/1815.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "José António",
-      "mae": "Manuela Robalta",
+      "pai": "José Antunes",
+      "mae": "Maria Robala",
       "data_batismo": "17/12/1815",
-      "leitura_anterior": "Maria, filho/a de José António e Manuela Robalta. Batismo em 17/12/1815. Avós paternos Manuel António e Maria Nunes Alfaiate; maternos José Robalto e Rosa Fernandes. Padrinhos Manuel Vaz e Antónia Robalta. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José António; mãe Manuela Robalta; batismo 17/12/1815.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos dezasete dias do mez de Dezembro de mil outto centos e quinze na Igreja Matriz desta Freguezia do Soutto Baptizei Solemnemente a Maria nalida de parto Simplez do primeiro Matrimonio entre ambos filha legitima de Joze Antunes e de Sua mulher Maria Roballa Nepta paterna de Manoel Antunes e de Maria Nunes Affoata E materna de Joze Roballo e de Maria Fernandes forão Padrinhos Manoel Vaz e Sua mulher Anna Roballa todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «M.a f.a de J.e Ant.es e de M.a Roballa». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. Folha 102, papel selado. Os pais são José Antunes e Maria Robala, não José António e Manuela «Robalta». É o casal de S8-C2-m0073-e-02 (casamento de 08/09/1809) e de S8-B4-m0085-d-01, com os mesmos avós (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de José António e Manuela Robalta, 17/12/1815.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0098-d-02",
@@ -12373,18 +12388,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Manuel, filho de José Rodrigues Pinha e Maria Martins, 25/12/1815.",
       "duvidas": [],
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
       },
-      "pai": "José Rodrigues Pinha",
+      "pai": "José Rodrigues Penha",
       "mae": "Maria Martins",
       "data_batismo": "25/12/1815",
-      "leitura_anterior": "Manuel, filho/a de José Rodrigues Pinha e Maria Martins. Batismo em 25/12/1815. Avós paternos Manuel Rodrigues Pinha e Maria Nunes; maternos Manuel Martins e Maria [...]. Continua na m0099. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Rodrigues Pinha; mãe Maria Martins; batismo 25/12/1815.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte cinco dias do mez de Dezembro de mil outto centos e quinze na Igreja Matriz desta Freguezia Baptizei Solemnemente a Manoel nalido de parto Simplez do primeiro Matrimonio entre ambos filho legitimo de Joze Rodrigues Pinha e de Sua mulher Maria Martins Nepto paterno de Manoel Rodrigues Pinha e de Maria Viegas? E materno de Manoel Martins e de Maria» e, no alto de m0099 esquerda, «Maria Martins forão Padrinhos Antonio Martins e Sua mulher Quiteria Gralia todos naturaes desta Freguezia e para Constar fiz este termo que asigno»; margem «M.el f.o de Joze Rodrigues Pinha e de M.a M.iz»; por cima, «Fim deste anno, […] o q. se segue». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. O pai vem «Pinha»; é o casal de S8-B4-m0032-d-02 e m0066-d-02, José Rodrigues Penha e Maria Martins (avô paterno Manuel Rodrigues Penha, e em m0066-d-02 os mesmos padrinhos, António Martins e Quitéria); fica essa forma (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Manuel, filho de José Rodrigues Pinha e Maria Martins, 25/12/1815.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0099-e-01",
@@ -12392,13 +12407,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José, sete de janeiro; corpo escreve mil oitocentos e quinze, margem princípio de 1816. Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna.",
-      "duvidas": [
-        "Conflito 1815/1816 persiste; não corrigir o ano por sequência ou margem."
-      ],
-      "leitura_anterior": "José, filho/a de Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna. Batismo em 07/01/1815. Ano no corpo parece 1815, mas margem marca princípio de 1816: não corrigir por sequência. Pai no terceiro matrimónio, mãe natural das Casas do Ouzendo. Avós paternos José Vaz Fazenda e Maria Gonçalves Correia; maternos António Lourenço e Maria Rodrigues Fortuna. Padrinhos José Luís e Luísa Antónia, esta de Salamanca. Menções provisórias.",
-      "nota_revisao": "21/11/2026: José, sete de janeiro; corpo escreve mil oitocentos e quinze, margem princípio de 1816. Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Conflito 1815/1816 persiste; não corrigir o ano por sequência ou margem.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Sebastião Vaz",
+      "mae": "Luísa Rodrigues",
+      "data_batismo": "07/01/1816",
+      "excerto": "«Aos Sete dias do mez de Janeiro de mil outto centos e quinze na Igreja Matriz desta Freguezia Baptizei Solemnemente a Joze nalido de parto Simplez do terceiro Matrimonio da parte do Pay filho legitimo de Sebastião Vaz Fazenda e de Sua mulher Luiza Rodrigues Fortuna Natural das Cazas do Ozendo Nepto paterno de Joze Vaz Fazenda e de Maria Gonsalves Correia naturaes do Soutto e Materno de Antonio Lourenço e de Maria Rodrigues Fortuna naturaes do Ozendo forão Padrinhos Joze Luiz e Sua mulher Luiza Antonia natural de Villa maior e mais naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Joze f.o de Sebastião Vaz Fazenda e de Luiza Roiz Fortuna» e, por baixo, «Principio do anno de 1816». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. Era pendente pelo ano. O corpo escreve «mil outto centos e quinze» por lapso do ano velho: o termo vem depois do de 25/12/1815, com a nota «Fim deste anno», e antes do de 14/01/1816, e a margem diz «Principio do anno de 1816». Confirma-se com 07/01/1816, como o «Nove» por lapso de S8-B4-m0061-d-01. É o casal de S8-B4-m0045-e-01, m0054-e-01 e m0085-d-04, com os mesmos avós; os complementos Fazenda e Fortuna ficam fora (sem fusão). O terceiro matrimónio é do pai. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Conflito 1815/1816 persiste; não corrigir o ano por sequência ou margem.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0099-e-02",
@@ -12407,18 +12428,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de André Jorge e Maria Jorge, 14/01/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
       },
-      "pai": "André Jorge",
-      "mae": "Maria Jorge",
+      "pai": "André Soares",
+      "mae": "Maria José",
       "data_batismo": "14/01/1816",
-      "leitura_anterior": "Maria, filho/a de André Jorge e Maria Jorge. Batismo em 14/01/1816. Avós paternos António Jorge e Rosária Rodrigues Robalo; maternos João Martins Cornel e Luísa Nunes. Padrinhos João Luís e Isabel Joanes. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai André Jorge; mãe Maria Jorge; batismo 14/01/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Catorze dias do mez de Janeiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Maria nalida de parto Simplez do primeiro Matrimonio filha legitima de Andre Soarez e de Sua mulher Maria Joze Nepta paterna de Antonio Soarez e de Rozaria Rodrigues» e, no alto de m0099 direita, «E Materna de João Martins Forrel e de […]a? Nabaes forão Padrinhos João Luiz e Sua mulher Izabel Soarez todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «M.a f.a de Andre Soarez e de M.a Joze». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. Os pais são André Soares e Maria José, não André Jorge e Maria Jorge. O selo do papel cobre o nome da avó materna. É o casal de S8-B4-m0265-e-04 e dos casamentos de filhos no 00001 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de André Jorge e Maria Jorge, 14/01/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0099-d-01",
@@ -12426,13 +12447,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel, vinte e três de janeiro de 1816; João Garcia e Maria Nunes com complemento materno junto à dobra ainda inseguro.",
-      "duvidas": [
-        "Não truncar o nome materno para confirmar apenas a parte legível."
-      ],
-      "leitura_anterior": "Manuel, filho/a de João Garcia e Maria Nunes [São?]. Batismo em 23/01/1816. Rever nome completo da mãe. Avós paternos João Garcia e Maria [...] ; maternos António Pereira e Joaquina Carvalho. Padrinhos Francisco Lopes e Teresa Garcia, mulher de Manuel Pereira. Menções provisórias.",
-      "nota_revisao": "21/11/2026: Manuel, vinte e três de janeiro de 1816; João Garcia e Maria Nunes com complemento materno junto à dobra ainda inseguro."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Não truncar o nome materno para confirmar apenas a parte legível.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Garcia",
+      "mae": "Maria Pereira",
+      "data_batismo": "23/01/1816",
+      "excerto": "«Aos vinte e trez dias do mez de Janeiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Manoel nalido de parto Simplez do Segundo Matrimonio entre ambos filho legitimo de Joze Gralia e de Sua mulher Maria Pereira Nepto paterno de João Gralia e de Paulla Nunes E materno de Antonio Pereira e de Joaquina Carrilha? forão Padrinho Francisco Lopez [e] Tereza Gralea mulher de Manoel Pereira todos naturaes desta Freguezia e para Constar fiz este termo que asigno»; margem «M.el f.o de J.e Gralia e de M.a P.ra». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. Folha 103, papel selado. Era pendente, lido João Garcia e Maria Nunes: os pais são José Garcia e Maria Pereira, no corpo e na margem. É o casal de S8-C2-m0083-d-01 (casamento de 16/08/1813) e de S8-B4-m0081-e-02 (1814, que diz a mãe viúva e o segundo matrimónio de ambos) e m0120-e-02, com os mesmos avós paternos (sem fusão). A madrinha, Teresa Garcia, é irmã do pai (S8-B4-m0094-d-01). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Não truncar o nome materno para confirmar apenas a parte legível.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0099-d-02",
@@ -12441,18 +12468,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Rita, filha de José Fernandes Caldeireiro e Maria Peres Robalta, 24/01/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "Rita",
         "sexo": "F"
       },
-      "pai": "José Fernandes Caldeireiro",
-      "mae": "Maria Peres Robalta",
+      "pai": "José Fernandes",
+      "mae": "Maria Pires Robala",
       "data_batismo": "24/01/1816",
-      "leitura_anterior": "Rita, filho/a de José Fernandes Caldeireiro e Maria Peres Robalta. Batismo em 24/01/1816. Segundo matrimónio do pai, natural da Alfaiã. Avós paternos Manuel Fernandes Caldeireiro e Isabel Gonçalves; maternos Tomás Pires e Rita Robalta. Padrinhos Manuel Martins Cornel e Maria Nunes, nome retificado na continuação da m0100. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Rita; pai José Fernandes Caldeireiro; mãe Maria Peres Robalta; batismo 24/01/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte e quatro dia do mez de Janeiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Ritta nalida de parto Simplez do Segundo matrimonio entre ambos filha legitima de Joze Fernandes Escudeiro natural da A[…]? e de Sua mulher Maria Pirez Roballa natural desta Freguezia do Soutto Nepta Paterna de Manoel Fernandes Escudeiro natural do Esbarrado? e de» e, no alto de m0100 esquerda, «Izabel Gonsalves natural da A[…]? E materna de Thomaz Pirez e de Ritta Roballa forão Padrinhos Manoel Martins Forrel e Sua mulher Maria Nunes naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Ritta f.a de Joze Fr.z Escudeiro e de M.a Pirez Roballa». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. O pai é José Fernandes «Escudeiro», não «Caldeireiro», e a mãe Maria Pires Robala, não «Peres Robalta». É o casal de S8-C2-m0088-d-02 (casamento de 17/12/1814, o noivo «José Frz Esludeiro»); fica a forma do casamento, sem o complemento do pai (sem fusão). As naturalidades «da A[…]» do pai e da avó paterna não se leem com segurança. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Rita, filha de José Fernandes Caldeireiro e Maria Peres Robalta, 24/01/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0100-e-01",
@@ -12461,18 +12488,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Luísa, filha de Luís Pereira e Luísa Carvalho, 28/01/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "Luísa",
         "sexo": "F"
       },
       "pai": "Luís Pereira",
-      "mae": "Luísa Carvalho",
+      "mae": "Luísa Carvalha",
       "data_batismo": "28/01/1816",
-      "leitura_anterior": "Luísa, filho/a de Luís Pereira e Luísa Carvalho. Batismo em 28/01/1816. Avós paternos António Pereira e Joaquina Carvalho; maternos José Carvalho e Luísa Martins. Padrinhos Robalto Fernandes Chico e Maria Carvalho. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Luís Pereira; mãe Luísa Carvalho; batismo 28/01/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos vinte outto dias do mez de Janeiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Luiza nalida de parto Simplez do primeiro matrimonio filha legitima de Luiz Pereira e de Sua mulher Luiza Carvalha Nepta paterna de Antonio Pereira e de Joaquina Carvalha? E materna de Joze Carvalho e de Luiza Martins forão Padrinhos Modesto Fernandes […] e Sua mulher Maria Carvalha todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Luiza f.a de Luiz P.ra e de Luiza Carv.a». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. A mãe é Luísa Carvalha, na forma do casamento S8-C2-m0079-e-02 (11/02/1812) e de S8-B4-m0077-d-01 (avô materno José Carvalho), m0111-d-02 e m0139-e-01; sem fusão. A avó materna lê-se aqui Luísa Martins, em m0077-d-01 Luísa Fernandes. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Luísa, filha de Luís Pereira e Luísa Carvalho, 28/01/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0100-e-02",
@@ -12481,18 +12508,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Luísa, filha de José Nunes e Bárbara Gilas, 10/02/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "Luísa",
         "sexo": "F"
       },
       "pai": "José Nunes",
-      "mae": "Bárbara Gilas",
-      "data_batismo": "10/02/1816",
-      "leitura_anterior": "Luísa, filho/a de José Nunes e Bárbara Gilas. Batismo em 10/02/1816. Avós paternos Manuel Nunes e Luísa Lopes; maternos Matias Dias e Maria Jorge. Padrinhos Paulo Gonçalves Martelo e Luísa Dias. Continua na direita. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai José Nunes; mãe Bárbara Gilas; batismo 10/02/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "mae": "Bárbara Dias",
+      "data_batismo": "02/02/1816",
+      "excerto": "«Aos doiz dias do mez de Fevereiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia do Soutto Baptizei Solemnemente a Luiza nalida de parto Simplez do primeiro Matrimonio entre ambos filha legitima de Joze Nunes e de Sua mulher Barbora Dias Nepta Paterna de Manoel Nunes e de Luiza Lopez E materna de Mattheus Dias e de Maria Jorge forão Padrinhos Paullo Gonsalves Martello? e Sua mulher» e, no alto de m0100 direita, «Luiza Dias todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Luiza f.a de Joze Nunes e de Barbora Dias». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. O dia é dois («doiz»), não dez, e a mãe Bárbara Dias, não Bárbara «Gilas». É o casal de S8-B4-m0052-e-01 e m0079-d-01, com os mesmos avós maternos (Matias Dias e Maria Jorge); sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Luísa, filha de José Nunes e Bárbara Gilas, 10/02/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0100-d-01",
@@ -12501,6 +12528,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de José Nunes de Matos e Maria Nunes, 14/02/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
@@ -12509,10 +12537,9 @@
       "pai": "José Nunes de Matos",
       "mae": "Maria Nunes",
       "data_batismo": "14/02/1816",
-      "leitura_anterior": "José, filho/a de José Nunes de Matos e Maria Nunes. Batismo em 14/02/1816. Avós paternos José Nunes de Matos e Maria Fernandes; maternos Manuel Nunes de Barros e Luísa Grácia. Padrinhos Bernardo Pereira e Isabel Luís. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai José Nunes de Matos; mãe Maria Nunes; batismo 14/02/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos Catorze dias do mez de Fevereiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Joze nalido de parto Simplez do primeiro matrimonio entre ambos filho legitimo de Joze Nunes de Mattos e de Sua mulher Maria Nunes Nepto Paterno de Joze Nunes de Mattos e de Maria Fernandes E materno de Manoel Nunes de Mattos e de Luiza Gralia forão Padrinhos Bernardo Pereira e Sua mulher Izabel Luiz todos naturaes desta Freguezia e para Constar fiz este Termo que asigno»; margem «Joze f.o de J.e Nunes de Mattos e de M.a Nunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. Folha 104, papel selado. A criança, os pais e a data confirmam-se. Os avós paternos são o casal de S8-B3-m0106-d-01 (sem ligação criada). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de José Nunes de Matos e Maria Nunes, 14/02/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0100-d-02",
@@ -12521,6 +12548,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de Paulo Gonçalves e Ana Lopes, 18/02/1816.",
       "duvidas": [],
       "crianca": {
         "nome": "José",
@@ -12529,10 +12557,9 @@
       "pai": "Paulo Gonçalves",
       "mae": "Ana Lopes",
       "data_batismo": "18/02/1816",
-      "leitura_anterior": "José, filho/a de Paulo Gonçalves e Ana Lopes. Batismo em 18/02/1816. Avós paternos António de Matos e Maria Fernandes; maternos Domingos Lopes e Maria Gonçalves. Padrinho Francisco Lopes, restante continua na m0101. Menções provisórias.",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Paulo Gonçalves; mãe Ana Lopes; batismo 18/02/1816.",
-      "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
-      "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+      "excerto": "«Aos dezoito dias do mez de Fevereiro de mil outto centos e dezaseis na Igreja Matriz desta Freguezia Baptizei Solemnemente a Joze nalido de parto Simplez do primeiro Matrimonio entre ambos filho legitimo de Paullo Gonsalves e de Sua mulher Anna Lopez Nepto paterno de Antonio de Matos e de Maria Fernandes E materno de Domingos Lopez e de Maria Gonsalves forão Padrinhos Francisco Lopez e Sua mulher […]»; margem «Joze f.o de Paullo G.lz e de Anna Lopez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do cura Joaquim Afonso («O Cura Joaq.m Affonso»), que faz o c como l («Gralia» = Garcia, «nalido» = nacido) e às vezes o r como z, com a fórmula «Baptizei Solemnemente a N. nacido de parto Simples do primeiro Matrimonio entre ambos filho legitimo de…»; a margem dá o nome e a filiação. As linhas sobem para a direita, e o fim de uma parece pertencer à de cima. O fecho continua na m0101. A criança, os pais e a data confirmam-se. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de Paulo Gonçalves e Ana Lopes, 18/02/1816.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0101-e-01",
@@ -75970,6 +75997,288 @@
         }
       ],
       "observacoes": "Batismos de outubro a dezembro de 1815 (m0095 esquerda, 1 a m0097 direita, 2), da letra do cura Joaquim Afonso. 12 assentos. Promovidos 8, corrigidos 3, reconfirmado 1. Nenhum pendente nem despromovido. O apelido lido antes «Cornel» é Furriel."
+    },
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "m0098",
+        "m0099",
+        "m0100"
+      ],
+      "metodo": "Revisão integral dos batismos de 1815–1816 (m0098–m0100): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 2, corrigidos 7, despromovidos 0, reconfirmados 3, pendentes revistos 0, acrescentados 0.",
+      "assentos_revistos": [
+        "S8-B4-m0098-e-01",
+        "S8-B4-m0098-e-02",
+        "S8-B4-m0098-d-01",
+        "S8-B4-m0098-d-02",
+        "S8-B4-m0099-e-01",
+        "S8-B4-m0099-e-02",
+        "S8-B4-m0099-d-01",
+        "S8-B4-m0099-d-02",
+        "S8-B4-m0100-e-01",
+        "S8-B4-m0100-e-02",
+        "S8-B4-m0100-d-01",
+        "S8-B4-m0100-d-02"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0098-e-01",
+        "S8-B4-m0098-e-02",
+        "S8-B4-m0098-d-01",
+        "S8-B4-m0098-d-02",
+        "S8-B4-m0099-e-01",
+        "S8-B4-m0099-e-02",
+        "S8-B4-m0099-d-01",
+        "S8-B4-m0099-d-02",
+        "S8-B4-m0100-e-01",
+        "S8-B4-m0100-e-02",
+        "S8-B4-m0100-d-01",
+        "S8-B4-m0100-d-02"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0099-e-01",
+        "S8-B4-m0099-d-01"
+      ],
+      "corrigidos": [
+        "S8-B4-m0098-e-02",
+        "S8-B4-m0098-d-01",
+        "S8-B4-m0098-d-02",
+        "S8-B4-m0099-e-02",
+        "S8-B4-m0099-d-02",
+        "S8-B4-m0100-e-01",
+        "S8-B4-m0100-e-02"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0098-e-01",
+          "imagem": "m0098",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Metildes",
+            "sexo": "F"
+          },
+          "pai": "Francisco Lourenço",
+          "mae": "Maria Gonçalves Garrida",
+          "data_batismo": "08/12/1815",
+          "leitura_anterior": "Metildes, filho/a de Francisco Lourenço e Maria Gonçalves Garrida. Batismo em 08/12/1815. Avós paternos Manuel Lourenço e Bárbara Nunes; maternos Manuel Gonçalves Garrido e Maria Alves. Padrinhos Luís Gonçalves Garrido e Maria Vaz. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Metildes; pai Francisco Lourenço; mãe Maria Gonçalves Garrida; batismo 08/12/1815.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada. Segunda leitura confirma Metildes e filiação; a linha principal abrevia a mãe a Maria Garrida, com Gonçalves também indicado na margem."
+        },
+        {
+          "id": "S8-B4-m0098-e-02",
+          "imagem": "m0098",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "António Antunes",
+          "mae": "Jacinta Antunes",
+          "data_batismo": "10/12/1815",
+          "leitura_anterior": "Manuel, filho/a de António Antunes e Jacinta Antunes. Batismo em 10/12/1815. Avós paternos António Fernandes e Maria Nunes Alfaiate; maternos Manuel Jorge e Bernarda Fernandes. Padrinhos José Robalto e Sebastiana Vaz. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai António Antunes; mãe Jacinta Antunes; batismo 10/12/1815.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0098-d-01",
+          "imagem": "m0098",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "José António",
+          "mae": "Manuela Robalta",
+          "data_batismo": "17/12/1815",
+          "leitura_anterior": "Maria, filho/a de José António e Manuela Robalta. Batismo em 17/12/1815. Avós paternos Manuel António e Maria Nunes Alfaiate; maternos José Robalto e Rosa Fernandes. Padrinhos Manuel Vaz e Antónia Robalta. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai José António; mãe Manuela Robalta; batismo 17/12/1815.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0098-d-02",
+          "imagem": "m0098",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Rodrigues Pinha",
+          "mae": "Maria Martins",
+          "data_batismo": "25/12/1815",
+          "leitura_anterior": "Manuel, filho/a de José Rodrigues Pinha e Maria Martins. Batismo em 25/12/1815. Avós paternos Manuel Rodrigues Pinha e Maria Nunes; maternos Manuel Martins e Maria [...]. Continua na m0099. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Rodrigues Pinha; mãe Maria Martins; batismo 25/12/1815.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0099-e-01",
+          "imagem": "m0099",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José, sete de janeiro; corpo escreve mil oitocentos e quinze, margem princípio de 1816. Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna.",
+          "duvidas": [
+            "Conflito 1815/1816 persiste; não corrigir o ano por sequência ou margem."
+          ],
+          "leitura_anterior": "José, filho/a de Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna. Batismo em 07/01/1815. Ano no corpo parece 1815, mas margem marca princípio de 1816: não corrigir por sequência. Pai no terceiro matrimónio, mãe natural das Casas do Ouzendo. Avós paternos José Vaz Fazenda e Maria Gonçalves Correia; maternos António Lourenço e Maria Rodrigues Fortuna. Padrinhos José Luís e Luísa Antónia, esta de Salamanca. Menções provisórias.",
+          "nota_revisao": "21/11/2026: José, sete de janeiro; corpo escreve mil oitocentos e quinze, margem princípio de 1816. Sebastião Vaz Fazenda e Luísa Rodrigues Fortuna."
+        },
+        {
+          "id": "S8-B4-m0099-e-02",
+          "imagem": "m0099",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "André Jorge",
+          "mae": "Maria Jorge",
+          "data_batismo": "14/01/1816",
+          "leitura_anterior": "Maria, filho/a de André Jorge e Maria Jorge. Batismo em 14/01/1816. Avós paternos António Jorge e Rosária Rodrigues Robalo; maternos João Martins Cornel e Luísa Nunes. Padrinhos João Luís e Isabel Joanes. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai André Jorge; mãe Maria Jorge; batismo 14/01/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0099-d-01",
+          "imagem": "m0099",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, vinte e três de janeiro de 1816; João Garcia e Maria Nunes com complemento materno junto à dobra ainda inseguro.",
+          "duvidas": [
+            "Não truncar o nome materno para confirmar apenas a parte legível."
+          ],
+          "leitura_anterior": "Manuel, filho/a de João Garcia e Maria Nunes [São?]. Batismo em 23/01/1816. Rever nome completo da mãe. Avós paternos João Garcia e Maria [...] ; maternos António Pereira e Joaquina Carvalho. Padrinhos Francisco Lopes e Teresa Garcia, mulher de Manuel Pereira. Menções provisórias.",
+          "nota_revisao": "21/11/2026: Manuel, vinte e três de janeiro de 1816; João Garcia e Maria Nunes com complemento materno junto à dobra ainda inseguro."
+        },
+        {
+          "id": "S8-B4-m0099-d-02",
+          "imagem": "m0099",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Rita",
+            "sexo": "F"
+          },
+          "pai": "José Fernandes Caldeireiro",
+          "mae": "Maria Peres Robalta",
+          "data_batismo": "24/01/1816",
+          "leitura_anterior": "Rita, filho/a de José Fernandes Caldeireiro e Maria Peres Robalta. Batismo em 24/01/1816. Segundo matrimónio do pai, natural da Alfaiã. Avós paternos Manuel Fernandes Caldeireiro e Isabel Gonçalves; maternos Tomás Pires e Rita Robalta. Padrinhos Manuel Martins Cornel e Maria Nunes, nome retificado na continuação da m0100. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Rita; pai José Fernandes Caldeireiro; mãe Maria Peres Robalta; batismo 24/01/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0100-e-01",
+          "imagem": "m0100",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Luísa",
+            "sexo": "F"
+          },
+          "pai": "Luís Pereira",
+          "mae": "Luísa Carvalho",
+          "data_batismo": "28/01/1816",
+          "leitura_anterior": "Luísa, filho/a de Luís Pereira e Luísa Carvalho. Batismo em 28/01/1816. Avós paternos António Pereira e Joaquina Carvalho; maternos José Carvalho e Luísa Martins. Padrinhos Robalto Fernandes Chico e Maria Carvalho. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Luís Pereira; mãe Luísa Carvalho; batismo 28/01/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0100-e-02",
+          "imagem": "m0100",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Luísa",
+            "sexo": "F"
+          },
+          "pai": "José Nunes",
+          "mae": "Bárbara Gilas",
+          "data_batismo": "10/02/1816",
+          "leitura_anterior": "Luísa, filho/a de José Nunes e Bárbara Gilas. Batismo em 10/02/1816. Avós paternos Manuel Nunes e Luísa Lopes; maternos Matias Dias e Maria Jorge. Padrinhos Paulo Gonçalves Martelo e Luísa Dias. Continua na direita. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai José Nunes; mãe Bárbara Gilas; batismo 10/02/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0100-d-01",
+          "imagem": "m0100",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "José Nunes de Matos",
+          "mae": "Maria Nunes",
+          "data_batismo": "14/02/1816",
+          "leitura_anterior": "José, filho/a de José Nunes de Matos e Maria Nunes. Batismo em 14/02/1816. Avós paternos José Nunes de Matos e Maria Fernandes; maternos Manuel Nunes de Barros e Luísa Grácia. Padrinhos Bernardo Pereira e Isabel Luís. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai José Nunes de Matos; mãe Maria Nunes; batismo 14/02/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        },
+        {
+          "id": "S8-B4-m0100-d-02",
+          "imagem": "m0100",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Paulo Gonçalves",
+          "mae": "Ana Lopes",
+          "data_batismo": "18/02/1816",
+          "leitura_anterior": "José, filho/a de Paulo Gonçalves e Ana Lopes. Batismo em 18/02/1816. Avós paternos António de Matos e Maria Fernandes; maternos Domingos Lopes e Maria Gonçalves. Padrinho Francisco Lopes, restante continua na m0101. Menções provisórias.",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Paulo Gonçalves; mãe Ana Lopes; batismo 18/02/1816.",
+          "nota": "Leitura parcial, sem transcrição diplomática integral. Menções adicionais conservadas na leitura inicial são provisórias e não criam relações na árvore. Não inferidos nascimentos nem identidades entre assentos.",
+          "nota_revisao": "17/11/2026: campos essenciais conferidos em duas leituras visuais; hipótese inicial conservada."
+        }
+      ],
+      "observacoes": "Batismos de dezembro de 1815 a fevereiro de 1816 (m0098 esquerda, 1 a m0100 direita, 2), da letra do cura Joaquim Afonso. 12 assentos. Corrigidos 7, reconfirmados 3, promovidos 2. Nenhum pendente nem despromovido."
     }
   ],
   "imagens_duplicadas": [

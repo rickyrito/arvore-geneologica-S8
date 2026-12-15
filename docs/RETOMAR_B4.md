@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1851 entradas: **1281 confirmadas e 570 pendentes**.
+O B4 tem 1851 entradas: **1283 confirmadas e 568 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1851 entradas: **1281 confirmadas e 570 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3.
 
-Retomar em m0098 esquerda (m0097-d-02 acaba na própria página). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0101 esquerda (o alto acaba m0100-d-02). A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -52,6 +52,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1815 | m0089 e – m0091 d | 12 | 3 | 6 (2 reconfirmados) | 0 | 9/3 |
 | 1815 | m0092 e – m0094 d | 13 | 2 | 10 (3 reconfirmados) | 0 | 12/1 |
 | 1815 | m0095 e – m0097 d | 12 | 8 | 4 (1 reconfirmado) | 0 | 12/0 |
+| 1815–1816 | m0098 e – m0100 d | 12 | 2 | 10 (3 reconfirmados) | 0 | 12/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -910,6 +911,29 @@ São corrigidos 3:
 É reconfirmado 1: José (m0097-e-01), filho de Manuel Lourenço e Bárbara Garcia, do segundo matrimónio do pai, 30/11/1815 (S8-C2-m0086-e-02).
 
 Não fica nenhum pendente. O «Cornel» de m0126-e-02 e de m0128-e-03 deve ler-se Furriel quando lá se chegar.
+
+### 1815–1816 (m0098–m0100)
+
+12 assentos, de dezembro de 1815 a fevereiro de 1816, de m0098 esquerda, 1 a m0100 direita, 2. Revistos em 15/12/2026, da letra do cura Joaquim Afonso. Antes do batismo de 25/12/1815 o cura anota «Fim deste anno».
+
+São promovidos 2:
+
+- José (m0099-e-01), filho de Sebastião Vaz e Luísa Rodrigues (complementos Fazenda e Fortuna), do terceiro matrimónio do pai, 07/01/1816. O corpo escreve «mil outto centos e quinze» por lapso do ano velho; o termo vem entre o de 25/12/1815 e o de 14/01/1816, e a margem diz «Principio do anno de 1816». Confirma-se como o «Nove» por lapso de m0061-d-01.
+- Manuel (m0099-d-01), filho de José Garcia e Maria Pereira (não João Garcia e Maria Nunes), 23/01/1816 (S8-C2-m0083-d-01; m0081-e-02).
+
+São corrigidos 7:
+
+- Manuel (m0098-e-02), filho de António Antunes e Jacinta Fernandes (não Jacinta Antunes), 10/12/1815.
+- Maria (m0098-d-01), filha de José Antunes e Maria Robala (não José António e Manuela «Robalta»), 17/12/1815 (S8-C2-m0073-e-02).
+- Manuel (m0098-d-02), filho de José Rodrigues Penha (corpo «Pinha») e Maria Martins, 25/12/1815, como m0032-d-02 e m0066-d-02.
+- Maria (m0099-e-02), filha de André Soares e Maria José (não André Jorge e Maria Jorge), 14/01/1816.
+- Rita (m0099-d-02), filha de José Fernandes «Escudeiro» (não «Caldeireiro») e Maria Pires Robala, 24/01/1816 (S8-C2-m0088-d-02).
+- Luísa (m0100-e-01), filha de Luís Pereira e Luísa Carvalha (não Carvalho), 28/01/1816 (S8-C2-m0079-e-02).
+- Luísa (m0100-e-02), filha de José Nunes e Bárbara Dias (não «Gilas»), de 2 (não 10) de fevereiro de 1816, como m0052-e-01 e m0079-d-01.
+
+São reconfirmados 3: Metildes (m0098-e-01), filha de Francisco Lourenço e Maria Gonçalves Garrida, 08/12/1815; José (m0100-d-01), filho de José Nunes de Matos e Maria Nunes, 14/02/1816; José (m0100-d-02), filho de Paulo Gonçalves e Ana Lopes, 18/02/1816.
+
+Não fica nenhum pendente.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
