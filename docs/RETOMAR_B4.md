@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1522 confirmadas e 333 pendentes**.
+O B4 tem 1855 entradas: **1523 confirmadas e 332 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1522 confirmadas e 333 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0272 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0275 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -110,6 +110,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1833 | m0263 e – m0265 d | 24 | 2 | 21 (15 reconfirmados) | 0 | 23/1 |
 | 1834 | m0266 e – m0268 d | 24 | 5 | 17 (8 reconfirmados) | 0 | 22/2 |
 | 1834–1836 | m0269 e – m0271 d | 21 | 2 | 17 (8 reconfirmados) | 1 | 19/2 |
+| 1836 | m0272 e – m0274 d | 16 | 2 | 11 (2 reconfirmados) | 1 | 13/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2601,7 +2602,43 @@ O casal José Nunes × Maria Garcia (casamento S8-C00001-m0018-e-02) aparece tam
 
 Na tabela, a coluna «Despromovidos» dos lotes de m0251–m0253, m0263–m0265 e m0266–m0268 tinha os pendentes por engano; passou a 0.
 
-Retomar em m0272 esquerda.
+### Fevereiro a agosto de 1836 (m0272–m0274)
+
+16 assentos, de m0272 esquerda, 1, a m0274 direita, 3. Revistos em 16/12/2026. São as folhas 277 (verso) a 280 do livro, de 28/02 a 11/08/1836, todas do cura José Gonçalves [Limão?] e Fonseca. Três batismos são do Reverendo José Fernandes Sanches (m0273-e-01 e e-02; m0274-e-01, «de minha licença»). As folhas 278 a 280 têm o selo de 10 réis.
+
+São **promovidos** 2:
+
+- m0273-e-01: João, 19/04/1836. O corpo dá «Bernardo Antunez Loura»; o riscado («Nunez») é só da margem. Com os avós de m0143-d-01 e m0171-e-03, fica Bernardo Antunes × Bárbara Nunes.
+- m0273-e-03: José, 09/05/1836. O pai é «Manoel Nunes Nazarenho»; com os avós de m0178-e-01 e m0244-d-02, fica Manuel Nunes × Ana Mansa.
+
+São **corrigidos** 9:
+
+- m0272-e-01: Manuel, batizado a 28/02/1836 («vinte e outto»), não a 26/02. A mãe é «Luiza de Amaral», como em m0255-d-01. O termo diz que é o segundo matrimónio do pai; antes, António Robalo era casado com Maria do Amaral.
+- m0272-e-02: Ana, de Paulo Martelo e Luísa Dias, batizada a 28/02/1836, não a 27/02.
+- m0272-e-03: Luísa, 05/03/1836. A mãe é «Ana Garcia», não Ana Martins. O casal António Soares × Ana Martins tem outros avós: fica a forma do corpo, sem fundir.
+- m0272-d-01: José, 13/03/1836. O pai é «Joze Armenio», natural de Maratea (reino de Nápoles), não José Nunes António.
+- m0272-d-02: José, batizado a 11/04/1836, não a 09/04. Com os avós de m0267-d-01, fica Manuel Nunes de Gabriel × Ângela Gonçalves Gajona.
+- m0273-e-02: João, 19/04/1836. A mãe é «Luiza de Amaral», não Luísa de Jesus; com os avós de m0203-d-03, fica Manuel Gonçalves Martelo × Luísa do Amaral.
+- m0273-d-02: Luísa, de Manuel Lourenço e Maria Nunes, batizada a 31/05/1836, não a 31/03.
+- m0273-d-03: Isabel, de Manuel Gomes e Maria Lourença, batizada a 31/05/1836, não a 31/03. As duas emendas do termo são feitas com «digo».
+- m0274-e-01: Joaquim, 12/07/1836. A mãe é «Tereza Fernandes», não Maria Fernandes; é o casal de m0197-e-03, Manuel da Fonseca × Teresa Fernandes.
+
+São **reconfirmados** 2: m0273-d-01 (José, de Joaquim Antunes e Maria Jorge) e m0274-d-02 (Eufémia, de Gabriel Gonçalves Garrido e Maria Martins).
+
+É **despromovido** 1:
+
+- m0274-d-01: a filha de Manuel José de Carvalho e Ana Gomes, 01/08/1836. Em ampliação, o nome é «Mari» seguido de um borrão de tinta; a margem dá «M.a».
+
+Ficam **pendentes** 2:
+
+- m0274-e-02: José, filho de Manuel Robalo e Maria dos Santos. A abertura diz «doze de Julho … trinta e quatro», entre termos de 1836; um José do mesmo casal foi batizado a 02/07/1834 (m0267-d-04).
+- m0274-d-03: a filha de Manuel Gonçalves Ambrósio e Maria Gonçalves, 11/08/1836. O nome não foi escrito.
+
+As duas Luísas do Amaral (ou «de Amaral») são filhas de Sebastião do Amaral e Luísa Pereira: uma é mulher de Manuel Gonçalves Martelo, a outra de António Robalo. Ficam separadas.
+
+O excerto de m0271-d-03 dava os padrinhos como «Manoel Vaz»; na passagem para m0272 lê-se «Manoel Nunez Gabriel e sua mulher Francisca Lourença tia do Baptizado». O excerto foi corrigido.
+
+Retomar em m0275 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
