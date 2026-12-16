@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **277 confirmadas e 688 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **278 confirmadas e 687 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0095 esquerda, 1.** Os óbitos de 1692 a julho de 1702 (m0064 direita, 1 a m0094 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0097 esquerda, 1.** Os óbitos de 1692 a novembro de 1702 (m0064 direita, 1 a m0096 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -440,6 +440,7 @@ Regras próprias dos óbitos:
 | 1700–1701 | m0089 e – m0090 d | 17 | 4 | 0 | 0 | 4/13 |
 | 1701 | m0091 e – m0092 d | 17 | 8 | 0 | 0 | 8/9 |
 | 1701–1702 | m0093 e – m0094 d | 18 | 4 | 0 | 0 | 4/14 |
+| 1702 | m0095 e – m0096 d | 18 | 1 | 0 | 0 | 1/17 |
 
 ### 1692–1693
 
@@ -748,3 +749,18 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0093 d-03 é de 01/02/1702 (não janeiro); m0094 e-02 tinha cinco ou seis anos e é filha de Diogo Lourenço; d-05 é filha de Domingos Fernandes.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 14 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1702 (m0095–m0096)
+
+Óbitos de 14/07 a 26/11/1702, de m0095 esquerda, 1 a m0096 direita, 5 (18 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. Treze são de crianças sem nome próprio.
+
+- **Promovida:** m0096 e-02: Isabel, solteira, 29/08/1702, filha de João …. Estava «Isabel Soleira»: «Solt.a» é solteira.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0095 e-01, e-03, e-04, d-01 a d-05, m0096 e-01, e-03, d-02, d-04, d-05).
+  - m0095 e-02: André [P]inheiro?, viúvo, natural do bispado de Ciudad Rodrigo, Castela, 17/07/1702; o apelido tem a inicial borrada. A leitura anterior dava «Maria Monteiro, viúva, natural de Vilar Maior».
+  - m0096 e-04: homem achado morto com um golpe na cabeça a 29/09/1702, «João Fabino?», que «dizem» ser natural de Ciudad Rodrigo; o nome é inseguro.
+  - m0096 d-01: Maria Martins, mulher de António Sanches?, outubro de 1702; o dia está sob borrão.
+  - m0096 d-03: Fran[…], solteiro, filho de António Sanches?, dia 22 de outubro? ou dezembro?; o mês está sob tinta. A leitura anterior dava uma mulher.
+- **Correções de leitura dos pendentes:** m0095 e-04 é filha de Francisco Martins (não Antunes); d-03 de Francisco Rodrigues (não João Luís); d-04 de Francisco Lopes (não Gonçalo Lopes).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 1 confirmados conferidos (uma pessoa por óbito, sem núcleos), 17 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
