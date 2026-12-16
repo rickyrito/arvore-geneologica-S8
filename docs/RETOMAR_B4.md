@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1478 confirmadas e 377 pendentes**.
+O B4 tem 1855 entradas: **1481 confirmadas e 374 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1478 confirmadas e 377 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0221 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0224 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -93,6 +93,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1827 (e acrescentos de 1802 e 1804) | m0212 e – m0214 d | 12 | 2 | 8 (1 reconfirmado) | 0 | 10/2 |
 | 1827–1828 (e acrescento de 1783) | m0215 e – m0217 d | 12 | 1 | 9 (5 reconfirmados) | 0 | 10/2 |
 | 1828 (e acrescentos de 1801 e 1806) | m0218 e – m0220 d | 14 | 4 | 9 (6 reconfirmados) | 0 | 13/1 |
+| 1828 | m0221 e – m0223 d | 14 | 3 | 10 (5 reconfirmados), mais 1 fora do lote | 0 | 13/1 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2051,7 +2052,7 @@ São **promovidos** 4:
 
 São **corrigidos** 3:
 
-- m0218-e-02: Maria, de Manuel Vaz, 10/02/1828. A mãe está escrita «Anna Roballa» (o avô «José Roballo»): é Ana Robalha, não «Rabalha».
+- m0218-e-02: Maria, de Manuel Vaz, 10/02/1828. A mãe está escrita «Anna Roballa» (o avô «José Roballo»): é Ana Robala, não «Rabalha». Aqui ficou primeiro «Robalha»; corrigiu-se no lote seguinte.
 - m0219-d-01: José, 27/03/1828. O pai é Domingos Sagaz, não «Domingos Lagos». Com os mesmos avós, fica Domingos Sagaz × Quitéria Nunes de Marcos, como em m0180-e-01.
 - m0220-e-02: Manuel Ramos, 08/04/1828. Os pais são Paulo Fernandes Farinha e Maria Rata (Maria Alves, filha de Manuel Alves Rato), não «Vicente Fernandes e Maria Isabel Nunes». Com os mesmos avós, fica a forma de m0123-e-02 e seguintes.
 
@@ -2061,7 +2062,33 @@ Fica **pendente** 1:
 
 - m0220-d-02: acrescento, de maio de 1828, de um batismo de 03/01/1806: Maria (Antunes), de Pedro Antunes e Quitéria Gomes, a noiva de C00001-m0023-e-01 (05/05/1828). O B4 corre de 29/12/1805 a 17/01/1806 sem este termo, mas o casamento dos pais não está no C1 nem no C2, e o fim do termo está no alto rasgado de m0221 esquerda. A leitura antiga («Pedro António Correia e Juliana Tomás») não se confirma.
 
-Retomar em m0221 esquerda.
+### Maio a setembro de 1828 (m0221–m0223)
+
+14 assentos, de m0221 esquerda, 1, a m0223 direita, 3, e uma correção fora do lote. Revistos em 16/12/2026. São as folhas 226 (verso) a 229 do livro, de 25/05 a 23/09/1828, todas do pároco António Sanches Arroyo. O pároco dobra o l sem lhe mudar o som («Singello», «Martello», «Vallona»): «Roballa» é Robala, a forma da família na base, e não Robalha. O s longo parece um z ou um r («Marza», «Monço» = Mansa, Manso).
+
+São **promovidos** 3:
+
+- m0221-d-01: José, de Domingos Martins Gonçalo e Luísa Nunes, 08/06/1828. O pai está emendado: «Domingos Gonçalves, digo de Domingos Martins Gonçallo». O «digo» tem valor explícito, e os avós são os de m0160-d-03 e m0197-e-01. A margem conserva a forma emendada.
+- m0223-e-02: Manuel, de Gabriel Antunes (não «António») e Domingas Martins. A abertura dá «tres»: 03/09/1828, na ordem do livro.
+- m0223-d-03: Maria Antónia, de José Garcia (não «José Trindade») e Maria Jorge (Brolouro). A abertura dá «vinte e tres»: 23/09/1828. Com os mesmos avós, fica a forma de m0192-e-01 e do casamento C00001-m0016-e-02.
+
+São **corrigidos** 5:
+
+- m0221-e-01: Manuel, 25/05/1828. Os pais são António Garcia («Gracia») e Isabel Robala («Roballa»), não «António Luís e Isabel Rabalha». Fica a forma de m0140-e-02.
+- m0222-e-01: José, 13/07/1828. O pai é «Manoel Vaz da Furriela», não «Manuel Vaz Formiga». Fica a forma de m0103-d-01, Manuel Vaz × Ana Dias.
+- m0222-e-02: João, 20/07/1828. A mãe é «Maria Martins Marza», ou seja Mansa, não «Miana». Fica a forma de m0131-d-01, Gabriel Gonçalves Garrido × Maria Martins.
+- m0222-d-03: Catarina, 10/08/1828. Os pais são António Luís e Bárbara Fernandes, não «António Luís da Fonseca e Bernarda Fernandes». É o casal de m0069-d-02 e seguintes.
+- m0223-d-01: José, de José Nunes Baltazar, 07/09/1828. A mãe é Maria Paula, natural da Nave, não «Maria Bárbara». A margem escreve «Maria Ballona», o nome da avó paterna, e prevalece o corpo.
+
+Fora do lote é **corrigido** m0218-e-02: a mãe é Ana Robala, não «Robalha».
+
+São **reconfirmados** 5: m0221-d-02 (Modesto, de José Robalo e Sebastiana Vaz), m0222-d-01 (Manuel, de António Martins da Josefa e Quitéria Garcia), m0222-d-02 (Luísa, de Hipólito Martins e Maria Antunes), m0223-e-01 (Joaquim, de Joaquim Fernandes e Rosa Lourença, 12/08) e m0223-d-02 (Luísa, de Manuel Lourenço e Maria Nunes).
+
+Fica **pendente** 1:
+
+- m0221-e-02: José, 02/06/1828, de Manuel (Gonçalves) Martelo. O prenome da mãe cai no rasgão do canto inferior, e no corpo só se lê «[…] de Amaral». «Luiza» está só na margem. Os avós são os de Manuel Gonçalves Martelo e Luísa do Amaral (m0203-d-03), mas o nome da mãe tem de se ler no corpo. A leitura antiga («Luísa Gonçalves») não se confirma.
+
+Retomar em m0224 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
