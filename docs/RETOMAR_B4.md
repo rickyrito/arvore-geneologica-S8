@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1854 entradas: **1449 confirmadas e 405 pendentes**.
+O B4 tem 1854 entradas: **1459 confirmadas e 395 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1854 entradas: **1449 confirmadas e 405 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0203 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; e, com Ana de m0197-d-03, para 1854. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0206 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; e, com Ana de m0197-d-03, para 1854. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -87,6 +87,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1825 (acrescentos de 1778 a 1781) | m0194 e – m0196 d | 9 | 1 | 0 | 0 | 1/8 |
 | 1825–1826 (e acrescentos de 1799 a 1802) | m0197 e – m0199 d | 15 (1 acrescentado) | 4 + 1 acrescentado | 6 (2 reconfirmados) | 0 | 11/4 |
 | 1826 (e acrescentos de 1780 a 1802) | m0200 e – m0202 d | 15 | 1 | 7 (1 reconfirmado) | 2 | 8/7 |
+| 1826 (e acrescento de 1787) | m0203 e – m0205 d | 18 | 10 | 5 | 0 | 15/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1886,7 +1887,38 @@ Ficam ainda **pendentes** 5:
 - m0201-e-03: José Gabriel, de José Nunes de Gabriel e Ana Lourença. Nasceu «em hum dos dias do mes de Abril» de 1780, sem o dia.
 - m0201-d-01: Maria, de José Antunes e Quitéria Garcia. Nasceu na festa do Espírito Santo, a 7 de junho de 1802, data emendada com «digo». O batismo vem só como «aos oito dias depois do Seu nascimento».
 
-Retomar em m0203 esquerda.
+### Julho a novembro de 1826 (m0203–m0205)
+
+18 assentos, de m0203 esquerda, 1, a m0205 direita, 3. Revistos em 16/12/2026. São as folhas 209 a 211 do livro, do pároco José António Fernandes, de 22/07 a 13/11/1826. Dois batismos foram feitos por padres de fora, com licença do pároco. Há um acrescento por capítulos de visita.
+
+São **promovidos** 10:
+
+- m0203-e-02: Joaquina, de José Martins (Ruim) e Luísa Gonçalves, 23/07/1826. Estava como Joaquim, de «Manuel Martins [Alve…?]». Três linhas estão tremidas na digitalização, mas lêem-se, e a margem repete-as.
+- m0203-d-02: João, de Manuel Martins (da Escolástica) e Luísa Luís, 06/08/1826. Estava como Joaquim, de 25/07, de «Miguel Braz» e «Teresa Luís».
+- m0203-d-03: Maria, de Manuel Gonçalves Martelo e Luísa do Amaral, 13/08/1826. Estava como de 15/08, com a mãe «Lúcia Antunes».
+- m0204-e-01: Ana, de Manuel de Matos e Ana Vaz, 20/08/1826. Os pais estavam dados como «Manuel Gonçalves Matos» e Isabel Gonçalves, que é a avó.
+- m0204-e-02: Joaquim, de Francisco Garcia e Maria Mansa, 20/08/1826. A primeira nota da margem está riscada e reescrita por baixo. O corpo não tem emendas.
+- m0204-d-03: José, de Manuel João e Rita Pires, 21/09/1826. Estava como de 24/09, de «Manuel Pires» e «Francisca Pires».
+- m0205-e-02: Bernardo, de Bernardo Gomes e Maria de Jesus, 29/10/1826. Estava como de setembro, com a mãe «Margarida Luís».
+- m0205-e-03: Maria, de Manuel Nunes Ambrósio e Maria Antunes, 29/10/1826. Estava como de 09/10, de «Manuel Nunes António» e «Maria Antónia».
+- m0205-d-02: Bernardo, de António Antunes (Lauza) e Jacinta Fernandes, 10/11/1826. Estava como de 03/11.
+- m0205-d-03: José, de António Robalo e Maria do Amaral, 13/11/1826. A mãe estava como «Maria Antunes».
+
+São **corrigidos** 5:
+
+- m0203-e-01: João, de Pedro Antunes, 22/07/1826. A mãe é Quitéria Gomes, não «Gonçalves».
+- m0203-d-01: Maria, de Domingos Nunes Meirinho, 25/07/1826. A mãe é Maria de Amaral Navais, não «Maria Nunes».
+- m0204-e-03: Narciso, de Bernardo Antunes e Bárbara Nunes, 08/09/1826. Estava como Mateus, que parece vir da nota «Morreo» da margem.
+- m0204-d-01: Maria, de André Soares e Maria Martins. É de 10/09/1826, não de 02/09. O pai estava como «António Soares», que é o avô.
+- m0204-d-02: Manuel, de Gabriel Vaz, 15/09/1826. A mãe é Ana (Segura e) Fonseca, não «Isabel Gonçalves». Fica a forma de m0176-d-02.
+
+Ficam **pendentes** 3:
+
+- m0203-e-03: acrescento de Luzia, de Agostinho Marco e Maria Gar[…]lia. Nasceu no «Domingo do Anjo» de 1787 e foi batizada «aos oito dias do Seu nascimento». A data é de festa móvel, e o B3 cobre 1787.
+- m0205-e-01: Manuel, de José Gonçalves Ambrósio, 27/09/1826. O corpo e a margem dão a mãe «Maria Joam». O casamento do casal (S8-C00001-m0018-e-01) chama-lhe Ana João e começa «e Maria, digo, e Ana João».
+- m0205-d-01: Bernardo, de Vicente Robalo e Teresa «do Nicolau» (Carvalha), de novembro de 1826. O dia está na linha cortada no alto da folha, e o algarismo da margem tanto dá 5 como 6.
+
+Retomar em m0206 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
