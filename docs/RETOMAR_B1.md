@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **261 confirmadas e 704 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **265 confirmadas e 700 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0089 esquerda, 1.** Os óbitos de 1692–1700 (m0064 direita, 1 a m0088 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0091 esquerda, 1.** Os óbitos de 1692 a março de 1701 (m0064 direita, 1 a m0090 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -437,6 +437,7 @@ Regras próprias dos óbitos:
 | 1698 (2.º lote) | m0083 e – m0084 d | 17 | 5 | 3 | 2 | 8/9 |
 | 1699 | m0085 e – m0086 d | 20 | 4 | 1 | 1 | 6/14 |
 | 1700 | m0087 e – m0088 d | 18 | 3 | 0 | 0 | 3/15 |
+| 1700–1701 | m0089 e – m0090 d | 17 | 4 | 0 | 0 | 4/13 |
 
 ### 1692–1693
 
@@ -682,3 +683,23 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0087 e-01 é filha de Manuel Nunes (não António); e-03 é filha de António Lourenço C…? (não Sebastião); d-01 foi batizada em casa pelo vigário (não pelo pai) e é filha de Marcos? Fernandes; m0088 e-04 é de 06/09 e o corpo não dá idade; d-03 parece ter meio ano (não nove anos).
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 3 confirmados conferidos (uma pessoa por óbito, sem núcleos), 15 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1700–1701 (m0089–m0090)
+
+Óbitos de 07/10/1700 a março de 1701, de m0089 esquerda, 1 a m0090 direita, 4 (17 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. A m0090 tem muitos borrões sobre os dias e os meses.
+
+- **Promovidos:**
+  - m0089 e-01: Maria Martins («Miz»), 07/10/1700, casada com um Manuel cujo apelido está sob tinta.
+  - m0089 e-02: António Martins, marido de Maria Álvares?, «no mesmo dia»; a data vem por remissão a m0089 e-01.
+  - m0089 d-02: António Martins, 09/11/1700, casado. É homónimo do de e-02: coincidência anotada, sem fusão.
+  - m0090 d-02: António Nabais, 19/03/1701; João Martins (genro?) está obrigado a pagar o bem de alma. A Maria Martins, mulher de um António Nabais, de m0090 e-03 fica pendente; coincidência anotada, sem fusão.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0089 e-04, d-03, d-04, m0090 e-01, e-02, e-05, d-01, d-04).
+  - m0089 e-03: Maria …, mulher de António Antunes, outubro de 1700; o dia e o apelido estão sob borrão. A leitura anterior dava «Manuel Luís, filho de António Antunes».
+  - m0089 d-01: «Jos[…]», 29/10/1700; o nome está sob tinta.
+  - m0090 e-03: Maria Martins, mulher de António Nabais, dia 21 de janeiro? ou fevereiro? de 1701; o mês está sob borrão.
+  - m0090 e-04: Leonor? Lourença?, mulher de António Lourenço Gidro?, março de 1701; o dia está sob borrão.
+  - m0090 d-03: M[ari]a?, filha de António …, dia 5 de julho? de 1701; o mês está sob tinta.
+- **Correções de leitura dos pendentes:** m0089 d-03 é filha de Manuel Fernandes (não Francisco); d-04 é de 17/01/1701 (não dezembro de 1700) e tinha um mês; m0090 e-05 é de 10/03 (não maio), filha de André …; d-01 é de 14/03 (não maio) e a criança tinha quase sete anos (não quinze); d-04 é filha de Sebastião Afonso e Isabel Gonçalves (não João Afonso e Maria Gonçalves).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 13 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
