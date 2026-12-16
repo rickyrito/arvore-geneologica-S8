@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0107 esquerda, 1.** Os óbitos de 1692 a janeiro de 1705 (m0064 direita, 1 a m0106 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0110 esquerda, 1 (m0109 não tem óbitos).** Os óbitos de 1692 ao começo de 1705 (m0064 direita, 1 a m0108 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -446,6 +446,7 @@ Regras próprias dos óbitos:
 | 1704 | m0101 e – m0102 d | 19 | 0 | 0 | 0 | 0/19 |
 | 1704 | m0103 e – m0104 d | 19 | 0 | 0 | 0 | 0/19 |
 | 1704–1705 | m0105 e – m0106 d | 20 | 0 | 0 | 0 | 0/20 |
+| 1705 | m0107 e – m0108 d | 20 | 0 | 0 | 0 | 0/20 |
 
 ### 1692–1693
 
@@ -855,5 +856,17 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
   - m0106 e-01: Catarina Fernandes?, dezembro de 1704; e-03: Francisco, filho de Domingos …. O dia e o apelido estão sob tinta.
   - m0105 d-01, d-02, m0106 d-01, d-02, d-04, d-05: texto quase todo sob tinta densa.
 - **Correções de leitura dos pendentes:** m0106 e-04 é filha de Maria Fernandes (não de Manuel Gonçalves); e-05 tinha quatro anos (não um).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 20 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1705 (m0107–m0108)
+
+Óbitos do começo de 1705, de m0107 esquerda, 1 a m0108 direita, 5 (20 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes e continuam todos pendentes. As duas imagens têm tinta transpassada densa. O mês abreviado «Jan.o» pode ser janeiro ou junho, e a ordem entre m0107 e m0108 não é segura.
+
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0107 e-01, d-05, m0108 e-01, e-05, d-01, d-02, d-04, e uma das de m0107).
+  - m0107 d-04: Gaspar Gonçalves, casado. O nome lê-se, mas o dia está emendado e o mês é ambíguo («Jan.o»).
+  - m0107 e-03 (Maria? solteira?), e-04 (Luís? …, moço, «no mesmo dia»), d-03 (filho de … Duarte?), m0108 e-02 (Maria? Fernandes?, de Aldeia Velha?), e-03 (Domingos Martins de …?), d-03 (Domingos? Calvo?, 02/02/1705), d-05 (mulher pobre sepultada na Misericórdia): o nome ou o dia está sob tinta.
+  - m0107 e-02, e-05, d-01, d-02 e m0108 e-04: texto quase todo sob tinta densa.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 20 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
