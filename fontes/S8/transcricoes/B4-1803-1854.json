@@ -2536,32 +2536,32 @@
     {
       "imagem": "m0227",
       "lado": "esquerda",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 232. Santos óleos de 15/12/1828, depois do batismo em casa pelo pároco, e batismo de 22/12/1828."
     },
     {
       "imagem": "m0227",
       "lado": "direita",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 233 (selo de 10 réis), aberta com «Janeiro de 1829». Batismos de 06/01 e 22/01/1829."
     },
     {
       "imagem": "m0228",
       "lado": "esquerda",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 233. Batismos de 29/01, 06/02 e 08/02/1829, este acabado em m0228 direita."
     },
     {
       "imagem": "m0228",
       "lado": "direita",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 234 (selo de 10 réis). Fim do termo de 08/02 e dois batismos de 15/02/1829, o último acabado em m0229."
     },
     {
       "imagem": "m0229",
       "lado": "esquerda",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 234. Fim do termo de 15/02 e batismos de 22/02 e 25/02/1829, este acabado em m0229 direita."
     },
     {
       "imagem": "m0229",
       "lado": "direita",
-      "nota": "1 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 235 (selo de 10 réis). Fim do termo de 25/02 (assinado a 28/02/1829) e acrescento, por capítulo de visita, do nascimento de Manuel Luís em maio de 1783, acabado em m0230."
     },
     {
       "imagem": "m0230",
@@ -25053,13 +25053,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria; Santos Óleos e bênçãos em 15 de dezembro de 1828, depois de batismo doméstico em perigo de vida; Severiana/Santiana Jorge [?], solteira, alega Domingos Nunes de Gabriel como pai.",
-      "duvidas": [
-        "Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado."
-      ],
-      "leitura_anterior": "Maria; quinze de dezembro de 1828; Severiana Jorge [?] solteira; pai referido na margem como Domingos Nunes Gabriel, mas corpo atribui conhecimento a alegação materna.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Domingos Nunes de Gabriel",
+      "mae": "Sebastiana Jorge",
+      "data_santos_oleos": "15/12/1828",
+      "excerto": "«No dia quinze do mez de Dezembro da Era de mil oito Centos e vinte oito pus os Santos Oleos e fiz as mais Ceremonias segundo o Ritual Romano a Maria que tinha sido batizada por mim o proprio paroco, em caza por haver perigo de vida, he filha de Sevastiana Jorge natural desta Freguezia, e de Domingos Nunes de Gabriel ambos Solteiros, Neta Paterna de Gabriel Nunes, e Izabel da F[…], e Materna de Manoel Jorge Brolouro e de Maria Antonia todos naturais deste Lugar do Souto …»; margem «1828 Maria filha de Domingos Nunes de Gabriel e de Sevastiana Jorge Solteiros». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Estava pendente com a mãe «Severiana/Santiana» e o pai tido por alegação. O corpo dá «Sevastiana Jorge», Sebastiana (o pároco troca o b pelo v), e diz que a criança «he filha de Sevastiana Jorge … e de Domingos Nunes de Gabriel ambos Solteiros»: o pai está na própria filiação, sem fórmula de alegação, como em S8-B2-m0184-d-01. O batismo em casa, pelo próprio pároco, não tem data no termo: fica a data dos santos óleos. Os avós maternos são os de Luísa Jorge (S8-B4-m0225-e-01); sem fusão. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0227-e-02",
@@ -25068,8 +25074,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de Manuel Dias e Luísa Francisca, 22/12/1828.",
       "duvidas": [],
-      "leitura_anterior": "José; vinte e dois de dezembro de 1828; Manuel Dias e Luísa Francisca; Santos Óleos.",
       "crianca": {
         "nome": "José",
         "sexo": "M"
@@ -25077,9 +25083,9 @@
       "pai": "Manuel Dias",
       "mae": "Luísa Francisca",
       "data_batismo": "22/12/1828",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Dias; mãe Luísa Francisca; batismo 22/12/1828.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "excerto": "«Aos vinte e dois dias do mez de Dezembro da Era de mil oito Centos e vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto Baptizei Solemnemente e pus os Santos oleos a José nascido de oito dias, de parto Simples e do primeiro Matrimonio entre seus Pais filho legitimo de Manoel Dias e da sua Molher Luiza Francisca. Netto paterno de Mathias Dias e Maria Jorge e Materno de José Francisco natural da Cidade da Guarda, e da sua molher Maria Pires Roballa. Forão seus Padrinhos Manoel Martins Furriel e sua Molher Maria Nunes, todos naturais desta Freguezia do Souto …»; margem «1828 José f.o de Manoel Dias e de Luiza Fran-/cisca». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de Manuel Dias e Luísa Francisca, 22/12/1828.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0227-d-01",
@@ -25088,8 +25094,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Manuel, filho de José Nunes de Gabriel e Joaquina Garcia, 06/01/1829.",
       "duvidas": [],
-      "leitura_anterior": "Manuel; seis de janeiro de 1829; José Nunes Gabriel e Joaquina Garcia; Santos Óleos; data de nascimento não expressa com dia.",
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
@@ -25097,9 +25103,9 @@
       "pai": "José Nunes de Gabriel",
       "mae": "Joaquina Garcia",
       "data_batismo": "06/01/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes de Gabriel; mãe Joaquina Garcia; batismo 06/01/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. O corpo inclui de Gabriel no nome paterno; não foi inferida data de nascimento.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. O corpo inclui de Gabriel no nome paterno; não foi inferida data de nascimento."
+      "excerto": "«Janeiro de 1829. No dia Seis do mez de Janeiro da Era de mil oito Centos e vinte nove, nesta Igreja da Senhora da Conceição do Lugar do Souto Baptizei Solemnemente e pus os Santos oleos a Manoel, nascido de parto Simples, e do primeiro Matrimonio entre seus Pais. Filho legitimo de José Nunes de Gabriel e de Joaquina Garcia. Neto paterno de Gabriel Nunes e Anna Lourença, e Materno de João Garcia e Maria José Nunes. Forão seus Padrinhos Bernardo Nunes de Gabriel e sua Molher Izabel F[…], todos naturais deste Lugar do Souto …»; margem «1829 Manoel f.o de José Nunes de Gabriel, e de Joaquina Garcia». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Manuel, filho de José Nunes de Gabriel e Joaquina Garcia, 06/01/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0227-d-02",
@@ -25108,8 +25114,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de André Soares e Maria Martins, 22/01/1829.",
       "duvidas": [],
-      "leitura_anterior": "José; vinte e dois de janeiro de 1829; André Soares e Maria Martins; Santos Óleos.",
       "crianca": {
         "nome": "José",
         "sexo": "M"
@@ -25117,9 +25123,9 @@
       "pai": "André Soares",
       "mae": "Maria Martins",
       "data_batismo": "22/01/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai André Soares; mãe Maria Martins; batismo 22/01/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "excerto": "«No dia vinte dois do mez de Janeiro da Era de mil oito Centos e vinte nove, nesta Igreja da Senhora da Conceição do Lugar do Souto Baptizei Solemnemente e pus os Santos oleos a José, nascido de oito dias de parto Simples, e do primeiro matrimonio entre seus Pais; filho legitimo de André Soares e sua molher Maria Martins. Nepto paterno de Antonio Soares, e Rozaria Rodrigues, e materno de João Martins, e L[…] Gonçalves de Antão. Forão Padrinhos Antonio Soares e sua molher Anna Martins todos naturais desta Freguezia do Souto …»; margem «1829 José filho de André Soares e de Maria Martins». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de André Soares e Maria Martins, 22/01/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0228-e-01",
@@ -25128,8 +25134,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de Manuel de Matos e Ana Vaz, 29/01/1829.",
       "duvidas": [],
-      "leitura_anterior": "José; vinte e nove de janeiro de 1829; Manuel de Matos e Ana Vaz; Santos Óleos.",
       "crianca": {
         "nome": "José",
         "sexo": "M"
@@ -25137,9 +25143,9 @@
       "pai": "Manuel de Matos",
       "mae": "Ana Vaz",
       "data_batismo": "29/01/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel de Matos; mãe Ana Vaz; batismo 29/01/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "excerto": "«Aos vinte nove dias do mez de Janeiro da Era de mil oito Centos e vinte nove nesta Igreja da Senhora da Conceição do Lugar do Souto Batizei Solemnemente e pus os Santos oleos a José nascido de Parto Simples, e de primeiro matrimonio entre seus Pais filho legitimo de Manoel de Mattos e sua Molher Anna Vaz. Nepto Paterno de Domingos de Mattos, e Izabel Gonçalves, e materno de Gabriel Vaz e Maria Martins Furriela. Forão seus Padrinhos Manoel Gomes e sua molher Maria Vaz, todos são naturais desta Freguezia …»; margem «1829 José filho de Manoel de Mattos e Anna Vaz». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de Manuel de Matos e Ana Vaz, 29/01/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0228-e-02",
@@ -25148,8 +25154,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Ana, filha de Manuel Soares e Quitéria Gonçalves, 06/02/1829.",
       "duvidas": [],
-      "leitura_anterior": "Ana; seis de fevereiro de 1829; Manuel Soares e Quitéria Gonçalves; Santos Óleos.",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
@@ -25157,9 +25163,9 @@
       "pai": "Manuel Soares",
       "mae": "Quitéria Gonçalves",
       "data_batismo": "06/02/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel Soares; mãe Quitéria Gonçalves; batismo 06/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "excerto": "«No dia Seis do mez de Fevereiro da Era de mil oito Centos e vinte nove nesta Igreja da Senhora da Conceição do Lugar do Souto Batizei Solemnemente e pus os Santos oleos a Anna nascida de parto Simples e do primeiro matrimonio entre seus Pais. filha legitima de Manoel Soares e Quiteria Gonçalves, nepta paterna de Antonio Soares e de Rozaria Martins e Materna de José Gonçalves Balona, e de Rozaria Martins. Forão Padrinhos João Luis e sua molher Izabel Soares todos naturais desta Freguezia …»; margem «1829 Anna filha de Manoel Soares e de Quiteria Gonçalves». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Ana, filha de Manuel Soares e Quitéria Gonçalves, 06/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0228-e-03",
@@ -25168,18 +25174,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como António, filho de Manuel da Rocha e Maria Antunes, 08/02/1829.",
       "duvidas": [],
       "crianca": {
         "nome": "António",
         "sexo": "M"
       },
-      "pai": "Manuel da Rocha",
+      "pai": "Manuel de André",
       "mae": "Maria Antunes",
       "data_batismo": "08/02/1829",
-      "leitura_anterior": "António; batismo 08/02/1829; Manuel da Rocha e Maria Antunes. Continua na m0228 direita; batismo solene sem fórmula dos óleos na abertura.",
-      "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel da Rocha; mãe Maria Antunes; batismo 08/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+      "excerto": "«No dia oito do mez de Fevereiro da Era de mil oito Centos e nove nesta Igreja da Senhora da Conceição do Lugar do Souto Batizei Solemnemente a Antonio que tinha nascido no dia primeiro do mesmo mez de parto Simples e do primeiro matrimonio entre seus Pais, filho legitimo de Manoel de André, e da sua [no alto de m0228 direita:] Molher Maria Antunes, nepto paterno de José Martins de André e de sua molher Joaquina Pereira, e materno de José Antunes Louza e de Quiteria Garcia todos naturais desta Freguezia …» e, depois do fecho, «Noto: Forão Padrinhos desta Criança Bernardo Antunes Louza e sua molher Barbara Nunes, tambem naturais desta mesma Freguezia»; margem «1829 Antonio filho de Manoel de An-/dre, e de Maria Antunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Estava confirmado com o pai «Manuel da Rocha»: o corpo e a margem dão Manoel de André, filho de José Martins de André e Joaquina Pereira. O ano vem «mil oito Centos e nove», sem o «vinte»: confirma-se 1829 pela margem e pela sequência da folha (06/02 e 15/02/1829), como em S8-B4-m0176-d-02. S8-B4-m0254-d-02 e m0335-e-01 (Manuel Martins André × Maria Antunes) ficam para os seus lotes; sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: António, filho de Manuel da Rocha e Maria Antunes, 08/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0228-d-01",
@@ -25188,8 +25194,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como José, filho de António Pereira e Ana Lourença, 15/02/1829.",
       "duvidas": [],
-      "leitura_anterior": "José; quinze de fevereiro de 1829; António Pereira e Ana Lourença; Santos Óleos.",
       "crianca": {
         "nome": "José",
         "sexo": "M"
@@ -25197,9 +25203,9 @@
       "pai": "António Pereira",
       "mae": "Ana Lourença",
       "data_batismo": "15/02/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: José; pai António Pereira; mãe Ana Lourença; batismo 15/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "excerto": "«Aos quinze dias do mez de Fevereiro da Era de mil oito Centos e vinte nove annos nesta Igreja da Senhora da Conceição do Lugar do Souto Baptizei Solemnemente e pus os Santos oleos a José que tinha nascido oito dias antes de parto Simples e do primeiro matrimonio entre seus pais. filho legitimo de Antonio Pereira, e de sua molher Anna Lourença. Nepto paterno de Antonio Pereira e de Joaquina Nunes, e materno de Domingos Lourenço, e Maria Esteves. Forão Padrinhos José Lopes e sua Irmã Maria Lopes Solteiros todos naturais desta Freguezia …»; margem «1829 José f.o de Antonio Pereira e de sua m.er Anna Lourença». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: José, filho de António Pereira e Ana Lourença, 15/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0228-d-02",
@@ -25208,18 +25214,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Ângela, filha de Manuel Lourenço e Margarida Garcia, 15/02/1829.",
       "duvidas": [],
-      "leitura_anterior": "Ângela; quinze de fevereiro de 1829; Manuel Lourenço e Margarida Garcia; segundo matrimónio paterno; Santos Óleos; continua na m0229 esquerda.",
       "crianca": {
         "nome": "Ângela",
         "sexo": "F"
       },
       "pai": "Manuel Lourenço",
-      "mae": "Margarida Garcia",
+      "mae": "Bárbara Garcia",
       "data_batismo": "15/02/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: Ângela; pai Manuel Lourenço; mãe Margarida Garcia; batismo 15/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. A continuação em m0229-e fecha os pais; segundo matrimónio paterno e primeiro materno.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. A continuação em m0229-e fecha os pais; segundo matrimónio paterno e primeiro materno."
+      "excerto": "«Aos quinze dias do mez de Fevereiro da Era de mil oito Centos e vinte nove, nesta Igreja da Senhora da Conceição do Lugar do Souto Baptizei Solemnemente e pus os Santos oleos a Angela nascida de oito dias de parto Simples, e de Segundo matrimonio [no alto de m0229 esquerda:] da parte do Pai, e primeiro da Mãi filha legitima de Manoel Lourenço e da sua Molher Barbara Garcia. Nepta paterna de Manoel Lourenço, e de Angela Martins, e Materna de José Garcia e Maria Garcia. Forão Padrinhos José Lourenço Logrado, e sua molher Maria Lourença todos naturais desta Freguezia …»; margem «1829 Angella f.a de Manoel Lourenço e de Bar-/bara Garcia». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Estava confirmado com a mãe «Margarida Garcia»: o corpo, acabado no alto de m0229 esquerda, e a margem dão Barbara Garcia. Com os mesmos avós (Manuel Lourenço e Ângela Martins; José Garcia e Maria Garcia), é o casal de S8-B4-m0207-e-02 e seguintes (sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Ângela, filha de Manuel Lourenço e Margarida Garcia, 15/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0229-e-01",
@@ -25228,8 +25234,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como João, filho de Manuel Nunes de Ambrósio e Maria Antunes, 22/02/1829.",
       "duvidas": [],
-      "leitura_anterior": "João; vinte e dois de fevereiro de 1829; Manuel Nunes de António e Maria Antunes; Santos Óleos.",
       "crianca": {
         "nome": "João",
         "sexo": "M"
@@ -25237,9 +25243,9 @@
       "pai": "Manuel Nunes de Ambrósio",
       "mae": "Maria Antunes",
       "data_batismo": "22/02/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: João; pai Manuel Nunes de Ambrósio; mãe Maria Antunes; batismo 22/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. O corpo e a margem permitem de Ambrósio, corrigindo de António da hipótese inicial.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. O corpo e a margem permitem de Ambrósio, corrigindo de António da hipótese inicial."
+      "excerto": "«Aos vinte e dois dias do mez de Fevereiro da Era de mil oito Centos e vinte nove nesta Igreja da Senhora da Conceição, baptizei Solemnemente e pus os Santos oleos a João nascido de oito dias de parto Simples, e do primeiro matrimonio entre seus Pais filho legitimo de Manoel Nunes de Ambrozio, e sua molher Maria Antunes, nepto paterno de João Nunes de Ambrozio, e de The[…] Fernandes, e materno de José Antunes, e Maria Lourença. Forão seus Padrinhos Manoel Antunes e sua Irmã Luiza Antunes Solteiros, e tios do Batizado todos naturais desta Freguezia do Souto …»; margem «1829 João filho de Manoel Nunes de Ambrozio e de Maria Antunes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: João, filho de Manuel Nunes de Ambrósio e Maria Antunes, 22/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0229-e-02",
@@ -25248,8 +25254,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Manuel, filho de José Nunes e Teresa Fernandes, 25/02/1829.",
       "duvidas": [],
-      "leitura_anterior": "Manuel; vinte e cinco de fevereiro de 1829; José Nunes e Teresa Fernandes; Santos Óleos; continua na m0229 direita, termo em 28 de fevereiro.",
       "crianca": {
         "nome": "Manuel",
         "sexo": "M"
@@ -25257,9 +25263,9 @@
       "pai": "José Nunes",
       "mae": "Teresa Fernandes",
       "data_batismo": "25/02/1829",
-      "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes; mãe Teresa Fernandes; batismo 25/02/1829.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Continuação em m0229-d; 28 de fevereiro é a data do termo, não do batismo.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Continuação em m0229-d; 28 de fevereiro é a data do termo, não do batismo."
+      "excerto": "«Aos vinte cinco dias do mez de Fevereiro da Era de mil oito Centos e vinte nove nesta Igreja da Senhora da Conceição do Lugar do Souto, de minha Licença baptizou Solemnemente o Reverendo Padre Manoel Gonçalves Lucas, Capellão desta Freguezia, e pus os Santos oleos a Manoel, que tinha nascido no dia [palavra riscada] catorze do mesmo mez de parto Simples, e do primeiro ma-/[no alto de m0229 direita:]trimonio entre seus Pais filho legitimo de José Nunes, e sua molher Thereza Fernandes, nepto paterno de José Nunes, e de Lucia Fernandes, e materno de Manoel Fernandes Sancho, e Izabel Gonçalves […]. Forão seus Padrinhos Gabriel Martins de Ambrozio, e sua molher Quiteria Fernandes todos naturais desta Freguezia e para constar faço este assento que assigno no dia vinte oito do dito mez, e presente anno de mil oito Centos vinte nove»; margem «1829 Manoel f.o de José Nunes e Thereza Fernandes». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Batizado «de minha Licença» pelo Reverendo Padre Manoel Gonçalves Lucas, «Capellão desta Freguezia»; o termo é escrito e assinado pelo pároco. Punho e assinatura do pároco António Sanches Arroyo («O Parrocho Antonio Sanches Arroyo»; no corpo, às vezes, «eu o Cura Antonio Sanches Arroyo»): fórmula «Aos N dias do mez de M da Era de mil oito Centos vinte e oito nesta Igreja da Senhora da Conceição do Lugar do Souto batizei Solemnemente e pus os Santos oleos a N., nascido de N dias de parto Simples …», fechada «para constar faço este assento que assigno no mesmo dia, mez e anno ut supra»; escreve Garcia «Gracia», faz o s longo como um z («Manza», «Manzo» = Mansa, Manso), dobra o l sem lhe mudar o som («Roballa» = Robala) e abrevia «de» em «d.» («Nunes d. Ambrozio»); a margem «1828 / N. f.o de …». Reconfirmado. O batismo é de 25/02; o termo foi assinado a 28/02/1829. O riscado está no dia do nascimento, que não se estrutura. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Manuel, filho de José Nunes e Teresa Fernandes, 25/02/1829.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0229-d-01",
@@ -25268,12 +25274,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Manuel Luís; certidão antiga: nasceu em maio de 1783, dia emendado de vinte e três para vinte e quatro; Manuel Luís e Maria Gonçalves Nabais; batismo solene posterior, referido em outubro; continua em m0230-e.",
+      "leitura_parcial": "Acrescento por capítulo de visita, em nome do Padre Manuel Gonçalves Lucas («Eu o Padre Manoel Gonçalves Lucas»), na letra dos termos do pároco António Sanches Arroyo, com o testemunho do pai e de três testemunhas sob juramento. «Em virtude dos Capitulos das Visitas em que dão poder aos Parrochos desta Freguezia para lançarem e descreverem em este Livro os Assentos dos Baptisados que não existem por causa da anterior guerra; Eu o Padre Manoel Gonçalves Lucas, com auctoridade do Muito Reverendo […] mandei vir a minha presença tres testemunhas de bom conhecimento entre ellas Manoel Luis, Pai do contheudo de que se faz menção, a quem defferi o juramento dos Santos Evangelhos para dizerem a verdade sobre o Assento seguinte = Aos vinte tantos isto he aos vinte tres ou vinte coatro dias do mez de Maio da Era de mil e Sette Centos e outenta e tres, naceo Manoel Luis, de parto Singello de primeiro matrimonio de entre ambos, foi baptizado Solemnemente pello R.do Padre Hipolito, Cura que então era desta Freguezia, filho legitimo de Manoel Luis, e de Maria Nabais; nepto paterno de Manoel Luis, e de Francisca Fernandes, e materno de José Gonçalves de Antão e de Brizida Nabais. Forão Padrinhos Manoel Vaz de Valongo e Maria Nabais, estes e todos os mais naturais desta Freguezia, e para constar fiz este assento que assigno na presença das testemunhas que presentes estavão, e de todas ellas tambem assignarão na minha presença aos vinte Sette dias do mez de Fevereiro do anno [acaba em m0230 esquerda]»; margem «1783 Manoel Luis f.o de Manoel Luis e de Maria Gonçalves Nabais». Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação.",
       "duvidas": [
-        "Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação."
+        "O acrescento dá o nascimento, por testemunho, «aos vinte tres ou vinte coatro dias do mez de Maio» de 1783, e diz que o batismo foi solene, pelo cura Hipólito, mas não dá a data do batismo. Sem essa data não se estrutura. O B3 só começa em 1786. A leitura antiga («batismo solene em 27 de outubro») confunde a data do lançamento, «vinte Sette dias do mez de Fevereiro», que acaba em m0230 esquerda."
       ],
-      "leitura_anterior": "Manuel Luís; certidão de nascimento em vinte e quatro de maio de 1783 [?]; Manuel Luís e Maria Gonçalves Nabais; batismo solene em 27 de outubro do mesmo ano [?]; continua na m0230 esquerda.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0230-e-01",
@@ -91569,6 +91575,282 @@
         }
       ],
       "observacoes": "As folhas 229 (verso) a 232 do livro (25/09 a 15/12/1828), todas do pároco António Sanches Arroyo. 14 assentos. Promovidos 3 (Rita, filha natural de Leonardo Nunes e Ana Carvalha «pella confissão do Pai e da Mãi»; Narciso, de José Alves e Luísa Jorge; Manuel, de António Nunes de Ambrósio e Ana Lourença), corrigidos 4 (Eufémia, de Manuel Martins Gaião e Maria Robala, antes «Rijo × Rabalha»; Bernardo, de José Carrilho e Ana Mansa, antes «Ana Maria»; Domingos, de Bernardo da Páscoa e Bárbara Nunes, 26/10, antes «Bernardo da Graça», 21/10; Ana, de Manuel Martins de Lograda e Luísa Mansa, antes «Logrado × Luísa Maria»), reconfirmados 5, pendentes 2 (o prenome da mãe de m0226-e-02, Elena ou Elina; o apelido do pai de m0226-d-02 sob uma mancha)."
+    },
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "m0227",
+        "m0228",
+        "m0229"
+      ],
+      "metodo": "Revisão integral dos batismos de 1828–1829 (m0227–m0229): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 1, corrigidos 2, despromovidos 0, reconfirmados 8, pendentes revistos 1, acrescentados 0.",
+      "assentos_revistos": [
+        "S8-B4-m0227-e-01",
+        "S8-B4-m0227-e-02",
+        "S8-B4-m0227-d-01",
+        "S8-B4-m0227-d-02",
+        "S8-B4-m0228-e-01",
+        "S8-B4-m0228-e-02",
+        "S8-B4-m0228-e-03",
+        "S8-B4-m0228-d-01",
+        "S8-B4-m0228-d-02",
+        "S8-B4-m0229-e-01",
+        "S8-B4-m0229-e-02",
+        "S8-B4-m0229-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0227-e-01",
+        "S8-B4-m0227-e-02",
+        "S8-B4-m0227-d-01",
+        "S8-B4-m0227-d-02",
+        "S8-B4-m0228-e-01",
+        "S8-B4-m0228-e-02",
+        "S8-B4-m0228-e-03",
+        "S8-B4-m0228-d-01",
+        "S8-B4-m0228-d-02",
+        "S8-B4-m0229-e-01",
+        "S8-B4-m0229-e-02",
+        "S8-B4-m0229-d-01"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0227-e-01"
+      ],
+      "corrigidos": [
+        "S8-B4-m0228-e-03",
+        "S8-B4-m0228-d-02"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0227-e-01",
+          "imagem": "m0227",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; Santos Óleos e bênçãos em 15 de dezembro de 1828, depois de batismo doméstico em perigo de vida; Severiana/Santiana Jorge [?], solteira, alega Domingos Nunes de Gabriel como pai.",
+          "duvidas": [
+            "Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado."
+          ],
+          "leitura_anterior": "Maria; quinze de dezembro de 1828; Severiana Jorge [?] solteira; pai referido na margem como Domingos Nunes Gabriel, mas corpo atribui conhecimento a alegação materna.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Confirmar o nome materno e a data própria do batismo anterior; a paternidade atribuída à alegação não é promovida a facto confirmado."
+        },
+        {
+          "id": "S8-B4-m0227-e-02",
+          "imagem": "m0227",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "José; vinte e dois de dezembro de 1828; Manuel Dias e Luísa Francisca; Santos Óleos.",
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel Dias",
+          "mae": "Luísa Francisca",
+          "data_batismo": "22/12/1828",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel Dias; mãe Luísa Francisca; batismo 22/12/1828.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0227-d-01",
+          "imagem": "m0227",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Manuel; seis de janeiro de 1829; José Nunes Gabriel e Joaquina Garcia; Santos Óleos; data de nascimento não expressa com dia.",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Nunes de Gabriel",
+          "mae": "Joaquina Garcia",
+          "data_batismo": "06/01/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes de Gabriel; mãe Joaquina Garcia; batismo 06/01/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. O corpo inclui de Gabriel no nome paterno; não foi inferida data de nascimento.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. O corpo inclui de Gabriel no nome paterno; não foi inferida data de nascimento."
+        },
+        {
+          "id": "S8-B4-m0227-d-02",
+          "imagem": "m0227",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "José; vinte e dois de janeiro de 1829; André Soares e Maria Martins; Santos Óleos.",
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "André Soares",
+          "mae": "Maria Martins",
+          "data_batismo": "22/01/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai André Soares; mãe Maria Martins; batismo 22/01/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0228-e-01",
+          "imagem": "m0228",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "José; vinte e nove de janeiro de 1829; Manuel de Matos e Ana Vaz; Santos Óleos.",
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "Manuel de Matos",
+          "mae": "Ana Vaz",
+          "data_batismo": "29/01/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai Manuel de Matos; mãe Ana Vaz; batismo 29/01/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0228-e-02",
+          "imagem": "m0228",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana; seis de fevereiro de 1829; Manuel Soares e Quitéria Gonçalves; Santos Óleos.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Manuel Soares",
+          "mae": "Quitéria Gonçalves",
+          "data_batismo": "06/02/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel Soares; mãe Quitéria Gonçalves; batismo 06/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0228-e-03",
+          "imagem": "m0228",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "António",
+            "sexo": "M"
+          },
+          "pai": "Manuel da Rocha",
+          "mae": "Maria Antunes",
+          "data_batismo": "08/02/1829",
+          "leitura_anterior": "António; batismo 08/02/1829; Manuel da Rocha e Maria Antunes. Continua na m0228 direita; batismo solene sem fórmula dos óleos na abertura.",
+          "excerto": "Leitura normalizada dos campos essenciais: António; pai Manuel da Rocha; mãe Maria Antunes; batismo 08/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+        },
+        {
+          "id": "S8-B4-m0228-d-01",
+          "imagem": "m0228",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "José; quinze de fevereiro de 1829; António Pereira e Ana Lourença; Santos Óleos.",
+          "crianca": {
+            "nome": "José",
+            "sexo": "M"
+          },
+          "pai": "António Pereira",
+          "mae": "Ana Lourença",
+          "data_batismo": "15/02/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: José; pai António Pereira; mãe Ana Lourença; batismo 15/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0228-d-02",
+          "imagem": "m0228",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ângela; quinze de fevereiro de 1829; Manuel Lourenço e Margarida Garcia; segundo matrimónio paterno; Santos Óleos; continua na m0229 esquerda.",
+          "crianca": {
+            "nome": "Ângela",
+            "sexo": "F"
+          },
+          "pai": "Manuel Lourenço",
+          "mae": "Margarida Garcia",
+          "data_batismo": "15/02/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: Ângela; pai Manuel Lourenço; mãe Margarida Garcia; batismo 15/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. A continuação em m0229-e fecha os pais; segundo matrimónio paterno e primeiro materno.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. A continuação em m0229-e fecha os pais; segundo matrimónio paterno e primeiro materno."
+        },
+        {
+          "id": "S8-B4-m0229-e-01",
+          "imagem": "m0229",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "João; vinte e dois de fevereiro de 1829; Manuel Nunes de António e Maria Antunes; Santos Óleos.",
+          "crianca": {
+            "nome": "João",
+            "sexo": "M"
+          },
+          "pai": "Manuel Nunes de Ambrósio",
+          "mae": "Maria Antunes",
+          "data_batismo": "22/02/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: João; pai Manuel Nunes de Ambrósio; mãe Maria Antunes; batismo 22/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. O corpo e a margem permitem de Ambrósio, corrigindo de António da hipótese inicial.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. O corpo e a margem permitem de Ambrósio, corrigindo de António da hipótese inicial."
+        },
+        {
+          "id": "S8-B4-m0229-e-02",
+          "imagem": "m0229",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Manuel; vinte e cinco de fevereiro de 1829; José Nunes e Teresa Fernandes; Santos Óleos; continua na m0229 direita, termo em 28 de fevereiro.",
+          "crianca": {
+            "nome": "Manuel",
+            "sexo": "M"
+          },
+          "pai": "José Nunes",
+          "mae": "Teresa Fernandes",
+          "data_batismo": "25/02/1829",
+          "excerto": "Leitura normalizada dos campos essenciais: Manuel; pai José Nunes; mãe Teresa Fernandes; batismo 25/02/1829.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Continuação em m0229-d; 28 de fevereiro é a data do termo, não do batismo.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Continuação em m0229-d; 28 de fevereiro é a data do termo, não do batismo."
+        },
+        {
+          "id": "S8-B4-m0229-d-01",
+          "imagem": "m0229",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel Luís; certidão antiga: nasceu em maio de 1783, dia emendado de vinte e três para vinte e quatro; Manuel Luís e Maria Gonçalves Nabais; batismo solene posterior, referido em outubro; continua em m0230-e.",
+          "duvidas": [
+            "Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação."
+          ],
+          "leitura_anterior": "Manuel Luís; certidão de nascimento em vinte e quatro de maio de 1783 [?]; Manuel Luís e Maria Gonçalves Nabais; batismo solene em 27 de outubro do mesmo ano [?]; continua na m0230 esquerda.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Batismo anterior ao catálogo B4; separar nascimento, batismo e cópia. Reconferir o dia do ato posterior antes de qualquer estruturação."
+        }
+      ],
+      "observacoes": "As folhas 232 (verso) a 235 do livro (15/12/1828 a 25/02/1829), do pároco António Sanches Arroyo, e um acrescento de 1783. 12 assentos. Promovido 1 (Maria, de Domingos Nunes de Gabriel e Sebastiana Jorge, solteiros, santos óleos a 15/12/1828), corrigidos 2 (António, de Manuel de André e Maria Antunes, antes «Manuel da Rocha», com o ano escrito sem o «vinte»; Ângela, de Manuel Lourenço e Bárbara Garcia, antes «Margarida»), reconfirmados 8, pendente 1 (o acrescento de Manuel Luís, 1783, sem data de batismo)."
     }
   ],
   "imagens_duplicadas": [
