@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **288 confirmadas e 677 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **287 confirmadas e 678 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0110 esquerda, 1 (m0109 não tem óbitos).** Os óbitos de 1692 ao começo de 1705 (m0064 direita, 1 a m0108 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0112 esquerda, 1.** Os óbitos de 1692 a abril? de 1705 (m0064 direita, 1 a m0111 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -447,6 +447,7 @@ Regras próprias dos óbitos:
 | 1704 | m0103 e – m0104 d | 19 | 0 | 0 | 0 | 0/19 |
 | 1704–1705 | m0105 e – m0106 d | 20 | 0 | 0 | 0 | 0/20 |
 | 1705 | m0107 e – m0108 d | 20 | 0 | 0 | 0 | 0/20 |
+| 1705 | m0110 e – m0111 d | 19 | 0 | 1 | 1 | 1/18 |
 
 ### 1692–1693
 
@@ -870,3 +871,17 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
   - m0107 e-02, e-05, d-01, d-02 e m0108 e-04: texto quase todo sob tinta densa.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 20 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1705 (m0110–m0111)
+
+Óbitos de fevereiro a abril? de 1705, de m0110 esquerda, 1 a m0111 direita, 5 (19 assentos; m0109 repete m0108 e não tem assentos novos), revistos em 16/12/2026. Antes da revisão havia 2 confirmados. As duas imagens têm tinta transpassada densa.
+
+- **Corrigida:** m0111 e-01: Maria Marques, mulher de Domingos Martins Mouta?. A data é 25/02/1705, não 25/01: o mês é «Feuereiro», com a inicial sob um borrão.
+- **Despromovido:** m0111 e-02: estava publicado como António Mendes, 02/06/1705. O corpo tem «Antonio Sanches», com uma palavra por decidir a seguir, e a data é 02/03/1705.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0110 d-03, m0111 e-04, d-02).
+  - m0110 e-01: António D[…]?, marido de Madalena Fernandes?; d-01: Maria …, pobre, sepultada no adro; d-02: Ana Pires?, mulher de António Luís? (21/02/1705; estava «Francisca»); d-05: Catarina Lourença?, mulher de Francisco Mendes?, «no mesmo dia» de d-04. Os nomes são inseguros.
+  - m0111 e-03: Catarina, mulher de … Lopes?, 12/03/1705; d-05: Domingos Martins Mouta?, 25/04?/1705 (coincide com o marido de e-01, sem fusão). O apelido ou o mês são inseguros.
+  - m0110 e-02, e-03, e-04, d-04, m0111 d-01, d-03, d-04 e o termo sobreposto do fundo de m0111 esquerda (e-05): texto quase todo sob tinta.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 1 confirmados conferidos (uma pessoa por óbito, sem núcleos), 18 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
