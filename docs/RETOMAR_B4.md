@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1545 confirmadas e 310 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0299 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0302 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -119,6 +119,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1838–1839 | m0290 e – m0292 d | 15 | 4 | 11 (1 reconfirmado) | 0 | 15/0 |
 | 1839 | m0293 e – m0295 d | 15 | 5 | 9 (6 reconfirmados) | 0 | 14/1 |
 | 1839 | m0296 e – m0298 d | 15 | 2 | 11 (11 reconfirmados) | 0 | 13/2 |
+| 1839 | m0299 e – m0301 d | 14 | 0 | 9 (7 reconfirmados) | 0 | 9/5 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2858,7 +2859,24 @@ Ficam **pendentes** 2:
 - m0296-e-01: Maria, de Manuel Garrido e Maria Gomes, de 1839; a primeira linha, com o dia e o mês, está cortada no alto da fotografia.
 - m0298-d-01: termo de 28/10/1839 que repete a filiação e os avós de m0296-e-02, dado «Sem effeito» pelo pároco em nota marginal não riscada. Não integrar nem fundir.
 
-Retomar em m0299 esquerda.
+### Novembro e dezembro de 1839 (m0299–m0301)
+
+14 assentos, de m0299 esquerda, 1, a m0301 direita, 3. Revistos em 16/12/2026. São as folhas 304 (verso) a 307 do livro, de 14/11 a 29/12/1839, do pároco António Gomes [da] Costa. Há três reformas de batismos antigos e um batismo lavrado pelo padre João Bernardo da Costa Freire, «Encarregado da Freguezia». Outros batismos são deste padre, de Quadrazais, ou do reitor da Nave, com licença do pároco. As folhas da direita têm selo de 10 réis.
+
+São **corrigidos** 2, ambos passando a mãe à forma do casamento, com os quatro avós iguais:
+
+- m0300-d-02: Manuel, 08/12/1839, de José Lopes e Francisca Rodrigues Penha (o corpo diz «Pinha»), como no casamento S8-C00001-m0032-e-02.
+- m0301-d-01: Maria da Conceição, 23/12/1839, de José Robalo e Maria Antunes Martins (o corpo diz «Maria Antunes Domingas»), como no casamento S8-C00001-m0050-e-01.
+
+São **reconfirmados** 7: m0299-e-01 (Maria, de Manuel Lourenço e Maria Gonçalves Garrida, 14/11/1839), m0299-e-02 (Manuel, de Gabriel Gonçalves Ambrósio e Quitéria Fernandes Sancha, batizado em casa a 11/11/1839; o casamento só nomeia os pais da noiva, e fica a forma do corpo), m0300-e-02 (José, de José Garcia e Maria Garcia, 01/12/1839), m0300-d-01 (Joaquim, de Luís Nunes e Luísa Antunes, 04/12/1839), m0300-d-03 (Maria Luísa, de Hilário Nunes e Luísa Carrilha, 08/12/1839), m0301-e-01 (Bárbara, de José Marques e Ana Nunes, 15/12/1839) e m0301-e-02 (Ana, de Manuel Dias e Luísa Francisca, 15/12/1839).
+
+Ficam **pendentes** 5:
+
+- m0299-e-03, m0299-d-01 e m0300-e-01: reformas, lavradas em novembro de 1839, de batismos de setembro de 1814 e de fevereiro e janeiro de 1785, sem dia.
+- m0301-d-02: termo de 24/12/1839 dado sem efeito pelo pároco, com remissão para a folha 335.
+- m0301-d-03: Catarina, gémea, de Manuel Martins «Gaão» e Catarina «Armenia»[?], 29/12/1839. O apelido do pai lê-se «Gaão» nas três ocorrências, mas pode ser abreviatura. A gémea, m0302-e-01, fica para o lote seguinte, e as duas decidem-se juntas.
+
+Retomar em m0302 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
