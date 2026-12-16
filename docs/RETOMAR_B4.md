@@ -2,9 +2,9 @@
 
 ## Revisão integral de dezembro de 2026
 
-Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
+Atualizado em 16/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1623 confirmadas e 232 pendentes**.
+O B4 tem 1855 entradas: **1624 confirmadas e 231 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1623 confirmadas e 232 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0372 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+**Revisão integral concluída em 16/12/2026, até m0373 (abril de 1847, a última imagem do livro digitalizado). Segue-se o fim do B1 (`docs/RETOMAR_B1.md`).** A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -143,6 +143,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1846 | m0363 e – m0365 d | 11 | 4 | 4 (0 reconfirmados) | 1 | 8/3 |
 | 1846–1847 | m0366 e – m0368 d | 14 | 6 | 7 (2 reconfirmados) | 0 | 13/1 |
 | 1847 | m0369 e – m0371 d | 11 | 6 | 3 (1 reconfirmado) | 1 | 9/2 |
+| 1847 | m0372 e – m0373 (página única) | 7 | 1 | 4 (1 reconfirmado) | 0 | 5/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -3574,7 +3575,28 @@ Fica **pendente** 1:
 
 - m0370-d-02: Maria José, de Manuel José Filipe («Felepe», não «Lege») e Maria Lopes. A data só vem por «no mesmo dia», que remete para m0370-d-01, agora pendente.
 
-Retomar em m0372 esquerda.
+### Abril de 1847, fim do livro (m0372–m0373)
+
+7 assentos revistos em 16/12/2026, de m0372 esquerda a m0373, a última imagem, de página única. São as folhas 375 (verso) a 376 (verso) do livro, do vigário João António Monteiro; a folha 376 está numerada e rubricada no canto.
+
+É **promovido** 1:
+
+- m0373-e-01: Manuel, de Joaquim Fernandes Ruço e Eufémia Fernandes Monteira, batizado em casa pelo vigário, com os santos óleos a 20/04/1847, na forma de m0291-e-01.
+
+São **corrigidos** 3:
+
+- m0372-e-02: Ana, 06/04/1847, de José Gomes (estava «José Gomes da Leonor») e Felícia Luís Tolda, na forma de m0348-e-02, com os quatro avós iguais; o corpo acrescenta «da Lianor».
+- m0372-e-03: Manuel, 08/04/1847, de José Gomes e Maria Gonçalves (estava «Maria Garcia»); o corpo e a margem dão «Maria Gaiona», e fica a forma de m0349-d-03, com os quatro avós compatíveis.
+- m0372-d-01: António, 18/04/1847, de Emídio Nunes (estava «Hilário Nunes»; «Himidro» no corpo, «Hi/midio» na margem) e Maria Luís, segundo matrimónio dele.
+
+É **reconfirmado** 1: m0372-d-02 (Maria, de Patrício Martinho e Rita Rodrigues, «no mesmo dia» de m0372-d-01).
+
+Ficam **pendentes** 2:
+
+- m0372-e-01: filha de Joaquim Garcia da Nabais e Maria Ramos (não «dos Natáes» e «Maria Nunes»), 04/04/1847. O nome está reescrito a tinta carregada no corpo e na margem, sem «digo».
+- m0373-e-02: Isabel (não Paulo), santos óleos «no mesmo dia» de m0373-e-01. O termo interrompe-se no fim da última imagem, antes da filiação.
+
+Com este lote fica concluída a revisão integral do B4: 1855 entradas, 1624 confirmadas e 231 pendentes.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
