@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1853 entradas: **1384 confirmadas e 469 pendentes**.
+O B4 tem 1853 entradas: **1391 confirmadas e 462 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,9 +12,9 @@ O B4 tem 1853 entradas: **1384 confirmadas e 469 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0170 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, e, com a gémea Isabel de m0159-e-04, para 1853. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0173 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, e, com a gémea Isabel de m0159-e-04, para 1853. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
-Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
+Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
 Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelido abreviado. Fórmula: «Aos N dias do mes de M de mil e oito centos e tres Batizei solemnemente a N. nascido de parto singelo filho legitimo de P. e de M. neto paterno de … materno de … foram padrinhos …». A margem dá o nome, a filiação e «he de parto singelo», sem data; «singelo» parece «Cingelo», e «de parto» parece «desparto». Antes do primeiro termo de cada ano há uma nota marginal com o ano («1804»). As páginas estão manchadas (placa do arquivo), e m0002 é uma folha isolada, escura e de pouca resolução. Às vezes batiza, «de minha licença», o padre Manuel Martins Vaz (m0004-d-03, m0005-e-01): o nome dele não é filiação. Os gémeos vêm num só termo («nascidos de parto duplo», m0007-d-02) e ficam pendentes até se desdobrarem. Também batiza, com licença, o padre Bernardo Dias, cura de Valdespinho (m0013). O «z» final deste cura confunde-se com o «s» («Vaz», «Sagaz»). Escreve o apelido Carrilho «Carvilho» (no feminino «Carvilha»), com o «rr» parecido com «rv»: não é Carvalho (a margem do casamento S8-C2-m0066-d-02, da mesma mão, abrevia «Carr.o»; ver o lote de m0047–m0049). Do mesmo modo escreve Barroso «Barrolo», com o z parecido com um l («trele» = treze, «Jole» = José): ver o lote de m0050–m0052. Pela mesma razão, «dole» é doze, «onle» onze, «dloito» dezoito e «dlanove» dezanove; e escreve Nabais «Mabay» (margem «Na-/bais»; ver o lote de m0053–m0055). O s longo parece um l: «Rola» é Rosa. Depois de José Fernandes, marido de Maria Carrilha, escreve um complemento «Le[…]» (Leão?) que não se fixa e fica de fora (ver o lote de m0056–m0058). O c e o z parecem l: «Narlilo» é Narciso (ver o lote de m0059–m0061). O S maiúsculo parece um P: «Pagas» é Sagas, que se escreve Sagaz como em m0012-e-01; e o s ou z parece l em «Therela», Teresa (ver o lote de m0062–m0064). Escreve Robala «Roballa» e Logrado «da Legrada» (ver o lote de m0065–m0067). Dezembro vem «Delembro», que a leitura anterior tomou por fevereiro; e Manso, Mansa parecem «Mancho», «Mancha» (ver o lote de m0068–m0070). Com licença do cura batiza também o capelão Joaquim Afonso, de Alfaiates; e o último termo de m0073 é um suprimento, lançado por mandado do Provisor, de um batismo de 1786 (ver o lote de m0071–m0073). O s longo inicial também parece l: «ſeiz» é seis, não dez (ver o lote de m0074–m0076).
 
@@ -76,6 +76,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1822–1823 e acrescentos de 1784–1797 | m0161 e – m0163 d | 17 | 4 | 11 (3 reconfirmados) | 0 | 15/2 |
 | 1823 e acrescentos de 1785 e 1797 | m0164 e – m0166 d | 15 | 5 | 9 (4 reconfirmados) | 1 | 14/1 |
 | 1819 (folhas 137–139, fora do lugar) | m0167 – m0169 d (+1 retroativa) | 15 + 1 | 8 | 6 (4 reconfirmados) | 0 | 14/2 |
+| 1819 (folha 140, fora do lugar) e 1823 | m0170 e – m0172 d | 19 | 8 | 7 (4 reconfirmados) | 1 | 15/4 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1539,7 +1540,42 @@ Ficam **pendentes** 2, revistos:
 - m0167-e-01: o fragmento que acaba m0131-e-03.
 - m0169-d-03: Luiza (Luísa, não «Lúcia»), de António Antunes e Jacinta Fernandes (não «Lúcia Fernandes»), santos óleos a 12 de julho, nascida a 4. O ano perde-se na borda («mil outto centos e d[…]»). O termo acaba em m0170 esquerda.
 
-Retomar em m0170 esquerda: no alto acaba m0169-d-03 (avós e padrinhos de Luísa).
+### Julho a setembro de 1819 (folha 140, fora do lugar) e julho a setembro de 1823 (m0170–m0172)
+
+19 assentos, de m0170 esquerda, 1, a m0172 direita, 4. Revistos em 16/12/2026, todos do cura João Baptista Gonçalves. m0170 e m0171 esquerda são a folha 140 e o seu verso, de 1819, ainda encadernados fora do lugar; a borda direita da folha 140 está gasta e leva o fim das linhas, às vezes o ano. m0171 direita é a folha 177, com selo, e volta a 1823 (03/07/1823); m0172 direita é a folha 178. No alto de m0170 acaba m0169-d-03 (avós e padrinhos de Luísa).
+
+**Anos cortados.** Fixou-se a leitura de um número por extenso cortado na borda ou na dobra: conta como lido só se a parte visível admitir um único valor. Em m0170-e-03 lê-se «dezano[ve]», que só pode ser dezanove, e confirma-se. Em m0170-d-02 lê-se «deza[…]» (dezasseis, dezassete ou dezanove) e em m0170-d-03 «Centos [perdido] / nove annos» (1809 ou 1819): ficam pendentes, como m0169-d-03.
+
+São **promovidos** 8:
+
+- m0170-e-01: Maria, de Manuel João e Ana Dias, 20/07/1819. As manchas não impedem a leitura em ampliação.
+- m0170-e-02: Domingos, de Domingos Garcia e Maria Dias, 12/08/1819. O termo diz que nasceu «no dia catorze do Supra dito mes», depois do batismo; o dia do nascimento fica sem uso.
+- m0170-e-03: Maria, de José Nunes e Maria Nunes, 12/08/1819 («dezano[ve]»). Os avós são Paulo Nunes Fogeiro e Maria Afonso, e João Nunes e Luísa Martins de André (não «Paulo Nunes Fagão e Maria Joaquina»).
+- m0171-e-01: Maria, 21/08/1819. O corpo parece dar o pai como «Manoel Jozé» e a margem «Vaz». Os avós são os do casal Manuel Vaz × Ana Robala (m0102-e-01, m0142-e-01, m0160-d-02; casamento S8-C2-m0085-d-02), e fica essa forma.
+- m0171-e-03: António, de Bernardo Antunes e Bárbara Nunes, 21/09/1819. O termo fica a meio, em «forão seos Padrinhos», e a continuação não está nas imagens seguintes.
+- m0171-d-04: Leonor, de António Martins da Josefa e Quitéria Garcia, 04/08/1823. A margem diz «Quiteria Nunes»; prevalece o corpo, «Quiteria Garlia».
+- m0172-e-01: Luísa, de Manuel Fernandes Sancho e Isabel Gonçalves, 14/08/1823.
+- m0172-d-03: José, 01/09/1823. Batizou-o, com licença do cura, o padre Joaquim Marques Borges, clérigo regular de São Camilo. O corpo chama ao pai «Manoel Jorge Per Louro». Os avós são os do casal Manuel Jorge × Ana Garcia de Carvalho (m0158-d-03; casamento S8-C2-m0100-e-02), e fica essa forma.
+
+São **corrigidos** 3:
+
+- m0171-e-02: é Luísa («Luira»), e não «Lídia», de 16/09/1819. O pai é Manuel Fernandes Sancho («Sanlho», no corpo e na margem), e não «Carrilho». Fica a forma de m0063-e-01, m0093-e-01 e m0122-e-01, Isabel Gonçalves; o corpo diz Izabel Joaquina Gonçalves. Este casal tem outra Luísa em 1823 (m0172-e-01).
+- m0172-d-01: é Antónia, filha, e não «António», de 21/08/1823. Os pais são José Pires Robalo e Maria Fernandes, e não «José Pires Carvalho e Maria Leonor Fernandes». É o casal de m0146-e-03, com os mesmos avós.
+- m0172-d-02: José, 28/08/1823. O pai é João Rodrigues Penha, e não «de Matos». A margem chama à mãe «M.a Martins», o nome da madrinha; prevalece o corpo, Maria Luís.
+
+São reconfirmados 4: m0171-d-02 e m0171-d-03 (as duas Marias de 03/07/1823), m0172-e-02 (Margarida, de Manuel Nunes Gabriel e Francisca Lourença) e m0172-d-04 (Ana, de Manuel Lourenço e Isabel Nunes, que acaba no alto de m0173).
+
+É **despromovido** 1:
+
+- m0170-d-01: é Maria Clara, e não «Maria Helena», de Manuel Robalo e Leonarda Rodrigues, 13 de agosto. O ano perde-se na borda («mil outto Centos e[…]»).
+
+Ficam **pendentes** 3, revistos:
+
+- m0170-d-02: José, de Manuel Nunes Fogeiro e Isabel Meirinha, 16 de agosto, nascido a 7. O ano está cortado: «deza[…]».
+- m0170-d-03: é Modesto, e não «Isabel» nem «Matilde», de Paulo Gonçalves Martelo e Luísa Dias, 18 de agosto, nascido a 10. O ano está cortado: «Centos […] / nove». O termo acaba no alto de m0171 esquerda.
+- m0171-d-01: é o fim de um batismo de José, filho de António Garcia e Isabel Robala, com os avós e os padrinhos. O princípio, com a data, estaria no verso da folha 176, que não aparece antes desta imagem.
+
+Retomar em m0173 esquerda: no alto acaba m0172-d-04 (Ana).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
