@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **284 confirmadas e 681 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **288 confirmadas e 677 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0099 esquerda, 1.** Os óbitos de 1692 a agosto de 1703 (m0064 direita, 1 a m0098 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0101 esquerda, 1.** Os óbitos de 1692 a junho de 1704 (m0064 direita, 1 a m0100 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -442,6 +442,7 @@ Regras próprias dos óbitos:
 | 1701–1702 | m0093 e – m0094 d | 18 | 4 | 0 | 0 | 4/14 |
 | 1702 | m0095 e – m0096 d | 18 | 1 | 0 | 0 | 1/17 |
 | 1702–1703 | m0097 e – m0098 d | 19 | 6 | 0 | 0 | 6/13 |
+| 1703–1704 | m0099 e – m0100 d | 19 | 4 | 0 | 0 | 4/15 |
 
 ### 1692–1693
 
@@ -790,3 +791,23 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0097 d-03 é de 17/03 (não abril); m0098 e-01 tem ano e meio e é filha de Domingos Lopes Rebelo?; e-03 tinha oito meses; d-05 tinha quinze meses.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (uma pessoa por óbito, sem núcleos), 13 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1703–1704 (m0099–m0100)
+
+Óbitos de 17/08/1703 a 12/06/1704, de m0099 esquerda, 1 a m0100 direita, 4 (19 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. O termo do fundo de m0100 esquerda está riscado e sobreposto, e fica como entrada documental pendente.
+
+- **Promovidos:**
+  - m0099 d-01: Catarina Lopes, 13/10/1703 (estava setembro), casada; o nome do marido é inseguro.
+  - m0099 d-05: Maria Gomes, 15/12/1703, com testamento.
+  - m0100 e-03: Isabel Vaz, 03/05/1704, mulher de Manuel Luís? Ferreira.
+  - m0100 d-03: Pedro Álvares, 12/06/1704, casado, com testamento. Estava «António Gonçalves», em julho.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0099 e-01, e-02, e-05, d-03, d-04, m0100 e-01, e-04, d-02, d-04).
+  - m0099 e-03: António Lourenço Gr[…]?, 07/09/1703; depois do apelido há uma palavra por decidir.
+  - m0099 e-04: Ana L[…]?, mulher de João Pires, 12/09/1703; o apelido é inseguro.
+  - m0099 d-02 (Manuel [L.?] Vaz, de Aldeia da Ponte, 17/11/1703) e m0100 d-01 (Manuel [L.?] Álvares, de Aldeia Velha, pobre, 01/06/1704): entre «Man[oe]l» e o apelido há um traço que pode ser um «Luís» abreviado.
+  - m0100 e-02: Isabel?, mulher de Manuel Fernandes, 23/03/1704; o nome está emendado.
+  - m0100 e-05: termo riscado e sobreposto.
+- **Correções de leitura dos pendentes:** m0099 d-03 é filha de Sebastião …; d-04 de Francisco Martins da Manea? e Isabel Vaz; m0100 d-02 e d-04 são de 10/06 e 12/06 (não julho).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 15 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
