@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1562 confirmadas e 293 pendentes**.
+O B4 tem 1855 entradas: **1566 confirmadas e 289 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1562 confirmadas e 293 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0315 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0318 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -124,6 +124,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1840 | m0305 e – m0307 d | 20 | 5 | 12 (9 reconfirmados) | 0 | 17/3 |
 | 1840–1841 | m0308 e – m0310 d | 19 | 3 | 14 (12 reconfirmados) | 0 | 17/2 |
 | 1841 | m0311 e – m0314 d | 18 | 5 | 13 (7 reconfirmados) | 0 | 18/0 |
+| 1841 | m0315 e – m0317 d | 19 | 4 | 12 (7 reconfirmados) | 0 | 16/3 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2974,7 +2975,7 @@ São **promovidos** 5:
 - m0312-e-02: Maria, de Miguel Martins Grencha e Rita Nunes Grencha, 13/06/1841. É a forma do casamento S8-C00001-m0051-e-02 (1839), com os quatro avós iguais; o corpo dá «Grenchia» e a margem omite o complemento.
 - m0312-d-01: João, de Domingos João e Luísa Nunes, 07/07/1841. É a forma do casamento S8-C00001-m0041-e-01 (1833), com os quatro avós iguais (a avó paterna lê-se «Florencia»).
 - m0312-d-02: Maria, de Manuel Manso Rito e Isabel Mansa, 15/06/1841, pelo padre João António Fernandes Monteiro; o termo é de 08/07, por omissão. «Manco Petto» e «Manca» são a grafia do pároco; é a forma do casamento S8-C00001-m0044-e-01 (1837).
-- m0312-d-03: Maria Antónia, de José Garcia e Maria Antónia, 11/07/1841. O corpo diz «José Garcia d'Oliveira» e «Maria Antonia Protonia». É a forma de m0268-e-05 (1834), primeiro termo do casal, com os avós compatíveis. O termo acaba em m0314 esquerda.
+- m0312-d-03: Maria Antónia, de José Garcia e Maria Antónia, 11/07/1841. O corpo diz «José Garcia d'Oliveira» e «Maria Antonia Pro[l]ouria» (corrigido no lote seguinte; lera-se «Protonia»). É a forma de m0268-e-05 (1834), primeiro termo do casal, com os avós compatíveis. O termo acaba em m0314 esquerda.
 - m0314-e-01: Manuel, de Manuel Pereira Ferrador e Josefa Gonçalves, batizado em casa sem dia próprio; santos óleos a 11/07/1841. É a forma de m0304-e-03 (1840), com os quatro avós iguais.
 
 São **corrigidos** 6:
@@ -2998,7 +2999,42 @@ São **reconfirmados** 7:
 
 Não fica nenhum pendente.
 
-Retomar em m0315 esquerda.
+### Setembro a dezembro de 1841 (m0315–m0317)
+
+19 assentos: os 18 de m0315 esquerda a m0317 direita, e m0312-d-03, cujo excerto se corrige. Revistos em 16/12/2026. São as folhas 319 (verso) a 322 do livro, do pároco António Gomes [da] Costa. Três batismos são do padre João António [Fernandes] Monteiro, com licença do pároco.
+
+São **promovidos** 4:
+
+- m0315-e-01: Luísa, de José Lourenço Logrado e Maria Lourença, 01/09/1841. A margem parece dar outro complemento ao pai, mas o corpo é claro e é a forma do casamento S8-C00001-m0026-e-02 (1829).
+- m0315-e-02: Maria Luísa, de Manuel Carrilho e Ana Jorge Perloura, 12/09/1841. O complemento materno lê-se mal no corpo («Pro[l]ouria»); os quatro avós são os do casamento S8-C00001-m0055-e-01 (1840), cuja forma fica.
+- m0316-e-02: Maria, de José Lourenço e Maria Clara, batizada em casa pela parteira; santos óleos a 24/10/1841. O nome riscado no corpo é ressalvado à margem com chamada e a rubrica do pároco. A margem dá a mãe «Clara Maria Roballa»; prevalece o corpo.
+- m0317-d-03: Isabel, de Manuel Moreira e Maria Garcia, 28/12/1841 (estava pendente com o dia 27 e o pai «Manuel Meirinho»). O nome «Maria Luiza» está riscado e ressalvado à margem («Izabel», «Emendei», rubrica «Gomes»).
+
+São **corrigidos** 5:
+
+- m0315-e-03: Manuel, 19/09/1841, de Domingos Dias e Luísa Nunes (estava «Luísa Nunes do Gabriel»), na forma de m0293-e-03 (1839), com os mesmos avós e padrinhos.
+- m0315-d-02: Manuel, 26/09/1841, de Manuel Lourenço Garrido e Maria Pereira, na forma de m0298-e-01 (1839), primeiro termo com os quatro avós iguais. O corpo diz «Manoel Lourenço» e «Maria Pereira Lucas». O casamento de 1834 de Manuel Lourenço e Maria Pereira tem avós só em parte iguais e não se junta.
+- m0317-e-01: Maria, de Lourenço Gomes e Luísa Fernandes Ruça (estava Francisco Gomes), a 11/12/1841 (estava 13), na forma do casamento S8-C00001-m0059-e-02 (1841).
+- m0317-e-02: António, 15/12/1841, de Joaquim Antunes e Maria Jorge (estava José Antunes Pina e Maria Rijo, leitura sem apoio no corpo), na forma do casamento S8-C00001-m0035-e-02 (1830), com os avós compatíveis.
+- m0317-d-01: Manuel, 16/12/1841, de Gabriel Vaz e Ana da Fonseca (estava «Gabriel Vaz da Fronteira»), na forma do casamento S8-C00001-m0008-e-01 (1822), com os quatro avós compatíveis. O ministro é João António Monteiro.
+
+São **reconfirmados** 7:
+
+- m0312-d-03 (fora do lote): o complemento da mãe e do avô materno é «Pro[l]ouria» / «Pro[l]ouro», a alcunha Perloura, não «Protonia».
+- m0315-d-01: Eufémia, de Manuel Nunes de Marcos e Luísa Martins, 26/09/1841, na forma do casamento S8-C00001-m0052-e-02 (1839).
+- m0315-d-03: Luísa, de Bernardo Pereira e Luísa Luís, 09/10/1841 («dezanove, digo nove»).
+- m0315-d-04: José, de Joaquim Pereira e Luísa Antunes, 09/10/1841.
+- m0316-e-01: Isabel, de Francisco Martins Vaz e Leonor Jorge, 16/10/1841.
+- m0316-d-01: José, de Manuel Dias Antão e Inês Lopes, 24/11/1841.
+- m0316-d-02: Isabel, de Manuel Martins Escolástico e Isabel Antunes, 24/11/1841.
+
+Ficam **pendentes** 3:
+
+- m0316-e-03: batismo de 24/10/1841, filha de António Robalo e Maria do Amaral. O nome da criança ficou em branco no corpo; só a margem dá «Luiza».
+- m0316-d-03: termo de 05/12/1841 de Manuel, «filho espurio» de Bernardino Luís e Francisca dos Santos, interrompido depois da filiação e não assinado.
+- m0317-d-02: Isabel, 16/12/1841, de José Robalo M[o]ç[o?] e Maria Antunes. O complemento do pai lê-se mal, e a avó materna (Domingas Garcia) difere da do casamento de 1839 (Domingas Martins).
+
+Retomar em m0318 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
