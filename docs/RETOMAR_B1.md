@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 967 entradas: **288 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
+O B1 tem 967 entradas: **287 confirmadas e 680 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0127 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0126 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0130 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0129 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -921,6 +921,7 @@ Regras próprias dos casamentos:
 | 1698–1700 | m0121 e – m0122 d | 12 | 4 | 2 | 2 | 6/6 |
 | 1700–1701 | m0123 e – m0124 d | 10 | 1 | 1 | 3 | 3/7 |
 | 1701–1702 | m0125 e – m0126 d | 10 | 3 | 2 | 1 | 5/5 |
+| 1702–1704 | m0127 e – m0129 d | 17 | 0 | 2 | 1 | 2/15 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -1048,3 +1049,28 @@ Casamentos de maio de 1701 a janeiro de 1702, de m0125 esquerda, 1 a m0126 direi
   - m0126 d-02: Sebastião da Mota? com Maria Gonçalves, filha dos falecidos António Gonçalves e Catarina Rodrigues, do bispado de Coimbra. A data e quase todo o corpo estão sob tinta transpassada.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 5 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 5 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1702–1704 (m0127–m0129)
+
+Casamentos de fevereiro de 1702 a dezembro de 1704, de m0127 esquerda, 1 a m0129 direita, 3 (17 termos), revistos em 16/12/2026. Antes da revisão havia 3 confirmados. Estas folhas estão muito deterioradas: tinta transpassada densa em quase todas as páginas, borrões sobre os nomes e rasgões no alto de m0127 direita e de m0128 esquerda e na margem de m0129 esquerda. Por isso quase todos os termos ficam pendentes, cada um com o motivo.
+
+- **Corrigidos:**
+  - m0127 d-02: Francisco Rodrigues com Maria Gonçalves, filha de Francisco Gomes, 11/06/1702 («Aos onze»), e não 10/06.
+  - m0128 e-02: António Martins com Maria Lourença (e não Lourenço), 29/07/1702, e não 29/06. Nesta mão «Julho» tem o «l» alto (m0125 e-02) e «Junho» não (m0127 d-02). A noiva tem os pais de António Lourenço, o moço (m0124 d-02): coincidência anotada, sem fusão.
+- **Despromovido:** m0128 e-03: estava publicado como Francisco Lourenço com Maria Esteves, 28/08/1702. O nome próprio do noivo e o dia estão sob tinta transpassada, e a noiva parece ser Catarina Esteves.
+- **Pendentes com motivo concreto:**
+  - m0127 e-01: … Nunes? com Maria Martins, viúva de Marcos Martins, fevereiro de 1702. Noivo sob um borrão.
+  - m0127 e-02: do mesmo dia; quase todo o termo sob tinta transpassada.
+  - m0127 d-01: Domingos Gonçalves, viúvo, com Catarina Antunes, 26 de … de 1702. O mês perdeu-se no rasgão.
+  - m0127 d-03: João …? com Isabel Álvares, filha de Gabriel Álvares, 1702. Apelido do noivo borrado e mês inseguro («Abril?»).
+  - m0128 e-01: Gregório de Carvalho com Ana Pereira, junho de 1702. Dia em parte perdido no rasgão (a leitura anterior era «Gregório Antunes e Madalena Antunes»).
+  - m0128 d-01: António Fernandes com Clara? Pires, 08/07/1702. O nome da noiva só se lê na margem.
+  - m0128 d-02: António Fernandes com Ana Gonçalves, filha de Brás Gonçalves, 1702. Dia e mês sob tinta transpassada.
+  - m0128 d-03: Manuel Gonçalves com Catarina Dias (e não Maria Pires). A data é por remissão a d-02, que está ilegível.
+  - m0129 e-01 e e-02: Francisco Lourenço com Isa…? Lopes (18/11/1703) e Pedro Lopes com Isabel Esteves (novembro de 1703). O ano é 1703, e não 1702; ficam pendentes pelo nome da noiva e pelo dia, respetivamente.
+  - m0129 e-03: Estêvão? Rodrigues com Maria? Fernandes, maio de 170?. Corpo sob tinta transpassada.
+  - m0129 d-01: João? Fernandes com Maria Fernandes, 11/05/1704. O nome próprio do noivo está sobreposto no corpo (a leitura anterior dava Maria Alves).
+  - m0129 d-02: … com uma filha de Gabriel Álvares, duas vezes viúva, 15/07/1704. Nome do noivo ilegível e margem riscada.
+  - m0129 d-03: Manuel Pires? com Catarina João?, dezembro de 1704. Dia e apelidos sob tinta transpassada.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 2 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 15 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
