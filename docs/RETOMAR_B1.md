@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0117 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0116 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0119 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0118 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -916,6 +916,7 @@ Regras próprias dos casamentos:
 | Anos | Imagens | Termos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
 |---|---|---:|---:|---:|---:|---|
 | 1692–1694 | m0114 d – m0116 d | 14 | 2 | 4 | 3 | 7/7 |
+| 1694–1697 | m0117 e – m0118 d | 12 | 0 | 5 | 0 | 10/2 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -941,3 +942,21 @@ Casamentos de agosto de 1692 a julho de 1694, de m0114 direita, 1 a m0116 direit
   - m0115 d-01: Jacinto Gonçalves? com Isabel Martins?, agosto? de 1693. O termo está quase todo sob tinta.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 7 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 7 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1694–1697 (m0117–m0118)
+
+Casamentos de outubro de 1694 a maio de 1697, de m0117 esquerda, 1 a m0118 direita, 2 (12 termos), revistos em 16/12/2026. Antes da revisão havia 10 confirmados; os totais não mudam. Os quatro termos «no mesmo dia mes e era ut supra» passam a ter a data por remissão ao termo de referência. A m0118 esquerda tem uma nota de visitação de novembro de 1695, e a direita outra de 19/02/1697. Não há casamentos entre 20/11/1694 e 09/01/1695, nem entre 17/06/1696 e 10/05/1697.
+
+- **Corrigidos:**
+  - m0117 e-02: Manuel Luís com Ana Gonçalves (e não Catarina Gonçalves), filha de Francisco Lopes e de Ana Gonçalves, 06/10/1694, por remissão a e-01.
+  - m0117 e-04: Marcos (e não Manuel) Martins com Maria Martins, filha do falecido Afonso Martins e de Guiomar Nunes, 14/11/1694, por remissão a e-03.
+  - m0117 d-03: Manuel de Carvalho (e não Manuel Fernandes), filho de Bernardo Carvalho, com Maria Gonçalves, filha de Pedro Gonçalves e de Maria Lourença, 20/11/1694, por remissão a d-01.
+  - m0118 e-01: Francisco Fernandes com Domingas Lourença, 09/01/1695 («noventa e sinco»). Estava António Fernandes com Maria Lourenço, 09/01/1696.
+  - m0118 d-01: Domingos (e não João) Fernandes, filho de Domingos Dias, com Maria Gonçalves, 17/06/1696. A margem dá ao noivo o apelido do pai («D.os Diz»); prevalece o corpo.
+- **Reconfirmados:** m0117 e-01 (Pedro Lopes com Isabel Martins, viúva de Jacinto Gonçalves, 06/10/1694); e-03 (Manuel Gomes com Maria Gomes, 14/11/1694); d-01 (Francisco Antunes com Maria Lopes, 20/11/1694); d-02 (José Lopes com Maria Gonçalves, 20/11/1694, agora por remissão a d-01); m0118 d-02 (Manuel Pereira, viúvo, com Maria Mendes, 10/05/1697).
+- **Coincidências anotadas, sem fusão:** a Isabel Martins de m0117 e-01, filha de Isabel Pires e viúva de Jacinto Gonçalves, pode ser a noiva do termo pendente m0115 d-01 (Jacinto Gonçalves? com Isabel Martins?, filha de … e de Isabel Pires, 1693). As Marias Gonçalves de m0117 d-02 e d-03 e de m0118 d-01 são filhas de pais diferentes ou não identificados.
+- **Pendentes com motivo concreto:**
+  - m0118 e-02: Francisco Gonçalves com Catarina Ro[…]es?, 29/05/1695. O apelido da noiva está sob tinta no corpo (a margem dá «Cn.a Roiz»). Estava Francisco Luís e Catarina Luís, 1696.
+  - m0118 e-03: «Sebam»? Pires com Domingas Gonçalves, 06/05/1696. O nome próprio do noivo está abreviado e em parte sob tinta. Estava João Antunes e Domingas Nunes.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 10 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 2 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
