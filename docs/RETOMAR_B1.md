@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **285 confirmadas e 680 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **286 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0119 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0118 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0121 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0120 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -917,6 +917,7 @@ Regras próprias dos casamentos:
 |---|---|---:|---:|---:|---:|---|
 | 1692–1694 | m0114 d – m0116 d | 14 | 2 | 4 | 3 | 7/7 |
 | 1694–1697 | m0117 e – m0118 d | 12 | 0 | 5 | 0 | 10/2 |
+| 1697–1698 | m0119 e – m0120 d | 12 | 3 | 4 | 2 | 9/3 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -960,3 +961,25 @@ Casamentos de outubro de 1694 a maio de 1697, de m0117 esquerda, 1 a m0118 direi
   - m0118 e-03: «Sebam»? Pires com Domingas Gonçalves, 06/05/1696. O nome próprio do noivo está abreviado e em parte sob tinta. Estava João Antunes e Domingas Nunes.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 10 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 2 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1697–1698 (m0119–m0120)
+
+Casamentos de junho de 1697 a abril de 1698, de m0119 esquerda, 1 a m0120 direita, 3 (12 termos), revistos em 16/12/2026. Antes da revisão havia 8 confirmados. A letra é limpa, com pouca tinta transpassada.
+
+- **Promovidos** (todos de 27/01/1698):
+  - m0119 d-03: António Vaz, viúvo de Maria Domingues, com Ana Rodrigues, filha de André … e de Ana Rodrigues, naturais de Castelo Branco. A leitura anterior era «António Dias».
+  - m0120 e-01: Domingos Dias, filho de Domingos Dias e de Isabel Antunes, viúvo de Maria Nabais, com Domingas Rodrigues, filha de André Lourenço e de Ana Rodrigues, de Castelo Branco. A leitura anterior era «João Luís e Maria Vaz».
+  - m0120 e-02: António Luís, viúvo de Clara Dias, com Isabel Martins, de Águas Belas, viúva de Jacinto Gonçalves e de Pedro Lopes, por remissão a e-01. A leitura anterior dava Francisco Luís.
+- **Corrigidos:**
+  - m0119 e-01: Santiago (e não Francisco) Martins, castelhano do bispado de Coria, com Isabel Pires, 23/06/1697.
+  - m0119 e-02: João Lopes Robalo (e não Valado), do Fundão, com Domingas Nunes, 03/07/1697.
+  - m0120 d-01: Francisco Rodrigues (e não Luís) Rebelo, de Famalicão, com Maria Vaz, 15/04/1698. O corpo e a margem têm «Roiz», como o nome da mãe, e o mesmo nome volta como testemunha em e-01 e d-03.
+  - m0120 d-02: Francisco Gonçalves Correia com Catarina Álvares (e não Alves), 20/04/1698.
+- **Despromovidos:**
+  - m0119 e-03: estava publicado como Manuel Luís com Catarina Luís, 10/08/1697. É Marcos D[…]? com Catarina Rodrigues, 04/08/1697, celebrado com licença pelo cura de Ruivos. O apelido do noivo tem leitura dupla («Diz» ou «Roiz»).
+  - m0119 d-01: estava publicado como José Gonçalves com Maria Dias, 13/01/1698. A noiva é Isabel Dias, e a data é 12/01. A inicial do noivo tem leitura dupla («Jos.» ou «D.os»). O pai, Lucas Gonçalves, e a primeira mulher, Maria Afonso, coincidem com os de m0114 d-03 (Domingos Gonçalves, 1692).
+- **Reconfirmados:** m0120 e-03 (Francisco Martins, viúvo de Maria Gomes, com Isabel Nunes, 04/03/1698); d-03 (Sebastião Afonso com Isabel Gonçalves, 20/04/1698, agora por remissão a d-02).
+- **Pendente com motivo concreto:** m0119 d-02: Jos.? ou D.os Gonçalves com Maria João, viúva, 19/01/1698. A inicial do noivo tem leitura dupla, e a margem dá «Diz?».
+- **Coincidências anotadas, sem fusão:** três noivas de 1697–1698 (Catarina, Ana e Domingas Rodrigues) são filhas de André … e de Ana Rodrigues, naturais de Castelo Branco. A Isabel Martins de m0120 e-02 tem os mesmos pais e os mesmos maridos que a de m0117 e-01 (1694). O Francisco Rodrigues Rebelo de 1698 e o Francisco Luís Rebelo dos óbitos de 1705 ficam separados.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 9 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 3 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
