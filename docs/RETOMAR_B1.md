@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 966 entradas: **288 confirmadas e 678 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). A 966.ª entrada é um casamento antes não inventariado, acrescentado em 16/12/2026 (S8-B1-m0122-d-03).
+O B1 tem 967 entradas: **286 confirmadas e 681 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0123 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0122 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0125 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0124 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -905,7 +905,7 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 
 ## Casamentos: resultados por ano
 
-A secção abre em m0114 direita com o título «Livro dos Casados que começa desde o anno de 1692» e acaba em m0131 esquerda (93 termos inventariados em 12/11/2026, mais 1 acrescentado na revisão em m0122 direita; 42 confirmados antes da revisão). Formulário do vigário: «Aos … dias do mes de … recebi em face da Igreja a [noivo] filho de … e de sua m[ulh]er … com [noiva] filha de …; forão testemunhas …».
+A secção abre em m0114 direita com o título «Livro dos Casados que começa desde o anno de 1692» e acaba em m0131 esquerda (93 termos inventariados em 12/11/2026, mais 2 acrescentados na revisão, em m0122 direita e m0123 esquerda; 42 confirmados antes da revisão). Formulário do vigário: «Aos … dias do mes de … recebi em face da Igreja a [noivo] filho de … e de sua m[ulh]er … com [noiva] filha de …; forão testemunhas …».
 
 Regras próprias dos casamentos:
 
@@ -919,6 +919,7 @@ Regras próprias dos casamentos:
 | 1694–1697 | m0117 e – m0118 d | 12 | 0 | 5 | 0 | 10/2 |
 | 1697–1698 | m0119 e – m0120 d | 12 | 3 | 4 | 2 | 9/3 |
 | 1698–1700 | m0121 e – m0122 d | 12 | 4 | 2 | 2 | 6/6 |
+| 1700–1701 | m0123 e – m0124 d | 10 | 1 | 1 | 3 | 3/7 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -1007,3 +1008,22 @@ Casamentos de abril de 1698 a janeiro de 1700, de m0121 esquerda, 1 a m0122 dire
   - m0122 d-01: Manuel G[…], filho de Lucas Gonçalves, com Maria Segura, 22/11/1699. O apelido do noivo e parte do mês estão na margem rasgada. A leitura anterior era «Francisco Julião e Maria Segunda».
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 6 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1700–1701 (m0123–m0124)
+
+Casamentos de fevereiro de 1700 a maio de 1701, de m0123 esquerda (alto) a m0124 direita, 2 (10 termos, um deles acrescentado), revistos em 16/12/2026. Antes da revisão havia 5 confirmados. O alto e a margem esquerda de m0123 esquerda estão rasgados; m0124 esquerda tem tinta transpassada densa.
+
+- **Termo acrescentado:** no alto rasgado de m0123 esquerda há um casamento de fevereiro de 1700: Afonso Lourenço, de Vila Boa?, com Maria Martins, filha de António Martins. A primeira leitura tomou-o por continuação de m0122 d-02, mas esse termo acaba no fundo de m0122 direita. Entra como S8-B1-m0123-e-03, com a ordem 3 para não mudar os ids de e-01 e e-02, e fica pendente: do dia só se lê «[…]ze».
+- **Promovido:** m0124 d-02: António Lourenço, o moço, viúvo de Leonor Martins, com Ana Gonçalves, viúva de Manuel Fernandes, filha de Francisco Lopes e de Ana Gonçalves, 12/05/1701. A leitura anterior era «Francisco Lourenço». A Ana Gonçalves de m0117 e-02 (1694) e a Páscoa Gonçalves de m0123 d-02 têm pais com os mesmos nomes: coincidência anotada, sem fusão.
+- **Corrigido:** m0123 e-01: João Esteves com Catarina Pires (e não Correia), filha de André Pires e de Catarina Lopes, 21/02/1700.
+- **Reconfirmado:** m0123 d-02: António Rodrigues, de fora, com Páscoa Gonçalves, 22/05/1700.
+- **Despromovidos:**
+  - m0123 e-02: estava publicado como António Martins com Maria Esteves, 21/02/1700. António Martins é o pai do noivo; o nome próprio do noivo tem leitura dupla: «Bastião?» no corpo, «Fran.co?» na margem.
+  - m0123 d-01: estava publicado como António Jorge com Isabel Antunes, 04/04/1700. É António Lopes com Isabel Maria; o mês está sob uma mancha («Março?» ou «Maio?») e o dia é inseguro.
+  - m0124 d-01: estava publicado como Sebastião João com Maria Antunes, 14/11/1701. O noivo é Estêvão João, filho de Francisco João e de Catarina Jorge, e o mês é abril; o dia tem leitura dupla («dois» ou «seis»).
+- **Pendentes com motivo concreto:**
+  - m0123 d-03: António Martins com Maria Álvares, outubro de 1700, recebidos em casa «por necessidade»; o dia está ilegível. A leitura anterior era «Maria Nunes».
+  - m0124 e-01: António Caullos? com Maria Antunes, fevereiro de 1701. O apelido do noivo está sob tinta transpassada e o dia é inseguro. Os pais têm os nomes dos do André … de m0122 e-03: coincidência anotada, sem fusão.
+  - m0124 e-02: Marcos Pires com Catarina «D.es», 07/02/1701. O apelido da noiva está abreviado (Dias? ou Domingues?). A leitura anterior era «Manuel Pires e Maria Dias, junho de 1701».
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 3 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 7 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
