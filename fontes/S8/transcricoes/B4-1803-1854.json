@@ -2326,32 +2326,32 @@
     {
       "imagem": "m0206",
       "lado": "esquerda",
-      "nota": "4 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 211. Dois batismos de 06/12 e dois de 13/12/1826, o último acabado em m0206 direita."
     },
     {
       "imagem": "m0206",
       "lado": "direita",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 212 (papel selado). Uma tira de papel dobrada, de outro termo, tapa a primeira linha (o nome da criança de 13/12). Batismo de 24/12/1826 e o de uma exposta, Vicência, a 01/01/1827."
     },
     {
       "imagem": "m0207",
       "lado": "esquerda",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 212. Dois batismos de 01/01/1827 e o de 09/01/1827, por um padre de fora, lançado noutra letra e acabado em m0207 direita."
     },
     {
       "imagem": "m0207",
       "lado": "direita",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 213 (papel selado). Fim do termo de 09/01, santos óleos de 10/02 (batizado em casa), batismo de 10/02/1827, um termo de Eusébio Simões, reitor da Nave (Maria, sem dia seguro; não estava inventariado) e o batismo de 19/03/1827, acabado em m0208."
     },
     {
       "imagem": "m0208",
       "lado": "esquerda",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 213. Fim do termo de 19/03, um batismo de 20/03/1827 lançado por Eusébio Simões (o começo cortado na encadernação) e dois de 05/04/1827 pelo padre Manuel Martins V[…]."
     },
     {
       "imagem": "m0208",
       "lado": "direita",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 214 (papel selado). Três termos de Eusébio Simões, reitor da Nave: batismos de 11/04 e 25/03/1827 (fora da ordem) e o de 24/04/1827, noutra letra, acabado em m0209."
     },
     {
       "imagem": "m0209",
@@ -23186,13 +23186,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José; batismo no início de dezembro de 1826; Grácia [?] Luís e Maria João; segundo matrimónio paterno.",
-      "duvidas": [
-        "Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco."
-      ],
-      "leitura_anterior": "José; seis de dezembro de 1826; Grácia [?] Luís e Maria João; segundo matrimónio do pai; reconferir nome paterno.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Luís",
+      "mae": "Maria João",
+      "data_batismo": "06/12/1826",
+      "excerto": "«Aos Seis dias de Dezembro […] a Jose nascido de oito dias […] Segundo Matrimonio da parte do Pai e primeiro da parte da Mai. filho Legitimo de Jose Luiz e de Maria Joam. Neto Paterno de Jose Luiz e de Maria Afonso, e Materno de Domingos Joam e de Florencia[?] Martins; padrinhos Jose Rodrigues Penha e Sua Molher Maria Matheus […]»; margem «Jose f.o de Jose Luiz e M.a Joam em 6 de Dezembro de 1826». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Estava pendente com o pai «Grácia Luís». O corpo e a margem dão José Luís e Maria João. Com os mesmos avós (José Luís e Maria Afonso; Domingos João e Florência Martins), é o casal de S8-B4-m0182-e-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0206-e-02",
@@ -23200,13 +23206,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Luís; batismo em dezembro de 1826; José António [?] e Bárbara Dias.",
-      "duvidas": [
-        "O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência."
-      ],
-      "leitura_anterior": "Luís; cinco de dezembro de 1826; José António e Bárbara Dias; reconferir apelidos.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Luís",
+        "sexo": "M"
+      },
+      "pai": "José Nunes",
+      "mae": "Bárbara Dias",
+      "data_batismo": "06/12/1826",
+      "excerto": "«Aos Seis dias do mes de Dezembro […] a Luiz […] filho Legitimo de Jose Nunes Alfaiate e de Barbara Dias. Neto Paterno de Manoel Nunes Alfaiate e de Luzia [Lopes?], e Materno de Matheus Dias e de Maria Jorge; padrinhos Manoel Martins André e Sua Molher Maria Martins […]»; margem «Luiz f.o de Jose Nunes Alfaiate e de Barbara Dias em 6 de Dezembro de 1826». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Estava pendente, de 05/12, com o pai «José António». O corpo e a margem dão José Nunes Alfaiate, a 6 de dezembro. Com os mesmos avós (Manuel Nunes Alfaiate e Luísa Lopes; Mateus Dias e Maria Jorge), fica a forma de S8-B4-m0180-e-02 (José Nunes × Bárbara Dias; sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0206-e-03",
@@ -23214,13 +23226,19 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José; batismo 13 de dezembro de 1826; pai com apelido Luís e mãe encoberta por tinta.",
-      "duvidas": [
-        "A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta."
-      ],
-      "leitura_anterior": "José; treze de dezembro de 1826; José Luís e Maria Nunes [?]; filiação encoberta por tinta.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Domingos Pereira Correia",
+      "mae": "Maria Nunes",
+      "data_batismo": "13/12/1826",
+      "excerto": "«Aos treze dias de Novembro digo de Dezembro […] a Jose […] Segundo Matrimonio da parte do Pai […] filho Legitimo de Domingos Pereira e de Maria Nunes. Neto Paterno de […] Pereira e de Maria Correia, e Materno de [avô] incognito e de Maria Paulla Nunes; padrinhos Jose Rodrigues Penha e Sua Molher Maria Matheus […]»; margem «Jose f.o de Dom.os Pereira e de M.a Nunes em 13 de Dezembro de 1826». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Estava pendente com o pai «José Luís» e a mãe «Maria Nunes?». O mês tem «Novembro digo de Dezembro», com o valor dito, e a margem dá 13 de dezembro. Um borrão cobre o nome do avô paterno. Com os mesmos avós (Pereira e Maria Correia; avô incógnito e Paula Nunes), fica a forma de S8-B4-m0146-d-01 (Domingos Pereira Correia × Maria Nunes; sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0206-e-04",
@@ -23229,12 +23247,12 @@
       "ordem": 4,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Criança feminina, Maria/Lúcia [?]; batismo 13 de dezembro de 1826; continua em m0206-d: José Francisco Martins [?] e Ana Nunes.",
+      "leitura_parcial": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Termo de 13/12/1826 que começa no fim de m0206 esquerda («Aos treze dias de Dezembro … pus os Santos oleos à») e segue em m0206 direita, onde a primeira linha (com o nome e «nascida») está tapada por uma tira de papel dobrada, de outro termo («…Capitulos de Vezitas em que me dão poder p…»). Lê-se o resto: «e primeiro Matrimonio de entre ambos. filha Legitima de José Marcos [R]omão[?] e de Anna Nunes. Neta paterna de José Marcos e de Luzia Afonso, e Materna de Manoel Nunes e de Maria Roballa; padrinhos Bernardo Garcia e Sua Molher Barbara Nunes»; a margem «[…] de José Marcos Romão[?] e de Anna Nunes em 13 de Dezembro de 1826» tem a primeira palavra cortada. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover.",
       "duvidas": [
-        "O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover."
+        "O nome da criança está na linha tapada pela tira de papel, e a primeira palavra da margem está cortada. A leitura antiga («Maria») não se verifica."
       ],
-      "leitura_anterior": "Maria; treze de dezembro de 1826; filiação na continuação m0206 direita: José Francisco Martins [?] e Ana Nunes; reconferir nomes e ligação.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0206-d-01",
@@ -23243,6 +23261,7 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Alexandre, filho de José Robalo e Sebastiana Vaz, 24/12/1826.",
       "duvidas": [],
       "crianca": {
         "nome": "Alexandre",
@@ -23251,10 +23270,9 @@
       "pai": "José Robalo",
       "mae": "Sebastiana Vaz",
       "data_batismo": "24/12/1826",
-      "leitura_anterior": "Alexandre; batismo 24/12/1826; José Robalo e Sebastiana Vaz. ",
-      "excerto": "Leitura normalizada dos campos essenciais: Alexandre; pai José Robalo; mãe Sebastiana Vaz; batismo 24/12/1826.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+      "excerto": "«[…] a Alexandre […] primeiro Matrimonio da parte da Mai e Segundo da parte do Pai, filho Legitimo de Jose Robalo e de Sebastiana Vaz. Neto Paterno de Jose Robalo e de Maria Fernandes, e Materno de Sebastiam Vaz e de Anna Garcia; padrinhos Alexandre Robalo e Maria Lourença […]»; margem «[…] em 24 de Dezembro de 1826». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Reconfirmado. É o casal de S8-B4-m0106-d-02 a m0190-d-03 (os mesmos avós; sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Alexandre, filho de José Robalo e Sebastiana Vaz, 24/12/1826.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0206-d-02",
@@ -23263,12 +23281,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Lúcia; Santos Óleos em 1 de janeiro de 1827; exposta na roda, pais e avós incógnitos.",
+      "leitura_parcial": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Exposta: «Em o primeiro dia de Janeiro de Mil oito Centos e vinte, pus os Santos oleos a Bhicenda digo de Mil oito Centos e vinte e Sete […] Batizei Sub Conditione[?] a Bhicenda filha de Pais incognitos e por consequencia Neta de Avós Incognitos; padrinhos José Nunes Modesto e Izabel filha de Pedro Antunes»; margem «Bhicenda da Ingeitada[?]». O nome é Vicência, não «Lúcia». Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados.",
       "duvidas": [
-        "A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados."
+        "Exposta, filha de pais incógnitos: os expostos sem pais continuam pendentes (regra de 06/12/2026)."
       ],
-      "leitura_anterior": "Lúcia; primeiro de janeiro de 1827, Santos Óleos; pais incógnitos, netos e avós incógnitos.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0207-e-01",
@@ -23276,13 +23294,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria; batismo 5 de janeiro de 1827; José Francisco [Nunes/Martins?] Modesto [?] e Maria Garcia.",
-      "duvidas": [
-        "A tinta na composição paterna não permite validar o nome completo da leitura inicial."
-      ],
-      "leitura_anterior": "Maria; cinco de janeiro de 1827; José Francisco Martins e Maria Garcia; filiação com danos de tinta.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A tinta na composição paterna não permite validar o nome completo da leitura inicial."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A tinta na composição paterna não permite validar o nome completo da leitura inicial.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Nunes Modesto",
+      "mae": "Maria Garcia",
+      "data_batismo": "01/01/1827",
+      "excerto": "«Em o primeiro dia de Janeiro de Mil oito Centos e vinte e Sete batizei Solemnemente e pus os Santos oleos a Maria nascida de oito dias […] filha Legitima de José Nunes Modesto e de Maria Garcia. Neta pella parte paterna de Modesto Nunes e de Maria Dias, e Materna de Bernardo Garcia e de Maria de Oliveira; padrinhos Joam Nunes Modesto e Sua molher […] de Val de Espinho»; margem «M.a f.a de Jose Nunes Modesto e de M.a Garcia em 1 de Jan.ro de 1827». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Estava pendente, de 05/01, com o pai «José Francisco Martins». O corpo e a margem dão José Nunes Modesto e Maria Garcia, a 1 de janeiro. O casal volta como José Nunes de Modesto em S8-B4-m0226-d-01 e m0245-e-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A tinta na composição paterna não permite validar o nome completo da leitura inicial.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0207-e-02",
@@ -23291,6 +23315,7 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Domingos, filho de Manuel Lourenço e Bárbara Garcia, 01/01/1827.",
       "duvidas": [],
       "crianca": {
         "nome": "Domingos",
@@ -23299,10 +23324,9 @@
       "pai": "Manuel Lourenço",
       "mae": "Bárbara Garcia",
       "data_batismo": "01/01/1827",
-      "leitura_anterior": "Domingos; batismo 01/01/1827; Manuel Lourenço e Bárbara Garcia. ",
-      "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Manuel Lourenço; mãe Bárbara Garcia; batismo 01/01/1827.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+      "excerto": "«[…] a Domingos nascido de tres dias […] digo e pus os Santos oleos a Domingos nascido de tres dias de parto Singello e de Segundo Matrimonio da parte do Pai […] filho Legitimo de Manoel Lourenço e de Barbara Garcia. Neto Paterno de Manoel Lourenço e de Angela Martins, e Materno de José Garcia e de Maria Garcia; padrinhos José Nunes de Modesto e Sua Irmã Maria Lourença […]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Reconfirmado. O «digo» só repete o texto, sem mudar os essenciais. É o casal de S8-B4-m0097-e-01 a m0182-e-01 (os mesmos avós; sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Domingos, filho de Manuel Lourenço e Bárbara Garcia, 01/01/1827.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0207-e-03",
@@ -23310,13 +23334,19 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Bernardo; Santos Óleos 9 de janeiro de 1827; José Nunes de Marcos e Maria Nunes de Marcos; continua em m0207-d.",
-      "duvidas": [
-        "A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa."
-      ],
-      "leitura_anterior": "Bernardo; nove de janeiro de 1827; José Nunes de Marcos e Maria Nunes de Marcos. Continua na m0207 direita.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Bernardo",
+        "sexo": "M"
+      },
+      "pai": "José Nunes de Marcos",
+      "mae": "Maria Nunes",
+      "data_batismo": "09/01/1827",
+      "excerto": "«Aos nove dias de Janeiro de Mil oito Centos e vinte e Sete de minha Licença baptizou Solemnemente e pos os Santos Oleos a Bernardo nascido de Sete dias de parto Singelo e primeiro Matrimonio, filho Legitimo de José Nunes de Marcos e de Maria Nunes de Marcos. Neto Paterno de José Nunes de Marcos e de Maria Fernandes, e Materno de Manoel Nunes De Marcos e de Luiza Garcia: forão Padrinhos Bernardo Pereira e Sua molher Izabel Luiz todos desta Freguezia […] mandei fazer este Termo […]»; margem «Bern.do f.o de J.e Nunes de Marcos, e de M.a Nunes de Marcos em 9 de Jan.ro de 1827»; na margem direita «Foi batizado pello P.e Pedro José Cordeiro[?]», rubricado «Fern.des». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Termo noutra letra, lançado por mandado do pároco José António Fernandes («mandei fazer este Termo»), de um batismo solene feito por um padre de fora «de minha Licença»; a margem dá o nome, a filiação e a data. Estava pendente. O termo acaba no alto de m0207 direita. Com os mesmos avós (José Nunes de Marcos e Maria Fernandes; Manuel Nunes de Marcos e Luísa Garcia), fica a forma de S8-B4-m0072-d-02 (José Nunes de Marcos × Maria Nunes; sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0207-d-01",
@@ -23324,13 +23354,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Modesto; Santos Óleos 13 de fevereiro de 1827, depois de batismo em casa; Manuel Martins Rita [?] e Lúcia Dias.",
-      "duvidas": [
-        "Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta."
-      ],
-      "leitura_anterior": "Modesto; treze de fevereiro de 1827; Santos Óleos após batismo em casa; Manuel Martins Rita e Lúcia Dias.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Modesto",
+        "sexo": "M"
+      },
+      "pai": "Manuel Manso",
+      "mae": "Luísa Dias",
+      "data_santos_oleos": "10/02/1827",
+      "excerto": "«Aos dez dias de Fevereiro de Mil oito Centos e vinte e Sete pus os Santos oleos a Modesto que tinha sido batizado em casa por necessidade, nascido de [treze?] dias, filho Legitimo de Manoel Manso Rita e de Luzia Dias, de parto Singello e de primeiro Matrimonio de entre ambos. Neto Paterno de Manoel Manso e de Rita Dias digo e de Rita Nunes, e Materno de Manoel Dias e de Maria Lourença; foram Padrinhos Joaquim Fernandes e Maria Dias viuva […] Sam todos desta freguezia […]»; margem «Modesto f.o de M.el Manso Rita e de Luzia Dias em 10 de Fev.ro de 1827». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Estava pendente com o pai «Manuel Martins Rit…». Santos óleos a criança batizada antes em casa, «por necessidade», sem o dia desse batismo: pela regra de 06/12/2026, confirma-se com a data dos óleos, e o batismo fica datado como anterior a ela. O s longo de «Manso» parece um l («Manlo»). O «digo» é na avó paterna, com o valor dito. Com os mesmos avós (Manuel Manso e Rita Nunes; Manuel Dias e Maria Lourença), fica a forma de S8-B4-m0163-d-01 (Manuel Manso × Luísa Dias); o pai é o «Manuel Manso Rito» de S8-B4-m0252-e-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0207-d-02",
@@ -23338,13 +23374,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Narciso; batismo 17 de fevereiro de 1827; Manuel Gonçalves [Queirós/Cris...?] e Maria Martins.",
-      "duvidas": [
-        "O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses."
-      ],
-      "leitura_anterior": "Narciso; dezassete de fevereiro de 1827; Manuel Gonçalves [Cris...?] e Maria Martins; apelido paterno inseguro.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Narciso",
+        "sexo": "M"
+      },
+      "pai": "Manuel Gonçalves Garrido",
+      "mae": "Maria Martins",
+      "data_batismo": "10/02/1827",
+      "excerto": "«Aos dez dias de Fevereiro de Mil oito Centos e vinte e Sete batizei Solemnemente e pus os Santos oleos a Narciso nascido de oito dias de parto Singello e de Segundo Matrimonio de entre ambos: filho Legitimo de Manoel Gonsalves Guarido e de Maria Martins. Neto Paterno de Manoel Gonsalves Guarido e de Maria Afonso, e Materno de Manoel digo de Miguel Martins e de Luiza Pereira, de que foram Padrinhos Manoel Gonsalves Guarido […] Anna Solteira, Sam todos desta freguezia […]»; margem «Narciso f.o de M.el G.lz Guarido e de M.a M.iz em 10 de Fev.ro de 1827 / Morreo». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». Estava pendente, de 17/02, com o pai «Manuel Gonçalves [Cris..?]». O corpo e a margem dão 10 de fevereiro. O «digo» é no avô materno, com o valor dito; «Morreo» na margem é nota de óbito. Com os mesmos avós (Manuel Gonçalves Garrido e Maria Afonso; Miguel Martins e Luísa Pereira), fica a forma de S8-B4-m0122-d-02 e m0173-e-03 (Manuel Gonçalves Garrido × Maria Martins; sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0207-d-03",
@@ -23353,12 +23395,26 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Bernardo; batismo 19 de março de 1827; Manuel [Luís/José?] e Ana/Maria Rabalha [?]; continua em m0208-e.",
+      "leitura_parcial": "Punho e assinatura do pároco José António Fernandes («O Parocho Joze Ant.o Fernandes»): letra regular; escreve «Sinco» com o laço do S a parecer um e («Senlo», «Sinlo»), «Seis» como «Seij», o c como l («Gralia» por Garcia, «Marlos» por Marcos) e o s longo como l («Manlo» por Manso); a margem «N. f.o de … em D de M de 1826» (ou 1827). Fórmula «Aos N dias de M de Mil oito Centos e vinte e Seis annos batizei Solemnemente e puz os Santos oleos a N. nascido de oito dias de parto Singello …» (batismo solene e óleos no mesmo ato), fechada «Soito dia, mes, e Era ut supra». «Aos dezanove dias de Março de Mil oito Centos e vinte e Sete batizei Solemnemente e pus os Santos oleos à Ber-/nardo nascido de oito dias de parto Singello e primeiro Matrimonio de entre ambos filho Legitimo de Manoel Vaz e de Anna Roballa. Neto paterno de Sebastiam Vaz e de Anna Garcia, e Materno de José Robalo e de Maria Fernandes, de que foram Seus Padrinhos Bernardo Antunes Lousa e Sua molher Barbara Nunes …» (acaba no alto de m0208 esquerda); margem «Bern.do f.o de M.el Vaz e de Anna Roballa em 19 de [Março] de 1827». É o casal de S8-B4-m0102-e-01 a m0181-e-03 (os mesmos avós). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação.",
       "duvidas": [
-        "A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação."
+        "O nome está reescrito a tinta carregada no começo da linha («[nar]do», de Ber-/nardo), e as letras do meio do dia («dezanove») estão também reforçadas; a margem dá «Bern.do» e 19. Pelo critério dos nomes reescritos, fica pendente. A leitura antiga («Manuel José?» e «Maria Rabalha») não se confirma."
       ],
-      "leitura_anterior": "Bernardo; dezanove de março de 1827; Manuel José [?] e Maria Rabalha. Continua na m0208 esquerda. Nota anterior sobre morte de Ana, filha de Manuel Nunes e Joana André, não duplicada como batismo.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-B4-m0207-d-04",
+      "imagem": "m0207",
+      "lado": "direita",
+      "ordem": 4,
+      "tipo": "batismo",
+      "estado": "pendente",
+      "leitura_parcial": "Punho e assinatura de Eusébio Simões, reitor da Nave («O R.or Euzebio Simoens»), que em fevereiro, março e abril de 1827 lança batismos feitos por ele e por outros padres, nem sempre pela ordem; o nome vem à cabeça do termo («N. filha Legitima de …»), sem margem, e a data no fim («foi baptizada Solemnemente … no dia D do mez de M de mil oito centos e vinte e Sete»), com «do mez» escrito corrido. Termo que não estava inventariado, entre o de 10/02 e o de 19/03/1827, sem margem: «Maria filha Legitima de Manoel Nunes [?]Cheamo[?] e de Anna Fernandes nascida de parto Singelo entre ambos do primeiro matrimonio, neta pela paterna de Miguel Nunes e de Sua molher Izabel Lopes, materna de M.el Fernandes Mealha[?] e de Sua molher Maria Fernandes todos desta freg.a; foi por mim Solemnem.te baptizada no dia [vinte?] doy do mez [Fevereiro?] de mil oito centos e vinte e Sete; forão padrinhos Ma-/noel [da Fonseca?] e Sua molher Anna Fernandes desta mesma freg.a, de que fiz este termo que assigno dia mez era ut supra. O R.or Euzebio Simoens». O casal de S8-B4-m0148-d-01 (Manuel Nunes Raparinho × Ana Fernandes) tem a avó paterna Isabel Lopes, mas o avô paterno Manuel. Avós e padrinhos não criam ligações genealógicas. Termo acrescentado na revisão de 15/12/2026; não estava inventariado.",
+      "leitura_anterior": "Termo acrescentado na revisão de 15/12/2026; não estava inventariado.",
+      "duvidas": [
+        "O dia lê-se mal («[vinte?] doy», sem margem) e o mês só pela forma da palavra («ffbrero»); a alcunha do pai não se decifra; o avô paterno (Miguel) não coincide com o do casal de S8-B4-m0148-d-01."
+      ],
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0208-e-01",
@@ -23367,12 +23423,12 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "João; certidão de batismo antigo; Pedro Martins Antunes [?] e Leonarda Nunes [?]; data e abertura encobertas por tinta.",
+      "leitura_parcial": "Punho e assinatura de Eusébio Simões, reitor da Nave («O R.or Euzebio Simoens»), que em fevereiro, março e abril de 1827 lança batismos feitos por ele e por outros padres, nem sempre pela ordem; o nome vem à cabeça do termo («N. filha Legitima de …»), sem margem, e a data no fim («foi baptizada Solemnemente … no dia D do mez de M de mil oito centos e vinte e Sete»), com «do mez» escrito corrido. Termo de Eusébio Simões, depois do fim do de 19/03: «[…]a f.a de José Pereira deste Lugar do Souto, e de Sua molher Maria Antunes do Lugar da Nave, […] de parto Singelo da Segundo matrimonio da parte do Pay e primeiro da May, neta paterna de […] Pereira e de Sua molher Anna Esteves[?], ambos desta freg.a, e pella materna de José Antunes[?] e de Sua molher Maria Valente[?], ambos do Lugar da Nave; foi baptizada Solemnem.te pello R.do […] Cura desta freg.a no dia vinte de Março de mil oito centos e vinte e Sete; forão padrinhos Joaquim […] e Sua molher Rosa Lourença[?] […] de que fiz este termo que assigno dia mez Era ut supra. O R.or Euzebio Simoens». Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo.",
       "duvidas": [
-        "Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo."
+        "O nome da criança, no começo da primeira linha, está cortado pela encadernação (lê-se só «…a f.a»). A leitura antiga («João», de «Pedro Martins Ant…», cópia antiga) não corresponde a este termo."
       ],
-      "leitura_anterior": "João; cópia de registo antigo, abertura e data muito cobertas por tinta; Pedro Martins Antunes [?] e Leonarda Nunes [?].",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0208-e-02",
@@ -23381,12 +23437,12 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "pendente",
-      "leitura_parcial": "Maria; batismo 5 de abril de 1827; Domingos [Martins?] e Maria Crista [?]; mãe da região da Covilhã.",
+      "leitura_parcial": "Punho e assinatura do padre Manuel Martins V[…] («P.e Manoel Martins V[…]»), que batiza «por impedimento do Reverendo Paroco»; escreve o c como l («Cinlo» por cinco, «Franlisco» por Francisco, «gralia» por Garcia); a margem dá o nome e a filiação, sem data. «Aos Cinlo dias do Mes de Abril de mil e oito centos e vinte Sete, por impedimento do Reverendo […] Batizei Solemnemente a Maria nascida de Parto Singelo primeiro Matrimonio de entre ambos filha Legitima de Domingos Quintan[…] [na entrelinha: digo Domingos Martins] natural dos Lagos do Ozendo e de Maria Cristina[?] desta freguezia do Souto, neta Paterna de Domingos Martins e de Anna [Pires?] ambos do Ozendo, e Materna de Franlisco Pereira e de Sua molher Luiza Nunes; forão Padrinhos Manoel Jorge e Sua molher Anna […] todos desta freguezia […] P.e Manoel Martins V[…]»; a margem, cortada pela encadernação, dá «[…] Domingos [Q]uintan[…] […]». Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno.",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno.",
       "duvidas": [
-        "Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno."
+        "O pai está escrito «Domingos Quintan[…]» com «digo Domingos Martins» na entrelinha, e a margem cortada parece manter «Quintan[…]»; a mãe lê-se «Maria Cristina[?]» (ou «Crista»). Não há casal na base que desempate."
       ],
-      "leitura_anterior": "Maria; cinco de abril de 1827; Domingos [Martins?] e Maria Crista [?]; mãe de região da Covilhã; tinta sobreposta.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno."
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; continua pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B4-m0208-e-03",
@@ -23395,18 +23451,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Ana, filha de Manuel Luís e Isabel Nunes, 09/04/1827.",
       "duvidas": [],
-      "leitura_anterior": "Ana; nove de abril de 1827; Manuel Luís e Isabel Nunes.",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
       },
       "pai": "Manuel Luís",
-      "mae": "Isabel Nunes",
-      "data_batismo": "09/04/1827",
-      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel Luís; mãe Isabel Nunes; batismo 09/04/1827.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+      "mae": "Maria Garcia",
+      "data_batismo": "05/04/1827",
+      "excerto": "«Aos Cinlo dias do mes de Abril de mil oito centos e vinte Sete, […] por impedimento do Reverendo Paroco Batizei Solemnemente a Anna nascida de Parto Singello primeiro de Matrimonio de entre ambos filha Legitima de Manoel Luiz e de Maria gralia neta Paterna de Antonio Luiz e de Luzia […], e materna de […] e de Maria gralia, forão Padrinhos Manoel Jorge e Luiza Luiz todos desta freguezia do Souto, e para constar fiz este termo que assigno dia mes era ut supra. P.e Manoel Martins V[…]»; margem «Anna f.a de Manoel Luiz e de M.a gralia». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura do padre Manuel Martins V[…] («P.e Manoel Martins V[…]»), que batiza «por impedimento do Reverendo Paroco»; escreve o c como l («Cinlo» por cinco, «Franlisco» por Francisco, «gralia» por Garcia); a margem dá o nome e a filiação, sem data. Estava confirmado com a mãe «Isabel Nunes» e a data 09/04/1827. O corpo e a margem dão Maria «gralia», Garcia na escrita deste padre, que no mesmo termo põe «Cinlo» por cinco (e «Franlisco» no anterior); o dia é 5, como o do termo anterior. Não há outro batismo do casal na base. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Ana, filha de Manuel Luís e Isabel Nunes, 09/04/1827.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0208-d-01",
@@ -23414,13 +23470,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Isabel; certidão antiga; Manuel Robalo e Leonor Rodrigues; batizada em casa por necessidade, depois solenemente; remissão para livro velho.",
-      "duvidas": [
-        "Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data."
-      ],
-      "leitura_anterior": "Isabel; certidão antiga, 1777 [?]; Manuel Robalo e Leonor Rodrigues; abertura sem dia legível.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Robalo",
+      "mae": "Leonarda Rodrigues",
+      "data_batismo": "11/04/1827",
+      "excerto": "«Izabel filha Legitima de Manoel Robalo e de Sua molher Lionar Rodrigues nascida de parto Singello entre ambos do primeiro matrimonio, neta paterna de Jose Robalo e de Sua m.er Maria Fr[…] e pella materna de Fran.co Rodrigues e de Sua molher Bernarda G[…], foi baptizada Solemnemente, com minha Licença, pello R.do Jose [dos Sacramentos?] Cura da Lageosa[?], no dia onze [do mez] de Abril de mil oito centos e vinte e Sete; forão padrinhos Alexandre Robalo e Sua molher Maria Lourença […] desta freg.a do Souto, de que fiz este termo que assigno dia mez era ut supra. O R.or Euzebio Simoens». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura de Eusébio Simões, reitor da Nave («O R.or Euzebio Simoens»), que em fevereiro, março e abril de 1827 lança batismos feitos por ele e por outros padres, nem sempre pela ordem; o nome vem à cabeça do termo («N. filha Legitima de …»), sem margem, e a data no fim («foi baptizada Solemnemente … no dia D do mez de M de mil oito centos e vinte e Sete»), com «do mez» escrito corrido. Estava pendente como certidão de 1777. A mãe está escrita «Lionar»; com os mesmos avós (José Robalo e Maria Fernandes; Francisco Rodrigues e Bernarda Gonçalves), fica a forma de S8-B4-m0125-e-01 e m0165-d-03 (Manuel Robalo × Leonarda Rodrigues; sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0208-d-02",
@@ -23428,13 +23490,19 @@
       "lado": "direita",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Lúcia; certidão antiga; Manuel Gomes e [Manuela/Maria?] Lourença; batismo anterior referido sem abertura datada legível.",
-      "duvidas": [
-        "A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior."
-      ],
-      "leitura_anterior": "Lúcia; certidão antiga, 1780 [?]; Manuel Gomes e [Manuela?] Lourença; data e nome materno inseguros.",
-      "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Luzia",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gomes",
+      "mae": "Maria Lourença",
+      "data_batismo": "25/03/1827",
+      "excerto": "«Luzia filha de Manoel Gomes e de Sua molher Maria Lourença nascida de parto Singelo entre ambos do primeiro matrimonio, neta paterna de Manoel digo de Joze Gomes e de Sua molher Maria de Oliveira, pella materna de Manoel Lourenço Logrado e de Sua molher Barbara Martins; foi baptizada Solemnemente pello R.do Fran.co […] Cura desta freg.a no dia vinte e Sinco [do mez] de Março de mil oito centos e vinte e Sete; forão padrinhos Domingos Lourenço e Izabel Nunes […] deste Lugar do Souto, de que fiz este termo que assigno dia mez era ut supra. O R.or Euzebio Simoens». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho e assinatura de Eusébio Simões, reitor da Nave («O R.or Euzebio Simoens»), que em fevereiro, março e abril de 1827 lança batismos feitos por ele e por outros padres, nem sempre pela ordem; o nome vem à cabeça do termo («N. filha Legitima de …»), sem margem, e a data no fim («foi baptizada Solemnemente … no dia D do mez de M de mil oito centos e vinte e Sete»), com «do mez» escrito corrido. Estava pendente como Lúcia, certidão de 1780, de «[Manuela?] Lourença». O nome da criança fica Luzia, como está escrito (precedente S8-B4-m0186-e-01). O «digo» é no avô paterno, com o valor dito. Lançado depois do de 11/04, fora da ordem. Com os mesmos avós (José Gomes e Maria de Oliveira; Manuel Lourenço do Logrado e Bárbara Martins), é o casal de S8-B4-m0114-e-01 a m0187-d-02 (sem fusão). Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0208-d-03",
@@ -23443,6 +23511,7 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Isabel, filha de António Correia e Ana Afonso, 24/04/1827.",
       "duvidas": [],
       "crianca": {
         "nome": "Isabel",
@@ -23451,10 +23520,9 @@
       "pai": "António Correia",
       "mae": "Ana Afonso",
       "data_batismo": "24/04/1827",
-      "leitura_anterior": "Isabel; batismo 24/04/1827; António Correia e Ana Afonso. Segundo matrimónio; fecho continua na m0209 esquerda.",
-      "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai António Correia; mãe Ana Afonso; batismo 24/04/1827.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
-      "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+      "excerto": "«Izabel filha de Antonio Correia e de Sua mulher Anna Affonso, nascida de parto singular entre ambos do segundo Matrimonio: neta Paterna de João da Corr[…] digo neta Paterna de João Gonsalves Corrêa e de Sua mulher Maria Fernandes Roca[?], desta Freguezia; e pela Materna de Antonio Gonsalves e de Anna Affonso, ambos dos Foios: foi baptizada solemnemente por mim Eusebio Simoens Reitor da Nave em vinte e quatro de Abril de mil oito centos e vinte e sette: forão Padrinhos Antonio Antunes e sua mulher Jacinta Fernandes deste Lugar do Souto, de que mandei fazer este […]». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Letra limpa de um escrevente, por mandado de Eusébio Simões, reitor da Nave, que fez o batismo («por mim Eusebio Simoens Reitor da Nave … de que mandei fazer este [termo]»); o termo acaba em m0209 esquerda. Reconfirmado. O «digo» é no avô paterno, com o valor dito. É o casal de S8-B4-m0085-e-02 a m0159-e-04 (os mesmos avós paternos; sem fusão). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Isabel, filha de António Correia e Ana Afonso, 24/04/1827.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0209-e-01",
@@ -89278,6 +89346,351 @@
         }
       ],
       "observacoes": "As folhas 209 a 211 do livro (22/07 a 13/11/1826), do pároco José António Fernandes, com um acrescento por capítulos de visita. 18 assentos. Promovidos 10 (Joaquina, de José Martins; João, de Manuel Martins; Maria, de Manuel Gonçalves Martelo; Ana, de Manuel de Matos; Joaquim, de Francisco Garcia; José, de Manuel João; Bernardo, de Bernardo Gomes; Maria, de Manuel Nunes Ambrósio; Bernardo, de António Antunes; José, de António Robalo), corrigidos 5 (João, de Pedro Antunes e Quitéria Gomes, antes «Gonçalves»; Maria, de Domingos Nunes Meirinho e Maria de Amaral Navais, antes «Maria Nunes»; Narciso, de Bernardo Antunes, antes «Mateus»; Maria, de André Soares, 10/09, antes «António Soares», 02/09; Manuel, de Gabriel Vaz e Ana da Fonseca, antes «Isabel Gonçalves»), pendentes 3 (o acrescento de 1787, coberto pelo B3; Manuel, mãe Maria ou Ana João; Bernardo, de Vicente Robalo, dia cortado)."
+    },
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "m0206",
+        "m0207",
+        "m0208"
+      ],
+      "metodo": "Revisão integral dos batismos de 1826–1827 (m0206–m0208): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 9, corrigidos 1, despromovidos 0, reconfirmados 3, pendentes revistos 5, acrescentados 1.",
+      "assentos_revistos": [
+        "S8-B4-m0206-e-01",
+        "S8-B4-m0206-e-02",
+        "S8-B4-m0206-e-03",
+        "S8-B4-m0206-e-04",
+        "S8-B4-m0206-d-01",
+        "S8-B4-m0206-d-02",
+        "S8-B4-m0207-e-01",
+        "S8-B4-m0207-e-02",
+        "S8-B4-m0207-e-03",
+        "S8-B4-m0207-d-01",
+        "S8-B4-m0207-d-02",
+        "S8-B4-m0207-d-03",
+        "S8-B4-m0207-d-04",
+        "S8-B4-m0208-e-01",
+        "S8-B4-m0208-e-02",
+        "S8-B4-m0208-e-03",
+        "S8-B4-m0208-d-01",
+        "S8-B4-m0208-d-02",
+        "S8-B4-m0208-d-03"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0206-e-01",
+        "S8-B4-m0206-e-02",
+        "S8-B4-m0206-e-03",
+        "S8-B4-m0206-e-04",
+        "S8-B4-m0206-d-01",
+        "S8-B4-m0206-d-02",
+        "S8-B4-m0207-e-01",
+        "S8-B4-m0207-e-02",
+        "S8-B4-m0207-e-03",
+        "S8-B4-m0207-d-01",
+        "S8-B4-m0207-d-02",
+        "S8-B4-m0207-d-03",
+        "S8-B4-m0207-d-04",
+        "S8-B4-m0208-e-01",
+        "S8-B4-m0208-e-02",
+        "S8-B4-m0208-e-03",
+        "S8-B4-m0208-d-01",
+        "S8-B4-m0208-d-02",
+        "S8-B4-m0208-d-03"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0206-e-01",
+        "S8-B4-m0206-e-02",
+        "S8-B4-m0206-e-03",
+        "S8-B4-m0207-e-01",
+        "S8-B4-m0207-e-03",
+        "S8-B4-m0207-d-01",
+        "S8-B4-m0207-d-02",
+        "S8-B4-m0208-d-01",
+        "S8-B4-m0208-d-02"
+      ],
+      "corrigidos": [
+        "S8-B4-m0208-e-03"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0206-e-01",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José; batismo no início de dezembro de 1826; Grácia [?] Luís e Maria João; segundo matrimónio paterno.",
+          "duvidas": [
+            "Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco."
+          ],
+          "leitura_anterior": "José; seis de dezembro de 1826; Grácia [?] Luís e Maria João; segundo matrimónio do pai; reconferir nome paterno.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Confirmar dia e prenome paterno; a grafia atravessada não sustenta substituir a hipótese por Francisco."
+        },
+        {
+          "id": "S8-B4-m0206-e-02",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Luís; batismo em dezembro de 1826; José António [?] e Bárbara Dias.",
+          "duvidas": [
+            "O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência."
+          ],
+          "leitura_anterior": "Luís; cinco de dezembro de 1826; José António e Bárbara Dias; reconferir apelidos.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O dia parece seis/cinco e a composição paterna exige leitura mais nítida; não normalizar a abertura pela sequência."
+        },
+        {
+          "id": "S8-B4-m0206-e-03",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José; batismo 13 de dezembro de 1826; pai com apelido Luís e mãe encoberta por tinta.",
+          "duvidas": [
+            "A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta."
+          ],
+          "leitura_anterior": "José; treze de dezembro de 1826; José Luís e Maria Nunes [?]; filiação encoberta por tinta.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A mancha cobre a linha dos pais; não fechar José Luís/Maria Nunes nem substituir por outras hipóteses sem resolver a tinta."
+        },
+        {
+          "id": "S8-B4-m0206-e-04",
+          "imagem": "m0206",
+          "lado": "esquerda",
+          "ordem": 4,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Criança feminina, Maria/Lúcia [?]; batismo 13 de dezembro de 1826; continua em m0206-d: José Francisco Martins [?] e Ana Nunes.",
+          "duvidas": [
+            "O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover."
+          ],
+          "leitura_anterior": "Maria; treze de dezembro de 1826; filiação na continuação m0206 direita: José Francisco Martins [?] e Ana Nunes; reconferir nomes e ligação.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O prenome no início fica cortado pela margem inferior e a composição paterna está atravessada; verificar ambos antes de promover."
+        },
+        {
+          "id": "S8-B4-m0206-d-01",
+          "imagem": "m0206",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Alexandre",
+            "sexo": "M"
+          },
+          "pai": "José Robalo",
+          "mae": "Sebastiana Vaz",
+          "data_batismo": "24/12/1826",
+          "leitura_anterior": "Alexandre; batismo 24/12/1826; José Robalo e Sebastiana Vaz. ",
+          "excerto": "Leitura normalizada dos campos essenciais: Alexandre; pai José Robalo; mãe Sebastiana Vaz; batismo 24/12/1826.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+        },
+        {
+          "id": "S8-B4-m0206-d-02",
+          "imagem": "m0206",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Lúcia; Santos Óleos em 1 de janeiro de 1827; exposta na roda, pais e avós incógnitos.",
+          "duvidas": [
+            "A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados."
+          ],
+          "leitura_anterior": "Lúcia; primeiro de janeiro de 1827, Santos Óleos; pais incógnitos, netos e avós incógnitos.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A cerimónia dos Óleos não fornece uma data segura de batismo inicial; filiação incógnita incompatível com o modelo atual de dois pais nomeados."
+        },
+        {
+          "id": "S8-B4-m0207-e-01",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; batismo 5 de janeiro de 1827; José Francisco [Nunes/Martins?] Modesto [?] e Maria Garcia.",
+          "duvidas": [
+            "A tinta na composição paterna não permite validar o nome completo da leitura inicial."
+          ],
+          "leitura_anterior": "Maria; cinco de janeiro de 1827; José Francisco Martins e Maria Garcia; filiação com danos de tinta.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A tinta na composição paterna não permite validar o nome completo da leitura inicial."
+        },
+        {
+          "id": "S8-B4-m0207-e-02",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Domingos",
+            "sexo": "M"
+          },
+          "pai": "Manuel Lourenço",
+          "mae": "Bárbara Garcia",
+          "data_batismo": "01/01/1827",
+          "leitura_anterior": "Domingos; batismo 01/01/1827; Manuel Lourenço e Bárbara Garcia. ",
+          "excerto": "Leitura normalizada dos campos essenciais: Domingos; pai Manuel Lourenço; mãe Bárbara Garcia; batismo 01/01/1827.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+        },
+        {
+          "id": "S8-B4-m0207-e-03",
+          "imagem": "m0207",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Bernardo; Santos Óleos 9 de janeiro de 1827; José Nunes de Marcos e Maria Nunes de Marcos; continua em m0207-d.",
+          "duvidas": [
+            "A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa."
+          ],
+          "leitura_anterior": "Bernardo; nove de janeiro de 1827; José Nunes de Marcos e Maria Nunes de Marcos. Continua na m0207 direita.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A abertura refere administração dos Óleos; falta distinguir a data do batismo inicial em casa."
+        },
+        {
+          "id": "S8-B4-m0207-d-01",
+          "imagem": "m0207",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Modesto; Santos Óleos 13 de fevereiro de 1827, depois de batismo em casa; Manuel Martins Rita [?] e Lúcia Dias.",
+          "duvidas": [
+            "Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta."
+          ],
+          "leitura_anterior": "Modesto; treze de fevereiro de 1827; Santos Óleos após batismo em casa; Manuel Martins Rita e Lúcia Dias.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Não tomar a data dos Óleos pelo batismo inicial; complemento paterno ainda atravessado por tinta."
+        },
+        {
+          "id": "S8-B4-m0207-d-02",
+          "imagem": "m0207",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Narciso; batismo 17 de fevereiro de 1827; Manuel Gonçalves [Queirós/Cris...?] e Maria Martins.",
+          "duvidas": [
+            "O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses."
+          ],
+          "leitura_anterior": "Narciso; dezassete de fevereiro de 1827; Manuel Gonçalves [Cris...?] e Maria Martins; apelido paterno inseguro.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. O último apelido paterno é atravessado pela escrita; não escolher entre as hipóteses."
+        },
+        {
+          "id": "S8-B4-m0207-d-03",
+          "imagem": "m0207",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Bernardo; batismo 19 de março de 1827; Manuel [Luís/José?] e Ana/Maria Rabalha [?]; continua em m0208-e.",
+          "duvidas": [
+            "A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação."
+          ],
+          "leitura_anterior": "Bernardo; dezanove de março de 1827; Manuel José [?] e Maria Rabalha. Continua na m0208 esquerda. Nota anterior sobre morte de Ana, filha de Manuel Nunes e Joana André, não duplicada como batismo.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A linha dos pais está sobreposta; a continuação só completa os avós e padrinhos, sem resolver a filiação."
+        },
+        {
+          "id": "S8-B4-m0208-e-01",
+          "imagem": "m0208",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "João; certidão de batismo antigo; Pedro Martins Antunes [?] e Leonarda Nunes [?]; data e abertura encobertas por tinta.",
+          "duvidas": [
+            "Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo."
+          ],
+          "leitura_anterior": "João; cópia de registo antigo, abertura e data muito cobertas por tinta; Pedro Martins Antunes [?] e Leonarda Nunes [?].",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Faltam data absoluta e leitura segura da filiação; não usar a data da cópia como batismo."
+        },
+        {
+          "id": "S8-B4-m0208-e-02",
+          "imagem": "m0208",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; batismo 5 de abril de 1827; Domingos [Martins?] e Maria Crista [?]; mãe da região da Covilhã.",
+          "duvidas": [
+            "Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno."
+          ],
+          "leitura_anterior": "Maria; cinco de abril de 1827; Domingos [Martins?] e Maria Crista [?]; mãe de região da Covilhã; tinta sobreposta.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Manchas sobre os nomes dos pais impedem fechar a composição; não incorporar a naturalidade no nome materno."
+        },
+        {
+          "id": "S8-B4-m0208-e-03",
+          "imagem": "m0208",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana; nove de abril de 1827; Manuel Luís e Isabel Nunes.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Manuel Luís",
+          "mae": "Isabel Nunes",
+          "data_batismo": "09/04/1827",
+          "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Manuel Luís; mãe Isabel Nunes; batismo 09/04/1827.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "25/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico."
+        },
+        {
+          "id": "S8-B4-m0208-d-01",
+          "imagem": "m0208",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Isabel; certidão antiga; Manuel Robalo e Leonor Rodrigues; batizada em casa por necessidade, depois solenemente; remissão para livro velho.",
+          "duvidas": [
+            "Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data."
+          ],
+          "leitura_anterior": "Isabel; certidão antiga, 1777 [?]; Manuel Robalo e Leonor Rodrigues; abertura sem dia legível.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. Não há dia e ano seguros na abertura visível; não transformar a remissão para o livro antigo numa data."
+        },
+        {
+          "id": "S8-B4-m0208-d-02",
+          "imagem": "m0208",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Lúcia; certidão antiga; Manuel Gomes e [Manuela/Maria?] Lourença; batismo anterior referido sem abertura datada legível.",
+          "duvidas": [
+            "A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior."
+          ],
+          "leitura_anterior": "Lúcia; certidão antiga, 1780 [?]; Manuel Gomes e [Manuela?] Lourença; data e nome materno inseguros.",
+          "nota_revisao": "25/11/2026: revisão visual dirigida em ampliação, sem OCR; mantido pendente. A tinta sobre a filiação materna e a ausência de data absoluta segura impedem promoção; não validar o ano 1780 só pela hipótese anterior."
+        },
+        {
+          "id": "S8-B4-m0208-d-03",
+          "imagem": "m0208",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "crianca": {
+            "nome": "Isabel",
+            "sexo": "F"
+          },
+          "pai": "António Correia",
+          "mae": "Ana Afonso",
+          "data_batismo": "24/04/1827",
+          "leitura_anterior": "Isabel; batismo 24/04/1827; António Correia e Ana Afonso. Segundo matrimónio; fecho continua na m0209 esquerda.",
+          "excerto": "Leitura normalizada dos campos essenciais: Isabel; pai António Correia; mãe Ana Afonso; batismo 24/04/1827.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos.",
+          "nota_revisao": "23/11/2026: campos essenciais conferidos em duas leituras visuais."
+        }
+      ],
+      "observacoes": "As folhas 212 a 214 do livro (06/12/1826 a 24/04/1827): o pároco José António Fernandes até 19/03/1827, depois termos de Eusébio Simões, reitor da Nave, e do padre Manuel Martins V[…]. 19 assentos, um deles acrescentado. Promovidos 9 (José, de José Luís; Luís, de José Nunes; José, de Domingos Pereira Correia; Maria, de José Nunes Modesto; Bernardo, de José Nunes de Marcos; Modesto, de Manuel Manso, santos óleos; Narciso, de Manuel Gonçalves Garrido; Isabel, de Manuel Robalo; Luzia, de Manuel Gomes), corrigido 1 (Ana, de Manuel Luís e Maria Garcia, 05/04/1827, antes «Isabel Nunes», 09/04), reconfirmados 3, pendentes 5 (nome tapado por uma tira de papel; uma exposta; Bernardo, nome reescrito; nome cortado na encadernação; pai emendado na entrelinha e mãe insegura) e acrescentado 1, pendente (Maria, de Manuel Nunes e Ana Fernandes, sem dia seguro)."
     }
   ],
   "imagens_duplicadas": [
