@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **286 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 966 entradas: **288 confirmadas e 678 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). A 966.ª entrada é um casamento antes não inventariado, acrescentado em 16/12/2026 (S8-B1-m0122-d-03).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0121 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0120 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0123 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0122 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -905,7 +905,7 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 
 ## Casamentos: resultados por ano
 
-A secção abre em m0114 direita com o título «Livro dos Casados que começa desde o anno de 1692» e acaba em m0131 esquerda (93 termos; 42 confirmados antes da revisão). Formulário do vigário: «Aos … dias do mes de … recebi em face da Igreja a [noivo] filho de … e de sua m[ulh]er … com [noiva] filha de …; forão testemunhas …».
+A secção abre em m0114 direita com o título «Livro dos Casados que começa desde o anno de 1692» e acaba em m0131 esquerda (93 termos inventariados em 12/11/2026, mais 1 acrescentado na revisão em m0122 direita; 42 confirmados antes da revisão). Formulário do vigário: «Aos … dias do mes de … recebi em face da Igreja a [noivo] filho de … e de sua m[ulh]er … com [noiva] filha de …; forão testemunhas …».
 
 Regras próprias dos casamentos:
 
@@ -918,6 +918,7 @@ Regras próprias dos casamentos:
 | 1692–1694 | m0114 d – m0116 d | 14 | 2 | 4 | 3 | 7/7 |
 | 1694–1697 | m0117 e – m0118 d | 12 | 0 | 5 | 0 | 10/2 |
 | 1697–1698 | m0119 e – m0120 d | 12 | 3 | 4 | 2 | 9/3 |
+| 1698–1700 | m0121 e – m0122 d | 12 | 4 | 2 | 2 | 6/6 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -983,3 +984,26 @@ Casamentos de junho de 1697 a abril de 1698, de m0119 esquerda, 1 a m0120 direit
 - **Coincidências anotadas, sem fusão:** três noivas de 1697–1698 (Catarina, Ana e Domingas Rodrigues) são filhas de André … e de Ana Rodrigues, naturais de Castelo Branco. A Isabel Martins de m0120 e-02 tem os mesmos pais e os mesmos maridos que a de m0117 e-01 (1694). O Francisco Rodrigues Rebelo de 1698 e o Francisco Luís Rebelo dos óbitos de 1705 ficam separados.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 9 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 3 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1698–1700 (m0121–m0122)
+
+Casamentos de abril de 1698 a janeiro de 1700, de m0121 esquerda, 1 a m0122 direita, 2 (12 termos, um deles acrescentado), revistos em 16/12/2026. Antes da revisão havia 4 confirmados. As folhas estão deterioradas: o alto de m0122 esquerda está rasgado, a margem direita de m0122 direita também, e há manchas no fundo de m0121 esquerda.
+
+- **Termo acrescentado:** no alto de m0122 direita há um casamento de novembro de 1699 (… com Maria Pereira, filha de … e de Catarina Gonçalves). A primeira leitura tomou-o por continuação de e-03, mas e-03 acaba assinado no fundo da página esquerda. Entra como S8-B1-m0122-d-03, com a ordem 3 para não mudar os ids de d-01 e d-02, e fica pendente: o dia e o nome do noivo estão sob manchas.
+- **Promovidos:**
+  - m0121 e-02: João Martins de Amaral, filho de Francisco Luís e de Leonor Martins, com Ana Gonçalves, filha de Domingos Jorge e de Maria Gonçalves, 23/11/1698. A leitura anterior era «Manuel Fernandes».
+  - m0121 e-03: António Nunes com Catarina Rodrigues, 27/11/1698. A leitura anterior tomava a testemunha Domingos Nunes pelo noivo.
+  - m0121 d-03: Francisco Martins, filho de António Martins e de Isabel Gonçalves, com Maria Nunes, 01/02/1699. Homónimo do de m0120 e-03, filho de outros pais, sem fusão.
+  - m0122 d-02: Francisco de Sousa, forasteiro, com Catarina Esteves, filha de João Esteves e de Maria Lopes, 10/01/1700. A leitura anterior era «Francisco Afonso e Maria Nunes».
+- **Corrigidos:**
+  - m0121 e-01: Manuel Rodrigues (e não Luís), de Aldeia da Ponte, com Isabel Gonçalves, 27/04/1698.
+  - m0121 d-02: Manuel (e não Afonso) Gonçalves com Cecília Vaz, 11/01/1699 (e não 19/01).
+- **Despromovidos:**
+  - m0122 e-01: estava publicado como António Dias com Isabel Gonçalves, 10/06/1699. O noivo é António Vaz, filho de Bernabé Nabais, e Isabel Gonçalves era a sua primeira mulher; a noiva é Catarina? Lopes. O dia é 12, mas o mês está sob um borrão depois de «Ju…» (junho ou julho).
+  - m0122 e-02: estava publicado como José Martins com Maria Marques, 03/06/1699. O noivo é Domingos («D.os») Martins e o dia é 13. O mês parece «Julho», mas tem leitura dupla com «Junho».
+- **Pendentes com motivo concreto:**
+  - m0121 d-01: Domingos Nunes Pizueiro? com Ana Antunes, 10/12/1698. A alcunha do noivo é insegura.
+  - m0122 e-03: André …? (filho de Francisco Castilho?) com Ana Mendes, 30/08/1699. O apelido do noivo é incerto e o fundo está rasgado.
+  - m0122 d-01: Manuel G[…], filho de Lucas Gonçalves, com Maria Segura, 22/11/1699. O apelido do noivo e parte do mês estão na margem rasgada. A leitura anterior era «Francisco Julião e Maria Segunda».
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 6 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
