@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 967 entradas: **286 confirmadas e 681 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
+O B1 tem 967 entradas: **288 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0125 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0124 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0127 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0126 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -920,6 +920,7 @@ Regras próprias dos casamentos:
 | 1697–1698 | m0119 e – m0120 d | 12 | 3 | 4 | 2 | 9/3 |
 | 1698–1700 | m0121 e – m0122 d | 12 | 4 | 2 | 2 | 6/6 |
 | 1700–1701 | m0123 e – m0124 d | 10 | 1 | 1 | 3 | 3/7 |
+| 1701–1702 | m0125 e – m0126 d | 10 | 3 | 2 | 1 | 5/5 |
 
 ### 1692–1694 (m0114–m0116)
 
@@ -1027,3 +1028,23 @@ Casamentos de fevereiro de 1700 a maio de 1701, de m0123 esquerda (alto) a m0124
   - m0124 e-02: Marcos Pires com Catarina «D.es», 07/02/1701. O apelido da noiva está abreviado (Dias? ou Domingues?). A leitura anterior era «Manuel Pires e Maria Dias, junho de 1701».
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 3 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 7 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1701–1702 (m0125–m0126)
+
+Casamentos de maio de 1701 a janeiro de 1702, de m0125 esquerda, 1 a m0126 direita, 2 (10 termos), revistos em 16/12/2026. Antes da revisão havia 3 confirmados. A margem esquerda de m0125 esquerda e o fundo de m0125 direita e de m0126 esquerda estão rasgados; m0126 direita está coberta de tinta transpassada densa.
+
+- **Promovidos:**
+  - m0126 e-01: Francisco Martins, de fora (bispado de Viseu?), filho de Francisco Martins e de Ana G[onçalv]es, com Catarina Gonçalves, filha de Lucas Gonçalves e de Isabel Antunes, 15/08/1701. A leitura anterior era «Domingos Martins e Isabel Antunes» (a mãe da noiva).
+  - m0126 e-03: Manuel Ferreira, filho de Dionísio da Mota, do bispado de Viseu, com Isabel Martins, filha de João Martins e de Isabel Jorge, 18/10/1701. A leitura anterior era «António Ferreira».
+  - m0126 d-01: Francisco Afonso, filho de Francisco Afonso, viúvo, com Maria Jorge, 09/01/1702. Só as primeiras linhas e o nome da noiva escapam à tinta transpassada.
+- **Corrigidos:**
+  - m0125 e-02: António Martins, de Quadrazais, com Maria Fernandes (e não Maria Gomes), 22/07/1701 (e não 27/07). Recebeu-os o vigário Pedro Fernandes, com licença do pároco.
+  - m0125 d-01: Domingos Gonçalves, de Malhada Sorda, com Maria João, 22/07/1701 por remissão a e-02 (estava 27/07). A noiva tem os pais de Estêvão João (m0124 d-01): coincidência anotada, sem fusão.
+- **Despromovido:** m0125 d-02: estava publicado como Francisco Martins com Maria João, 27/07/1701. O nome próprio da noiva (filha de António Jorge e de Maria João) está sob um borrão, no corpo e na margem.
+- **Pendentes com motivo concreto:**
+  - m0125 e-01: Manuel …Ferreira?, de fora (bispado da Guarda), com Maria Rodrigues, 18/05/1701, terceiro casamento do noivo. O apelido do noivo está junto à margem rasgada. A leitura anterior tomava a primeira mulher, Isabel Gomes, pela noiva.
+  - m0125 d-03: Manuel? Gonçalves? com Catarina Lopes, agosto de 1701. Noivo e dia sob tinta transpassada (a leitura anterior era «Ana Lopes, novembro»).
+  - m0126 e-02: … (filho de Francisco L[uí]s?, do Sabugal) com Inácia? Mendes, 09/10/1701. O nome do noivo está sob um borrão.
+  - m0126 d-02: Sebastião da Mota? com Maria Gonçalves, filha dos falecidos António Gonçalves e Catarina Rodrigues, do bispado de Coimbra. A data e quase todo o corpo estão sob tinta transpassada.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 5 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 5 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
