@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **286 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **285 confirmadas e 680 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos e óbitos concluídos (1692–1705). Retomar nos casamentos, a partir de m0114 direita.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705); casamentos em curso. Retomar em m0117 esquerda.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano». Os casamentos de m0114 direita a m0116 direita foram revistos em 16/12/2026; ver «Casamentos: resultados por ano».
 
 ## Regras da revisão
 
@@ -902,3 +902,42 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
   - m0113 e-03: João, solteiro, natural da vila do Sabugal, julho de 1705; o dia é inseguro («treze?»).
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 9 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+## Casamentos: resultados por ano
+
+A secção abre em m0114 direita com o título «Livro dos Casados que começa desde o anno de 1692» e acaba em m0131 esquerda (93 termos; 42 confirmados antes da revisão). Formulário do vigário: «Aos … dias do mes de … recebi em face da Igreja a [noivo] filho de … e de sua m[ulh]er … com [noiva] filha de …; forão testemunhas …».
+
+Regras próprias dos casamentos:
+
+- Confirmar só com os nomes dos dois nubentes e o dia, o mês e o ano legíveis no corpo. A margem («Jos.e Ferras e Isabel Vas») ajuda a ler, mas não substitui o corpo: um nome ou um numeral sob tinta ou borrão no corpo mantém o termo pendente, com a dúvida concreta.
+- Mantém-se a prática do B1: confirmam-se só os nubentes e a data. Filiações, naturalidades, viuvez e testemunhas ficam no excerto e na nota e não criam relações; cada casamento confirmado gera duas pessoas e um núcleo de casal, sem pais.
+- Oragos e padroeiras das freguesias dos nubentes («freguesia de … Maria Madalena», «S. Miguel») já foram tomados por nomes da noiva. «Digo» corrige um nome escrito antes («com Lourença digo com Anna Lourença»).
+
+| Anos | Imagens | Termos | Promovidos | Corrigidos | Despromovidos | Confirmados/pendentes no fim |
+|---|---|---:|---:|---:|---:|---|
+| 1692–1694 | m0114 d – m0116 d | 14 | 2 | 4 | 3 | 7/7 |
+
+### 1692–1694 (m0114–m0116)
+
+Casamentos de agosto de 1692 a julho de 1694, de m0114 direita, 1 a m0116 direita, 2 (14 termos), revistos em 16/12/2026. Antes da revisão havia 8 confirmados. A m0114 direita e a m0115 têm tinta transpassada e borrões.
+
+- **Promovidos:**
+  - m0114 d-01: Domingos Ferreira, de Águas Belas, filho de André Ferreira e de Isabel Pires, com Maria João, filha de António Jorge e de Maria João, 11/08/1692. A leitura anterior era «António Ferreira e Maria Frade».
+  - m0115 d-04: Afonso Pires, de Quadrazais, viúvo duas vezes, com Catarina Gonçalves, de Águas Belas, 01/01/1694. O termo continua no alto de m0116 esquerda. A leitura anterior era «João Luís Loureiro e outra nubente».
+- **Corrigidos:**
+  - m0115 d-03: António Nunes com Luzia (e não Lúcia) Jorge, 22/11/1693. É homónima da Luzia Jorge falecida em 1698 (m0084 e-03), sem fusão.
+  - m0116 e-01: Manuel Gonçalves (e não Manuel Afonso) com Maria Gonçalves, 21/01/1694 (e não 22/01).
+  - m0116 e-02: Domingos Gonçalves, de Forcalhos, com Maria Gonçalves, filha de Francisco Gonçalves e de Maria Lopes, 14/05/1694. «Maria Madalena» é a padroeira da freguesia do noivo e não o nome da noiva. A noiva é homónima da de e-01, filha de outros pais, sem fusão.
+  - m0116 d-02: João Marques com Catarina Martins (e não Catarina Miguel), 11/07/1694 (e não 20/07). «S. Miguel» é o orago da freguesia do noivo.
+- **Despromovidos:**
+  - m0115 e-01: José Ferraz com Isabel Vaz, 17/03/1693. O mês está sob um borrão: lê-se só «M…», março ou maio.
+  - m0115 e-02: estava publicado como António Martins com Catarina Monteiro, 02/03/1693. A noiva é Maria Nabais, filha de João … e de Maria Mateus, e a data é «seis? de Junho?» de 1693.
+  - m0115 d-02: estava publicado como João Jorge com Catarina Martins, 14/10/1693. O nome próprio do noivo está sob um borrão, e a margem tem «D.os» ou «Jos.e» Jorge.
+- **Reconfirmado:** m0116 d-01: João Pires com Ana Lourença, 04/06/1694 («com Lourença digo com Anna Lourença»).
+- **Pendentes com motivo concreto:**
+  - m0114 d-02: Bartolomeu? D[omin]gos? com Maria Pires, 21? de setembro de 1692. O nome do noivo e o dia estão sob tinta.
+  - m0114 d-03: Domingos Gonçalves, filho de Lucas Gonçalves, com Maria Afonso, 09/[set?]embro/1692. O mês está sob tinta.
+  - m0115 e-03: Francisco? Martins com Maria? Antunes, 21/06/1693. Os nomes próprios só se leem na margem.
+  - m0115 d-01: Jacinto Gonçalves? com Isabel Martins?, agosto? de 1693. O termo está quase todo sob tinta.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1c.js`): base intacta, pessoas S8 fora do lote iguais, 7 confirmados conferidos (dois nubentes e um núcleo de casal, sem pais), 7 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
