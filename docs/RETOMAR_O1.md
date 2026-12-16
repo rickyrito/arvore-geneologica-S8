@@ -8,13 +8,14 @@ Atualizado em 16/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0008.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0016.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
+- **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
 
-**Estado:** 33 entradas, 31 confirmadas e 2 pendentes. Entram no suplemento 31 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 72 entradas, 68 confirmadas e 4 pendentes. Entram no suplemento 68 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0009.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0017.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -31,9 +32,10 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0008 = 7). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0016 = 15). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
-- **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda).
+- **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
+- **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
 
 ## Leitura
 
@@ -54,3 +56,14 @@ Casos do lote 1:
 - **Capela da Misericórdia:** Manuel de Carvalho, cego (m0006-e-03, 24/11/1759), e Isabel Pires (m0007-d-02, 01/03/1760) são sepultados na capela da Misericórdia «por ser muito pobre».
 - **Notas marginais «Card.o»:** em m0006-e-02 (Francisco Gonçalves, com testamento), m0008-e-01 e m0008-e-02 há notas posteriores assinadas «Card.o» ou «Cardoso»?, talvez de visita. A de m0008-e-01 começa por «Errado» e pode corrigir o nome do falecido, que é ilegível; o termo fica pendente.
 - **Dias com mancha:** em m0005-d-03 («desasete», 17/10/1759) e m0008-d-02 («dez[a]nove», 19/05/1760) a mancha cai no meio da palavra, mas as letras que restam só dão esse número. Em m0007-e-03 a palavra tanto pode ser «dezoito» como «treze» e o termo fica pendente.
+
+Casos do lote 2:
+
+- **Morreu fora:** João Luís (m0009-d-03, 01/07/1760), casado com Maria Nunes, morreu «nos Quintãos? de Salgueiro?, Bispado da Guarda» e foi sepultado lá; recebeu os sacramentos «como me constou por certidão». O nome do lugar é incerto.
+- **O padre Manuel Luís:** «o Reverendo Padre Manoel Luis», com testamento (m0009-d-02, 29/06/1760).
+- **Nunes Esteves:** Maria Nunes Esteves, solteira, morre a 01/08/1760 sem testamento (m0010-d-02) e outra Maria Nunes Esteves, solteira, a 12/09/1760 com testamento (m0012-d-02); Ana Nunes Esteves, solteira, a 17/08/1760 (m0011-e-02). São homónimas: coincidência anotada, sem fusão.
+- **Casais que se repetem:** os pais de várias crianças repetem nomes do lote 1 (Manuel Martins e Isabel Martins; Manuel Jorge e Isabel Garcia, antes lida «Galia»; Domingos Martins; Sebastião Afonso). Os apelidos acrescentados variam de termo para termo e ficam na nota: coincidência anotada, sem fusão.
+- **Viúva de Francisco Vaz:** Isabel Lourença, viúva de Francisco Vaz (m0013-e-01, 24/09/1760), tem o nome da mulher do Francisco Vaz de m0003-d-01 (17/06/1759): coincidência anotada, sem fusão.
+- **Mãe e filha:** Isabel Vila, mulher de António Vaz (m0014-e-01, 03/10/1760), e Maria Vila, solteira, filha de António Vaz e de Isabel Vila (m0014-e-02, 20/11/1760). O termo da filha diz quem é a mãe; fica na nota, sem ligação.
+- **Mesmo dia:** os termos que começam «No mesmo dia mes era ut supra» tomam a data do termo anterior (m0012-e-01, m0012-d-01, m0013-e-02, m0014-d-01).
+- **Pendentes:** José Luís (m0014-d-02, novembro de 1760) e Ana Antunes, solteira, «Vinagre» (m0015-e-03, dezembro de 1760), com o dia sob borrões.
