@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1534 confirmadas e 321 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0287 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0290 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -115,6 +115,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1837 | m0278 e – m0280 d | 13 | 5 | 6 (1 reconfirmado) | 1 | 11/2 |
 | 1837–1838 | m0281 e – m0283 d | 13 | 4 | 4 (1 reconfirmado) | 1 | 8/5 |
 | 1838 | m0284 e – m0286 d | 16 | 2 | 12 (1 reconfirmado) | 1 | 14/2 |
+| 1838 | m0287 e – m0289 d | 14 | 2 | 10 (7 reconfirmados) | 2 | 12/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2765,7 +2766,31 @@ Ficam **pendentes** 2:
 - m0284-e-03, pelo nome.
 - m0286-e-01: Maria Baptista, de Manuel Garcia Pereira e de «Maria A[…] Luiz», 22/06/1838. Entre «Maria» e «Luiz» há uma palavra abreviada que não se decifra; a margem dá só «M.a Luiz». Logo a seguir há um termo começado a 26/06 e não acabado, que não é batismo.
 
-Retomar em m0287 esquerda.
+### Agosto a outubro de 1838 (m0287–m0289)
+
+14 assentos, de m0287 esquerda, 1, a m0289 direita, 2. Revistos em 16/12/2026. São as folhas 292 (verso) a 295 do livro, de 18/08 a 25/10/1838, do pároco António Gomes [da] Costa. De 30/09 em diante batiza, com licença dele, o padre José de Sequeira Morcella, o cura anterior. As folhas têm «tinta transpassada».
+
+São **promovidos** 2:
+
+- m0288-d-03: Ana, 19/09/1838. A inicial do pai lê-se mal sob a tinta transpassada, mas a margem dá «J.e L.co». Os quatro avós coincidem com o casamento S8-C00001-m0026-e-02, e fica José Lourenço Logrado × Maria Lourença.
+- m0289-e-03: Maria, de Bonifácio Garcia e Ana Martins Caçadora, 12/10/1838. O apelido da mãe lê-se por extenso no corpo e na margem.
+
+São **corrigidos** 3:
+
+- m0287-e-02: Maria Antónia, de Manuel Lourenço e Maria Gonçalves Garrida (não «Sande»), 21/08/1838 (não 25/08).
+- m0289-d-01: José, de José Bernardo e Maria Rodrigues Pinha, 14/10/1838. Não é Luísa, e a mãe não é «Padilha».
+- m0289-d-02: Manuel, 25/10/1838. Não é José, e o pai é Joaquim Gonçalves Antão, não Joaquim Gonçalves Souto.
+
+São **reconfirmados** 7: m0287-d-01 (Manuel José, de José Martins André e Maurícia Jorge, 21/08/1838), m0287-d-02 (Maria, de Paulo Nunes Fogeiro e Luísa Antunes, 02/09/1838), m0288-e-01 (Rosa de Viterbo, de Gabriel Gonçalves Garrido e Maria Martins, 04/09/1838), m0288-e-02 (Manuel, de Domingos Carrilho e Leonor Alves, 13/09/1838), m0288-d-01 (José, de Domingos João e Luísa Nunes, 19/09/1838), m0288-d-02 (Domingos, de Bernardo Luís e Isabel Fernandes, 19/09/1838) e m0289-e-01 (João, de José Marques e Ana Nunes, 23/09/1838).
+
+São **despromovidos** 2:
+
+- m0287-e-01: estava confirmada como Maria, de Domingos Gonçalves e Maria de Matos, 18/08/1838. O termo ficou incompleto (avós paternos em branco, sem padrinhos nem assinatura) e o pároco escreveu por baixo «Sem effeito. morreo». Não se integra, como m0298-d-01.
+- m0289-e-02: Maria, de Luís Martins, 30/09/1838. O corpo dá a mãe como «Maria Lourença», que é o nome da avó paterna. Mas o avô materno é Mateus Dias, e a margem, emendada, dá «M.a Dias». Em m0309-d-03 o casal é Luís Martins de Teresa × Maria Matias Dias.
+
+Ficam **pendentes** 2: m0287-e-01 e m0289-e-02.
+
+Retomar em m0290 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
