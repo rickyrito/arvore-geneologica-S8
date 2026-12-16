@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1545 confirmadas e 310 pendentes**.
+O B4 tem 1855 entradas: **1549 confirmadas e 306 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1545 confirmadas e 310 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0302 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0305 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -120,6 +120,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1839 | m0293 e – m0295 d | 15 | 5 | 9 (6 reconfirmados) | 0 | 14/1 |
 | 1839 | m0296 e – m0298 d | 15 | 2 | 11 (11 reconfirmados) | 0 | 13/2 |
 | 1839 | m0299 e – m0301 d | 14 | 0 | 9 (7 reconfirmados) | 0 | 9/5 |
+| 1839–1840 | m0302 e – m0304 d | 22 | 4 | 16 (12 reconfirmados) | 0 | 20/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2876,7 +2877,31 @@ Ficam **pendentes** 5:
 - m0301-d-02: termo de 24/12/1839 dado sem efeito pelo pároco, com remissão para a folha 335.
 - m0301-d-03: Catarina, gémea, de Manuel Martins «Gaão» e Catarina «Armenia»[?], 29/12/1839. O apelido do pai lê-se «Gaão» nas três ocorrências, mas pode ser abreviatura. A gémea, m0302-e-01, fica para o lote seguinte, e as duas decidem-se juntas.
 
-Retomar em m0302 esquerda.
+### Dezembro de 1839 a julho de 1840 (m0302–m0304)
+
+22 assentos: os 20 de m0302 esquerda, 1, a m0304 direita, 3, e dois de fora do lote (m0301-d-03, a primeira gémea, e m0285-d-01). Revistos em 16/12/2026. São as folhas 307 (verso) a 310 do livro, de 29/12/1839 a julho de 1840, do pároco António Gomes [da] Costa. Há batismos feitos com licença dele pelo padre João da Costa Freire, de Quadrazais, por um diácono e pelo pároco de Aldeia da Ponte. As folhas da direita têm selo de 10 réis.
+
+São **promovidos** 4:
+
+- m0301-d-03 e m0302-e-01: as gémeas Catarina e Clara do Nascimento, 29/12/1839, de Manuel Martins Gaião e Catarina Arménia, decididas em conjunto. O pároco escreve «Gaão» seis vezes, com o mesmo G de «Garcia»: é a sua grafia de Gaião. O casal é o do casamento S8-C00001-m0037-e-01 (1830), com os mesmos avós paternos e o mesmo avô materno, natural de Itália. A avó materna, de Figueiró, aparece aqui como «Luiza», e não Maria Joaquina; a forma do corpo, normalizada, é igual à do casamento.
+- m0302-d-03: Luísa, batizada em casa pelo próprio pároco, de Diamantino Rodrigues e Maria Martins; data dos santos óleos, 14/03/1840.
+- m0304-e-02: Lourenço, 26/04/1840, de Manuel Lourenço Logrado e Isabel Lourença; «Logrado» lê-se no corpo, no avô e na margem.
+
+São **corrigidos** 4, todos passando a mãe à forma mais antiga do casal, com os quatro avós iguais:
+
+- m0302-e-03: Manuel, 13/01/1840, de Manuel Moreira e Maria Gonçalves (o corpo diz «Maria Gonçalves Sarra»), como em m0259-e-02 (1832).
+- m0303-e-04: Manuel, 05/04/1840, de Manuel Viegas e Luísa Dias de Antão (o corpo diz «Luiza Dias»), como no casamento S8-C00001-m0027-e-01.
+- m0304-e-01: Bernardo da Ressurreição, 21/04/1840, de Manuel Jorge e Ana Garcia de Carvalho (o corpo diz «Anna Garcia d'Oliveira»), como em m0158-d-03 (1822) e no casamento S8-C2-m0100-e-02.
+- m0285-d-01 (fora do lote): Luísa do Espírito Santo, 11/06/1838, de Diamantino Rodrigues e Maria Martins (o corpo diz «Maria André»). Os quatro avós são os de m0156-d-03 (1822) e de m0302-d-03.
+
+São **reconfirmados** 12: m0302-e-02 (Isabel, de José Pires e Maria Pires, 12/01/1840), m0302-d-01 (Luísa, de José Antunes e Maria Martins, 04/03/1840), m0302-d-02 (Isabel, de Bernardo Nunes Alfaiate e Maria Nunes, 14/03/1840), m0303-e-01 (Bernardo, de Manuel Gomes e Maria Gonçalves, 14/03/1840), m0303-e-02 (José, de Manuel Carvalho e Luísa Dias, 26/03/1840), m0303-e-03 (Manuel, de Bernardo Pereira e Luísa Luís, 26/03/1840), m0303-d-01 (Narciso, de Manuel Nunes Gabriel e Ângela Gonçalves, 06/04/1840), m0303-d-03 (José, de Manuel José de Carvalho e Ana Gomes, 08/04/1840), m0303-d-04 (Rita, de Manuel Martins Caçador e Maria Antunes, 19/04/1840), m0304-e-03 (Ana, de Manuel Pereira Ferrador e Josefa Gonçalves, 21/05/1840; coincidência parcial com m0249-d-01, sem fusão), m0304-d-01 (José, de Manuel Dias Antão e Inês Lopes, 15/06/1840) e m0304-d-02 (Leonor, de António Soares e Ana Martins, 21/06/1840).
+
+Ficam **pendentes** 2:
+
+- m0303-d-02: Luísa, 06/04/1840, filha de Maria Ângela e de pai incógnito.
+- m0304-d-03: Luísa, de Manuel André e Luísa Nunes, batizada em julho de 1840 pelo pároco de Aldeia da Ponte; o dia está borrado na abertura. O termo continua em m0305.
+
+Retomar em m0305 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
