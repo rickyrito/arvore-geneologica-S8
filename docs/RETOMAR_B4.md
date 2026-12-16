@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1581 confirmadas e 274 pendentes**.
+O B4 tem 1855 entradas: **1583 confirmadas e 272 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1581 confirmadas e 274 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0336 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0339 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -131,6 +131,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1843 | m0327 e – m0329 d | 19 | 1 | 15 (7 reconfirmados) | 1 | 16/3 |
 | 1843 | m0330 e – m0332 d | 18 | 3 | 14 (10 reconfirmados) | 0 | 17/1 |
 | 1843 | m0333 e – m0335 d | 16 | 4 | 10 (6 reconfirmados) | 1 | 14/2 |
+| 1843–1844 | m0336 e – m0338 d | 17 | 2 | 15 (6 reconfirmados) | 0 | 17/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -3248,7 +3249,37 @@ Continua **pendente** 1:
 
 - m0335-d-01: santos óleos a uma filha de Manuel Garcia Pereira e Maria Luís. O nome da criança foi reescrito por cima, no corpo e na margem, e não se lê com segurança.
 
-Retomar em m0336 esquerda.
+### Novembro de 1843 a março de 1844 (m0336–m0338)
+
+17 assentos revistos em 16/12/2026, de m0336 esquerda a m0338 direita. São as folhas 340 (verso) a 343 do livro, do pároco João António Monteiro, e trazem os primeiros batismos de 1844. A leitura antiga tinha muitos pais e mães errados neste troço; um deles, m0336-d-03, não tinha apoio nenhum no termo.
+
+São **promovidos** 2:
+
+- m0336-e-03: Catarina, de Manuel Carrilho e Ana Jorge Perloura. O pároco batizou-a em casa, sem dizer o dia, e pôs-lhe os santos óleos «no mesmo dia» do termo anterior, 11/12/1843. É a forma do casamento S8-C00001-m0055-e-01 (1840).
+- m0338-e-02: Manuel, 28/02/1844, «no mesmo dia» do termo anterior, de Manuel José Filipe e Maria Lopes Teodora. O corpo dá «Felipe» com o F parecido com T, e a margem «Felippe»; é a forma de m0327-e-01 (1843).
+
+São **corrigidos** 9:
+
+- m0336-e-01: João, 30/11/1843, de Francisco Martins Vaz e Leonor Jorge (estava «Joana Jorge»). O corpo e a margem dão «Leanor».
+- m0336-e-02: António, 11/12/1843, de José Martins Antão e Maria André Pereira (estava «José Martins» × «Maria André»), na forma de m0283-e-02 (1838).
+- m0336-d-01: José, 19/12/1843, de Manuel Martins Gaião (estava «Manuel Martins João») e Catarina Arménia, na forma do casamento S8-C00001-m0037-e-01 (1830).
+- m0336-d-02: José, 23/12/1843, de José Vaz e Maria Robala (estava «Roballa»; o corpo e a margem dão um só l).
+- m0336-d-03: José, 24/12/1843, de Manuel Soares e Doroteia Nunes Dias (estava «António Gomes» × «Maria Matias Dias»). O corpo dá «Manoel André Soares»; é a forma do casamento S8-C00001-m0068-e-01 (abril de 1843).
+- m0337-e-03: Maria Luísa, 03/01/1844, de Bernardo Gonçalves Garrido e Margarida Rodrigues Penha (estava «Pinha»), na forma do casamento S8-C00001-m0067-e-01 (janeiro de 1843).
+- m0337-d-03: Maria Luísa, 21/01/1844, «no mesmo dia» do termo anterior, de Domingos Manso (estava «Domingos Marco»; o pároco escreve «Manço») e Maria Soares, na forma de m0323-d-03 (1842).
+- m0338-e-01: Maria, 28/02/1844, batizada em necessidade pelo pároco, de José Carrilho e Luísa Martins da Rosa (estava «da Moça»). A margem dá «Luiza Vaz», pela avó; prevalece o corpo. O avô materno difere do do casamento de 1841; por isso fica a forma do corpo.
+- m0338-d-01: José, 25/02/1844, de Manuel Moreira (estava «Manuel Moreno»; corpo e margem «Moreiro») e Maria Garrida. Os avós paternos são os de Manuel Moreira, de Quadrazais, mas o termo não nomeia os avós maternos; por isso fica a forma do corpo.
+
+São **reconfirmados** 6:
+
+- m0337-e-01: José, de Lourenço Gomes e Luísa Fernandes, 24/12/1843, «no mesmo dia» do termo anterior. A avó paterna difere da do casamento de 1841; por isso fica a forma do corpo.
+- m0337-e-02: Maria, de Manuel João Caldeireiro e Teresa Nunes de Marcos, 01/01/1844, o primeiro termo de 1844.
+- m0337-d-01: Maria Luísa, de Domingos Viegas e Maria Marques, 11/01/1844. Um borrão toca o fim de «onze», que se lê.
+- m0337-d-02: José, de José Nunes Alfaiate e Teresa Fernandes Sancha, 21/01/1844.
+- m0338-e-03: Ana, de José Garcia de Oliveira e Maria Jorge, 05/03/1844.
+- m0338-d-02: Isabel, de Modesto Nunes Dias e Maria Antónia Robala, 15/03/1844.
+
+Retomar em m0339 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
