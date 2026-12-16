@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1854 entradas: **1450 confirmadas e 404 pendentes**.
+O B4 tem 1854 entradas: **1449 confirmadas e 405 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1854 entradas: **1450 confirmadas e 404 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0200 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; e, com Ana de m0197-d-03, para 1854. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0203 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; e, com Ana de m0197-d-03, para 1854. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -86,6 +86,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1825 (e acrescentos de 1779 a 1799) | m0191 e – m0193 d | 15 | 8 | 3 (1 reconfirmado) | 0 | 11/4 |
 | 1825 (acrescentos de 1778 a 1781) | m0194 e – m0196 d | 9 | 1 | 0 | 0 | 1/8 |
 | 1825–1826 (e acrescentos de 1799 a 1802) | m0197 e – m0199 d | 15 (1 acrescentado) | 4 + 1 acrescentado | 6 (2 reconfirmados) | 0 | 11/4 |
+| 1826 (e acrescentos de 1780 a 1802) | m0200 e – m0202 d | 15 | 1 | 7 (1 reconfirmado) | 2 | 8/7 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1853,7 +1854,39 @@ Ficam **pendentes** 4:
 - m0199-e-02: Gabriel, dos mesmos pais, «Aos vinte dias de Fevereiro pouco mais ou menos» de 1801.
 - m0199-d-03: uma filha de Manuel Garcia e Isabel Gonçalves, 09/04/1826. O nome (Isabel?) está reescrito a tinta carregada no corpo e na margem, e a filiação tem borrões e emendas.
 
-Retomar em m0200 esquerda.
+### Abril a julho de 1826 (m0200–m0202)
+
+15 assentos, de m0200 esquerda, 1, a m0202 direita, 3. Revistos em 16/12/2026. São as folhas 206 a 208 do livro, do pároco José António Fernandes, de 09/04 a 15/07/1826. Há uma certidão e um acrescento por despacho do Provisor e dois acrescentos por capítulos de visita.
+
+É **promovido** 1:
+
+- m0200-d-02: Sebastião, de Sebastião de Oliveira e Joaquina Gonçalves (Martela), 30/04/1826. Estava pendente com os pais «José Gonçalves Mateus?» e «Isabel Garcia». Tem os mesmos avós de m0150-e-03, e fica com a forma desse termo.
+
+São **corrigidos** 6:
+
+- m0200-e-02: Teresa, de Hipólito Martins e Maria Antunes. O batismo é de 16/04/1826 («dezaſſeij»), não de 09/04.
+- m0201-e-01: Luzia, de António Luís e Bárbara Fernandes, 05/05/1826. Antes estava como Lúcia. Mantém-se a grafia «Luzia», como em m0186-e-01.
+- m0202-e-01: Luzia, de Manuel Martins Gaião e Maria Robala, 25/06/1826. Antes estava como Lúcia, de «Manuel Martins Garcia». Fica com a forma do casamento S8-C00001-m0121-e-01.
+- m0202-e-02: Quitéria, de Mateus Dias e Maria Robala. É de 25/06/1826, não de 26/06. O pai era «Mateus Dias Rodrigues».
+- m0202-d-01: Isabel, de Manuel Pereira e Maria Luís Lucas. É de 25/06/1826, não de 23/06.
+- m0202-d-03: Modesto, de Domingos Nunes Modesto e Francisca Martins, 15/07/1826. O pai estava como «Domingos Nunes Matos».
+
+É reconfirmado 1: m0202-d-02 (Isabel, de José Gonçalves Ambrósio e Maria Martins, 04/07/1826).
+
+São **despromovidos** 2:
+
+- m0200-e-01: estava como António, de 13/04/1826. O corpo é de 09/04/1826. O nome da criança e a terminação de «nascida» estão reescritos a tinta carregada, e a margem diz «Lourenço f.o».
+- m0200-d-01: António, de Bernardo Luís e Isabel Fernandes. O corpo dá «Aos trinta dias de Abril de Mil oito Centos, e vinte / Senlo» (1825), mas a margem e a sequência dão 1826. O lapso do ano velho só está admitido em janeiro.
+
+Ficam ainda **pendentes** 5:
+
+- m0200-e-03: certidão do batismo de João Garcia, de Francisco Garcia e Maria Nunes, pedida pelo filho Juliano Garcia, de Valverde. Não dá a data, só a idade «pouco mais ou menos oitenta annos». A leitura antiga («Catarina») não se confirma.
+- m0200-d-03: José Martins, de Paulo Martins e Maria Martins. Nasceu a 25/02/1800 e foi batizado a 03/03/1800; o termo foi lançado a 03/05/1826 por despacho do Provisor. O B3 cobre essa data, por isso o suprimento não se aceita.
+- m0201-e-02: Bernardo, de Ana, solteira, 17/05/1826. O corpo declara o pai incógnito, mas acaba com a mãe a nomear um pai cujo nome não se lê.
+- m0201-e-03: José Gabriel, de José Nunes de Gabriel e Ana Lourença. Nasceu «em hum dos dias do mes de Abril» de 1780, sem o dia.
+- m0201-d-01: Maria, de José Antunes e Quitéria Garcia. Nasceu na festa do Espírito Santo, a 7 de junho de 1802, data emendada com «digo». O batismo vem só como «aos oito dias depois do Seu nascimento».
+
+Retomar em m0203 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
