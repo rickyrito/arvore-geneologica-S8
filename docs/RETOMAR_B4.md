@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1485 confirmadas e 370 pendentes**.
+O B4 tem 1855 entradas: **1488 confirmadas e 367 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1485 confirmadas e 370 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0230 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0233 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -96,6 +96,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1828 | m0221 e – m0223 d | 14 | 3 | 10 (5 reconfirmados), mais 1 fora do lote | 0 | 13/1 |
 | 1828 | m0224 e – m0226 d | 14 | 3 | 9 (5 reconfirmados) | 0 | 12/2 |
 | 1828–1829 (e acrescento de 1783) | m0227 e – m0229 d | 12 | 1 | 10 (8 reconfirmados) | 0 | 11/1 |
+| 1829 (e acrescentos de 1797, 1801 e 1805) | m0230 e – m0232 d | 13 | 3 | 8 (4 reconfirmados) | 0 | 11/2, mais 1 pendente fora do lote |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2148,11 +2149,42 @@ São **reconfirmados** 8:
 
 Fica **pendente** 1:
 
-- m0229-d-01: o acrescento, por capítulo de visita, de Manuel Luís, filho de Manuel Luís e Maria Nabais. O pai e três testemunhas juram que nasceu «aos vinte tres ou vinte coatro dias» de maio de 1783 e que o cura Hipólito o batizou solenemente, mas o termo não dá a data do batismo. O B3 só começa em 1786. A leitura antiga («batismo em 27 de outubro») confundia a data do lançamento, 27 de fevereiro, que acaba em m0230.
+- m0229-d-01: o acrescento, por capítulo de visita, de Manuel Luís, filho de Manuel Luís e Maria Nabais. O pai e três testemunhas juram que nasceu «aos vinte tres ou vinte coatro dias» de maio de 1783 e que o cura Hipólito o batizou solenemente, mas o termo não dá a data do batismo. O B3 só começa em 1786. A leitura antiga («batismo em 27 de outubro») confundia a data do lançamento, 27 de fevereiro. O acrescento fica interrompido em «do anno», sem fecho nem assinaturas (corrigido no lote seguinte).
 
 Ficam para reconferir nos seus lotes m0254-d-02 e m0335-e-01 (Manuel Martins André × Maria Antunes).
 
-Retomar em m0230 esquerda.
+### Março a maio de 1829 (m0230–m0232)
+
+13 assentos, de m0230 esquerda, 1, a m0232 direita, 2, e uma correção fora do lote. Revistos em 16/12/2026. São as folhas 235 (verso) a 238 do livro, de 15/03 a 19/05/1829, do pároco António Sanches Arroyo. Em maio de 1829 o pároco lança quatro acrescentos «Em virtude dos Capitulos das Visitas», com o juramento de pessoas fidedignas: são batismos de 1797, 1801 e 1805 de noivos que casam nas semanas seguintes (C00001-m0028 e m0029).
+
+São **promovidos** 3:
+
+- m0231-e-01: Maria, 28/04/1829, filha de José António Arménio, natural de Maratea, no Reino de Nápoles, e de Bárbara Nunes. Com os mesmos avós, fica a forma de m0180-d-01 e m0210-e-01 (Bárbara Nunes Ambrósia).
+- m0232-d-01: Manuel Nunes de Gabriel, batizado a 15/07/1801, filho de Gabriel Nunes e Isabel Martins, por acrescento de 13/05/1829. 1801 não tem livro. Os pais casaram em 1797 (C2-m0037-e-01), com os mesmos avós, e a mãe fica na forma do casamento. Pela regra dos suprimentos, confirma-se com a ordem escrita.
+- m0232-d-02: Bonifácio, antes «Eugénia», batizado a 16/08/1801, filho de Domingos Garcia e Maria Dias, por acrescento de 19/05/1829. Os pais casaram em 1795 (C2-m0030-d-02). A avó paterna vem Maria Lourença, como nos irmãos de 1814 a 1825, e o casamento dá Maria Gonçalves: é diferença fora dos essenciais, como em m0194-d-01. Confirma-se pela regra dos suprimentos.
+
+São **corrigidos** 4:
+
+- m0230-e-01: Rita, 15/03/1829. O pai é Manuel João, escrito «Manoel João d. Bernarda» pelo nome da avó paterna, e não «de Bernardo». Com os mesmos avós e padrinhos, fica a forma de m0204-d-03.
+- m0230-d-01: Isabel, de Manuel Martinho e Maria Lopes. A data é 30/03/1829 («No dia Trinta»), não 20/03.
+- m0231-e-02: Leonor, de José Martins Ruivo, 30/04/1829. A mãe é Luísa Gonçalves («Luiza Gonzalva»), não «Linda».
+- m0231-d-01: Maria dos Prazeres, 03/05/1829. O corpo diz «Manoel Martins das Escolastica» e «Luiza Luis Tolda» (não «Toda»). Com os mesmos avós, fica a forma de m0140-d-03 e m0203-d-02: Manuel Martins × Luísa Luís.
+
+São **reconfirmados** 4:
+
+- m0230-e-02: Catarina, de José Luís e Maria João.
+- m0230-e-03: Josefa, de Manuel Carvalho e Luísa Dias. O padrinho é o próprio pároco.
+- m0230-d-02: Manuel, de José Pires e Maria Pires.
+- m0230-d-03: Manuel, de Manuel Gonçalves de Ambrósio e Maria Gonçalves de Matos.
+
+Ficam **pendentes** 2:
+
+- m0231-d-02: acrescento de 10/05/1829 de Manuel Gonçalves, batizado a 19/12/1805, filho de Manuel Gonçalves e Maria Gomes. O batismo já está no B4, em m0018-e-01, com o mesmo dia, o mesmo pai, os mesmos avós paternos e os mesmos padrinhos. Mas o termo de 1805 dá a mãe «Maria Rodriguez», filha de José Rodrigues e Luísa Pereira. Uma cópia tardia de um termo existente não se confirma.
+- m0232-e-01: acrescento de 11/05/1829 de Maria Fernandes, filha de Domingos Fernandes e Luísa Garcia, batizada «no mez de Abril» de 1797, sem o dia. Não é «Maria Fernanda».
+
+Fora do lote, m0229-d-01, o acrescento de 1783, continua pendente. A nota dizia que acabava em m0230 esquerda. Na verdade fica interrompido em «do anno», no fim da folha 235, sem fecho nem assinaturas, e o verso abre com o batismo de 15/03/1829.
+
+Retomar em m0233 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
