@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1509 confirmadas e 346 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0254 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0257 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -104,6 +104,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1830 (e acrescentos de 1791 e 1794) | m0245 e – m0247 d | 14 | 4 | 8 (4 reconfirmados) | 0 | 12/2 |
 | 1830–1831 | m0248 e – m0250 d | 18 | 2 | 16 (8 reconfirmados) | 0 | 18/0 |
 | 1831 (e acrescentos de 1799 e 1800) | m0251 e – m0253 d | 18 | 5 | 10 (7 reconfirmados) | 3 | 15/3 |
+| 1831–1832 | m0254 e – m0256 d | 18 | 0 | 18 (9 reconfirmados) | 0 | 18/0 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2416,7 +2417,37 @@ Ficam **pendentes** 3:
 - m0251-e-03: Joaquim, de Domingos Fernandes e Luísa Garcia, batizado em 1800, sem dia nem mês. O mesmo casal batiza Manuel a 13/07/1800 (B3-m0122-e-02).
 - m0252-d-01: termo de 16/08/1831 com a criança, os pais e os avós maternos escritos por cima de outra escrita, «digo de Quiteria Gonçalves» riscado e a margem emendada.
 
-Retomar em m0254 esquerda.
+### Outubro de 1831 a fevereiro de 1832 (m0254–m0256)
+
+18 assentos, de m0254 esquerda, 1, a m0256 direita, 3. Revistos em 16/12/2026. São as folhas 259 (verso) a 262 do livro, de 23/10/1831 a 20/02/1832, todas do cura José de Sequeira [Morella?]. Cinco batismos foram feitos com a sua licença pelo Padre Manuel Gonçalves Lucas. Em m0256-e-01 o padrinho é o próprio cura («forão padrinhos Eu e Maria Vaz»). O cura escreve Robalo «Raballo» e o feminino «Raballa», que fica Robala.
+
+Não há pendentes a promover. São **corrigidos** 9:
+
+- m0254-e-03: Luísa, 18/11/1831. O pai é Matias Dias, não «Mateus», com o mesmo nome do avô paterno; o batismo de 1814 de m0085-d-03 dá «Mathias Dias» casado com Maria Jorge.
+- m0254-d-01: João, 23/11/1831. O pai é João Vaz, não José Vaz, como no casamento C00001-m0027-e-02, com os mesmos pais dos noivos.
+- m0254-d-02: Joaquina, 23/11/1831. O corpo dá «Manoel Martins André»; com os mesmos avós, fica a forma do batismo mais antigo do casal, m0228-e-03 (1829): Manuel de André × Maria Antunes.
+- m0254-d-03: Manuel, 24/11/1831. A mãe é «Angela», não Angélica; com os mesmos pais dos noivos, fica a forma do casamento C00001-m0029-e-01: Ângela Gonçalves Gajona.
+- m0255-e-03: João, não José, de Manuel da Fonseca e Teresa Fernandes, 21/12/1831.
+- m0255-d-01: João, não José, 01/01/1832. A mãe é Luísa «de Amaral», como o avô Sebastião de Amaral.
+- m0255-d-03: Manuel, 29/01/1832. A mãe é Maria Robala («Raballa»), não «Robalha», como em m0235-d-01.
+- m0256-d-01: Ana, 05/02/1832. A mãe é Ana Robala, como em todos os batismos do casal desde 1816.
+- m0256-d-02: Hilário, não Maria («Ilario filho … neto paterno»), de Manuel Martins e Ana Nunes, 20/02/1832.
+
+São **reconfirmados** 9:
+
+- m0254-e-01: Manuel, de Luís Nunes e Luísa Antunes («Manoel Nunes e digo de Adrião Nunes» no avô).
+- m0254-e-02: Manuel, de Diamantino Rodrigues e Maria Martins.
+- m0255-e-01: Isabel, de José Nunes de Gabriel e Joaquina Garcia.
+- m0255-e-02: Ana, de Paulo Gonçalves Martelo e Luísa Dias (sem avós maternos no termo).
+- m0255-d-02: Maria, de Manuel Nunes e Ana Fernandes.
+- m0256-e-01: Rosária, de Gabriel Vaz e Ana da Fonseca.
+- m0256-e-02: Manuel, de Joaquim Antunes e Maria Jorge.
+- m0256-e-03: Manuel, de Manuel Corceiro e Maria Dias.
+- m0256-d-03: Luísa, de António Pereira e Ana Lourença.
+
+Não fica nenhum pendente.
+
+Retomar em m0257 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
