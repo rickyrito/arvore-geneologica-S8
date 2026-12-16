@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0105 esquerda, 1.** Os óbitos de 1692 a novembro de 1704 (m0064 direita, 1 a m0104 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0107 esquerda, 1.** Os óbitos de 1692 a janeiro de 1705 (m0064 direita, 1 a m0106 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -445,6 +445,7 @@ Regras próprias dos óbitos:
 | 1703–1704 | m0099 e – m0100 d | 19 | 4 | 0 | 0 | 4/15 |
 | 1704 | m0101 e – m0102 d | 19 | 0 | 0 | 0 | 0/19 |
 | 1704 | m0103 e – m0104 d | 19 | 0 | 0 | 0 | 0/19 |
+| 1704–1705 | m0105 e – m0106 d | 20 | 0 | 0 | 0 | 0/20 |
 
 ### 1692–1693
 
@@ -842,3 +843,17 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0103 e-01 tinha três anos (não dez); e-02 tinha quinze dias (não cinco); e-04 é de outubro (não novembro) e filha de João Lopes Rebelo (não Francisco Nabais). Toda a m0104 esquerda é de outubro, não de novembro.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 19 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1704–1705 (m0105–m0106)
+
+Óbitos de 14/11/1704 a janeiro de 1705, de m0105 esquerda, 1 a m0106 direita, 5 (20 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes e continuam todos pendentes. As duas imagens têm tinta transpassada densa; as direitas (folhas 103 e 104) estão quase ilegíveis.
+
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0105 e-01, e-02, d-03, d-04, d-05, m0106 e-02, e-04, e-05, d-03).
+  - m0105 e-03: Ana Lean?, mulher casada, novembro de 1704; o nome, o marido e o dia estão sob tinta. A leitura anterior dava «António, filho de António, de seis anos».
+  - m0105 e-04: filha de Fernando? Lourenço, que se confessou; e-05: Maria?, de Aldeia da Ponte, «no mesmo dia». Os nomes estão sob tinta.
+  - m0106 e-01: Catarina Fernandes?, dezembro de 1704; e-03: Francisco, filho de Domingos …. O dia e o apelido estão sob tinta.
+  - m0105 d-01, d-02, m0106 d-01, d-02, d-04, d-05: texto quase todo sob tinta densa.
+- **Correções de leitura dos pendentes:** m0106 e-04 é filha de Maria Fernandes (não de Manuel Gonçalves); e-05 tinha quatro anos (não um).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 20 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
