@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0101 esquerda, 1.** Os óbitos de 1692 a junho de 1704 (m0064 direita, 1 a m0100 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0103 esquerda, 1.** Os óbitos de 1692 a setembro de 1704 (m0064 direita, 1 a m0102 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -443,6 +443,7 @@ Regras próprias dos óbitos:
 | 1702 | m0095 e – m0096 d | 18 | 1 | 0 | 0 | 1/17 |
 | 1702–1703 | m0097 e – m0098 d | 19 | 6 | 0 | 0 | 6/13 |
 | 1703–1704 | m0099 e – m0100 d | 19 | 4 | 0 | 0 | 4/15 |
+| 1704 | m0101 e – m0102 d | 19 | 0 | 0 | 0 | 0/19 |
 
 ### 1692–1693
 
@@ -811,3 +812,18 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0099 d-03 é filha de Sebastião …; d-04 de Francisco Martins da Manea? e Isabel Vaz; m0100 d-02 e d-04 são de 10/06 e 12/06 (não julho).
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 15 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1704 (m0101–m0102)
+
+Óbitos de 15/06 a 17/09/1704, de m0101 esquerda, 1 a m0102 direita, 5 (19 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes e continuam todos pendentes. A m0101 direita e toda a m0102 (folhas 99 e 100) têm tinta transpassada muito densa sobre os nomes.
+
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0101 e-03, e-04, e-05, d-02, d-03, d-04, m0102 e-01, e-02, e-05, d-01, d-03, d-04).
+  - m0101 e-01: parece um soldado («de pé da companhia»), 15/06/1704; o nome está sob borrão.
+  - m0101 e-02: Domingos Cr[…]?, de Aldeia do Bispo, 22/06/1704; o apelido é inseguro.
+  - m0101 d-01, m0102 e-03 e e-04: os nomes estão sob tinta densa. m0102 e-03 parece um homem, não «Maria, mulher de Manuel».
+  - m0102 d-02: «Domingos? solteiro?», setembro de 1704; o dia e o nome estão sob tinta.
+  - m0102 d-05: mulher de Manuel Soltero?, sepultada a 17/09/1704; o nome dela não se lê.
+- **Correções de leitura dos pendentes:** as datas de m0101 e-03, e-04 e m0102 e-01 ficam fixadas (23/06, 24/06 e 27/07/1704); m0102 e-02 parece de julho, não de agosto.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 19 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
