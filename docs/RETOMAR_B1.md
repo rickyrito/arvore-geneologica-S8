@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0103 esquerda, 1.** Os óbitos de 1692 a setembro de 1704 (m0064 direita, 1 a m0102 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0105 esquerda, 1.** Os óbitos de 1692 a novembro de 1704 (m0064 direita, 1 a m0104 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -444,6 +444,7 @@ Regras próprias dos óbitos:
 | 1702–1703 | m0097 e – m0098 d | 19 | 6 | 0 | 0 | 6/13 |
 | 1703–1704 | m0099 e – m0100 d | 19 | 4 | 0 | 0 | 4/15 |
 | 1704 | m0101 e – m0102 d | 19 | 0 | 0 | 0 | 0/19 |
+| 1704 | m0103 e – m0104 d | 19 | 0 | 0 | 0 | 0/19 |
 
 ### 1692–1693
 
@@ -825,5 +826,19 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
   - m0102 d-02: «Domingos? solteiro?», setembro de 1704; o dia e o nome estão sob tinta.
   - m0102 d-05: mulher de Manuel Soltero?, sepultada a 17/09/1704; o nome dela não se lê.
 - **Correções de leitura dos pendentes:** as datas de m0101 e-03, e-04 e m0102 e-01 ficam fixadas (23/06, 24/06 e 27/07/1704); m0102 e-02 parece de julho, não de agosto.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 19 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1704 (m0103–m0104)
+
+Óbitos de 21/09 a novembro de 1704, de m0103 esquerda, 1 a m0104 direita, 4 (19 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes e continuam todos pendentes. A m0103 direita e toda a m0104 (folhas 101 e 102) estão quase ilegíveis sob tinta transpassada densa.
+
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0103 e-01, e-02, e-04, e-05, d-02, m0104 e-04).
+  - m0103 e-03: Maria [V]icenta?, mulher de Bartolomeu Francisco (estava Baltasar Luís), outubro de 1704; o dia e o apelido estão sob tinta.
+  - m0103 d-01, d-03, d-04, d-05, m0104 e-01, e-02, e-03, e-05, d-01, d-02: texto quase todo sob tinta densa. A m0104 d-01, antes dada como criança, não se confirma.
+  - m0104 d-03: João Dias?, pobre, do arcebispado de Braga, sepultado na Misericórdia; o nome está sob tinta.
+  - m0104 d-04: António?, rapaz de sete anos, novembro de 1704; o nome está sob tinta.
+- **Correções de leitura dos pendentes:** m0103 e-01 tinha três anos (não dez); e-02 tinha quinze dias (não cinco); e-04 é de outubro (não novembro) e filha de João Lopes Rebelo (não Francisco Nabais). Toda a m0104 esquerda é de outubro, não de novembro.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 0 confirmados conferidos (uma pessoa por óbito, sem núcleos), 19 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
