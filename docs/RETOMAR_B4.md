@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1853 entradas: **1376 confirmadas e 477 pendentes**.
+O B4 tem 1853 entradas: **1384 confirmadas e 469 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1853 entradas: **1376 confirmadas e 477 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0167 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, e, com a gémea Isabel de m0159-e-04, para 1853. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0170 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, e, com a gémea Isabel de m0159-e-04, para 1853. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -75,6 +75,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1822 e acrescento de 1793 | m0158 e – m0160 d | 20 (1 acrescentado) | 10 | 8 (2 reconfirmados) | 0 | 19/1 |
 | 1822–1823 e acrescentos de 1784–1797 | m0161 e – m0163 d | 17 | 4 | 11 (3 reconfirmados) | 0 | 15/2 |
 | 1823 e acrescentos de 1785 e 1797 | m0164 e – m0166 d | 15 | 5 | 9 (4 reconfirmados) | 1 | 14/1 |
+| 1819 (folhas 137–139, fora do lugar) | m0167 – m0169 d (+1 retroativa) | 15 + 1 | 8 | 6 (4 reconfirmados) | 0 | 14/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -1509,7 +1510,36 @@ São reconfirmados 4: m0164-d-03 (Maria, de Manuel Gomes e Maria Lourença), m01
 
 - m0165-d-01: Maria, de Gabriel Gonçalves e Maria Martins, estava confirmada como de 27/03/1823. O mês fica na dobra da folha: lê-se «vinte e sete de A[…]a era». Pela ordem dos termos seria abril, mas o mês não se lê.
 
-Retomar em m0167 esquerda.
+### Abril a julho de 1819, folhas fora do lugar (m0167–m0169)
+
+15 assentos, de m0167 (página única) a m0169 direita, 3, e uma revisão retroativa. Revistos em 16/12/2026. As folhas 137 a 140 do livro, com selo, estão encadernadas aqui, entre os termos de 1823; o microfilme marca-as com «erro de numeração» e «páginas deterioradas». A borda direita está gasta e leva o fim de algumas linhas. Até 19/06/1819 escreve o cura Joaquim Afonso. Os dois termos de 04/07/1819 (m0169-d-01 e d-02) são os primeiros do cura João Baptista Gonçalves, que no primeiro se diz «natural do Lugar de Villar Formozo». Em baixo de m0168 esquerda há uma nota do pagamento do selo de 36 folhas do livro (720 réis).
+
+**O alto de m0167 é o fim de m0131-e-03.** Esse termo (José, de Hipólito Martins e Vitória Gonçalves, santos óleos a 12/04/1819) acaba em «Gonsal-» no verso da folha 136. A folha 137, em m0167, começa por «…ves», com os avós (avô paterno incógnito e Maria Teresa Martins; maternos José Gonçalves Sagaz e Luísa Martins) e a assinatura. O avô paterno incógnito e a avó Maria Teresa Martins são os do casamento S8-C2-m0089-d-01. A nota de m0131-e-03, que dava as folhas 137 a 140 como perdidas, foi corrigida. O fragmento m0167-e-01 fica pendente só como peça inventariada, sem criança nem pais próprios.
+
+São **promovidos** 8:
+
+- m0167-e-02: Joaquim, de Joaquim Fernandes (Monteiro, de Alfaiates) e Rosa Lourença, 19/04/1819. Antes lia-se «Joaquim Frutídio/Fructivo?»; depois do nome há só um traço cortado.
+- m0167-e-03: é Bernardo, e não Bento, de Domingos Meirinho e Maria Nabais, 19/04/1819. No corpo, o começo do nome perde-se na borda («…nardo»); a margem dá «Bern.do».
+- m0167-e-04: Francisca, 19/04/1819. Os pais são Manuel Martins e Ana C[orreia] (antes «Rufina Martins?»), que ficam na forma de m0092-d-01 e m0109-e-02, Manuel Martins do Logrado × Ana Gonçalves Correia, com os mesmos avós.
+- m0168-e-02: Leocádia (corpo «Leola-/dia»; antes «Lídia/Loda?»), de Manuel Pereira e Maria Luís, 07/05/1819.
+- m0168-d-03: Maria, de José Robalo e Sebastiana Vaz, 15/05/1819.
+- m0169-e-02: Maria, de pai incógnito e de Maria Antunes, solteira, 29/05/1819, pela regra do pai incógnito.
+- m0169-d-01: é João, e não «Ana», de Manuel Gaião («Gaão») e Maria Robala, batizado a 04/07/1819 e nascido a 24/06.
+- m0169-d-02: João, de António Nunes e Maria Dias (não «Luísa Martins Pires?»), batizado também a 04/07/1819 e nascido também a 24/06. É um termo distinto do anterior.
+
+São **corrigidos** 2:
+
+- m0168-d-02: Luísa, 15/05/1819. O pai é António Martins da Josefa (não «da Costa»), e a mãe é Quitéria Garcia. Na borda leem-se só «Lu…», «An…» e «Qu…», e a margem completa os nomes.
+- m0169-e-01: Catarina, 29/05/1819. O corpo diz Isabel Carrilha; fica a forma de m0050-d-02, Francisco Jorge Barroso × Isabel Gonçalves, que tem os mesmos avós.
+
+São reconfirmados 4: m0131-e-03 (retroativo, com os avós), m0168-e-01 (Isabel, de Francisco Martins Viegas e Angélica Nunes), m0168-d-01 (João, de José Lopes e Isabel Lourença) e m0169-e-03 (Domingos, de Manuel Lourenço e Bárbara Garcia).
+
+Ficam **pendentes** 2, revistos:
+
+- m0167-e-01: o fragmento que acaba m0131-e-03.
+- m0169-d-03: Luiza (Luísa, não «Lúcia»), de António Antunes e Jacinta Fernandes (não «Lúcia Fernandes»), santos óleos a 12 de julho, nascida a 4. O ano perde-se na borda («mil outto centos e d[…]»). O termo acaba em m0170 esquerda.
+
+Retomar em m0170 esquerda: no alto acaba m0169-d-03 (avós e padrinhos de Luísa).
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
