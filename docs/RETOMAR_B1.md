@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **265 confirmadas e 700 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **273 confirmadas e 692 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0091 esquerda, 1.** Os óbitos de 1692 a março de 1701 (m0064 direita, 1 a m0090 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0093 esquerda, 1.** Os óbitos de 1692–1701 (m0064 direita, 1 a m0092 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -438,6 +438,7 @@ Regras próprias dos óbitos:
 | 1699 | m0085 e – m0086 d | 20 | 4 | 1 | 1 | 6/14 |
 | 1700 | m0087 e – m0088 d | 18 | 3 | 0 | 0 | 3/15 |
 | 1700–1701 | m0089 e – m0090 d | 17 | 4 | 0 | 0 | 4/13 |
+| 1701 | m0091 e – m0092 d | 17 | 8 | 0 | 0 | 8/9 |
 
 ### 1692–1693
 
@@ -703,3 +704,27 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0089 d-03 é filha de Manuel Fernandes (não Francisco); d-04 é de 17/01/1701 (não dezembro de 1700) e tinha um mês; m0090 e-05 é de 10/03 (não maio), filha de André …; d-01 é de 14/03 (não maio) e a criança tinha quase sete anos (não quinze); d-04 é filha de Sebastião Afonso e Isabel Gonçalves (não João Afonso e Maria Gonçalves).
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 13 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1701 (m0091–m0092)
+
+Óbitos de abril a dezembro de 1701, de m0091 esquerda, 1 a m0092 direita, 5 (17 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. No alto da m0091 direita há uma nota de visitação, que não é óbito; a m0092 direita (folha 90) tem muita tinta transpassada.
+
+- **Promovidos:**
+  - m0091 e-01: Maria Martins, 06/04/1701, mulher de António Martins, filho de João Martins Largindo? (estava Gonçalo Martins).
+  - m0091 e-02: Domingas Nunes, mulher de Domingos Fernandes, «no mesmo dia»; a data vem por remissão a e-01.
+  - m0091 e-03: António Martins, 14/05/1701, filho de João Martins Largindo?. A leitura anterior dava uma mulher em agosto. Os homónimos (o marido de e-01 e os de m0089) ficam anotados, sem fusão.
+  - m0091 d-03: Inês Antunes, 30/09/1701, casada, com testamento.
+  - m0092 e-02: António Jorge, 07/10/1701, casado.
+  - m0092 e-03: Francisco Mendes, 09/10/1701 (estava António Mendes), casado com Maria ….
+  - m0092 e-04: Catarina Gonçalves, 13/10/1701, mulher de Sebastião Pereira (estava João Antunes), com testamento.
+  - m0092 d-01: Domingos, de sete anos, 23/10/1701, filho de João Bartolo?.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0091 e-04, m0092 e-01, e-05, d-03).
+  - m0091 d-01: nome, dia e mês sob tinta; é filho de … e Isabel Nunes.
+  - m0091 d-02: Maria Gonçal[…], mulher de Brás Gonçalves, 20/08/1701; o fim do apelido está sob borrão.
+  - m0092 d-02: nome, dia e filiação sob tinta, novembro de 1701.
+  - m0092 d-04: Maria […], 23/11/1701; o apelido está sob borrão.
+  - m0092 d-05: Ana […], mulher de António Afonso, 15/12/1701; o apelido está sob tinta e o termo continua em m0093.
+- **Correções de leitura dos pendentes:** m0091 e-04 é de 15/05 (não agosto); m0092 e-01 tem ano e meio e é filha de Maria Gomes.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 8 confirmados conferidos (uma pessoa por óbito, sem núcleos), 9 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
