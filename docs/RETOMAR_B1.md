@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **278 confirmadas e 687 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **284 confirmadas e 681 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0097 esquerda, 1.** Os óbitos de 1692 a novembro de 1702 (m0064 direita, 1 a m0096 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0099 esquerda, 1.** Os óbitos de 1692 a agosto de 1703 (m0064 direita, 1 a m0098 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -441,6 +441,7 @@ Regras próprias dos óbitos:
 | 1701 | m0091 e – m0092 d | 17 | 8 | 0 | 0 | 8/9 |
 | 1701–1702 | m0093 e – m0094 d | 18 | 4 | 0 | 0 | 4/14 |
 | 1702 | m0095 e – m0096 d | 18 | 1 | 0 | 0 | 1/17 |
+| 1702–1703 | m0097 e – m0098 d | 19 | 6 | 0 | 0 | 6/13 |
 
 ### 1692–1693
 
@@ -764,3 +765,28 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 - **Correções de leitura dos pendentes:** m0095 e-04 é filha de Francisco Martins (não Antunes); d-03 de Francisco Rodrigues (não João Luís); d-04 de Francisco Lopes (não Gonçalo Lopes).
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 1 confirmados conferidos (uma pessoa por óbito, sem núcleos), 17 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1702–1703 (m0097–m0098)
+
+Óbitos de 11/12/1702 a 17/08/1703, de m0097 esquerda, 1 a m0098 direita, 5 (19 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. Entre o primeiro e o segundo assento de m0097 há uma nota de visitação, que não é óbito; as duas imagens têm tinta transpassada e emendas.
+
+- **Promovidos:**
+  - m0097 e-01: Isabel Antunes, 11/12/1702, viúva? («que ficou de …»). Não é filha de Francisco e Catarina Nunes, como dizia a leitura anterior.
+  - m0097 d-01: Ana Lopes, 02/02/1703 (estava abril), mulher de João Esteves, o moço.
+  - m0097 d-05: Manuel Francisco, 02/04/1703, casado; o termo acaba no alto de m0098. Estava «Isabel, filha de António Fernandes».
+  - m0098 e-04: Maria, solteira, 29/07/1703, filha de Francisco Nabais e Maria Lourença. Estava «Maria Soleira».
+  - m0098 e-05: António Martins, 07/08/1703, marido de Maria Nabais; homónimo de outros três já confirmados, sem fusão.
+  - m0098 d-04: Pedro Gonçalves, 15/08/1703, casado com … Lourença, com domicílio em Castela, bispado de Ciudad Rodrigo. Estava «Maria Gonçalves».
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0097 e-03, d-03, m0098 e-01, e-03, d-05).
+  - m0097 e-02: texto quase todo sob tinta, janeiro? de 1703.
+  - m0097 e-04: António Domingues «borre-/go?», 26/01/1703; o apelido é incerto.
+  - m0097 d-02: «João? solteiro?», filho de Sebastião Fortes, 23/02/1703; o nome está sob emendas.
+  - m0097 d-04: Maria […], viúva de Francisco Mendes, 21/03/1703; o apelido está sob borrão. Coincide com o Francisco Mendes de m0092 e-03, sem fusão.
+  - m0098 e-02: [Fr]ancisco? Martins Frade, junho de 1703; o dia está emendado e o nome está sob borrão. A leitura anterior dava Gonçalo.
+  - m0098 d-01: Maria do Carvalhal?, pobre, agosto de 1703, sepultada na Misericórdia; o dia e o apelido são inseguros.
+  - m0098 d-02: Isabel Domingues, mulher de Domingos Esteves, agosto de 1703; o dia está emendado.
+  - m0098 d-03: Luís Fernandes …, 15/08/1703; depois do apelido há uma palavra por decidir.
+- **Correções de leitura dos pendentes:** m0097 d-03 é de 17/03 (não abril); m0098 e-01 tem ano e meio e é filha de Domingos Lopes Rebelo?; e-03 tinha oito meses; d-05 tinha quinze meses.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (uma pessoa por óbito, sem núcleos), 13 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
