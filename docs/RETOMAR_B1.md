@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **258 confirmadas e 707 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **261 confirmadas e 704 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1700, a partir de m0087 esquerda, 1.** Os óbitos de 1692–1699 (m0064 direita, 1 a m0086 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0089 esquerda, 1.** Os óbitos de 1692–1700 (m0064 direita, 1 a m0088 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -436,6 +436,7 @@ Regras próprias dos óbitos:
 | 1698 (1.º lote) | m0081 e – m0082 d | 17 | 0 | 1 | 0 | 3/14 |
 | 1698 (2.º lote) | m0083 e – m0084 d | 17 | 5 | 3 | 2 | 8/9 |
 | 1699 | m0085 e – m0086 d | 20 | 4 | 1 | 1 | 6/14 |
+| 1700 | m0087 e – m0088 d | 18 | 3 | 0 | 0 | 3/15 |
 
 ### 1692–1693
 
@@ -664,3 +665,20 @@ Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem vio
 - **Correções de leitura dos pendentes:** m0085 e-01 é de 13/02 (não janeiro), filha de Domingos? Casado; e-02 é de 03/03, com doze dias de idade; d-01 é de 14/05 (não junho), filha de … Ferreira (não Frade); d-02 é filha de João Rodrigues e Maria Vaz; m0086 e-02 tem ano e meio e é filha de Manuel Francisco (não Manuel Gomes); d-02 é de novembro, não de dezembro.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (uma pessoa por óbito, sem núcleos), 14 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1700 (m0087–m0088)
+
+Óbitos de 1700, de m0087 esquerda, 1 a m0088 direita, 5 (18 assentos), revistos em 16/12/2026. Antes da revisão eram todos pendentes. A m0087 direita e a m0088 (folhas 85 e 86) têm tinta transpassada. Entre o primeiro e o segundo assento de m0087 há uma nota de visitação (Souto, 11/06/1700), que não é óbito.
+
+- **Promovidos:**
+  - m0087 e-04: Afonso Gonçalves, 08/07/1700, casado, sem testamento; o nome da mulher não se lê com segurança.
+  - m0087 d-02: Guiomar, solteira, 28/07/1700; Domingos, que parece irmão, está obrigado a registar. O começo do mês está sob tinta, mas lê-se «…lho» e o termo vem entre 08/07 e 11/08. O corpo não dá apelido.
+  - m0088 e-02: Maria Vicenta, 01/09/1700, mulher de Baltasar Pires. Estava como «Isabel Vicente».
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0087 e-01, e-02, e-03, d-01, d-03, d-05, m0088 e-01, e-04, d-01, d-03, d-04, d-05).
+  - m0087 d-04: Maria Pereira?, mulher de Domingos [Pires?], 18/08/1700; o apelido está sob tinta (estava Lopes).
+  - m0088 e-03: Catarina Antunes, mulher de Francisco de Sousa? (estava Francisco Luís), morta de parto; o dia está sob tinta, entre 01/09 e 06/09/1700.
+  - m0088 d-02: António, 14/09/1700; o apelido é incerto («Lourenço?» ou «Clemente?»), seguido de uma palavra por decidir.
+- **Correções de leitura dos pendentes:** m0087 e-01 é filha de Manuel Nunes (não António); e-03 é filha de António Lourenço C…? (não Sebastião); d-01 foi batizada em casa pelo vigário (não pelo pai) e é filha de Marcos? Fernandes; m0088 e-04 é de 06/09 e o corpo não dá idade; d-03 parece ter meio ano (não nove anos).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 3 confirmados conferidos (uma pessoa por óbito, sem núcleos), 15 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.

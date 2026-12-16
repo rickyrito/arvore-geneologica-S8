@@ -9906,12 +9906,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança de menor idade, filha de António Nunes e Maria Antunes (conferir); maio de 1700.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte de maio de 1700 aparentemente; filiação António Nunes e Maria Antunes provisoriamente. Nome da criança e idade não seguros; sepultura."
+      "leitura_parcial": "«Aos vinte dias do mes de Majo [Maio] de mil e sete centos annos faleceo hũa criança de menor idade f[ilh]a de Man[oe]l Nunes e de sua m[ulhe]r Maria Antunes? foi sepultada nesta Ig[rej]a do Lugar do Souto». A data é 20/05/1700 e o pai parece Manuel (estava António). Seguem-se a nota de visitação (Souto, 11 de junho de 1700) e uma nota de margem, que não são óbitos.",
+      "leitura_anterior": "Criança de menor idade, filha de António Nunes e Maria Antunes (conferir); maio de 1700.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-e-02",
@@ -9919,12 +9920,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um mês; junho de 1700. Filiação manchada, por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e três de junho de 1700 aparentemente; idade um mês. Filiação sob tinta; nome não fixado."
+      "leitura_parcial": "«Aos vinte e tres dias do mes de Junho de mil e sete centos annos faleceo hũa criança de idade de hum mes f[ilh]a de Man[oe]l …eira? e de sua m[ulhe]r M[ari]a Mendes foi sepultada nesta Ig[rej]a do Lugar do Souto». A data é 23/06/1700.",
+      "leitura_anterior": "Criança de um mês; junho de 1700. Filiação manchada, por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-e-03",
@@ -9932,25 +9934,31 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança batizada em casa em necessidade e logo falecida; junho de 1700. Filha de Sebastião e Leonor Gonçalves (conferir).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e oito de junho de 1700 aparentemente; batismo em casa por necessidade e logo falecimento. Sebastião e Leonor Gonçalves provisoriamente; nome não seguro."
+      "leitura_parcial": "«Aos vinte e oito dias do mes de Junho de mil e sete centos annos faleceo hũa criança que logo morreo assim como foi baptizada em caza de necessidade f[ilh]a de Antonio Lourenço C…? e de sua m[ulhe]r Leonor Gonçalves foi sepultada nesta Ig[rej]a do Lugar do Souto». A data é 28/06/1700 e o pai parece António Lourenço (estava Sebastião).",
+      "leitura_anterior": "Criança batizada em casa em necessidade e logo falecida; junho de 1700. Filha de Sebastião e Leonor Gonçalves (conferir).",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-e-04",
       "imagem": "m0087",
       "lado": "esquerda",
       "ordem": 4,
-      "estado": "pendente",
-      "leitura_parcial": "Afonso Gonçalves (conferir); julho de 1700. Sem testamento; mulher Maria Gonçalves (conferir).",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Seis de julho de 1700 aparentemente; Afonso Gonçalves e mulher Maria Gonçalves provisoriamente. Sem testamento, sacramentos e sepultura. Tinta sobre abertura e nomes impede confirmação integral."
+      "leitura_anterior": "Afonso Gonçalves (conferir); julho de 1700. Sem testamento; mulher Maria Gonçalves (conferir).",
+      "falecido": {
+        "nome": "Afonso Gonçalves",
+        "sexo": "M"
+      },
+      "data_obito": "08/07/1700",
+      "excerto": "«Aos oito dias do mes de Julho de mil e sete centos annos faleceo Afonso Gonçalves não fes testam[en]to sua m[ulhe]r … está obrigada a registar recebeo todos os sacram[en]tos foi sepultado nesta Ig[rej]a deste Lugar do Souto» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Casado; o nome da mulher, que está obrigada a registar, não se lê com segurança (a leitura anterior dava Maria Gonçalves). Era pendente para conferir. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0087-d-01",
@@ -9958,25 +9966,31 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança batizada em casa pelo pai e falecida logo após o nascimento; no mesmo dia do assento anterior. Filha de Manuel Fernandes (conferir).",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Remissão ao mesmo dia; batismo em casa pelo pai e logo falecimento. Manuel Fernandes provisoriamente; nome e filiação completa não seguros."
+      "leitura_parcial": "«No mesmo dia mes era ut supra faleceo hũa criança na mesma hora que a baptizey em caza em caso de necessidade f[ilh]a de Marcos? Fernandes … foi sepultada nesta Ig[rej]a do Lugar do Souto», o dia de S8-B1-m0087-e-04 (08/07/1700). Foi o vigário quem a batizou em casa (estava «pelo pai»); o pai parece Marcos (estava Manuel).",
+      "leitura_anterior": "Criança batizada em casa pelo pai e falecida logo após o nascimento; no mesmo dia do assento anterior. Filha de Manuel Fernandes (conferir).",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-d-02",
       "imagem": "m0087",
       "lado": "direita",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Guiomar, apelido por confirmar; julho de 1700. Sem testamento; filho Domingos (conferir).",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e dois de julho de 1700 aparentemente; Guiomar com apelido sob tinta. Sem testamento, marido Domingos provisoriamente. Relação difere de filho na leitura anterior; não fixada."
+      "leitura_anterior": "Guiomar, apelido por confirmar; julho de 1700. Sem testamento; filho Domingos (conferir).",
+      "falecido": {
+        "nome": "Guiomar",
+        "sexo": "F"
+      },
+      "data_obito": "28/07/1700",
+      "excerto": "«Aos vinte e oito dias do mes de [Ju]lho de mil e sete centos annos faleceo Guiomar solteira não fes testam[en]to seu Irmão? D[omin]gos … está obrigado a registar e a fazer o bem de alma recebeo todos os sacramentos foi sepultada nesta Ig[rej]a do Lugar do Souto» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to». Solteira; Domingos, que parece irmão (estava filho), está obrigado a registar. O mês tem o começo sob tinta transpassada, mas lê-se «…lho» e o termo vem entre 08/07 e 11/08/1700, por isso é julho. O corpo não dá apelido. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0087-d-03",
@@ -9984,12 +9998,13 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um ano, filha de Domingos (apelido por confirmar); agosto de 1700.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Nove de agosto de 1700 aparentemente; idade um ano, pai Domingos com apelido sob tinta. Nome não fixado."
+      "leitura_parcial": "«Aos onze dias do mes de Agosto de mil e sete centos annos faleceo hũa criança de idade de hum anno f[ilh]a de D[omin]gos? … foi sepultada nesta Ig[rej]a do Lugar do Souto». A data é 11/08/1700.",
+      "leitura_anterior": "Criança de um ano, filha de Domingos (apelido por confirmar); agosto de 1700.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-d-04",
@@ -9997,12 +10012,13 @@
       "lado": "direita",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Maria Lopes, mulher de Domingos Pires (conferir); agosto de 1700. Sem testamento.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Apelido da falecida sob tinta transpassada: parece «Pereira?», e não Lopes; o apelido do marido também é incerto («Pires?»)."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezoito de agosto de 1700 aparentemente; Maria Lopes mulher de Domingos Pires provisoriamente. Sem testamento, sacramentos e sepultura; nomes sob tinta."
+      "leitura_parcial": "Margem «Não fes testam.to», 250. «Aos dezoito dias do mes de Agosto de mil e sete centos annos faleceo Maria Pereira? m[ulhe]r de D[omingo]s [Pires?] não fes testam[en]to seu marido está obrigado a fazer o bem de sua alma e a registar … foi sepultada nesta Ig[rej]a do Lugar do Souto». A data é 18/08/1700. Publicada até 16/12/2026 como pendente «Maria Lopes».",
+      "leitura_anterior": "Maria Lopes, mulher de Domingos Pires (conferir); agosto de 1700. Sem testamento.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0087-d-05",
@@ -10010,12 +10026,13 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de dois anos; setembro de 1700. Filiação por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e cinco de setembro de 1700 aparentemente; idade dois anos, filiação sob tinta. Nome não seguro."
+      "leitura_parcial": "«Aos vinte e … dias do mes de … de mil e sete centos annos faleceo hũa criança de idade de dois annos f[ilh]a de M[anoe]l? Fernandes Alfaiate ja defunto e de sua m[ulhe]r Isabel Nunes foi sepultada nesta Ig[rej]a do Lugar do Souto», com o dia e o mês sob tinta transpassada (entre 18/08 e 26/08/1700).",
+      "leitura_anterior": "Criança de cerca de dois anos; setembro de 1700. Filiação por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-e-01",
@@ -10023,25 +10040,31 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança de dez meses; agosto de 1700. Filiação por confirmar; anotação marginal sobre obrigação.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e dois de agosto de 1700 aparentemente; dez meses e anotação marginal sobre encargo. Filiação e nome cobertos."
+      "leitura_parcial": "Nota de margem. «Aos vinte e seis dias do mes de Agosto de mil e sete centos annos faleceo hũa criança que tinha de idade dez meses f[ilh]a de Antonio … foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 26/08/1700; a filiação está sob tinta transpassada.",
+      "leitura_anterior": "Criança de dez meses; agosto de 1700. Filiação por confirmar; anotação marginal sobre obrigação.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-e-02",
       "imagem": "m0088",
       "lado": "esquerda",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Isabel Vicente, mulher de Baltasar (apelido por confirmar); setembro de 1700. Sem testamento.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quinze de setembro de 1700 aparentemente; Isabel Vicente mulher de Baltasar com apelido sob tinta. Sem testamento, sacramentos e sepultura."
+      "leitura_anterior": "Isabel Vicente, mulher de Baltasar (apelido por confirmar); setembro de 1700. Sem testamento.",
+      "falecido": {
+        "nome": "Maria Vicenta",
+        "sexo": "F"
+      },
+      "data_obito": "01/09/1700",
+      "excerto": "«Ao prim[eir]o dia do mes de Setembro de mil e sete centos annos faleceo Maria Vicenta m[ulhe]r de Baltazar Pires não fes testam[en]to seu marido está obrigado a registar recebeo todos os sacramentos foi sepultada nesta Ig[rej]a do Lugar do Souto» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Mulher de Baltasar Pires. A leitura anterior dava «Isabel Vicente»; o corpo escreve «Maria» e o apelido no feminino, «Vicenta». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0088-e-03",
@@ -10049,12 +10072,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Catarina Antunes, mulher de Francisco Luís (conferir); setembro de 1700. Sem testamento; referência aos filhos e móveis de partilha.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Dia do falecimento sob tinta transpassada e borrão («Aos […] dias»); só se sabe que é entre 01/09 e 06/09/1700."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezasseis de setembro de 1700 aparentemente; Catarina Antunes mulher de Francisco Luís provisoriamente. Sacramentos, ausência de viático e cláusulas sobre partilha; conferir texto integral antes de resolver parentes."
+      "leitura_parcial": "Margem «Não fes testam.to», 250. «Aos […] dias do mes de Setembro de mil e sete centos annos faleceo Catherina Antunes mulher de Fran[cis]co de Sousa? recebeo os sacramentos excepto … por não haver lugar que morreo de parto foi sepultada nesta Igreja do Lugar do Souto …». O marido parece Francisco de Sousa (estava Francisco Luís).",
+      "leitura_anterior": "Catarina Antunes, mulher de Francisco Luís (conferir); setembro de 1700. Sem testamento; referência aos filhos e móveis de partilha.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-e-04",
@@ -10062,12 +10086,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de sete meses, batizada em casa por necessidade; setembro de 1700. Filiação manchada, por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dez dias do mês aparentemente setembro de 1700; sete meses, batismo em casa por necessidade. Filiação sob manchas; sem nome seguro."
+      "leitura_parcial": "«Aos seis dias do mes de Setembro de mil e sete centos annos faleceo hũa criança que assim como nasceo logo a baptizey em caza por necessidade f[ilh]a de Fran[cis]co … e de … foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 06/09/1700; o corpo não dá a idade de sete meses da leitura anterior.",
+      "leitura_anterior": "Criança de sete meses, batizada em casa por necessidade; setembro de 1700. Filiação manchada, por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-d-01",
@@ -10075,12 +10100,13 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um ano e meio, filha de Francisco Gonçalves e Maria Nunes (conferir); setembro de 1700.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Nove de setembro de 1700 aparentemente; um ano e meio, Francisco Gonçalves e Maria Nunes provisoriamente. Nome não fixado."
+      "leitura_parcial": "«Aos oito dias do mes de Setembro de mil e sete centos annos faleceo hũa criança que teria de idade anno e meio f[ilh]a de Fran[cis]co G…? e de sua m[ulhe]r Maria Nunes foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 08/09/1700.",
+      "leitura_anterior": "Criança de um ano e meio, filha de Francisco Gonçalves e Maria Nunes (conferir); setembro de 1700.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-d-02",
@@ -10088,12 +10114,13 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "António, apelido por confirmar; setembro de 1700. Sem testamento; mulher e sacramentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Apelido do falecido incerto («Lourenço?» ou «Clemente?»), seguido de uma palavra que não se decide («o Pobre?»)."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quinze de setembro de 1700 aparentemente; António Lourenço pobre, provisoriamente. Sem testamento; mulher com encargo de missas, sacramentos e sepultura. Nome completo por conferir."
+      "leitura_parcial": "Margem «Não fes testam.to», 250. «Aos quatorze dias do mes de Setembro de mil e sete centos annos faleceo Antonio L…? … não fes testam[en]to sua molher está obrigada a registar e pagar o bem de sua alma recebeo todos os sacramentos foi sepultado nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 14/09/1700.",
+      "leitura_anterior": "António, apelido por confirmar; setembro de 1700. Sem testamento; mulher e sacramentos.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-d-03",
@@ -10101,12 +10128,13 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de nove anos, filha de Maria Pires (conferir); setembro de 1700.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezassete de setembro de 1700 aparentemente; nove anos e pai Martins Pires provisoriamente. Diverge de Maria Pires na leitura anterior; nome e filiação não fixados."
+      "leitura_parcial": "«Aos dezasseis dias do mes de Setembro de mil e sete centos annos faleceo hũa criança de idade de meio? anno filha de Maria Pires foi sepultada nesta Igreja do Lugar do Souto e por verdade me assiney». A data é 16/09/1700; a idade parece meio ano (estava nove anos).",
+      "leitura_anterior": "Criança de nove anos, filha de Maria Pires (conferir); setembro de 1700.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-d-04",
@@ -10114,12 +10142,13 @@
       "lado": "direita",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de quatro anos, filha de Francisco Antunes (conferir); setembro de 1700.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e sete de setembro de 1700 aparentemente; quatro anos, pai Francisco Antunes provisoriamente. Nome não seguro."
+      "leitura_parcial": "«Aos vinte e sete dias do mes de Setembro de mil e sete centos annos faleceo hũa criança de idade de … annos f[ilh]a de Fran[cis]co Antunes e de sua m[ulhe]r Fran[cis]ca? foi sepultada nesta Ig[rej]a do Lugar do Souto por verdade me assiney». A data é 27/09/1700; o numeral da idade não se lê com segurança.",
+      "leitura_anterior": "Criança de quatro anos, filha de Francisco Antunes (conferir); setembro de 1700.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0088-d-05",
@@ -10127,12 +10156,13 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Criança de um ano e meio; novembro de 1700. Filiação fortemente manchada.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quinze de novembro de 1700 aparentemente; um ano e meio. Filiação fortemente manchada; nome não fixado."
+      "leitura_parcial": "«Aos … dias do mes de 9.bro [Novembro] de mil e sete centos annos faleceo hũa criança que teria de idade hum anno e meio? f[ilh]a de Fran[cis]co … e de sua m[ulhe]r … foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney», com o dia e a filiação sob tinta transpassada.",
+      "leitura_anterior": "Criança de um ano e meio; novembro de 1700. Filiação fortemente manchada.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0089-e-01",
@@ -14492,7 +14522,22 @@
     {
       "imagem": "m0087",
       "lado": "esquerda",
-      "nota": "Notas de visitação entre o primeiro e o segundo assento; não contadas como óbitos."
+      "nota": "Óbitos de 20/05 a 08/07/1700; a nota de visitação (Souto, 11/06/1700) e uma nota de margem entre o primeiro e o segundo assento não são óbitos."
+    },
+    {
+      "imagem": "m0087",
+      "lado": "direita",
+      "nota": "Folha 85. Óbitos de 08/07 («no mesmo dia») a fins de agosto de 1700, com tinta transpassada."
+    },
+    {
+      "imagem": "m0088",
+      "lado": "esquerda",
+      "nota": "Óbitos de 26/08 a 06/09/1700, com tinta transpassada."
+    },
+    {
+      "imagem": "m0088",
+      "lado": "direita",
+      "nota": "Folha 86. Óbitos de 08/09 a novembro de 1700, com tinta transpassada."
     },
     {
       "imagem": "m0091",
@@ -27712,6 +27757,298 @@
         }
       ],
       "observacoes": "Óbitos de 1699 e do começo de 1700 (m0085 esquerda, 1 a m0086 direita, 5; 20 assentos). Promovidos 4: Ana, filha de Bento da Rosa? (16/04/1699); Maria, solteira, filha de Domingos Lopes (15/07); Manuel Fernandes, marido de Ana Gonçalves (01/09); Maria, solteira, filha de Isabel Luís? (07/11). Corrigida 1: a Maria Lourenço de 11/03 é Maria Lourença. Reconfirmada 1: Ana, filha de Pedro Martins (29/09). Despromovida 1: a Isabel Pires de 03/09 tem o nome sob tinta transpassada (Beatriz?). Os 9 óbitos de crianças sem nome próprio ficam pendentes com esse motivo. Seguem-se os óbitos de 1700 a partir de m0087 esquerda, 1."
+    },
+    {
+      "data": "2026-12-16",
+      "imagens": [
+        "m0087",
+        "m0088"
+      ],
+      "metodo": "Revisão dirigida dos óbitos de 1700 (m0087–m0088): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos de óbito do período, confirmados e pendentes. Confirmados só com nome, sexo e data do falecimento (ou da sepultura) legíveis no corpo; parentes citados não criam ligações; óbitos de crianças sem nome próprio mantidos pendentes com esse motivo, depois de conferidos no original; nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 3, corrigidos 0, despromovidos 0, reconfirmados 0, pendentes revistos 15.",
+      "assentos_revistos": [
+        "S8-B1-m0087-e-01",
+        "S8-B1-m0087-e-02",
+        "S8-B1-m0087-e-03",
+        "S8-B1-m0087-e-04",
+        "S8-B1-m0087-d-01",
+        "S8-B1-m0087-d-02",
+        "S8-B1-m0087-d-03",
+        "S8-B1-m0087-d-04",
+        "S8-B1-m0087-d-05",
+        "S8-B1-m0088-e-01",
+        "S8-B1-m0088-e-02",
+        "S8-B1-m0088-e-03",
+        "S8-B1-m0088-e-04",
+        "S8-B1-m0088-d-01",
+        "S8-B1-m0088-d-02",
+        "S8-B1-m0088-d-03",
+        "S8-B1-m0088-d-04",
+        "S8-B1-m0088-d-05"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0087-e-01",
+        "S8-B1-m0087-e-02",
+        "S8-B1-m0087-e-03",
+        "S8-B1-m0087-e-04",
+        "S8-B1-m0087-d-01",
+        "S8-B1-m0087-d-02",
+        "S8-B1-m0087-d-03",
+        "S8-B1-m0087-d-04",
+        "S8-B1-m0087-d-05",
+        "S8-B1-m0088-e-01",
+        "S8-B1-m0088-e-02",
+        "S8-B1-m0088-e-03",
+        "S8-B1-m0088-e-04",
+        "S8-B1-m0088-d-01",
+        "S8-B1-m0088-d-02",
+        "S8-B1-m0088-d-03",
+        "S8-B1-m0088-d-04",
+        "S8-B1-m0088-d-05"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0087-e-04",
+        "S8-B1-m0087-d-02",
+        "S8-B1-m0088-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B1-m0087-e-01",
+          "imagem": "m0087",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de menor idade, filha de António Nunes e Maria Antunes (conferir); maio de 1700.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte de maio de 1700 aparentemente; filiação António Nunes e Maria Antunes provisoriamente. Nome da criança e idade não seguros; sepultura."
+        },
+        {
+          "id": "S8-B1-m0087-e-02",
+          "imagem": "m0087",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um mês; junho de 1700. Filiação manchada, por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e três de junho de 1700 aparentemente; idade um mês. Filiação sob tinta; nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0087-e-03",
+          "imagem": "m0087",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança batizada em casa em necessidade e logo falecida; junho de 1700. Filha de Sebastião e Leonor Gonçalves (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e oito de junho de 1700 aparentemente; batismo em casa por necessidade e logo falecimento. Sebastião e Leonor Gonçalves provisoriamente; nome não seguro."
+        },
+        {
+          "id": "S8-B1-m0087-e-04",
+          "imagem": "m0087",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Afonso Gonçalves (conferir); julho de 1700. Sem testamento; mulher Maria Gonçalves (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Seis de julho de 1700 aparentemente; Afonso Gonçalves e mulher Maria Gonçalves provisoriamente. Sem testamento, sacramentos e sepultura. Tinta sobre abertura e nomes impede confirmação integral."
+        },
+        {
+          "id": "S8-B1-m0087-d-01",
+          "imagem": "m0087",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança batizada em casa pelo pai e falecida logo após o nascimento; no mesmo dia do assento anterior. Filha de Manuel Fernandes (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Remissão ao mesmo dia; batismo em casa pelo pai e logo falecimento. Manuel Fernandes provisoriamente; nome e filiação completa não seguros."
+        },
+        {
+          "id": "S8-B1-m0087-d-02",
+          "imagem": "m0087",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Guiomar, apelido por confirmar; julho de 1700. Sem testamento; filho Domingos (conferir).",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e dois de julho de 1700 aparentemente; Guiomar com apelido sob tinta. Sem testamento, marido Domingos provisoriamente. Relação difere de filho na leitura anterior; não fixada."
+        },
+        {
+          "id": "S8-B1-m0087-d-03",
+          "imagem": "m0087",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um ano, filha de Domingos (apelido por confirmar); agosto de 1700.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Nove de agosto de 1700 aparentemente; idade um ano, pai Domingos com apelido sob tinta. Nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0087-d-04",
+          "imagem": "m0087",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Maria Lopes, mulher de Domingos Pires (conferir); agosto de 1700. Sem testamento.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezoito de agosto de 1700 aparentemente; Maria Lopes mulher de Domingos Pires provisoriamente. Sem testamento, sacramentos e sepultura; nomes sob tinta."
+        },
+        {
+          "id": "S8-B1-m0087-d-05",
+          "imagem": "m0087",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de dois anos; setembro de 1700. Filiação por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e cinco de setembro de 1700 aparentemente; idade dois anos, filiação sob tinta. Nome não seguro."
+        },
+        {
+          "id": "S8-B1-m0088-e-01",
+          "imagem": "m0088",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de dez meses; agosto de 1700. Filiação por confirmar; anotação marginal sobre obrigação.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e dois de agosto de 1700 aparentemente; dez meses e anotação marginal sobre encargo. Filiação e nome cobertos."
+        },
+        {
+          "id": "S8-B1-m0088-e-02",
+          "imagem": "m0088",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Isabel Vicente, mulher de Baltasar (apelido por confirmar); setembro de 1700. Sem testamento.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quinze de setembro de 1700 aparentemente; Isabel Vicente mulher de Baltasar com apelido sob tinta. Sem testamento, sacramentos e sepultura."
+        },
+        {
+          "id": "S8-B1-m0088-e-03",
+          "imagem": "m0088",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Catarina Antunes, mulher de Francisco Luís (conferir); setembro de 1700. Sem testamento; referência aos filhos e móveis de partilha.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezasseis de setembro de 1700 aparentemente; Catarina Antunes mulher de Francisco Luís provisoriamente. Sacramentos, ausência de viático e cláusulas sobre partilha; conferir texto integral antes de resolver parentes."
+        },
+        {
+          "id": "S8-B1-m0088-e-04",
+          "imagem": "m0088",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de sete meses, batizada em casa por necessidade; setembro de 1700. Filiação manchada, por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dez dias do mês aparentemente setembro de 1700; sete meses, batismo em casa por necessidade. Filiação sob manchas; sem nome seguro."
+        },
+        {
+          "id": "S8-B1-m0088-d-01",
+          "imagem": "m0088",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um ano e meio, filha de Francisco Gonçalves e Maria Nunes (conferir); setembro de 1700.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Nove de setembro de 1700 aparentemente; um ano e meio, Francisco Gonçalves e Maria Nunes provisoriamente. Nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0088-d-02",
+          "imagem": "m0088",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "António, apelido por confirmar; setembro de 1700. Sem testamento; mulher e sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quinze de setembro de 1700 aparentemente; António Lourenço pobre, provisoriamente. Sem testamento; mulher com encargo de missas, sacramentos e sepultura. Nome completo por conferir."
+        },
+        {
+          "id": "S8-B1-m0088-d-03",
+          "imagem": "m0088",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de nove anos, filha de Maria Pires (conferir); setembro de 1700.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezassete de setembro de 1700 aparentemente; nove anos e pai Martins Pires provisoriamente. Diverge de Maria Pires na leitura anterior; nome e filiação não fixados."
+        },
+        {
+          "id": "S8-B1-m0088-d-04",
+          "imagem": "m0088",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de quatro anos, filha de Francisco Antunes (conferir); setembro de 1700.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e sete de setembro de 1700 aparentemente; quatro anos, pai Francisco Antunes provisoriamente. Nome não seguro."
+        },
+        {
+          "id": "S8-B1-m0088-d-05",
+          "imagem": "m0088",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de um ano e meio; novembro de 1700. Filiação fortemente manchada.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quinze de novembro de 1700 aparentemente; um ano e meio. Filiação fortemente manchada; nome não fixado."
+        }
+      ],
+      "observacoes": "Óbitos de 1700 (m0087 esquerda, 1 a m0088 direita, 5; 18 assentos). Promovidos 3: Afonso Gonçalves (08/07/1700); Guiomar, solteira (28/07); Maria Vicenta, mulher de Baltasar Pires (01/09), que estava como Isabel Vicente. Ficam pendentes Maria Pereira? (18/08, apelido sob tinta), Catarina Antunes (dia sob tinta) e António L…? (14/09, apelido incerto). Os 12 óbitos de crianças sem nome próprio ficam pendentes com esse motivo. Seguem-se os óbitos a partir de m0089 esquerda, 1."
     }
   ]
 }
