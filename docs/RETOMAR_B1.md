@@ -1,10 +1,10 @@
 # B1: revisão dirigida por ano, em curso
 
-Atualizado em 08/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
+Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B1` (1692–1705), 132 imagens de microfilme com duas páginas cada (`esquerda`/`direita`). Transcrição `fontes/S8/transcricoes/B1-1692-1705.json`; IDs `S8-B1-mNNNN-e|d-NN`. Imagens em `fontes/S8/RegistosDeNascimentos/PT-TT-PRQ-PSBG34-001-B1/`, padrão `PT-ADLSB-PRQ-PSBG34-001-B1_m0004.jpg`.
 
 ## Estado
 
-O B1 tem 965 entradas: **255 confirmadas e 710 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **258 confirmadas e 707 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos de 1699, a partir de m0085 esquerda, 1.** Os óbitos de 1692–1698 (m0064 direita, 1 a m0084 direita, 4) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos concluídos (1692–1705). Retomar nos óbitos de 1700, a partir de m0087 esquerda, 1.** Os óbitos de 1692–1699 (m0064 direita, 1 a m0086 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -435,6 +435,7 @@ Regras próprias dos óbitos:
 | 1697 (3.º lote) | m0079 e – m0081 e | 22 | 7 | 1 | 1 | 12/10 |
 | 1698 (1.º lote) | m0081 e – m0082 d | 17 | 0 | 1 | 0 | 3/14 |
 | 1698 (2.º lote) | m0083 e – m0084 d | 17 | 5 | 3 | 2 | 8/9 |
+| 1699 | m0085 e – m0086 d | 20 | 4 | 1 | 1 | 6/14 |
 
 ### 1692–1693
 
@@ -643,3 +644,23 @@ Segundo lote de 1698, de m0083 esquerda, 1 a m0084 direita, 4 (17 assentos), at�
 - **Correções de leitura dos pendentes:** m0083 e-04 é filha de Francisco Manca e Maria Martins; m0083 d-03 traz a filiação na margem («de D[omingo]s M[art]i[n]z») e é de 03/09, não de fevereiro; m0084 e-04 é filha de Francisco Nabais, e não de Baltasar; m0084 d-01 é filha de Marcos? D[ia]z? e Catarina Rodrigues; m0084 d-03 é filha de Manuel Jorge, e não de Maria Pires.
 
 Validação do lote: gerador e `--check` coerentes; 19 testes OK; design sem violações; `git diff --check` limpo. Verificação Node própria dos óbitos: base intacta, 9919 pessoas S8 iguais por fonte, 5 de assentos corrigidos ou despromovidos, +5 −2 assentos, 8 amostras, reciprocidade e carregamento duplo OK.
+
+### 1699 (m0085–m0086)
+
+Óbitos de 1699 e do começo de 1700, de m0085 esquerda, 1 a m0086 direita, 5 (20 assentos), revistos em 16/12/2026. A m0085 direita e sobretudo a m0086 direita (folhas 83 e 84) têm muita tinta transpassada. Dos 3 confirmados antes da revisão, 1 manteve-se, 1 foi corrigido e 1 despromovido; foram promovidos 4.
+
+- **Promovidos:**
+  - m0085 e-05: Ana, 16/04/1699, filha de Bento da Rosa? e Maria Gomes, de nove anos.
+  - m0085 d-03: Maria, solteira, 15/07/1699, filha de Domingos Lopes. A leitura anterior tomou «solteira» por um apelido («Soleira»).
+  - m0085 d-04: Manuel Fernandes, 01/09/1699 («Ao prim.o dia»), marido de Ana Gonçalves. A leitura anterior acrescentava «Toscano».
+  - m0086 d-01: Maria, solteira, 07/11/1699, filha de Isabel Luís?, viúva, já defunta, enterrada na capela da Misericórdia.
+- **Reconfirmado:** m0086 e-04 (Ana, solteira, filha de Pedro Martins, 29/09/1699).
+- **Corrigido:** m0085 e-04: Maria Lourença, e não Maria Lourenço, 11/03/1699, mulher de António Lourenço.
+- **Despromovido:** m0086 e-01: estava publicada como Isabel Pires, 03/09/1699. O nome próprio está sob tinta transpassada e parece «Beatriz?», não Isabel.
+- **Pendentes com motivo concreto:**
+  - Crianças sem nome próprio (m0085 e-01, e-02, e-03, d-01, d-02, d-05, m0086 e-02, e-03, d-05).
+  - m0086 e-05: homem falecido no hospital do Souto a 10/10/1699, «Luis moço solteiro», natural de um lugar do bispado de Viseu?; um traço de tinta antes de «Luis» pode cobrir o nome próprio.
+  - m0086 d-02 (18/11/1699, filho de João da Silva e Maria Gaspar, do arcebispado de Braga), d-03 (janeiro de 1700) e d-04 (fevereiro? de 1700, «Bernarda? de Carvalho»): nomes, dia ou mês sob tinta transpassada.
+- **Correções de leitura dos pendentes:** m0085 e-01 é de 13/02 (não janeiro), filha de Domingos? Casado; e-02 é de 03/03, com doze dias de idade; d-01 é de 14/05 (não junho), filha de … Ferreira (não Frade); d-02 é filha de João Rodrigues e Maria Vaz; m0086 e-02 tem ano e meio e é filha de Manuel Francisco (não Manuel Gomes); d-02 é de novembro, não de dezembro.
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 6 confirmados conferidos (uma pessoa por óbito, sem núcleos), 14 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
