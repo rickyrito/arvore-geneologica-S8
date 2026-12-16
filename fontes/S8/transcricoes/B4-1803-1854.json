@@ -3806,32 +3806,32 @@
     {
       "imagem": "m0354",
       "lado": "esquerda",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 358. Fim de m0353-d-02, santos óleos de 08/09/1845 e batismo de 18/09/1845."
     },
     {
       "imagem": "m0354",
       "lado": "direita",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 359, com selo de 10 réis. Batismos de 30/09 e 02/10/1845."
     },
     {
       "imagem": "m0355",
       "lado": "esquerda",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 359. Batismos de 02/10, 12/10 e 19/10/1845 (este acaba na m0355 direita)."
     },
     {
       "imagem": "m0355",
       "lado": "direita",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 360, com selo de 10 réis. Fim de m0355-e-03 e batismos de 03/11 (dois) e 29/11/1845 (este acaba na m0356 esquerda), com riscos pontilhados que parecem decalque."
     },
     {
       "imagem": "m0356",
       "lado": "esquerda",
-      "nota": "2 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Verso da folha 360. Fim de m0355-d-03 e dois termos de santos óleos do mesmo dia (29/11/1845)."
     },
     {
       "imagem": "m0356",
       "lado": "direita",
-      "nota": "3 novas entradas inventariadas; continuações anteriores não duplicadas."
+      "nota": "Folha 361, com selo de 10 réis. Batismos de 03/12 e 29/12/1845 e outro do mesmo dia, que acaba na m0357 esquerda."
     },
     {
       "imagem": "m0357",
@@ -38323,13 +38323,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José; Santos Óleos no mesmo dia acima declarado, remetendo a 03/09/1845; fecho parece oito de setembro de 1845. Bernardo Garcia Pereira e Maria Correia; batizado antes em casa por necessidade pelo pároco.",
-      "duvidas": [
-        "Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo."
-      ],
-      "leitura_anterior": "José; aplicação dos santos óleos 03/09/1845; Bernardo Garcia Pereira e Maria Correia. Batizado em casa pelo pároco por necessidade, sem dia próprio; reconferir.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Bernardo Garcia Pereira",
+      "mae": "Maria Correia",
+      "data_santos_oleos": "08/09/1845",
+      "data_por_remissao": "S8-B4-m0353-d-02",
+      "excerto": "«No mesmo dia assima declarado puz os Santos oleos a José, que tinha sido baptizado por mim em caso de necessidade, filho Legitimo de Bernardo Garcia Pereira, e Maria Correia de parto Simples, e primeiro Matrimonio entre ambos. Nepto Paterno de Manoel Pereira, e Thereza Garcia, e Materno de Antonio Correia e Anna Affonso natural d[…] e para Constar fiz este Termo que assigno Souto oito de Setembro de mil oito centos quarenta e cinco», com a assinatura do vigário; margem «J.e f.o de B.do P.ra e M.a Correia / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente porque a remissão e o fecho pareciam divergir. O «mesmo dia» remete para S8-B4-m0353-d-02, agora fixado em 08/09/1845, e o fecho diz «Souto oito de Setembro»; segue-se a regra dos santos óleos. É o único termo do casal. Há outro Bernardo Garcia Pereira, casado com Luísa Luís (m0350-e-03, m0356-d-03), filho de José Garcia e Maria Pereira; coincidência anotada, sem fusão. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0354-e-02",
@@ -38337,13 +38344,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José; batismo 18/09/1845; Manuel Martins Gaião/João [?], antes Gaio, e Catarina Armeneia/Armenia [?]; segundo matrimónio por parte dele.",
-      "duvidas": [
-        "Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido."
-      ],
-      "leitura_anterior": "José; batismo 18/09/1845; Manuel Martins Gaio [?] e Catarina Amineira [?], segundo matrimónio por parte dele. Reconferir nomes; margem morto.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Martins Gaião",
+      "mae": "Catarina Arménia",
+      "data_batismo": "18/09/1845",
+      "excerto": "«No dia deroito [dezoito] de Setembro de mil oito centos quarenta e cinco baptizei Solemnemente a José filho Legitimo de Manoel Martins Gaião, e [C a tinta carregada]atharina Armenia de parto Simples, e Segundo Matrimonio ex parte Viri; Nepto Paterno de João Martins Gaião, e Anna Garcia, e Materno de José Armenio natural da Italia e de Lu[…] Armenia natural de Figueiro das Vinhas Bispado de Vi[z]eu. Forão Padrinhos Luis Carrilho e sua filha Maria, e para Constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «J.e f.o de M.el Gaião e Catharina Armenia / morto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente pelos complementos dos pais. O corpo dá «Manoel Martins Gaião» e «Catharina Armenia»; o C está carregado sobre um primeiro traço, mas o nome lê-se sem dúvida e a margem confirma-o. É a forma do casal desde o casamento S8-C00001-m0037-e-01 (1830) e de m0253-e-02 a m0336-d-01, Manuel Martins Gaião × Catarina Arménia; m0302-e-01 tem os mesmos avós (João Martins Gaião × Ana Garcia; José Arménio, de Itália, × Luísa, de Figueiró das Vinhas). A nota «morto» da margem não tem data; não se infere óbito. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0354-d-01",
@@ -38352,8 +38365,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Luísa, filha de Baltasar Robalo e Isabel Pereira, 30/09/1845.",
       "duvidas": [],
-      "leitura_anterior": "Luísa; batismo 30/09/1845; Baltasar Robalo e Isabel Pereira. Reconferir.",
       "crianca": {
         "nome": "Luísa",
         "sexo": "F"
@@ -38361,9 +38374,9 @@
       "pai": "Baltasar Robalo",
       "mae": "Isabel Pereira",
       "data_batismo": "30/09/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Baltasar Robalo; mãe Isabel Pereira; batismo 30/09/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura trinta de setembro; filiação no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura trinta de setembro; filiação no corpo."
+      "excerto": "«No dia trinta de Setembro de mil oito centos quarenta e cinco, baptizei Solemnemente a Luira filha Legitima de Balthezar Roballo e Izabel Pereira [+ nascida, na entrelinha] de parto simples, e primeiro Matrimonio entre [+ ambos]; Nepta Paterna de Paulo Roballo e Maria de Mattos, e Materna de Luis Pereira, e Lu[…] Carvalha. Forão Padrinhos João Narciso Nunes, e Maria Pereira todos naturaes desta freguezia, e para constar fiz este Termo, que assigno. Souto dia mez Era ut Supra», com a assinatura do vigário; margem «Luira f.a de Balthezar Roballo e Izabel P.ra / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Reconfirmada. «Luira» é Luísa, com o z deste punho. É a forma do casamento S8-C00001-m0060-e-01 (1841) e de m0320-d-01, Baltasar Robalo × Isabel Pereira, com os mesmos avós. As entrelinhas só acrescentam «nascida» e «ambos». Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Luísa, filha de Baltasar Robalo e Isabel Pereira, 30/09/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0354-d-02",
@@ -38372,18 +38385,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Gregório, filho de Joaquim Fernandes Ruco e Eufémia Fernandes Monteira, 02/10/1845.",
       "duvidas": [],
-      "leitura_anterior": "Gregório; batismo 02/10/1845; Joaquim Fernandes Ruco e Eufémia Fernandes António. Reconferir.",
       "crianca": {
         "nome": "Gregório",
         "sexo": "M"
       },
-      "pai": "Joaquim Fernandes Ruco",
+      "pai": "Joaquim Fernandes Ruço",
       "mae": "Eufémia Fernandes Monteira",
       "data_batismo": "02/10/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Gregório; pai Joaquim Fernandes Ruco; mãe Eufémia Fernandes Monteira; batismo 02/10/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dois de outubro; nome materno corrigido de António, riscado, para Monteira entrelinhado. Grafia paterna Ruco conservada; sem completar pelos avós.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dois de outubro; nome materno corrigido de António, riscado, para Monteira entrelinhado. Grafia paterna Ruco conservada; sem completar pelos avós."
+      "excerto": "«No dia dois de outubro de mil oito centos quarenta, e cinco, baptizei Solemnemente a Gregorio filho Legitimo de Joaquim Fernandes Ruço [+ nascido, na entrelinha] e Eufemia Fernandes Monteira de parto Simples, e primeiro Matrimonio entre ambos; Nepto Paterno de Manoel Fernandes Ruço e Thereza Carvalha e Materno de Joaquim Fernandes Monteiro, e Roza Lourença. Forão seus Padrinhos seus Thios João Antonio Monteiro actual Parocho da freguezia e Maria Fernandes Monteira, e para constar fiz este Termo que assigno. Souto dia mez Era ut Supra», com a assinatura do vigário; margem «Gregorio f.o de Joaquim Fr.z Ruço e Eufemia Fr.z / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Corrigida a grafia do pai (estava «Joaquim Fernandes Ruco»): o corpo e a margem dão «Ruço». É a forma de m0291-e-01 (1838), Joaquim Fernandes Ruço × Eufémia Fernandes Monteira, com os mesmos avós. Não há nome riscado na mãe: lê-se limpo «Eufemia Fernandes Monteira». Os padrinhos são o vigário e a irmã, «seus Thios»; anotado, sem relações criadas. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Gregório, filho de Joaquim Fernandes Ruco e Eufémia Fernandes Monteira, 02/10/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-e-01",
@@ -38392,8 +38405,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de João Antunes e Luísa Vaz, 02/10/1845.",
       "duvidas": [],
-      "leitura_anterior": "Maria; batismo 02/10/1845; João Antunes e Luísa Vaz. Reconferir.",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
@@ -38401,9 +38414,9 @@
       "pai": "João Antunes",
       "mae": "Luísa Vaz",
       "data_batismo": "02/10/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai João Antunes; mãe Luísa Vaz; batismo 02/10/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dois de outubro; filiação no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dois de outubro; filiação no corpo."
+      "excerto": "«No dia dois de outubro de mil oito centos quarenta e cinco baptizei Solemnemente a Maria filha Legitima de João Antunes e Luira Vas de parto simples e primeiro Matrimonio nascida entre ambos; Nepta Materna de Sebastião Vas, e Luira Lourença. Forão seus Padrinhos José Vas e sua mulher Maria Antunes todos desta freguezia e para constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «M.a f.a de João Ant.es e Luira Vas / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Reconfirmada. O termo só dá os avós maternos, como m0333-d-03 (1843), do mesmo casal João Antunes × Luísa Vaz. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de João Antunes e Luísa Vaz, 02/10/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-e-02",
@@ -38412,18 +38425,18 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria do Patrocínio, filha de Joaquim Gonçalves Antão e Lúcia Gonçalves, 12/10/1845.",
       "duvidas": [],
-      "leitura_anterior": "Maria do Patrocínio; batismo 12/10/1845; Joaquim Gonçalves Antão e Lúcia Gonçalves, segundo matrimónio por parte dele. Nome emendado, reconferir.",
       "crianca": {
         "nome": "Maria do Patrocínio",
         "sexo": "F"
       },
       "pai": "Joaquim Gonçalves Antão",
-      "mae": "Lúcia Gonçalves",
+      "mae": "Luzia Gonçalves",
       "data_batismo": "12/10/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria do Patrocínio; pai Joaquim Gonçalves Antão; mãe Lúcia Gonçalves; batismo 12/10/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura doze de outubro; nome do Patrocínio emendado mas legível no corpo. Segundo matrimónio por parte dele, sem casamento inferido.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura doze de outubro; nome do Patrocínio emendado mas legível no corpo. Segundo matrimónio por parte dele, sem casamento inferido."
+      "excerto": "«No dia dore [doze] de outubro de mil oito centos quarenta e cinco, baptizei Solemnemente a Maria do [Patro, a tinta carregada]cinio filha Legitima de Joaquim Gonçalves Antão, e Luria Gonçalves nascida de parto Simples e segundo Matrimonio ex parte viri; Nepta Paterna de Manoel Gonçalves Antão e Izabel Lopes e Materna de Paulo Gonçalves e Maria Nunes todos desta freguezia. Forão Padrinhos Leonardo Gonçalves, e sua Mulher Quiteria Martins e para constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «M.a f.a de Joaq.m G.lz e Lu[…] G.lz». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Corrigida a mãe (estava «Lúcia Gonçalves»): o corpo dá «Luria», com o ponto sobre a quarta letra, enquanto «Luira» (Luísa) o tem sobre a terceira (m0355-e-01); com o z deste punho é Luzia, e fica a grafia. O casamento S8-C00001-m0069-e-01 (1843) dá a segunda mulher de Joaquim Gonçalves Antão como Luísa Nunes de Marcos, filha de Paulo Nunes de Marcos e Maria Gonçalves; aqui é Luzia Gonçalves, filha de Paulo Gonçalves e Maria Nunes. Vale o corpo; coincidência anotada, sem fusão. No nome da criança, «Patro» está repassado a tinta carregada, mas «cinio» segue no traço normal, sem espaço para outra palavra; as letras só admitem Patrocínio. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria do Patrocínio, filha de Joaquim Gonçalves Antão e Lúcia Gonçalves, 12/10/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-e-03",
@@ -38432,18 +38445,18 @@
       "ordem": 3,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como João, filho de José Fernandes Ruco e Maria Nunes do Gabriel, 19/10/1845.",
       "duvidas": [],
-      "leitura_anterior": "João; batismo 19/10/1845; José Fernandes Ruco e Maria Nunes do Gabriel. Continua à direita, reconferir.",
       "crianca": {
         "nome": "João",
         "sexo": "M"
       },
-      "pai": "José Fernandes Ruco",
-      "mae": "Maria Nunes do Gabriel",
+      "pai": "José Fernandes Ruço",
+      "mae": "Maria Nunes",
       "data_batismo": "19/10/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: João; pai José Fernandes Ruco; mãe Maria Nunes do Gabriel; batismo 19/10/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dezanove de outubro; grafia paterna Ruco conservada. Continuação e assinatura consultadas na direita.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dezanove de outubro; grafia paterna Ruco conservada. Continuação e assinatura consultadas na direita."
+      "excerto": "«No dia derasove [dezanove] do mez de outubro de mil outo centos quarenta e cinco, baptizei Solemnemente a João filho legitimo de José Fernandes Ruço, e Maria Nunes do Gabriel nascido de parto Simples, e primeiro Matrimonio entre ambos; Nepto Paterno de Modesto Fernandes Ruço, e Maria Carvalha e Materno de Manoel Nunes do Gabriel [e] Anna Martins. Forão Padrinhos [m0355 direita:] Manoel Gonçalves Ambrozio e sua Mulher Maria de Mattos todos desta freguezia, e para constar fiz este Termo que assigno. Souto dia mez Era ut Supra», com a assinatura do vigário; margem «João f.o de J.e Fr.z Ruço e M.a Nunes / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Corrigidos o pai (estava «José Fernandes Ruco») e a mãe (estava «Maria Nunes do Gabriel», a forma do corpo): fica a do casamento S8-C00001-m0030-e-01 (1829) e de m0244-d-03 em diante, José Fernandes Ruço × Maria Nunes, com os quatro avós iguais (Modesto Fernandes Ruço × Maria Carvalha; Manuel Nunes do Gabriel × Ana Martins). Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: João, filho de José Fernandes Ruco e Maria Nunes do Gabriel, 19/10/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-d-01",
@@ -38452,8 +38465,8 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Ana, filha de Domingos Martins Ferrador e Isabel Gonçalves, 03/11/1845.",
       "duvidas": [],
-      "leitura_anterior": "Ana; batismo 03/11/1845; Domingos Martins Ferrador e Isabel Gonçalves. Reconferir.",
       "crianca": {
         "nome": "Ana",
         "sexo": "F"
@@ -38461,9 +38474,9 @@
       "pai": "Domingos Martins Ferrador",
       "mae": "Isabel Gonçalves",
       "data_batismo": "03/11/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Domingos Martins Ferrador; mãe Isabel Gonçalves; batismo 03/11/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura três de novembro; filiação no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura três de novembro; filiação no corpo."
+      "excerto": "«No dia trer [tres] de Novembro de mil oito centos quarenta e cinco baptizei Solemnemente a Anna filha … Domingos Martins Ferrador, e Izabel Gonçalves … de parto simples e primeiro Matrimonio entre ambos; Nepta Paterna de José Martins Ferrador e Maria […], e Materna de José Gonçalves, e Maria Lou[rença] todos desta freguezia. Forão Padrinhos Ma[noel] Nunes do Gabriel, e Angella Gonçalves e para constar fiz este Termo, que assigno dia mez Era ut Supra», com a assinatura do vigário; margem «Anna f.a de D.os M[artin]z e Izabel Gonçalves». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Reconfirmada; vale o corpo. O casal Domingos Martins Ferrador × Isabel Gonçalves Gaiona (casamento S8-C00001-m0032-e-01, 1830; m0251-d-02 a m0328-d-01) tem outros avós (José Martins Ferrador × Isabel Nabais; Manuel Gonçalves × Maria Lourença); aqui são José Martins Ferrador × Maria […] e José Gonçalves × Maria Lourença. Coincidência anotada, sem fusão. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Ana, filha de Domingos Martins Ferrador e Isabel Gonçalves, 03/11/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-d-02",
@@ -38472,19 +38485,19 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Leonor, filha de Luís Nunes e Lúcia Antunes, 03/11/1845.",
       "duvidas": [],
-      "leitura_anterior": "Leonor; batismo no mesmo dia 03/11/1845; Luís Nunes e Lúcia Antunes. Reconferir.",
       "crianca": {
         "nome": "Leonor",
         "sexo": "F"
       },
       "pai": "Luís Nunes",
-      "mae": "Lúcia Antunes",
+      "mae": "Luísa Antunes",
       "data_batismo": "03/11/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Leonor; pai Luís Nunes; mãe Lúcia Antunes; batismo 03/11/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. No mesmo dia acima declarado; mãe Lúcia, não Luísa, no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. No mesmo dia acima declarado; mãe Lúcia, não Luísa, no corpo.",
-      "data_por_remissao": "S8-B4-m0355-d-01"
+      "data_por_remissao": "S8-B4-m0355-d-01",
+      "excerto": "«No mesmo dia assima declarado baptizei Solemnemente a L[e]anor filha Legitima de Luis Nunes, e Luira Antunes, nascida de parto simples e primeiro Matrimonio entre ambos; Nepta Paterna de Adrião Nunes, e Maria da Mãe[?], e Materna de José Antunes, e Quiteria Garcia. Forão Padrinhos Manoel Martins André e sua Mulher Maria Antunes todos desta freguezia e para constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «Lianor f.a de Luis N.es e Lu[…] Antunes / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Corrigida a mãe (estava «Lúcia Antunes»): o corpo dá «Luira», com o ponto sobre a terceira letra; é Luísa. É a forma do casamento S8-C00001-m0035-e-01 (1830) e de m0254-e-01 a m0324-d-02, Luís Nunes × Luísa Antunes, com os mesmos avós (a avó paterna ora Maria Martins, ora «Maria da Mãe», como em m0300-d-01). «No mesmo dia» remete para S8-B4-m0355-d-01. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Leonor, filha de Luís Nunes e Lúcia Antunes, 03/11/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0355-d-03",
@@ -38492,13 +38505,19 @@
       "lado": "direita",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "José; abertura favorece 29/11/1845, corrigindo setembro da primeira leitura; José Carrilho Duquinteiro/Duqueiro [?] e Felomina Nunes do Gabriel. Continuação consultada em m0356 esquerda.",
-      "duvidas": [
-        "Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo."
-      ],
-      "leitura_anterior": "José; batismo 29/09/1845; José Carrilho [complemento e mãe na continuação]. Continua na imagem seguinte; não completar pela sequência. Continuação m0356 esquerda: José Carrilho Duqueiro [?] e Felomina Nunes do Gabriel; reconferir complemento do pai.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Carrilho Quinteiro",
+      "mae": "Felismina Nunes do Gabriel",
+      "data_batismo": "29/11/1845",
+      "excerto": "«No dia vinte e nove de Novembro de mil oito centos quarenta e cinco … baptizei Solemnemente a José nascido de parto simples e primeiro Matrimonio entre ambos, filho Legitimo de José Carrilho Quinteiro e Felismina [m0356 esquerda:] Felismina Nunes do Gabriel; Nepto Paterno de Manoel Carrilho Quinteiro, e Luira de Antão, e Materno de Paulo Nunes do Gabriel, e Luira d[e …]. Forão Padrinhos José Narciso Nunes, e sua mulher Maria Pereira todos são naturaes desta freguezia e para constar fiz este assento que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «J.e f.o de J.e Carr.o e Felismina N.es / Simplez / morto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente pelo apelido do pai. O corpo dá sem dúvida «José Carrilho Quinteiro»; «Felismina» repete-se em reclamo no topo da página seguinte. É o casal do casamento S8-C00001-m0069-e-02 (1843), José Carrilho Quinteiro × Felismina Nunes do Gabriel, que não nomeia a mãe do noivo; fica a forma do corpo, que é a mesma. O dia é «vinte e nove»: o traço longo sobre «vinte» é a barra do t, como noutros termos deste punho, e os riscos diagonais pontilhados sobre «e nove» e «cinco annos» parecem decalque; deixam ler «…ove», que só admite nove. A nota «morto» da margem não tem data; não se infere óbito. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0356-e-01",
@@ -38506,13 +38525,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "João; Santos Óleos no mesmo dia acima declarado, favorecendo 29/11/1845; Domingos Marco e Maria Soares. Batizado oito dias antes pelo pároco em perigo de vida.",
-      "duvidas": [
-        "Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo."
-      ],
-      "leitura_anterior": "João; santos óleos no mesmo dia acima declarado, aparentemente 29/09/1845; Domingos Marco e Maria Soares. Batizado em casa oito dias antes pelo pároco por perigo de vida; reconferir datas e filiação.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "Domingos Manso",
+      "mae": "Maria Soares",
+      "data_santos_oleos": "29/11/1845",
+      "data_por_remissao": "S8-B4-m0355-d-03",
+      "excerto": "«No mesmo dia assima declarado puz os Santos oleos a João que tinha sido baptizado averia dez dias por mim por estar em prigo de vida filho legitimo de Domingos Manço e Maria Soares nascido de parto simples, e primeiro Matrimonio entre ambos; Nepto Paterno de Manoel Manço, e Maria Fernandes, e Materno de Manoel Soares e Quiteria do Ballão, e para constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «João f.o de D.os Manço e M.a Soares / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente por o batismo doméstico só ter data relativa («averia dez dias»); segue-se a regra dos santos óleos, com a data dos óleos, sem calcular o dia do batismo. «No mesmo dia» remete para S8-B4-m0355-d-03 (29/11/1845). É a forma do casal desde m0291-e-02 (1838), Domingos Manso × Maria Soares; m0323-d-03 e m0337-d-03 têm os mesmos avós. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0356-e-02",
@@ -38520,13 +38546,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Maria; Santos Óleos no mesmo dia ut supra; António Vaz Lavrador e Maria Gonçalves. Batizada antes pelo pároco em perigo de vida; fecho muito emendado.",
-      "duvidas": [
-        "Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência."
-      ],
-      "leitura_anterior": "Maria; santos óleos no mesmo dia acima declarado; António Vaz Lavrador e Maria Gonçalves. Batizada pelo pároco em perigo de vida; fecho com data emendada, reconferir sem assumir dia de batismo.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "António Vaz Lavrador",
+      "mae": "Maria Gonçalves",
+      "data_santos_oleos": "29/11/1845",
+      "data_por_remissao": "S8-B4-m0356-e-01",
+      "excerto": "«No mesmo dia ut Supra puz os Santos oleos a Maria, que tinha sido baptizada por mim em prigo de vida filha Legitima de Antonio Vas Lavrador, e Maria Gonçalves Gaião nascida de parto simples, e primeiro Matrimonio entre ambos; Nepta Paterna de Domingos Vas Lavrador, e Maria Nunes de Marcos e Materna de João Gonçalves Gaião e de Maria Vas todos desta freguezia e para constar fiz este Termo que assigno Souto [dia … Era] ut Supra [a tinta carregada]», com a assinatura do vigário; margem «M.a f.a de Ant.o Vas e M.a G[onçalve]z / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente pelo fecho emendado. O fecho é a fórmula «Souto dia … Era ut Supra», repassada a tinta carregada, sem outra data; segue-se a regra dos santos óleos, com a data por remissão a S8-B4-m0356-e-01 (29/11/1845). É a forma do casamento S8-C00001-m0037-e-03 (1831), António Vaz Lavrador × Maria Gonçalves, com os quatro avós iguais. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0356-d-01",
@@ -38535,18 +38568,18 @@
       "ordem": 1,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Lúcia, filha de José Robalo e Maria Antunes, 03/12/1845.",
       "duvidas": [],
-      "leitura_anterior": "Lúcia; batismo 03/12/1845; José Robalo e Maria Antunes. Reconferir.",
       "crianca": {
-        "nome": "Lúcia",
+        "nome": "Luísa",
         "sexo": "F"
       },
       "pai": "José Robalo",
-      "mae": "Maria Antunes",
+      "mae": "Maria Antunes Martins",
       "data_batismo": "03/12/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Lúcia; pai José Robalo; mãe Maria Antunes; batismo 03/12/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura três de dezembro; nome da criança Lucia no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura três de dezembro; nome da criança Lucia no corpo."
+      "excerto": "«No dia trer [tres] de Dezembro de mil oito centos quarenta e cinco baptizei Solemnemente a Luira nascida de parto simples, e primeiro Matrimonio entre ambos, filha Legitima de José Robalo e de Maria Antunes; Nepta Paterna de José Robalo, e Sebastiana V[a]z Robala, e Materna de Gabriel Antunes e Doming[a]s Martins. Forão Padrinhos José Antunes e Margarida Antunes Solteiros, e para constar fiz este Termo, que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem «Luira f.a de J.e Robalo e M.a Antunes / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Corrigidos o nome da criança (estava «Lúcia») e a forma da mãe (estava «Maria Antunes»). O corpo dá «Luira», com o ponto sobre a terceira letra, e a margem também: Luísa. Fica a forma do casamento S8-C00001-m0050-e-01 (1839) e de m0301-d-01, José Robalo × Maria Antunes Martins, com os quatro avós compatíveis; o «Vz» da avó paterna, a tinta mais carregada, é o Vaz do casamento. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Lúcia, filha de José Robalo e Maria Antunes, 03/12/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0356-d-02",
@@ -38555,8 +38588,8 @@
       "ordem": 2,
       "tipo": "batismo",
       "estado": "confirmado",
+      "leitura_anterior": "Publicado até 15/12/2026 como Maria, filha de Bernardo Pereira e Isabel Garcia, 29/12/1845.",
       "duvidas": [],
-      "leitura_anterior": "Maria; batismo 29/12/1845; Bernardo Pereira e Isabel Garcia. Reconferir.",
       "crianca": {
         "nome": "Maria",
         "sexo": "F"
@@ -38564,9 +38597,9 @@
       "pai": "Bernardo Pereira",
       "mae": "Isabel Garcia",
       "data_batismo": "29/12/1845",
-      "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Bernardo Pereira; mãe Isabel Garcia; batismo 29/12/1845.",
-      "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura vinte e nove de dezembro; pais no corpo.",
-      "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura vinte e nove de dezembro; pais no corpo."
+      "excerto": "«No dia vinte e nove de Dezembro de mil oito centos quarenta e cinco. baptizei Solemnemente a Maria que tinha nascido de parto simples e primeiro Matrimonio entre ambos, filha Legitima de Bernardo Pereira, e Izabel Garcia, Nepta Paterna de Bernardo Pereira e Izabel Luis e Materna de Bernardo Garcia e Barbara Marques todos desta freguezia. Forão Padrinhos o Reverendo José Garcia e Leonor Garcia e para constar fiz este Termo que assigno dia mez Era ut Supra», com a assinatura do vigário; margem «M.a f.a de B.do P.ra e Izabel Garcia / Simplez». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Reconfirmada. É a forma do casamento S8-C00001-m0074-e-01 (1844), Bernardo Pereira × Isabel Garcia, com os quatro avós iguais. Avós e padrinhos não criam ligações genealógicas. Publicado até 15/12/2026 como confirmado: Maria, filha de Bernardo Pereira e Isabel Garcia, 29/12/1845.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0356-d-03",
@@ -38574,13 +38607,20 @@
       "lado": "direita",
       "ordem": 3,
       "tipo": "batismo",
-      "estado": "pendente",
-      "leitura_parcial": "Manuel; no mesmo dia 29/12/1845; a redação começa Bernardo Garcia Figueiro e corrige para Manuel, filho de Manuel Garcia Pereira e Maria do Luís. Continuação e fecho consultados em m0357 esquerda.",
-      "duvidas": [
-        "Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido."
-      ],
-      "leitura_anterior": "Manuel; abertura no mesmo dia 29/12/1845; início riscado Bernardo Garcia Figueiro e depois Manuel, filho de Manuel Garcia Pereira e Maria do Luís. Continua m0357 esquerda; emendas por esclarecer.",
-      "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+      "estado": "confirmado",
+      "leitura_anterior": "Pendente até 15/12/2026, com a dúvida: Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido.",
+      "duvidas": [],
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "Manuel Garcia Pereira",
+      "mae": "Maria do Luís",
+      "data_batismo": "29/12/1845",
+      "data_por_remissao": "S8-B4-m0356-d-02",
+      "excerto": "«No mesmo dia assima declarado baptizei Solemnemente a Manoel filho Legitimo de Bernardo Garcia Pereira e M[…, a tinta carregada] digo a Manoel filho Legitimo de Manoel Garcia Pereira, e Maria do Luis [m0357 esquerda:] nascido de parto simples, e primeiro Matrimonio entre ambos; Nepto Paterno de José Garcia, e Maria Pereira, e Materno de José Luis, e sua Mulher Luira Antonia. Forão Padrinhos Bernardo Garcia Pereira e sua Mulher Luira Luis … naturaes desta freguezia e para constar fiz este Termo que assigno Souto dia mez Era ut Supra», com a assinatura do vigário; margem, na m0357 esquerda, «M.el f.o de M.el Garcia P.ra e M.a do Luis / Simplez / morto». Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Punho de João António Monteiro, que a partir do termo de 12/05/1844 (m0340-e-02) assina «O Vigario João Antonio Monteiro» em vez de «O Parocho»: a mesma fórmula «No dia N de M de mil outo centos quarenta e quatro baptizei Solemnemente a N. filho Legitimo de … de parto simples e primeiro Matrimonio entre ambos …», sem dia do nascimento. Faz o z quase como r («Luira» = Luiza). Estava pendente pela filiação emendada. O «digo» recomeça em «a Manoel filho Legitimo de» e substitui toda a filiação: os pais são Manuel Garcia Pereira e Maria do Luís, como na margem. Os padrinhos são Bernardo Garcia Pereira e Luísa Luís, o casal de m0350-e-03, com os mesmos avós; anotado, sem relações criadas. Não há termo anterior do casal; fica a forma do corpo. «No mesmo dia» remete para S8-B4-m0356-d-02. A nota «morto» da margem não tem data; não se infere óbito. Avós e padrinhos não criam ligações genealógicas. Pendente até 15/12/2026, com a dúvida: Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido.",
+      "nota_revisao": "15/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B4-m0357-e-01",
@@ -107764,6 +107804,333 @@
         }
       ],
       "observacoes": "As folhas 355 (verso) a 358 do livro (22/05 a 08/09/1845), do vigário João António Monteiro. 15 assentos. Promovidos 5, corrigidos 6, reconfirmados 2; ficam 2 pendentes."
+    },
+    {
+      "data": "2026-12-15",
+      "imagens": [
+        "m0354",
+        "m0355",
+        "m0356"
+      ],
+      "metodo": "Revisão integral dos batismos de 1845 (m0354–m0356): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos, confirmados e pendentes, sem partir da leitura anterior. Confirmados só com nome, sexo, pais e data legíveis no corpo; remissões «no mesmo dia» só quando o assento de referência está confirmado; numerais, nomes ou apelidos incertos mantidos pendentes com dúvidas específicas. Promovidos 6, corrigidos 5, despromovidos 0, reconfirmados 4, pendentes revistos 0, acrescentados 0.",
+      "assentos_revistos": [
+        "S8-B4-m0354-e-01",
+        "S8-B4-m0354-e-02",
+        "S8-B4-m0354-d-01",
+        "S8-B4-m0354-d-02",
+        "S8-B4-m0355-e-01",
+        "S8-B4-m0355-e-02",
+        "S8-B4-m0355-e-03",
+        "S8-B4-m0355-d-01",
+        "S8-B4-m0355-d-02",
+        "S8-B4-m0355-d-03",
+        "S8-B4-m0356-e-01",
+        "S8-B4-m0356-e-02",
+        "S8-B4-m0356-d-01",
+        "S8-B4-m0356-d-02",
+        "S8-B4-m0356-d-03"
+      ],
+      "assentos_alterados": [
+        "S8-B4-m0354-e-01",
+        "S8-B4-m0354-e-02",
+        "S8-B4-m0354-d-01",
+        "S8-B4-m0354-d-02",
+        "S8-B4-m0355-e-01",
+        "S8-B4-m0355-e-02",
+        "S8-B4-m0355-e-03",
+        "S8-B4-m0355-d-01",
+        "S8-B4-m0355-d-02",
+        "S8-B4-m0355-d-03",
+        "S8-B4-m0356-e-01",
+        "S8-B4-m0356-e-02",
+        "S8-B4-m0356-d-01",
+        "S8-B4-m0356-d-02",
+        "S8-B4-m0356-d-03"
+      ],
+      "novos_confirmados": [
+        "S8-B4-m0354-e-01",
+        "S8-B4-m0354-e-02",
+        "S8-B4-m0355-d-03",
+        "S8-B4-m0356-e-01",
+        "S8-B4-m0356-e-02",
+        "S8-B4-m0356-d-03"
+      ],
+      "corrigidos": [
+        "S8-B4-m0354-d-02",
+        "S8-B4-m0355-e-02",
+        "S8-B4-m0355-e-03",
+        "S8-B4-m0355-d-02",
+        "S8-B4-m0356-d-01"
+      ],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B4-m0354-e-01",
+          "imagem": "m0354",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José; Santos Óleos no mesmo dia acima declarado, remetendo a 03/09/1845; fecho parece oito de setembro de 1845. Bernardo Garcia Pereira e Maria Correia; batizado antes em casa por necessidade pelo pároco.",
+          "duvidas": [
+            "Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo."
+          ],
+          "leitura_anterior": "José; aplicação dos santos óleos 03/09/1845; Bernardo Garcia Pereira e Maria Correia. Batizado em casa pelo pároco por necessidade, sem dia próprio; reconferir.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Sem dia próprio do batismo doméstico; remissão e fecho da cerimónia posterior ainda divergentes, não os usar como data do batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        },
+        {
+          "id": "S8-B4-m0354-e-02",
+          "imagem": "m0354",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José; batismo 18/09/1845; Manuel Martins Gaião/João [?], antes Gaio, e Catarina Armeneia/Armenia [?]; segundo matrimónio por parte dele.",
+          "duvidas": [
+            "Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido."
+          ],
+          "leitura_anterior": "José; batismo 18/09/1845; Manuel Martins Gaio [?] e Catarina Amineira [?], segundo matrimónio por parte dele. Reconferir nomes; margem morto.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Complementos dos nomes de ambos os pais ainda inseguros; não harmonizar com outros termos. Nota morto sem óbito datado inferido. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        },
+        {
+          "id": "S8-B4-m0354-d-01",
+          "imagem": "m0354",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Luísa; batismo 30/09/1845; Baltasar Robalo e Isabel Pereira. Reconferir.",
+          "crianca": {
+            "nome": "Luísa",
+            "sexo": "F"
+          },
+          "pai": "Baltasar Robalo",
+          "mae": "Isabel Pereira",
+          "data_batismo": "30/09/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Luísa; pai Baltasar Robalo; mãe Isabel Pereira; batismo 30/09/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura trinta de setembro; filiação no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura trinta de setembro; filiação no corpo."
+        },
+        {
+          "id": "S8-B4-m0354-d-02",
+          "imagem": "m0354",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Gregório; batismo 02/10/1845; Joaquim Fernandes Ruco e Eufémia Fernandes António. Reconferir.",
+          "crianca": {
+            "nome": "Gregório",
+            "sexo": "M"
+          },
+          "pai": "Joaquim Fernandes Ruco",
+          "mae": "Eufémia Fernandes Monteira",
+          "data_batismo": "02/10/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Gregório; pai Joaquim Fernandes Ruco; mãe Eufémia Fernandes Monteira; batismo 02/10/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dois de outubro; nome materno corrigido de António, riscado, para Monteira entrelinhado. Grafia paterna Ruco conservada; sem completar pelos avós.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dois de outubro; nome materno corrigido de António, riscado, para Monteira entrelinhado. Grafia paterna Ruco conservada; sem completar pelos avós."
+        },
+        {
+          "id": "S8-B4-m0355-e-01",
+          "imagem": "m0355",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Maria; batismo 02/10/1845; João Antunes e Luísa Vaz. Reconferir.",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "João Antunes",
+          "mae": "Luísa Vaz",
+          "data_batismo": "02/10/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai João Antunes; mãe Luísa Vaz; batismo 02/10/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dois de outubro; filiação no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dois de outubro; filiação no corpo."
+        },
+        {
+          "id": "S8-B4-m0355-e-02",
+          "imagem": "m0355",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Maria do Patrocínio; batismo 12/10/1845; Joaquim Gonçalves Antão e Lúcia Gonçalves, segundo matrimónio por parte dele. Nome emendado, reconferir.",
+          "crianca": {
+            "nome": "Maria do Patrocínio",
+            "sexo": "F"
+          },
+          "pai": "Joaquim Gonçalves Antão",
+          "mae": "Lúcia Gonçalves",
+          "data_batismo": "12/10/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria do Patrocínio; pai Joaquim Gonçalves Antão; mãe Lúcia Gonçalves; batismo 12/10/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura doze de outubro; nome do Patrocínio emendado mas legível no corpo. Segundo matrimónio por parte dele, sem casamento inferido.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura doze de outubro; nome do Patrocínio emendado mas legível no corpo. Segundo matrimónio por parte dele, sem casamento inferido."
+        },
+        {
+          "id": "S8-B4-m0355-e-03",
+          "imagem": "m0355",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "João; batismo 19/10/1845; José Fernandes Ruco e Maria Nunes do Gabriel. Continua à direita, reconferir.",
+          "crianca": {
+            "nome": "João",
+            "sexo": "M"
+          },
+          "pai": "José Fernandes Ruco",
+          "mae": "Maria Nunes do Gabriel",
+          "data_batismo": "19/10/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: João; pai José Fernandes Ruco; mãe Maria Nunes do Gabriel; batismo 19/10/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura dezanove de outubro; grafia paterna Ruco conservada. Continuação e assinatura consultadas na direita.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura dezanove de outubro; grafia paterna Ruco conservada. Continuação e assinatura consultadas na direita."
+        },
+        {
+          "id": "S8-B4-m0355-d-01",
+          "imagem": "m0355",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Ana; batismo 03/11/1845; Domingos Martins Ferrador e Isabel Gonçalves. Reconferir.",
+          "crianca": {
+            "nome": "Ana",
+            "sexo": "F"
+          },
+          "pai": "Domingos Martins Ferrador",
+          "mae": "Isabel Gonçalves",
+          "data_batismo": "03/11/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Ana; pai Domingos Martins Ferrador; mãe Isabel Gonçalves; batismo 03/11/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura três de novembro; filiação no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura três de novembro; filiação no corpo."
+        },
+        {
+          "id": "S8-B4-m0355-d-02",
+          "imagem": "m0355",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Leonor; batismo no mesmo dia 03/11/1845; Luís Nunes e Lúcia Antunes. Reconferir.",
+          "crianca": {
+            "nome": "Leonor",
+            "sexo": "F"
+          },
+          "pai": "Luís Nunes",
+          "mae": "Lúcia Antunes",
+          "data_batismo": "03/11/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Leonor; pai Luís Nunes; mãe Lúcia Antunes; batismo 03/11/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. No mesmo dia acima declarado; mãe Lúcia, não Luísa, no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. No mesmo dia acima declarado; mãe Lúcia, não Luísa, no corpo.",
+          "data_por_remissao": "S8-B4-m0355-d-01"
+        },
+        {
+          "id": "S8-B4-m0355-d-03",
+          "imagem": "m0355",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "José; abertura favorece 29/11/1845, corrigindo setembro da primeira leitura; José Carrilho Duquinteiro/Duqueiro [?] e Felomina Nunes do Gabriel. Continuação consultada em m0356 esquerda.",
+          "duvidas": [
+            "Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo."
+          ],
+          "leitura_anterior": "José; batismo 29/09/1845; José Carrilho [complemento e mãe na continuação]. Continua na imagem seguinte; não completar pela sequência. Continuação m0356 esquerda: José Carrilho Duqueiro [?] e Felomina Nunes do Gabriel; reconferir complemento do pai.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Complemento paterno repartido e ainda inseguro; não o completar pelo avô. Dia dos óleos nos termos seguintes não é data deste batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        },
+        {
+          "id": "S8-B4-m0356-e-01",
+          "imagem": "m0356",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "João; Santos Óleos no mesmo dia acima declarado, favorecendo 29/11/1845; Domingos Marco e Maria Soares. Batizado oito dias antes pelo pároco em perigo de vida.",
+          "duvidas": [
+            "Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo."
+          ],
+          "leitura_anterior": "João; santos óleos no mesmo dia acima declarado, aparentemente 29/09/1845; Domingos Marco e Maria Soares. Batizado em casa oito dias antes pelo pároco por perigo de vida; reconferir datas e filiação.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Data doméstica apenas relativa; não calcular dia exato. Remissão depende ainda da abertura anterior; não usar os óleos como batismo. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        },
+        {
+          "id": "S8-B4-m0356-e-02",
+          "imagem": "m0356",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Maria; Santos Óleos no mesmo dia ut supra; António Vaz Lavrador e Maria Gonçalves. Batizada antes pelo pároco em perigo de vida; fecho muito emendado.",
+          "duvidas": [
+            "Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência."
+          ],
+          "leitura_anterior": "Maria; santos óleos no mesmo dia acima declarado; António Vaz Lavrador e Maria Gonçalves. Batizada pelo pároco em perigo de vida; fecho com data emendada, reconferir sem assumir dia de batismo.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Não há data própria segura do batismo doméstico; fecho e remissão dos óleos por esclarecer, sem completar pela sequência. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        },
+        {
+          "id": "S8-B4-m0356-d-01",
+          "imagem": "m0356",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Lúcia; batismo 03/12/1845; José Robalo e Maria Antunes. Reconferir.",
+          "crianca": {
+            "nome": "Lúcia",
+            "sexo": "F"
+          },
+          "pai": "José Robalo",
+          "mae": "Maria Antunes",
+          "data_batismo": "03/12/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Lúcia; pai José Robalo; mãe Maria Antunes; batismo 03/12/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura três de dezembro; nome da criança Lucia no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura três de dezembro; nome da criança Lucia no corpo."
+        },
+        {
+          "id": "S8-B4-m0356-d-02",
+          "imagem": "m0356",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "confirmado",
+          "duvidas": [],
+          "leitura_anterior": "Maria; batismo 29/12/1845; Bernardo Pereira e Isabel Garcia. Reconferir.",
+          "crianca": {
+            "nome": "Maria",
+            "sexo": "F"
+          },
+          "pai": "Bernardo Pereira",
+          "mae": "Isabel Garcia",
+          "data_batismo": "29/12/1845",
+          "excerto": "Leitura normalizada dos campos essenciais: Maria; pai Bernardo Pereira; mãe Isabel Garcia; batismo 29/12/1845.",
+          "nota": "Leitura visual parcial, sem OCR; campos essenciais reconferidos em ampliação. Não é transcrição diplomática integral. Menções adicionais provisórias, sem relações criadas. Sem nascimentos, apelidos infantis ou identidades inferidos. Abertura vinte e nove de dezembro; pais no corpo.",
+          "nota_revisao": "27/11/2026: campos essenciais conferidos em duas leituras visuais, incluindo revisão ampliada dirigida. Hipóteses anteriores preservadas no histórico. Abertura vinte e nove de dezembro; pais no corpo."
+        },
+        {
+          "id": "S8-B4-m0356-d-03",
+          "imagem": "m0356",
+          "lado": "direita",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Manuel; no mesmo dia 29/12/1845; a redação começa Bernardo Garcia Figueiro e corrige para Manuel, filho de Manuel Garcia Pereira e Maria do Luís. Continuação e fecho consultados em m0357 esquerda.",
+          "duvidas": [
+            "Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido."
+          ],
+          "leitura_anterior": "Manuel; abertura no mesmo dia 29/12/1845; início riscado Bernardo Garcia Figueiro e depois Manuel, filho de Manuel Garcia Pereira e Maria do Luís. Continua m0357 esquerda; emendas por esclarecer.",
+          "nota_revisao": "27/11/2026: releitura visual ampliada, sem OCR; mantido pendente. Alcance da substituição da filiação rasurada ainda por resolver integralmente; não integrar uma filiação escolhida entre redações. Nota morto sem óbito datado inferido. Hipótese inicial preservada em leitura_anterior e no histórico integral da revisão."
+        }
+      ],
+      "observacoes": "As folhas 358 (verso) a 361 do livro (08/09 a 29/12/1845), do vigário João António Monteiro. 15 assentos. Promovidos 6, corrigidos 5, reconfirmados 4; nenhum fica pendente."
     }
   ],
   "imagens_duplicadas": [
