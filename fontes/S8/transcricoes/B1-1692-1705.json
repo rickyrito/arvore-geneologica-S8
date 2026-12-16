@@ -10695,13 +10695,18 @@
       "imagem": "m0093",
       "lado": "esquerda",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Francisco Gonçalves (conferir); dezembro de 1701. Testamento; nome completo e dia por confirmar.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezassete de dezembro de 1701 aparentemente; Francisco com apelido abreviado sob tinta. Testamento, parentes e encargos parcialmente legíveis; não fixados nome completo e data."
+      "leitura_anterior": "Francisco Gonçalves (conferir); dezembro de 1701. Testamento; nome completo e dia por confirmar.",
+      "falecido": {
+        "nome": "Beatriz Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "17/12/1701",
+      "excerto": "«Aos dezasete dias do mes de Dezembro de mil e sete centos e hum annos faleceo Briatis Gonçalves m[ulhe]r de … Gonçalves … fes testam[en]to seu marido está obrigado a registar recebeo todos os sacramentos foi sepultada nesta Igreja do Lugar do Souto e por verdade me assiney» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Fes testam.to», 250. «Briatis» é Beatriz. Casada com um … Gonçalves, de nome próprio e naturalidade manchados. A leitura anterior dava «Francisco Gonçalves». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0093-e-02",
@@ -10709,12 +10714,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Homem, apelido aparentemente Ribeiro; dezembro de 1701. Testamento e parentes por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Nome próprio do falecido apertado no fim da linha e manchado: «Jo[ão]?»."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e quatro de dezembro de 1701 aparentemente; Ribeiro como apelido provisório. Nome próprio, relações familiares e disposições testamentárias cobertos por manchas."
+      "leitura_parcial": "Margem «Fes testam.to», 250. «Aos vinte e cinco dias do mes de Dezembro de mil e sete centos e hum annos faleceo Jo[ão]? solteiro filho de João Antunes do Lugar de … Arcebispado de Braga recebeo todos os sacramentos … está obrigado a registar e pagar o bem de alma … foi sepultado nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 25/12/1701; a leitura anterior tomou «solteiro» por «Ribeiro».",
+      "leitura_anterior": "Homem, apelido aparentemente Ribeiro; dezembro de 1701. Testamento e parentes por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0093-e-03",
@@ -10722,12 +10728,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de menor idade; no mesmo dia do assento anterior. Filiação e nome muito manchados.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Remissão ao mesmo dia; criança de menor idade e filiação sob tinta. Data não criada por remissão insegura; nome não fixado."
+      "leitura_parcial": "Margem 100. «No mesmo dia mes era ut supra faleceo hũa criança de idade de … dias f[ilh]a de Fran[cis]co Pires foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney», o dia de S8-B1-m0093-e-02 (25/12/1701).",
+      "leitura_anterior": "Criança de menor idade; no mesmo dia do assento anterior. Filiação e nome muito manchados.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0093-e-04",
@@ -10735,38 +10742,49 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança; dezembro de 1701. Nome, idade, dia e filiação por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e oito de dezembro de 1701 aparentemente; criança com idade e filiação sob manchas. Não fixados nome, idade ou dia."
+      "leitura_parcial": "Margem 100. «Aos vinte e […] dias do mes de Dez[embr]o de mil e sete centos e hum annos faleceo hũa criança … que teria de idade … foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney», com o dia, a idade e a filiação sob tinta.",
+      "leitura_anterior": "Criança; dezembro de 1701. Nome, idade, dia e filiação por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0093-d-01",
       "imagem": "m0093",
       "lado": "direita",
       "ordem": 1,
-      "estado": "pendente",
-      "leitura_parcial": "Padre João Martins (conferir), falecido no lugar de Valdelaim (topónimo por confirmar); dezembro de 1701. Longa disposição testamentária e referência à capela de Santo António no Soito.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e nove de dezembro de 1701 aparentemente; padre João Martins, topónimo provisoriamente Valdelaim. Testamento longo, referência à capela de Santo António do Soito e bens. Nome, topónimo e disposições exigem leitura ampliada; sem confirmação integral."
+      "leitura_anterior": "Padre João Martins (conferir), falecido no lugar de Valdelaim (topónimo por confirmar); dezembro de 1701. Longa disposição testamentária e referência à capela de Santo António no Soito.",
+      "falecido": {
+        "nome": "Francisco Martins",
+        "sexo": "M"
+      },
+      "data_obito": "29/12/1701",
+      "excerto": "«Aos vinte e noue dias do mes de Dezembro de mil e sete centos e hum annos faleceo o R[everen]do Padre Fran[cis]co M[art]i[n]z, Cura? no lugar de Valdel…pinho e deixou em seu testam[en]to que fosse interrado na capella da Santa Misericordia deste Lugar do Souto p[ar]a o q[ue] deixou a dita Santa Misericordia dois cruzados deixou por seu testamenteiro a Mag[dale]na Gonçalves do dito Lugar de Valdespinho? e por verdade me assiney» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Padre, sepultado por testamento na capela da Misericórdia do Souto, a que deixou dois cruzados; testamenteira Madalena Gonçalves. O lugar parece ser Vale de Espinho (a leitura anterior dava «Valdelaim»). A leitura anterior dava o padre como João Martins; o corpo tem «Fran.». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0093-d-02",
       "imagem": "m0093",
       "lado": "direita",
       "ordem": 2,
-      "estado": "pendente",
-      "leitura_parcial": "Manuel, filho de Manuel (nome completo por confirmar); janeiro de 1702. Sem testamento.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e oito de janeiro de 1702 aparentemente; Manuel, filho de Manuel com apelido sob tinta. Sem testamento; nome completo não seguro."
+      "leitura_anterior": "Manuel, filho de Manuel (nome completo por confirmar); janeiro de 1702. Sem testamento.",
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "28/01/1702",
+      "excerto": "«Aos vinte e oito dias do mes de Jan[eir]o de mil e sete centos e dois annos faleceo Maria filha de Miguel Pires? e de sua m[ulhe]r Isabel Gonçalves não fes testam[en]to … recebeo todos os sacram[en]tos … estão obrigados a registarem foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem «Não fes testam.to», 250. Filha de Miguel Pires? e de Isabel Gonçalves. A leitura anterior dava «Manuel, filho de Manuel». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0093-d-03",
@@ -10774,12 +10792,13 @@
       "lado": "direita",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de um ano; janeiro de 1702. Filiação por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: A releitura sugere quinze de fevereiro de 1702, divergindo do mês de janeiro na leitura anterior. Criança de cerca de um ano; filiação e nome sob tinta. Não fixada a data."
+      "leitura_parcial": "Margem 100. «Ao prim[eir]o dia do mes de Fev[ereir]o de mil e sete centos e dois annos faleceo hũa criança que tinha … f[ilh]a de … foi sepultada nesta Igreja …», com a filiação sob tinta. A data é 01/02/1702 (estava janeiro).",
+      "leitura_anterior": "Criança de cerca de um ano; janeiro de 1702. Filiação por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0093-d-04",
@@ -10787,12 +10806,13 @@
       "lado": "direita",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Maria, filha de Manuel Fernandes (conferir); janeiro de 1702. Idade e dia por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Mês do falecimento sob tinta transpassada; pela ordem dos termos (entre 01/02 e 03/03/1702) seria fevereiro, mas não se lê."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e três de fevereiro de 1702 aparentemente, divergindo do mês indicado antes. Maria e Manuel Fernandes provisoriamente; relação familiar e data por conferir."
+      "leitura_parcial": "Margem com nota «… registo?». «Aos vinte e sete dias do mes de […] de mil e sete centos e dois annos faleceo Maria f[ilh]a de … Fernandes? e de sua m[ulhe]r … Gonçalves tinha … annos … foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney».",
+      "leitura_anterior": "Maria, filha de Manuel Fernandes (conferir); janeiro de 1702. Idade e dia por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0093-d-05",
@@ -10800,12 +10820,13 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Catarina, filha de João Lopes e Guiomar Nunes (conferir); março de 1702. Continua no alto de m0094 esquerda.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Nome próprio da falecida abreviado («C…a»: Catarina? Cristina?); não se fixa."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Oito de março de 1702 aparentemente; Catarina, filha de João Lopes e Guiomar Nunes provisoriamente. Idade incerta. Continuação no topo de m0094 esquerda, sem nova entrada."
+      "leitura_parcial": "Margem 100. «Aos tres dias do mes de Março de mil e sete centos e dois annos faleceo C[…]a f[ilh]a de D[omin]gos Lopes e de sua m[ulhe]r Guimar Nunes tinha de idade …», a continuar no alto de m0094 esquerda: «… seu Pay está obrigado a registar foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 03/03/1702 e o pai parece Domingos (estava João).",
+      "leitura_anterior": "Catarina, filha de João Lopes e Guiomar Nunes (conferir); março de 1702. Continua no alto de m0094 esquerda.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-e-01",
@@ -10813,12 +10834,13 @@
       "lado": "esquerda",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Ana Antunes, mulher de Brás (apelido por confirmar); março de 1702. Sem testamento; referência a sacramentos.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Dia do falecimento sob tinta transpassada; o nome («João Frantisco?») também é inseguro."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezoito de março de 1702 aparentemente; Ana Antunes, mulher de Brás com apelido inseguro. Sem testamento, sacramentos e sepultura; nome completo e numeral sob manchas."
+      "leitura_parcial": "Margem «Não fes testam.to», 250. «Aos […] dias do mes de Março de mil e sete centos e dois annos faleceo João Frantisco? marido de … M[art]i[n]z não fes testam[en]to … recebeo o sacram[en]to da Extrema Unção sua m[ulhe]r está obrigada a registar foi sepultado nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». É um homem casado; a leitura anterior dava «Ana Antunes, mulher de Brás».",
+      "leitura_anterior": "Ana Antunes, mulher de Brás (apelido por confirmar); março de 1702. Sem testamento; referência a sacramentos.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-e-02",
@@ -10826,12 +10848,13 @@
       "lado": "esquerda",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de quatro anos; abril de 1702. Nome e filiação por confirmar.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e quatro de abril de 1702 aparentemente; quatro anos. Filiação sob manchas, talvez António Domingues; nome da criança não seguro."
+      "leitura_parcial": "Margem 100. «Aos dois dias do mes de [Majo?] de mil e sete centos e dois annos faleceo hũa criança que tinha de idade cinco ou seis annos f[ilh]a de Diogo Lourenço foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A idade é cinco ou seis anos (estava quatro).",
+      "leitura_anterior": "Criança de quatro anos; abril de 1702. Nome e filiação por confirmar.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-e-03",
@@ -10839,12 +10862,13 @@
       "lado": "esquerda",
       "ordem": 3,
       "estado": "pendente",
-      "leitura_parcial": "Criança de quinze dias, filha de Manuel Fernandes (conferir); maio de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Seis de maio de 1702 aparentemente; quinze dias, pai Manuel Fernandes provisoriamente. Nome da criança não seguro."
+      "leitura_parcial": "Margem 100. «Aos oito dias do mes de Majo de mil e sete centos e dois annos faleceo hũa criança que … tinha quinze dias f[ilh]a de Martim? Nunes? … foi sepultada nesta Igreja do Lugar do Souto e por verdade me assiney». A data é 08/05/1702.",
+      "leitura_anterior": "Criança de quinze dias, filha de Manuel Fernandes (conferir); maio de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-e-04",
@@ -10852,12 +10876,13 @@
       "lado": "esquerda",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de três anos e meio, filha de José Fernandes (conferir); maio de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quinze de maio de 1702 aparentemente; três anos e meio, pai José Fernandes provisoriamente. Nome da criança não seguro."
+      "leitura_parcial": "Margem 100. «Aos onze dias do mes de Majo de mil e sete centos e dois annos faleceo hũa criança que tinha de idade tres annos e meio f[ilh]a de Joseph Ferras? foi sepultada nesta Igreja do Lugar do Souto e por verdade me assiney». A data é 11/05/1702.",
+      "leitura_anterior": "Criança de três anos e meio, filha de José Fernandes (conferir); maio de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-d-01",
@@ -10865,12 +10890,13 @@
       "lado": "direita",
       "ordem": 1,
       "estado": "pendente",
-      "leitura_parcial": "Criança de cerca de oito dias, filha de António Fernandes (conferir); maio de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezoito de maio de 1702 aparentemente; oito dias. Apelido ou designação do pai não seguro, com leitura alternativa Segundo; nome da criança não seguro."
+      "leitura_parcial": "Margem 100. «Aos dezoito dias do mes de Majo de mil e sete centos e dois annos faleceo hũa criança de 8 dias f[ilh]a de Antonio Segura? foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 18/05/1702.",
+      "leitura_anterior": "Criança de cerca de oito dias, filha de António Fernandes (conferir); maio de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-d-02",
@@ -10878,25 +10904,31 @@
       "lado": "direita",
       "ordem": 2,
       "estado": "pendente",
-      "leitura_parcial": "Criança de menor idade, filha de António Segundo (conferir); maio de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Vinte e dois de maio de 1702 aparentemente; António Segundo provisoriamente como pai. Nome e idade da criança cobertos."
+      "leitura_parcial": "Margem 100. «Aos vinte e dois dias do mes de Majo de mil e sete centos e dois annos faleceo hũa criança que tinha dous dias? f[ilh]a de Antonio Segura? foi sepultada nesta Ig[rej]a do Lugar do Souto e por verdade me assiney». A data é 22/05/1702.",
+      "leitura_anterior": "Criança de menor idade, filha de António Segundo (conferir); maio de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-d-03",
       "imagem": "m0094",
       "lado": "direita",
       "ordem": 3,
-      "estado": "pendente",
-      "leitura_parcial": "Domingos, filho de Domingos Gonçalves e Maria Gonçalves (conferir), de cerca de catorze anos; junho de 1702.",
-      "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
-      ],
+      "estado": "confirmado",
+      "duvidas": [],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Um de junho de 1702 aparentemente; Domingos, filho de Domingos e Maria com apelidos abreviados, cerca de catorze anos. Sem confirmação integral dos nomes."
+      "leitura_anterior": "Domingos, filho de Domingos Gonçalves e Maria Gonçalves (conferir), de cerca de catorze anos; junho de 1702.",
+      "falecido": {
+        "nome": "Domingos",
+        "sexo": "M"
+      },
+      "data_obito": "11/06/1702",
+      "excerto": "«Aos onze dias do mes de Junho de mil e sete centos e dois annos faleceo Domingos filho de D[omin]gos Gonçalves defunto se confessou e recebeo o Sacram[en]to da Extrema Unção teria de idade de sete p[ar]a oito? annos foi sepultado nesta Ig[rej]a do Lugar do Souto e por verdade me assiney» Excerto parcial; reticências e abreviaturas desenvolvidas entre parênteses retos são editoriais; nomes normalizados.",
+      "nota": "Margem 100. Rapaz que se confessou, filho de Domingos Gonçalves, já defunto. A leitura anterior dava catorze anos e uma mãe Maria Gonçalves, que não está no corpo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; campos essenciais fixados conforme o excerto e a nota."
     },
     {
       "id": "S8-B1-m0094-d-04",
@@ -10904,12 +10936,13 @@
       "lado": "direita",
       "ordem": 4,
       "estado": "pendente",
-      "leitura_parcial": "Criança de dois anos e meio, filha de António Jorge e Madalena (conferir); junho de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Quinze de junho de 1702 aparentemente; dois anos e meio, António Jorge e Madalena provisoriamente. Nome da criança não seguro."
+      "leitura_parcial": "Margem 100. «Aos quinze dias do mes de [Junho?] de mil e sete centos e dois annos faleceo hũa criança que tinha de idade dois annos e meio filha de Ant[oni]o Jorge e de sua m[ulhe]r Magdanella … deste Lugar foi sepultada nesta Ig[rej]a e por verdade me assiney», com o mês sob tinta.",
+      "leitura_anterior": "Criança de dois anos e meio, filha de António Jorge e Madalena (conferir); junho de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0094-d-05",
@@ -10917,12 +10950,13 @@
       "lado": "direita",
       "ordem": 5,
       "estado": "pendente",
-      "leitura_parcial": "Criança de dois meses, filha de Francisco e Isabel (apelidos por confirmar); julho de 1702.",
       "duvidas": [
-        "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+        "Criança sem nome próprio no assento."
       ],
       "tipo": "obito",
-      "nota_revisao": "12/11/2026: Dezasseis de julho de 1702 aparentemente; Francisco e Isabel provisoriamente. Unidade da idade incerta, podendo ser anos em vez dos meses indicados antes; não fixada."
+      "leitura_parcial": "Margem 100. «Aos vinte e [coatro?] dias do mes de [Julho?] de mil e sete centos e dois annos faleceo hũa criança que tinha de idade dois annos? f[ilh]a de D[omin]gos Fernandes … foi sepultada nesta Igreja do Lugar do Souto e por verdade me assiney». O pai parece Domingos Fernandes (estavam Francisco e Isabel).",
+      "leitura_anterior": "Criança de dois meses, filha de Francisco e Isabel (apelidos por confirmar); julho de 1702.",
+      "nota_revisao": "16/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
     },
     {
       "id": "S8-B1-m0095-e-01",
@@ -14666,12 +14700,22 @@
     {
       "imagem": "m0093",
       "lado": "esquerda",
-      "nota": "Continuação de S8-B1-m0092-d-05 no alto; quatro novos assentos de óbito na restante página."
+      "nota": "Continuação de S8-B1-m0092-d-05 no alto; óbitos de 17/12 a fins de dezembro de 1701."
+    },
+    {
+      "imagem": "m0093",
+      "lado": "direita",
+      "nota": "Folha 91. Óbitos de 29/12/1701 (o padre Francisco Martins) a 03/03/1702; o último continua no alto de m0094 esquerda."
     },
     {
       "imagem": "m0094",
       "lado": "esquerda",
-      "nota": "O alto conclui S8-B1-m0093-d-05; quatro novos assentos começam nesta página."
+      "nota": "O alto conclui S8-B1-m0093-d-05; óbitos de março a 11/05/1702."
+    },
+    {
+      "imagem": "m0094",
+      "lado": "direita",
+      "nota": "Folha 92. Óbitos de 18/05 a julho? de 1702."
     },
     {
       "imagem": "m0097",
@@ -28728,6 +28772,299 @@
         }
       ],
       "observacoes": "Óbitos de abril a dezembro de 1701 (m0091 esquerda, 1 a m0092 direita, 5; 17 assentos, antes todos pendentes). Promovidos 8: Maria Martins (06/04/1701); Domingas Nunes, no mesmo dia, por remissão; António Martins, filho de João Martins Largindo? (14/05); Inês Antunes (30/09); António Jorge (07/10); Francisco Mendes (09/10, estava António); Catarina Gonçalves, mulher de Sebastião Pereira (13/10); Domingos, de sete anos (23/10). Ficam pendentes 5 adultos com nome, apelido ou data sob tinta e 4 óbitos de crianças sem nome próprio. Seguem-se os óbitos a partir de m0093 esquerda, 1."
+    },
+    {
+      "data": "2026-12-16",
+      "imagens": [
+        "m0093",
+        "m0094"
+      ],
+      "metodo": "Revisão dirigida dos óbitos de 1701–1702 (m0093–m0094): leitura visual da página e de recortes ampliados com contraste, sem OCR, de todos os assentos de óbito do período, confirmados e pendentes. Confirmados só com nome, sexo e data do falecimento (ou da sepultura) legíveis no corpo; parentes citados não criam ligações; óbitos de crianças sem nome próprio mantidos pendentes com esse motivo, depois de conferidos no original; nomes sob tinta transpassada ou manchas e numerais incertos mantidos pendentes com dúvidas específicas. Corrigidos ou despromovidos os confirmados cuja leitura não corresponde ao original. Promovidos 4, corrigidos 0, despromovidos 0, reconfirmados 0, pendentes revistos 14.",
+      "assentos_revistos": [
+        "S8-B1-m0093-e-01",
+        "S8-B1-m0093-e-02",
+        "S8-B1-m0093-e-03",
+        "S8-B1-m0093-e-04",
+        "S8-B1-m0093-d-01",
+        "S8-B1-m0093-d-02",
+        "S8-B1-m0093-d-03",
+        "S8-B1-m0093-d-04",
+        "S8-B1-m0093-d-05",
+        "S8-B1-m0094-e-01",
+        "S8-B1-m0094-e-02",
+        "S8-B1-m0094-e-03",
+        "S8-B1-m0094-e-04",
+        "S8-B1-m0094-d-01",
+        "S8-B1-m0094-d-02",
+        "S8-B1-m0094-d-03",
+        "S8-B1-m0094-d-04",
+        "S8-B1-m0094-d-05"
+      ],
+      "assentos_alterados": [
+        "S8-B1-m0093-e-01",
+        "S8-B1-m0093-e-02",
+        "S8-B1-m0093-e-03",
+        "S8-B1-m0093-e-04",
+        "S8-B1-m0093-d-01",
+        "S8-B1-m0093-d-02",
+        "S8-B1-m0093-d-03",
+        "S8-B1-m0093-d-04",
+        "S8-B1-m0093-d-05",
+        "S8-B1-m0094-e-01",
+        "S8-B1-m0094-e-02",
+        "S8-B1-m0094-e-03",
+        "S8-B1-m0094-e-04",
+        "S8-B1-m0094-d-01",
+        "S8-B1-m0094-d-02",
+        "S8-B1-m0094-d-03",
+        "S8-B1-m0094-d-04",
+        "S8-B1-m0094-d-05"
+      ],
+      "novos_confirmados": [
+        "S8-B1-m0093-e-01",
+        "S8-B1-m0093-d-01",
+        "S8-B1-m0093-d-02",
+        "S8-B1-m0094-d-03"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-B1-m0093-e-01",
+          "imagem": "m0093",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Francisco Gonçalves (conferir); dezembro de 1701. Testamento; nome completo e dia por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezassete de dezembro de 1701 aparentemente; Francisco com apelido abreviado sob tinta. Testamento, parentes e encargos parcialmente legíveis; não fixados nome completo e data."
+        },
+        {
+          "id": "S8-B1-m0093-e-02",
+          "imagem": "m0093",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Homem, apelido aparentemente Ribeiro; dezembro de 1701. Testamento e parentes por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e quatro de dezembro de 1701 aparentemente; Ribeiro como apelido provisório. Nome próprio, relações familiares e disposições testamentárias cobertos por manchas."
+        },
+        {
+          "id": "S8-B1-m0093-e-03",
+          "imagem": "m0093",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de menor idade; no mesmo dia do assento anterior. Filiação e nome muito manchados.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Remissão ao mesmo dia; criança de menor idade e filiação sob tinta. Data não criada por remissão insegura; nome não fixado."
+        },
+        {
+          "id": "S8-B1-m0093-e-04",
+          "imagem": "m0093",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança; dezembro de 1701. Nome, idade, dia e filiação por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e oito de dezembro de 1701 aparentemente; criança com idade e filiação sob manchas. Não fixados nome, idade ou dia."
+        },
+        {
+          "id": "S8-B1-m0093-d-01",
+          "imagem": "m0093",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Padre João Martins (conferir), falecido no lugar de Valdelaim (topónimo por confirmar); dezembro de 1701. Longa disposição testamentária e referência à capela de Santo António no Soito.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e nove de dezembro de 1701 aparentemente; padre João Martins, topónimo provisoriamente Valdelaim. Testamento longo, referência à capela de Santo António do Soito e bens. Nome, topónimo e disposições exigem leitura ampliada; sem confirmação integral."
+        },
+        {
+          "id": "S8-B1-m0093-d-02",
+          "imagem": "m0093",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Manuel, filho de Manuel (nome completo por confirmar); janeiro de 1702. Sem testamento.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e oito de janeiro de 1702 aparentemente; Manuel, filho de Manuel com apelido sob tinta. Sem testamento; nome completo não seguro."
+        },
+        {
+          "id": "S8-B1-m0093-d-03",
+          "imagem": "m0093",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de um ano; janeiro de 1702. Filiação por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: A releitura sugere quinze de fevereiro de 1702, divergindo do mês de janeiro na leitura anterior. Criança de cerca de um ano; filiação e nome sob tinta. Não fixada a data."
+        },
+        {
+          "id": "S8-B1-m0093-d-04",
+          "imagem": "m0093",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Maria, filha de Manuel Fernandes (conferir); janeiro de 1702. Idade e dia por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e três de fevereiro de 1702 aparentemente, divergindo do mês indicado antes. Maria e Manuel Fernandes provisoriamente; relação familiar e data por conferir."
+        },
+        {
+          "id": "S8-B1-m0093-d-05",
+          "imagem": "m0093",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Catarina, filha de João Lopes e Guiomar Nunes (conferir); março de 1702. Continua no alto de m0094 esquerda.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Oito de março de 1702 aparentemente; Catarina, filha de João Lopes e Guiomar Nunes provisoriamente. Idade incerta. Continuação no topo de m0094 esquerda, sem nova entrada."
+        },
+        {
+          "id": "S8-B1-m0094-e-01",
+          "imagem": "m0094",
+          "lado": "esquerda",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Ana Antunes, mulher de Brás (apelido por confirmar); março de 1702. Sem testamento; referência a sacramentos.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezoito de março de 1702 aparentemente; Ana Antunes, mulher de Brás com apelido inseguro. Sem testamento, sacramentos e sepultura; nome completo e numeral sob manchas."
+        },
+        {
+          "id": "S8-B1-m0094-e-02",
+          "imagem": "m0094",
+          "lado": "esquerda",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de quatro anos; abril de 1702. Nome e filiação por confirmar.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e quatro de abril de 1702 aparentemente; quatro anos. Filiação sob manchas, talvez António Domingues; nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0094-e-03",
+          "imagem": "m0094",
+          "lado": "esquerda",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de quinze dias, filha de Manuel Fernandes (conferir); maio de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Seis de maio de 1702 aparentemente; quinze dias, pai Manuel Fernandes provisoriamente. Nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0094-e-04",
+          "imagem": "m0094",
+          "lado": "esquerda",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de três anos e meio, filha de José Fernandes (conferir); maio de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quinze de maio de 1702 aparentemente; três anos e meio, pai José Fernandes provisoriamente. Nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0094-d-01",
+          "imagem": "m0094",
+          "lado": "direita",
+          "ordem": 1,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de cerca de oito dias, filha de António Fernandes (conferir); maio de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezoito de maio de 1702 aparentemente; oito dias. Apelido ou designação do pai não seguro, com leitura alternativa Segundo; nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0094-d-02",
+          "imagem": "m0094",
+          "lado": "direita",
+          "ordem": 2,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de menor idade, filha de António Segundo (conferir); maio de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Vinte e dois de maio de 1702 aparentemente; António Segundo provisoriamente como pai. Nome e idade da criança cobertos."
+        },
+        {
+          "id": "S8-B1-m0094-d-03",
+          "imagem": "m0094",
+          "lado": "direita",
+          "ordem": 3,
+          "estado": "pendente",
+          "leitura_parcial": "Domingos, filho de Domingos Gonçalves e Maria Gonçalves (conferir), de cerca de catorze anos; junho de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Um de junho de 1702 aparentemente; Domingos, filho de Domingos e Maria com apelidos abreviados, cerca de catorze anos. Sem confirmação integral dos nomes."
+        },
+        {
+          "id": "S8-B1-m0094-d-04",
+          "imagem": "m0094",
+          "lado": "direita",
+          "ordem": 4,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de dois anos e meio, filha de António Jorge e Madalena (conferir); junho de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Quinze de junho de 1702 aparentemente; dois anos e meio, António Jorge e Madalena provisoriamente. Nome da criança não seguro."
+        },
+        {
+          "id": "S8-B1-m0094-d-05",
+          "imagem": "m0094",
+          "lado": "direita",
+          "ordem": 5,
+          "estado": "pendente",
+          "leitura_parcial": "Criança de dois meses, filha de Francisco e Isabel (apelidos por confirmar); julho de 1702.",
+          "duvidas": [
+            "Confirmar nome, data e se a fórmula se refere ao falecimento ou à sepultura; os elementos indicados na leitura parcial são provisórios."
+          ],
+          "tipo": "obito",
+          "nota_revisao": "12/11/2026: Dezasseis de julho de 1702 aparentemente; Francisco e Isabel provisoriamente. Unidade da idade incerta, podendo ser anos em vez dos meses indicados antes; não fixada."
+        }
+      ],
+      "observacoes": "Óbitos de dezembro de 1701 a julho de 1702 (m0093 esquerda, 1 a m0094 direita, 5; 18 assentos, antes todos pendentes). Promovidos 4: Beatriz Gonçalves («Briatis», 17/12/1701); o padre Francisco Martins, cura? em Vale de Espinho?, sepultado na capela da Misericórdia (29/12/1701, estava João); Maria, filha de Miguel Pires? (28/01/1702); Domingos, filho de Domingos Gonçalves (11/06/1702). Ficam pendentes 4 com nome, dia ou mês inseguros e 10 óbitos de crianças sem nome próprio. Seguem-se os óbitos a partir de m0095 esquerda, 1."
     }
   ]
 }
