@@ -1097,3 +1097,32 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
 Os casamentos do B1 (m0114 direita, 1 a m0131 esquerda, 3) foram revistos até ao fim em 16/12/2026, em 8 lotes. Ficam 95 termos, 2 deles acrescentados na revisão: **44 confirmados e 51 pendentes**, cada pendente com a dúvida concreta do termo. Antes da revisão havia 93 termos e 42 confirmados. Os confirmados têm só os dois nubentes e a data; filiações, naturalidades, viuvez e testemunhas ficam no excerto e na nota, sem criar relações.
 
 Com isto fica concluída a revisão dirigida do B1 inteiro: batismos, óbitos e casamentos de 1692 a 1705.
+
+## Cruzamento com a base (16/12/2026)
+
+Feito a pedido, depois de concluída a revisão. `python3 scripts/cruzar_b1_base.py` compara as 288 entradas confirmadas com `dados.js` e escreve `dados/cruzamento_b1_base.csv` (`--check` verifica-o). Só há candidatos, com a evidência a favor e contra de cada um e o grau; nada se liga nem se funde, e a árvore e o `dados_s8.js` não mudam (ARCHITECTURE §3.1, pontos 4 e 16). A base só tem casamentos de 1624–1690 (pessoas vindas de fora e noivos de Alfaiates) e de 1730 em diante; por isso os encontros possíveis são os casais do B1 já casados antes de 1690 e os filhos do B1 que casam a partir de 1730, ou os pais que esses casamentos nomeiam.
+
+Resultado: **90 candidatos** (8 crianças, 40 casais, 42 pessoas): 3 prováveis, 35 possíveis, 14 fracos e 38 rejeitados. Outras 30 coincidências só de nome não chegaram a candidatos: não há datas comparáveis na base, ou só há datas de outra época.
+
+- **Prováveis (casais com casamento na base antes dos batismos do B1):**
+  - Luís Carrilho e Ana Gonçalves (S8-B1-m0029-d-04, 1698) ↔ núcleo 5158, casamento de 01/05/1689 entre noivos do Soito e de Alfaiates. No B1 ele é natural de Alfaiates, ela do Souto, e a filha é do primeiro matrimónio de ambos; Luís Carrilho é testemunha, em 1694, do casamento de uma Maria Gonçalves com os pais que a base dá a Ana.
+  - José Marques e Isabel Manca (S8-B1-m0016-d-01, 1695) ↔ núcleo 5149, casamento de 16/01/1688 de pessoas vindas de fora; no B1 ele é natural de S. Miguel, bispado de Coimbra. Reserva: o filho é «do segundo matrimónio da parte dele», e a base não diz se era viúvo em 1688. O óbito de José Marques, 22/10/1697 (S8-B1-m0079-e-02), fica como possível para a mesma pessoa.
+  - Francisco Garcia e Catarina Fernandes (S8-B1-m0013-e-04, 1694) ↔ núcleo 5143, casamento de 29/10/1683 de pessoas vindas de fora; no B1 ele é natural do Sabugal. Mesma reserva do segundo matrimónio.
+- **Crianças possíveis** (nome próprio e pais iguais, idade compatível ao casar; o B1 só cobre 1692–1705, e um irmão homónimo nascido depois também podia ser o noivo):
+  - Manuel, 30/09/1692, de Marcos Nunes e Maria Fernandes ↔ Manuel Nunes (13881), casa em 18/05/1732;
+  - João, 07/12/1692, de Domingos Afonso e Catarina Fernandes ↔ João Afonso (13841), 30/11/1731;
+  - Manuel, 06/04/1695, de Domingos Martins dos Outeiros e Maria Pires ↔ Manuel Martins Ruim (14055), 25/10/1736;
+  - Francisco, 15/08/1695, de Pedro Domingues e Ana Martins ↔ Francisco Martins (13835), 25/11/1731;
+  - Manuel, 22/08/1698, de Manuel de Carvalho e Maria Gonçalves (casados em 1694, S8-B1-m0117-d-03) ↔ Manuel de Carvalho (13970), 04/07/1735;
+  - Isabel, 18/06/1702, de João Marques e Catarina Martins (casados em 1694, S8-B1-m0116-d-02) ↔ Isabel Marques (13888), 1732.
+- **Casais possíveis:** 28, quase todos pais nomeados em casamentos da base de 1731–1753 (por exemplo João Lopes Robalo e Domingas Nunes, Bernardo Lourenço e Isabel Segura, Manuel Pereira e Maria Mendes). Há ainda António Lourenço e Maria Lourença (óbito dela em 1699) ↔ pais de Catarina Lourenço, casada em 1690. Três casais do B1 têm dois núcleos plausíveis na base, e a escolha fica por fazer.
+- **Rejeitados:** sobretudo nubentes e falecidos homónimos de pessoas casadas antes de 1690, com outros pais ou outro cônjuge no termo do B1, e casais homónimos da base casados noutra data ou com filhos a casar fora do possível. Também a Ana Gonçalves falecida em 1697, que não pode ser a mulher de Luís Carrilho, porque esta batiza uma filha em 1698.
+
+O cruzamento mostrou fusões erradas na própria base, que ficam por reconferir sem se mexer em `dados.js`:
+
+- pessoas com casamentos impossíveis para uma só vida: 13881 Manuel Nunes (1732 e 1866), 13970 Manuel de Carvalho (1735 e 1838), 13794 Ana Gonçalves (1689 e 1864), 13783 Maria Fernandes (1688, 1736 e 1746), 14690 António Martins (1762 e 1782), e 4162 Luís Carrilho (1689 e 1731, possivelmente pai e filho);
+- núcleos que juntam casais homónimos de épocas diferentes: 5193, 5206, 5218, 5231, 5253, 5267, 5382, 5502 e 5530;
+- o núcleo 1511 mistura gerações;
+- os núcleos 1506 e 1508 repetem o casamento de 1689, com o marido reduzido a «Carrilho» e «Alfaiates».
+
+Aplicar um candidato à árvore exige um mecanismo explícito que ainda não existe: uma lista de identidades aceites, lida pelo gerador. Fica para decisão do utilizador.

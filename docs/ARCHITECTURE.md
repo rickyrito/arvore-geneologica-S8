@@ -181,6 +181,23 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     O GEDCOM junta à fonte uma nota «Suprimento: …». O campo só é aceite num batismo com
     `data_batismo`; vazio, noutro tipo de assento ou só com santos óleos, o termo é recusado.
     Primeiro caso: S8-B4-m0073-d-02, batismo de 15/01/1786 lançado no B4 por mandado do Provisor.
+16. Cruzamento com a base (16/12/2026). `python3 scripts/cruzar_b1_base.py` compara as pessoas
+    confirmadas do B1 com `dados.js` e escreve `dados/cruzamento_b1_base.csv`; `--check` verifica-o
+    sem o escrever. Só lista candidatos, cada um com a evidência a favor e contra: não liga nem
+    funde nada, e a árvore não muda (ponto 4). Há três níveis: criança batizada ↔ filho de um
+    casal da base com os mesmos nomes; casal do B1 (pais, nubentes, ou falecido e cônjuge
+    nomeado) ↔ núcleo da base; falecido ou nubente ↔ pessoa da base casada até 1705. Os nomes
+    comparam-se com as grafias antigas reduzidas (Catharina, Joseph, Anna, Izabel; Lourença e
+    Lourenço; Mança e Mansa); um nome com alcunha ou apelido a mais conta como variante e fica
+    anotado. Cada candidato tem um grau: `provável` (pelo menos dois factos independentes além
+    dos nomes), `possível` (nomes e cronologia compatíveis, sem mais nada que confirme), `fraco`
+    (só o nome, cônjuge diferente, idade alta ao casar ou três ou mais núcleos plausíveis) ou
+    `rejeitado` (contradição: casamento noutra data, outros pais, óbito antes de um assento
+    posterior do casal, mais de 60 anos de distância). Os graus saem das regras do script, salvo
+    as decisões explícitas em `DECISOES`, cada uma com o motivo, que fica na coluna `decisao`.
+    Coincidências só de nome sem datas comparáveis na base, ou só com datas de outra época, não
+    chegam a ser candidatos e são apenas contadas. Aplicar um candidato à árvore exigirá um
+    mecanismo explícito, ainda por fazer.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.
