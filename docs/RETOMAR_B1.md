@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 965 entradas: **287 confirmadas e 678 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
+O B1 tem 965 entradas: **286 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -18,7 +18,7 @@ Ordem acordada:
 
 Os óbitos de crianças sem nome próprio («faleceu uma criança de menor idade, filha de …», cerca de 195) ficam pendentes. O motivo passa a ser «criança sem nome próprio no assento», depois de conferido no original. O modelo de dados não muda (decisão do utilizador, opção A).
 
-**Batismos concluídos (1692–1705). Retomar nos óbitos a partir de m0112 esquerda, 1.** Os óbitos de 1692 a abril? de 1705 (m0064 direita, 1 a m0111 direita, 5) já foram revistos; ver «Óbitos: resultados por ano».
+**Batismos e óbitos concluídos (1692–1705). Retomar nos casamentos, a partir de m0114 direita.** Os óbitos (m0064 direita, 1 a m0113 esquerda, 3) foram revistos até ao fim em 16/12/2026; ver «Óbitos: resultados por ano».
 
 ## Regras da revisão
 
@@ -448,6 +448,7 @@ Regras próprias dos óbitos:
 | 1704–1705 | m0105 e – m0106 d | 20 | 0 | 0 | 0 | 0/20 |
 | 1705 | m0107 e – m0108 d | 20 | 0 | 0 | 0 | 0/20 |
 | 1705 | m0110 e – m0111 d | 19 | 0 | 1 | 1 | 1/18 |
+| 1705 | m0112 e – m0113 e | 13 | 0 | 1 | 1 | 4/9 |
 
 ### 1692–1693
 
@@ -885,3 +886,19 @@ Validação do lote: gerador e `--check` coerentes; testes OK; design sem viola�
   - m0110 e-02, e-03, e-04, d-04, m0111 d-01, d-03, d-04 e o termo sobreposto do fundo de m0111 esquerda (e-05): texto quase todo sob tinta.
 
 Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 1 confirmados conferidos (uma pessoa por óbito, sem núcleos), 18 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
+
+### 1705 (m0112–m0113)
+
+Óbitos de abril a julho de 1705, de m0112 esquerda, 1 a m0113 esquerda, 3 (13 assentos), revistos em 16/12/2026. Antes da revisão havia 5 confirmados. A m0112 esquerda tem tinta transpassada densa. Depois do último termo da m0113 esquerda há notas de visitação, e a página direita está em branco: **acaba aqui a secção de óbitos**.
+
+- **Reconfirmados:** m0112 d-01 (Domingos, solteiro, filho de António Martins Saramana?, 02/05/1705); d-02 (António Jorge, pobre, sepultado na Misericórdia, 05/05/1705; homónimo do de m0092 e-02, sem fusão); m0113 e-01 (José, solteiro, filho de António Antunes Gidro?, 22/05/1705).
+- **Corrigido:** m0113 e-02: Manuel Nunes, 02/07/1705, e não 30/06. O corpo diz «Aos dois dias do mes de [Ju]lho».
+- **Despromovido:** m0112 d-04: estava publicado como Diogo Luís, 08/05/1705. O dia está sob tinta («Aos de[…]») e o apelido está abreviado; era natural de Aldeia da Ponte.
+- **Pendentes com motivo concreto:**
+  - Criança sem nome próprio (m0112 d-05, 19/05/1705, filha de Francisco Luís Rebelo).
+  - m0112 e-01 a e-04: texto quase todo sob tinta densa.
+  - m0112 e-05: Isabel?, mulher de Francisco Luís Rebelo, abril de 1705; o dia está sob tinta.
+  - m0112 d-03: António? Ant[…]?, 06/05/1705; o nome está sob tinta (estava Francisco).
+  - m0113 e-03: João, solteiro, natural da vila do Sabugal, julho de 1705; o dia é inseguro («treze?»).
+
+Validação do lote: gerador e `--check` coerentes; testes OK; design sem violações; `git diff --check` limpo. Verificação Node do lote (`verificar_b1o.js`): base intacta, pessoas S8 fora do lote iguais, 4 confirmados conferidos (uma pessoa por óbito, sem núcleos), 9 pendentes fora da árvore, carregamento duplo OK; a reciprocidade tem o erro antigo de 874 ligações, alheio a este lote.
