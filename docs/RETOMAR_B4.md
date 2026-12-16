@@ -4,7 +4,7 @@
 
 Atualizado em 15/12/2026. Depois do B3 (`docs/RETOMAR_B3.md`, concluído), o B4 é relido no original pela ordem das imagens, **todos** os assentos, confirmados e pendentes, como no B1, no B2 e no B3.
 
-O B4 tem 1855 entradas: **1481 confirmadas e 374 pendentes**.
+O B4 tem 1855 entradas: **1484 confirmadas e 371 pendentes**.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Na parte já revista confirmaram-se m0020-e-02 (Luísa, filha de Manuel Jorge de Pascoal e Luísa Carvalha) e m0021-e-02 (Maria, filha de Domingos Lourenço e Isabel Nunes), por remissão aos termos confirmados do mesmo dia (m0020-e-01, 27/01/1806, e m0021-e-01, 22/03/1806). Continuam pendentes m0024-d-01 (os óleos remetem para m0024-e-02, pendente) e m0015-e-02 (remete para m0015-e-01, de santos óleos com o dia por fixar). Os confirmados/pendentes das linhas de 1806 da tabela são anteriores à regra. Nos lotes seguintes a regra aplica-se na leitura.
 
@@ -12,7 +12,7 @@ O B4 tem 1855 entradas: **1481 confirmadas e 374 pendentes**.
 
 **Regra dos suprimentos (15/12/2026).** Um batismo lançado tarde no livro, por ordem escrita (por exemplo, «por mandado do […] Provisor deste Bispado»), confirma-se com a data do batismo, mesmo anterior a 1803, se trouxer `suprimento` com o texto da ordem e os campos essenciais forem legíveis, e se o batismo não estiver já registado noutro livro; uma cópia tardia de um termo existente continua a ser despromovida, com a dúvida a apontar o original (como m0065-e-03). Ver docs/ARCHITECTURE.md, ponto 15. Primeiro caso: m0073-d-02, batismo de 15/01/1786, anterior ao primeiro termo do B3. O livro anterior confere-se pelo casal, e não só pelas datas vizinhas: filhos do mesmo casal com o mesmo nome, o mesmo cura e os mesmos padrinhos, ou nascimentos que não cabem no intervalo, mostram que o acrescento é uma cópia (m0142-d-02, despromovido no lote 41 por ser cópia de S8-B3-m0044-e-01).
 
-Retomar em m0224 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
+Retomar em m0227 esquerda. A revisão foi retomada em 14/12/2026, a partir de m0026, depois de lidos os livros de casamentos e de óbitos. Na revisão acrescentou-se um termo que não estava inventariado, m0003-d-03; o B4 passou de 1850 para 1851 entradas; depois, com o gémeo José de m0136-e-03, para 1852, com a gémea Isabel de m0159-e-04, para 1853; com Ana de m0197-d-03, para 1854; e, com Maria de m0207-d-04, para 1855. **Atenção: nas primeiras imagens a leitura anterior estava em grande parte errada, mesmo nos confirmados (nomes, filiações e meses trocados). Reler cada termo sem partir dela.**
 
 Regras: as do B2 e do B3. Confirmar só com nome, sexo, pai, mãe e data legíveis no corpo; numeral, nome, apelido ou emenda inseguros ficam pendentes com a dúvida concreta; sem inferências pela sequência; homónimos não se fundem. Apelidos só abreviados («M.iz») só se desenvolvem se estiverem por extenso noutro ponto do mesmo termo. O corpo prevalece sobre a margem. Um número por extenso cortado na borda ou na dobra só conta como lido se a parte visível admitir um único valor («dezano[ve]»); «deza[…]», «d[…]» ou a palavra perdida ficam pendentes (16/12/2026). Santos óleos a criança batizada antes em casa, sem o dia desse batismo: desde 06/12/2026 confirmam-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis. Pai declarado incógnito: desde 06/12/2026 confirma-se só com a mãe (`pai_incognito`), sem criar pai.
 
@@ -94,6 +94,7 @@ Escrivães: desde o início, o cura que assina «O Cura Alex.e Vaz» e um apelid
 | 1827–1828 (e acrescento de 1783) | m0215 e – m0217 d | 12 | 1 | 9 (5 reconfirmados) | 0 | 10/2 |
 | 1828 (e acrescentos de 1801 e 1806) | m0218 e – m0220 d | 14 | 4 | 9 (6 reconfirmados) | 0 | 13/1 |
 | 1828 | m0221 e – m0223 d | 14 | 3 | 10 (5 reconfirmados), mais 1 fora do lote | 0 | 13/1 |
+| 1828 | m0224 e – m0226 d | 14 | 3 | 9 (5 reconfirmados) | 0 | 12/2 |
 
 ### 1803–1804 (m0002–m0004)
 
@@ -2088,7 +2089,39 @@ Fica **pendente** 1:
 
 - m0221-e-02: José, 02/06/1828, de Manuel (Gonçalves) Martelo. O prenome da mãe cai no rasgão do canto inferior, e no corpo só se lê «[…] de Amaral». «Luiza» está só na margem. Os avós são os de Manuel Gonçalves Martelo e Luísa do Amaral (m0203-d-03), mas o nome da mãe tem de se ler no corpo. A leitura antiga («Luísa Gonçalves») não se confirma.
 
-Retomar em m0224 esquerda.
+### Setembro a dezembro de 1828 (m0224–m0226)
+
+14 assentos, de m0224 esquerda, 1, a m0226 direita, 2. Revistos em 16/12/2026. São as folhas 229 (verso) a 232 do livro, de 25/09 a 15/12/1828, todas do pároco António Sanches Arroyo. Dois batismos, de 15/10 e 17/10, foram feitos com licença dele pelo capelão das Missas da Manhã, Padre Manuel Gonçalves Lucas, mas o termo é do pároco. O pároco abrevia «de» em «d.» («Nunes d. Ambrozio») e faz o s longo como um z («Manza» = Mansa).
+
+São **promovidos** 3:
+
+- m0224-d-01: Rita, 02/10/1828, filha natural de Leonardo Nunes e Ana Carvalha, solteiros. O corpo diz «pella confissão do Pai e da Mãi»: declaram os dois, e o pai está nomeado por inteiro, como em B2-m0184-d-01.
+- m0225-e-01: Narciso, 19/10/1828. A mãe é «Luiza Jorge Brolouro», não «Lúcia». Com os mesmos avós, fica a forma de m0151-e-01, José Alves × Luísa Jorge.
+- m0225-d-02: Manuel, de António Nunes de Ambrósio e Ana Lourença, 09/11/1828. O corpo dá «Antonio Nunes d. Ambrozio», e o avô vem por extenso, «Manoel Nunes de Ambrozio».
+
+São **corrigidos** 4:
+
+- m0224-e-02: Eufémia, 25/09/1828. Os pais são Manuel Martins Gaião («Gajão») e Maria Robala («Roballa»), não «Rijo» e «Rabalha». Fica a forma de m0202-e-01, com os mesmos avós e padrinhos.
+- m0224-d-02: Bernardo, de José Carrilho, 15/10/1828. A mãe é «Anna Mança», ou seja Mansa, não «Ana Maria». É o casal de m0211-d-02, com os mesmos avós.
+- m0225-e-02: Domingos, 26/10/1828, não 21/10. O pai é «Bernardo da Pascoa» (Páscoa), filho de «José da Pasqua Louza», não «Bernardo da Graça». Os avós paternos e os padrinhos são os de Bernardo Antunes × Bárbara Nunes (m0204-e-03), mas o apelido é outro, por isso fica a forma do corpo (sem fusão).
+- m0225-d-01: Ana, 01/11/1828. Os pais são Manuel Martins «d. Lograda» e Luísa Mansa («Manza»), não «Logrado e Luísa Maria».
+
+São **reconfirmados** 5:
+
+- m0224-e-01: José, de Manuel Martins e Ana Nunes. São os noivos do casamento C00001-m0023-e-02.
+- m0224-d-03: Bernardo, de Manuel da Fonseca e Teresa Fernandes.
+- m0225-d-03: Manuel, de Manuel Martins de André e Luísa Nunes, 12/11.
+- m0226-e-01: Bernardo, de Manuel Garcia e Isabel Gonçalves.
+- m0226-d-01: José, de José Nunes de Modesto e Maria Garcia.
+
+Ficam **pendentes** 2:
+
+- m0226-e-02: Ana, 30/11/1828, de pai incógnito. A mãe é natural das Águas, do bispado de Castelo Branco. O seu prenome lê-se «Elena» ou «Elina»: há um ponto sobre a terceira letra, e a margem não desfaz a dúvida. A leitura antiga («Elísia») não se confirma.
+- m0226-d-02: Bernardo, 15/12/1828. Uma mancha de tinta cobre o apelido do pai no corpo, e só se lê «José Ma…». A margem dá «Marques», mas o nome do pai tem de se ler no corpo. A mãe é «Anna Belona», da família Valona dos avós maternos, e não «Sebastiana».
+
+Ficam para reconferir nos seus lotes m0245-d-03 («Manuel Martins de Lagos» × Luísa Mansa) e m0248-d-02 («António Nunes de António» × Ana Lourença).
+
+Retomar em m0227 esquerda.
 
 ## Passagem pelos casos difíceis de novembro de 2026 (anterior)
 
