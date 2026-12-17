@@ -8,16 +8,17 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0032.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0040.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/05/1786 a 16/01/1788; visita de 04/06/1786 e novo cura, José Baptista, a partir de 28/06/1786. São 63 óbitos, 61 confirmados e 2 pendentes (uma solteira de julho de 1786 com o nome mal legível e um menino de abril de 1787 a quem o cura não escreveu o nome); 43 dos confirmados são de crianças.
-- **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 24/01/1788 a 20/08/1790; visita de 02/06/1788 e, a partir de 26/07/1790, novo cura, José Bernardo de Aguiar e Sá. São 62 óbitos, 55 confirmados e 7 pendentes (duas datas que não se leem em m0026, dois meninos a quem o cura não escreveu o nome e três crianças batizadas em casa sem se saber o sexo, por isso sem nome); 34 dos confirmados são de crianças.
+- **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 24/01/1788 a 20/08/1790; visita de 02/06/1788 e, a partir de 26/07/1790, novo cura, José Bernardo de Aguiar e Silva. São 62 óbitos, 55 confirmados e 7 pendentes (duas datas que não se leem em m0026, dois meninos a quem o cura não escreveu o nome e três crianças batizadas em casa sem se saber o sexo, por isso sem nome); 34 dos confirmados são de crianças.
+- **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 23/08/1790 a 16/12/1791, todos do cura José Bernardo de Aguiar e Silva; visita de 27/05/1791. São 35 óbitos, 33 confirmados e 2 pendentes (um termo de 1790 sem mês e uma criança batizada pela parteira, sem nome); 19 dos confirmados são de crianças.
 
-**Estado:** 203 entradas, 192 confirmadas e 11 pendentes. Entram no suplemento 192 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 238 entradas, 225 confirmadas e 13 pendentes. Entram no suplemento 225 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0033.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0041.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -52,11 +53,12 @@ Na m0017 esquerda, depois do termo de 20/05/1786, vem a nota da visita de 04/06/
 - «Gracia» é Garcia, «Lucia» é Luzia e outubro escreve-se «vrotubro» ou «outu-/bro»;
 - alguns termos vêm fora da ordem das datas; ficam com a data escrita e uma nota.
 
-A visita de 02/06/1788 (m0026 direita) chama a atenção do cura para os termos fora de ordem e manda lançar o assento de Manuel Martins Ruim, morto na Covilhã. A partir de 26/07/1790 (m0032 esquerda) escreve o cura José Bernardo de Aguiar e Sá:
+A visita de 02/06/1788 (m0026 direita) chama a atenção do cura para os termos fora de ordem e manda lançar o assento de Manuel Martins Ruim, morto na Covilhã. A partir de 26/07/1790 (m0032 esquerda) escreve o cura José Bernardo de Aguiar e Silva:
 
 - rubrica as notas de margem e escreve «faleceu da vida presente»;
 - dá a idade das crianças («menor de sete anos»);
-- nesta letra alguns nomes próprios de mães leem-se mal e ficam fora do resumo.
+- nesta letra alguns nomes próprios de mães leem-se mal («Luira», «Leirra») e ficam fora do resumo;
+- assina «Ag.ar e S.a», que é Aguiar e Silva (nome por extenso em m0034 esquerda).
 
 Casos do lote 1:
 
@@ -89,5 +91,14 @@ Casos do lote 4:
 - **Termos fora de ordem:** mesmo depois da visita, o cura José Baptista lança termos fora da ordem das datas: 08/02/1788, 06/04/1789, 19/06/1789 e 06/08/1789 vêm depois de termos mais recentes. Ficam com a data escrita e uma nota.
 - **Crianças sem nome:** dois meninos ficam com o nome em branco (m0027-e-02, 1788, e m0029-e-03, 1789); três crianças morrem sem nome porque foram batizadas em casa «ao tempo que não se conhecia se era varão ou fêmea»: um gémeo da Maria de 04/07/1788, um filho de Modesto Nunes e Maria Dias (29/10/1788) e um filho de José Gonçalves (18/01/1790). Ficam todos pendentes.
 - **Mortes fora do comum:** José Garcia de Carvalho (29/03/1790), muito pobre, é sepultado na igreja da Misericórdia; António Nunes (15/05/1790) não recebe sacramento algum «por se achar afogado em huma Ribeira»; Anselmo Nunes (20/04/1789) recebe os sacramentos menos o viático.
-- **Novo cura em 1790:** a partir de 26/07/1790 (m0032 esquerda) escreve José Bernardo de Aguiar e Sá, que rubrica as notas de margem, escreve «faleceu da vida presente», dá a idade das crianças («menor de sete anos») e situa a igreja «do Lugar do Soutto cima Coa, Bispado de Pinhel», de Nossa Senhora da Conceição. Algumas mães têm o nome próprio mal legível nesta letra e ficam fora do resumo.
+- **Novo cura em 1790:** a partir de 26/07/1790 (m0032 esquerda) escreve José Bernardo de Aguiar e Silva, que rubrica as notas de margem, escreve «faleceu da vida presente», dá a idade das crianças («menor de sete anos») e situa a igreja «do Lugar do Soutto cima Coa, Bispado de Pinhel», de Nossa Senhora da Conceição. Algumas mães têm o nome próprio mal legível nesta letra e ficam fora do resumo.
 - **Famílias que se repetem:** Modesto Nunes e Maria Dias perdem mais três crianças (1788-1789); Manuel Nunes e Rita Martins perdem o José e a Isabel em dezembro de 1788; Pascoal Pires e Ana Pereira perdem duas crianças em março de 1789; Manuel Vaz e Maria Ramos perdem o José (1788) e o Manuel (1789); o João Pereira de 1790 tem os mesmos pais que a Maria «Pr.a»? pendente de 1788; o acrescento «de Lara» aparece em várias famílias. Ficam nas notas, sem ligações.
+
+Casos do lote 5:
+
+- **O nome do cura:** o novo cura assina «José Bernardo de Ag.ar e S.a», e no lote 4 o «S.a» foi lido como Sá; na m0034 esquerda (04/10/1790) ele nomeia-se por extenso, «José Bernardo de Aguiar e Silva», e assina assim na m0034 direita. O nome foi corrigido em todo o O2.
+- **Nomes de mães mal legíveis:** nesta letra o nome próprio de várias mães sai «Luira» ou «Leirra» (Luísa?), diferente do «Luiza» com z claro e do «Lezia» (Luzia); esses nomes ficam fora do resumo, que guarda só o apelido da mãe.
+- **Termos sem data completa ou fora de ordem:** o termo da Rosália Martins diz «Aos vinte e hum dias da era de mil septe centos e noventa», sem mês, e fica pendente, embora a ordem dos termos aponte para 21/12/1790. Na m0039 os termos de 15/09, 23/09, 24/09 e 28/08/1791 vêm depois dos de 27/09/1791.
+- **Cura ausente:** Domingos Gonçalves (09/01/1791) só se confessou ao padre Bernardo de Carvalho, por o cura estar ausente, e não quis comungar nesse dia por ter comido havia pouco; José Dias (27/09/1791) recebeu a santa unção de um padre Bernardo; o nome dele só vem na margem.
+- **Visita de 1791:** na m0037 esquerda, a nota «Visto em Vizita de 27 de Maio de 1791», com assinatura e rubrica; na margem, ao lado, outra nota assinada que começa «Athequi tiradas as …».
+- **Famílias que se repetem:** Gabriel Nunes perde o filho Matias (outubro de 1790) e a mulher, Ana Lourença (dezembro); a Maria Jorge de novembro de 1790 é viúva de Manuel Pires dos Santos, o do pendente m0026-d-02; Manuel Vaz e Maria Ramos perdem mais duas Marias (1790 e 1791); José Carrilho, o moço, e Quitéria Nunes perdem uma criança sem nome batizada pela parteira; os Gonçalves Lucas aparecem em três famílias. Ficam nas notas, sem ligações.
