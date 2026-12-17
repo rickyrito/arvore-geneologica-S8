@@ -8,13 +8,14 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0008.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0016.
 
-- **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 33 confirmados e 2 pendentes (um nome próprio mal legível, «Nilulao»?, em 15/01/1784, e um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças.
+- **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
+- **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
 
-**Estado:** 35 entradas, 33 confirmadas e 2 pendentes. Entram no suplemento 33 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 78 entradas, 76 confirmadas e 2 pendentes. Entram no suplemento 76 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0009.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0017.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -50,3 +51,11 @@ Casos do lote 1:
 - **Famílias que se repetem:** Manuel Nunes «do Alferes»? e Rita Martins perdem a Ana e o Francisco em 1783; um João Luís Nabais morre três semanas depois da Maria, filha de João Luís Nabais e de Guiomar Martins; os acrescentos «de Flora»? (ou «de Fora»), «do Poleiro»/«da Poleira», «do Sagrado»? e «Ambrósio» repetem-se em várias famílias, e há dois Carrilho solteiros em 1784. Ficam nas notas, sem ligações.
 - **Margem emendada:** em m0007-d-03 (01/08/1784) a margem começa por outra filiação, «Mel f.o de Ant.o Fr. … o moço e de Vitoria Lu-/is»?, e emenda com «digo Mel Ignocente»; o resumo segue o corpo, que dá os pais Manuel Gonçalves «Lucas»? e Isabel Gonçalves.
 - **Filho natural:** o Manuel de m0007-e-01 (02/04/1784) é filho de José Lopes, solteiro, e de Maria Dias, solteira.
+
+Casos do lote 2:
+
+- **Nicolau:** o nome «Nilulao» volta em m0009-d-01 (o pai da Isabel, «Nilulao Pr.a»). Nesta letra o c parece um l e o o abre como u, por isso lê-se Nicolao (Nicolau); o viúvo de m0006-e-01, pendente no lote 1, ficou confirmado como Nicolau Martins.
+- **Dias difíceis:** «vinte, couto» (28/09/1784) é oito, sem o «tr» ligado de «coatro»; «dore» (12/11/1784 e 12/01/1786) é doze; «lobro» (04/08/1785) é quatro; «eloilo» (25/02/1786) é cinco. O dia do Manuel Nunes «de Bastião» (fevereiro de 1786) está borrado e o termo fica pendente.
+- **O padre António Pires Fernandes** morre a 07/01/1785 (m0010-d-01), com testamento, e é sepultado na capela-mor da igreja matriz.
+- **Mortes súbitas:** Ana Martins (02/02/1785) e Estevão Carrilho (07/04/1785) recebem só um sacramento, por morrerem de repente; Manuel Gonçalves «de Luís» (03/06/1785) morre de repente, sem sacramento algum.
+- **Famílias que se repetem:** Domingos Dias e Luísa Nunes perdem dois filhos em 1785; Manuel João e Páscoa Gonçalves perdem a Helena (1784) e o Leonardo (1786); Maria Correia, mulher de José Garcia, morre em janeiro de 1785 e um filho do casal em agosto; o acrescento «de Bastião» aparece em dois José Nunes (um casado, outro solteiro) e num Manuel Nunes. Ficam nas notas, sem ligações.
