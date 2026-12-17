@@ -1,0 +1,834 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00014/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00014 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00014_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura em curso: lote 1, da m0001 à m0016. A m0001 é a capa («Anno de 1875», «Livro dos obitos»), a m0002 e a m0004 estão em branco e a m0003 traz «Obitos 1875», «Duplicado» e o termo de abertura do arcipreste António Gomes Corte (Nave, 1.º de janeiro de 1875), por comissão do vigário-geral da diocese de Pinhel. Os termos começam na m0005: o lote 1 tem 40 óbitos (n.os 1 a 40, de 17/01 a 19/09/1875), 39 confirmados e 1 pendente (n.º 32). Os termos são do coadjutor Joaquim Fernandes Monteiro, numa fórmula nova: na margem o número e o nome do falecido; no corpo o dia, a hora, a casa (só o número) da freguesia do Soito, concelho do Sabugal, diocese de Pinhel, o sexo do falecido, o nome, o ofício, a idade, a naturalidade, a filiação, o estado, os sacramentos, o testamento, os filhos e a sepultura no cemitério público, e o fecho «E para constar mandei lavrar em duplicado este assento que asigno. Era ut supra». Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Var→Vaz, Lianor→Leonor); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O n.º 10 tem a data escrita (13/07/1875), fora da ordem, e a nota di-lo.",
+  "revisto_em": "2026-12-17",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa: «Anno de 1875» e «Livro dos obitos»."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Folha 1. Abertura: «Obitos 1875», «Duplicado» e o termo do arcipreste: o livro há-de servir para os assentos dos óbitos da freguesia do Soito, arciprestado do Sabugal, e vai numerado e rubricado por ele, por comissão do vigário-geral da diocese de Pinhel; datado de Nave, 1.º de janeiro de 1875; assina o arcipreste António Gomes Corte."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 2. Começam o N.º 1 (17/01/1875), o N.º 2 (30/01/1875), o N.º 3 (05/02/1875) e, no fundo, o N.º 4 (19/02/1875)."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 4; começam o N.º 5 (21/02/1875) e o N.º 6 (08/04/1875)."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 3. Começam o N.º 7 (09/04/1875), o N.º 8 (09/06/1875), o N.º 9 (10/06/1875) e o N.º 10 (13/07/1875, fora da ordem)."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 10; começam o N.º 11 (21/06/1875), o N.º 12 (22/06/1875) e o N.º 13 (23/06/1875)."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 4. Fim do N.º 13; começam o N.º 14 (01/07/1875), o N.º 15 (11/07/1875), o N.º 16 (17/07/1875) e o N.º 17 (24/07/1875)."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 17; começam o N.º 18 (25/07/1875), o N.º 19 (26/07/1875) e o N.º 20 (07/08/1875)."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 5. Fim do N.º 20; começam o N.º 21 (23/08/1875), o N.º 22 (29/08/1875), o N.º 23 (02/09/1875) e o N.º 24 (03/09/1875)."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 24; começam o N.º 25 (04/09/1875), o N.º 26 (08/09/1875) e o N.º 27 (09/09/1875)."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 6. Fim do N.º 27; começam o N.º 28 (09/09/1875), o N.º 29 (11/09/1875) e o N.º 30 (13/09/1875)."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 30; começam o N.º 31 (14/09/1875), o N.º 32 e o N.º 33 (ambos de 15/09/1875) e o N.º 34 (16/09/1875)."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 7. Fim do N.º 34; começam o N.º 35 e o N.º 36 (ambos de 17/09/1875) e o N.º 37 (18/09/1875)."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 37; começam o N.º 38, o N.º 39 e o N.º 40 (todos de 19/09/1875); o fundo da página fica em branco."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00014-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Carvalho",
+        "sexo": "M"
+      },
+      "data_obito": "17/01/1875",
+      "excerto": "Leitura normalizada: óbito 17/01/1875; falecido Manuel Carvalho; lavrador, de 73 anos, casado com Luísa Dias, de pais ignorados.",
+      "nota": "N.º 1 de 1875. Folha 2. Na casa 8, às seis da manhã; recebeu só a extrema-unção. Não fez testamento e deixou filhos. O dia vem abreviado. O termo diz que se ignoram os pais. O C00001 (m0022-e-01, 16/01/1828) casa Manuel Carvalho, filho de José Carvalho e de Luísa Nunes, com Luísa Dias; o casal batiza uma Josefa (B4 m0230-e-03) e o filho Manuel Carvalho casa em 1871 (C00013 m0005-e-01). Os pais do S8 ficam só nesta nota. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "30/01/1875",
+      "excerto": "Leitura normalizada: óbito 30/01/1875; falecido João Carrilho; de quatro anos, filho legítimo de João Carrilho e de Maria Gomes.",
+      "nota": "N.º 2 de 1875. Na casa 270, às sete da manhã. Não achei o batismo; o S8 tem filhos destes pais, entre eles José (N00003 m0086-e-01, 1871) e a Maria da Glória que morreu em 1874 ([O00013](RETOMAR_O00013.md), n.º 29). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0005-e-03",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Lourença",
+        "sexo": "F"
+      },
+      "data_obito": "05/02/1875",
+      "excerto": "Leitura normalizada: óbito 05/02/1875; falecida Maria Lourença; proprietária, de 74 anos, viúva de Joaquim Fernandes da Clara, de pais ignorados.",
+      "nota": "N.º 3 de 1875. Na casa 147, às três da manhã, com os sacramentos. Não fez testamento e deixou filhos. A margem diz «Maria Lourença». O marido, Joaquim Fernandes da Clara, casado com Maria Lourença, morreu em 1872 (O00011 m0005-e-02); o casal batiza uma Maria em 1832 (B4 m0257-d-03) e a filha Luísa casa em 1861 com Manuel Nunes Foigeiro (C00003 m0008-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0005-e-04",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 4,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria da Glória Luís",
+        "sexo": "F"
+      },
+      "data_obito": "19/02/1875",
+      "excerto": "Leitura normalizada: óbito 19/02/1875; falecida Maria da Glória Luís; de três meses, filha legítima de António Luís e de Maria Esquerda.",
+      "nota": "N.º 4 de 1875. Começa no fundo da m0005 e acaba na m0006; à uma da tarde, «nesta freguezia», sem o número da casa. O corpo diz «Maria da Gloria» e a margem «Maria da Gloria Luiz». O N00003 (m0317-e-01) tem uma Maria da Glória destes pais batizada a 15/11/1874: tinha cerca de três meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Martins André",
+        "sexo": "M"
+      },
+      "data_obito": "21/02/1875",
+      "excerto": "Leitura normalizada: óbito 21/02/1875; falecido Manuel Martins André; lavrador, de 72 anos, viúvo de Maria Antunes, filho legítimo de José Martins André e de Joaquina Pereira.",
+      "nota": "N.º 5 de 1875. Na casa 225, às sete da manhã, com os sacramentos. Não fez testamento e deixou filhos. Na margem, «Manoel Martinz André», o nome próprio está escrito por cima de outra coisa. O B4 tem filhos de Manuel Martins André e de Maria Antunes do segundo matrimónio dele: Joaquina (m0254-d-02, 1831) e Quitéria (m0335-e-01, 1843). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Sebastiana Jorge",
+        "sexo": "F"
+      },
+      "data_obito": "08/04/1875",
+      "excerto": "Leitura normalizada: óbito 08/04/1875; falecida Sebastiana Jorge; de 67 anos, casada com Manuel Manso Lucas, filha legítima de Manuel Jorge e de Maria Antónia.",
+      "nota": "N.º 6 de 1875. Na casa 234, às oito da tarde; recebeu a extrema-unção. Não fez testamento. O algarismo da margem tem uma forma pouco clara; pela sequência é o 6. O pai tem mais um apelido depois de «Manoel Jorge» que não leio com segurança e fica fora do resumo. O C00001 (m0039-e-01, 13/07/1831) casa Manuel Manso Lucas com Sebastiana Jorge, filha de Manuel Jorge e de Maria Antónia; o casal batiza filhos de 1832 a 1840 e tal (B4 m0260-e-02 a m0352-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Antunes",
+        "sexo": "M"
+      },
+      "data_obito": "09/04/1875",
+      "excerto": "Leitura normalizada: óbito 09/04/1875; falecido Manuel Antunes; de onze meses, filho legítimo de Manuel Antunes e de Maria Gonçalves.",
+      "nota": "N.º 7 de 1875. Folha 3. Na casa 6, às cinco da tarde. O N00003 (m0285-e-01, pendente no S8) tem um Manuel destes pais nascido em maio de 1874: tinha cerca de onze meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "09/06/1875",
+      "excerto": "Leitura normalizada: óbito 09/06/1875; falecida Luísa Gonçalves; de onze meses, filha legítima de Manuel Gonçalves Antão e de Maria Nunes.",
+      "nota": "N.º 8 de 1875. Na casa 351, às três da tarde. Não achei o batismo; o S8 tem filhos destes pais, entre eles outra Luísa, de 1872 (N00003 m0178-e-01, pendente). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0007-e-03",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Fernandes",
+        "sexo": "F"
+      },
+      "data_obito": "10/06/1875",
+      "excerto": "Leitura normalizada: óbito 10/06/1875; falecida Maria Fernandes; de nove meses, filha legítima de António Faustino e de Maria Fernandes.",
+      "nota": "N.º 9 de 1875. Na casa 329, às oito da manhã. A idade, nove meses, tem uma palavra a mais antes de «mezes». O N00003 (m0312-e-01) tem uma Maria de António Faustino e de Maria Fernandes Ruça batizada a 27/09/1874: tinha cerca de oito meses e meio, bate. É irmã da Ana Faustina que morreu em dezembro de 1874 ([O00013](RETOMAR_O00013.md), n.º 40). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0007-e-04",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 4,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "data_obito": "13/07/1875",
+      "excerto": "Leitura normalizada: óbito 13/07/1875; falecida Isabel Maria; de treze meses, filha legítima de Domingos Lourenço Logrado e de Luísa Soares.",
+      "nota": "N.º 10 de 1875. Na casa 305, às cinco da manhã; acaba na m0008. A margem diz «Izabel Maria». A idade lê-se «trese mezes», treze meses, com a mesma grafia do dia. O mês lê-se Julho, mas o termo vem entre o n.º 9 (10/06) e o n.º 11 (21/06): pode ser engano por Junho. Fica a data escrita. Não achei o batismo; o S8 tem outros filhos destes pais: Maria, de 1863 (N00002 m0231-e-01), Manuel, de 1869 (N00002 m0618-e-01), e José, de 1871 (N00003 m0092-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Nunes Alfaiate",
+        "sexo": "M"
+      },
+      "data_obito": "21/06/1875",
+      "excerto": "Leitura normalizada: óbito 21/06/1875; falecido José Nunes Alfaiate; jornaleiro, de 49 anos, casado com Maria Gonçalves Garrida, filho legítimo de José Nunes Alfaiate e de Luísa Dias.",
+      "nota": "N.º 11 de 1875. Na casa 250, às quatro da tarde, com os sacramentos. Não fez testamento e não deixou filhos. O C00005 (m0022-e-02, 28/11/1863) casa José Nunes Alfaiate, filho de José Nunes Alfaiate e de Bárbara Dias, com Maria Gonçalves Garrida: a mãe do noivo difere. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Afonso",
+        "sexo": "M"
+      },
+      "data_obito": "22/06/1875",
+      "excerto": "Leitura normalizada: óbito 22/06/1875; falecido Manuel Afonso; de seis anos, filho legítimo de Paulo Afonso e de Isabel Martins.",
+      "nota": "N.º 12 de 1875. Na casa 66, às seis da tarde. A margem diz «Manoel Affonso». O N00003 (m0335-e-01, pendente no S8) tem um Manuel destes pais nascido a 22/12/1874, que teria seis meses, não seis anos. Na mesma casa 66 morreu em 1874 a Maria Augusta, filha de Paulo «Cordeiro» e de Isabel Martins ([O00013](RETOMAR_O00013.md), n.º 32). Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0008-e-03",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Garcia Foigeira",
+        "sexo": "F"
+      },
+      "data_obito": "23/06/1875",
+      "excerto": "Leitura normalizada: óbito 23/06/1875; falecida Isabel Garcia Foigeira; de seis meses, filha legítima de José Garcia Foigeiro e de Maria Martins.",
+      "nota": "N.º 13 de 1875. Na casa 250, às oito da noite; acaba na m0009. O corpo diz «Izabel Garcia» e a margem «Izabel Garcia Foigeira». O N00003 (m0338-e-01, pendente no S8) tem uma Isabel destes pais nascida a 23/01/1875: tinha cinco meses. Os mesmos pais perderam outra Isabel em 1874 ([O00013](RETOMAR_O00013.md), n.º 2). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Vaz",
+        "sexo": "M"
+      },
+      "data_obito": "01/07/1875",
+      "excerto": "Leitura normalizada: óbito 01/07/1875; falecido Manuel Vaz; de onze meses, filho legítimo de João Vaz e de Leonor Gonçalves.",
+      "nota": "N.º 14 de 1875. Folha 4. Às sete da tarde, «nesta freguezia», sem o número da casa. O apelido escreve-se «Var» e a mãe «Lianor». Não achei o batismo; o S8 tem filhos destes pais só desde 1878 (N00005 m0012-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Benedita Nunes Ambrósia",
+        "sexo": "F"
+      },
+      "data_obito": "11/07/1875",
+      "excerto": "Leitura normalizada: óbito 11/07/1875; falecida Benedita Nunes Ambrósia; de trinta dias, filha legítima de António Nunes Ambrósio e de Maria Garcia Pereira.",
+      "nota": "N.º 15 de 1875. Na casa 380, às cinco da manhã. O corpo diz «Benedita Nunes» e a margem «Benedita Nunes Ambrozia». O N00003 (m0347-e-03) tem uma Benedita destes pais nascida a 31/05/1875: tinha quarenta e um dias, não trinta. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0009-e-03",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "data_obito": "17/07/1875",
+      "excerto": "Leitura normalizada: óbito 17/07/1875; falecida Maria dos Anjos; filha legítima de Manuel Gonçalves e de Isabel Antunes.",
+      "nota": "N.º 16 de 1875. Na casa 390, às três da manhã. O termo não dá a idade. A margem diz «Maria dos Anjos». O N00003 (m0348-e-01) tem uma Maria de Manuel Gonçalves Garrido e de Isabel Antunes nascida a 06/06/1875; o nome não é o mesmo e o termo não dá a idade. Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0009-e-04",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 4,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Nabais",
+        "sexo": "M"
+      },
+      "data_obito": "24/07/1875",
+      "excerto": "Leitura normalizada: óbito 24/07/1875; falecido Bernardo Nabais; de vinte dias, filho legítimo de Manuel Nabais e de Bárbara Gonçalves.",
+      "nota": "N.º 17 de 1875. Na casa 10, às seis da manhã; acaba na m0010. O N00003 (m0351-e-01) tem um Bernardo destes pais nascido a 10/07/1875: tinha catorze dias, não vinte. Os mesmos pais, na mesma casa 10, perderam o João em 1874 ([O00013](RETOMAR_O00013.md), n.º 12). Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Nunes Foigeiro",
+        "sexo": "M"
+      },
+      "data_obito": "25/07/1875",
+      "excerto": "Leitura normalizada: óbito 25/07/1875; falecido Manuel Nunes Foigeiro; de um ano, filho legítimo de Manuel Nunes Foigeiro e de Ana Martins.",
+      "nota": "N.º 18 de 1875. Às oito da manhã, «nesta freguezia», sem o número da casa. O corpo diz «Manoel» e a margem «Manoel Nunes Foigeiro». É irmão do José Luís Nunes Foigeiro que morreu em 1874 ([O00013](RETOMAR_O00013.md), n.º 25). O N00003 (m0295-e-01) tem um Manuel Anastácio de Manuel Nunes Feijó e de Ana Martins nascido a 09/07/1874, que teria um ano, mas o apelido do pai é outro. Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Patrício Martinho",
+        "sexo": "M"
+      },
+      "data_obito": "26/07/1875",
+      "excerto": "Leitura normalizada: óbito 26/07/1875; falecido Patrício Martinho; carpinteiro, de 56 anos, casado com Maria de Jesus, filho legítimo de Manuel Martinho e de Maria Caetana.",
+      "nota": "N.º 19 de 1875. Na casa 361, à uma da tarde, com os sacramentos. Não fez testamento e deixou filhos. A idade, cinquenta e seis, tem um borrão no começo da segunda linha. O S8 casa Patrício Martinho, filho de Manuel Martinho e de Caetana Lopes, duas vezes: com Rita Rodrigues em 1846 (C00001 m0090-e-02) e com Maria de Jesus em 1859 (C00001 m0153-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0010-e-03",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "20",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Carlos Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "07/08/1875",
+      "excerto": "Leitura normalizada: óbito 07/08/1875; falecido Manuel Carlos Nunes; de um ano, filho legítimo de José Pereira, almocreve, e de Ana Nunes.",
+      "nota": "N.º 20 de 1875. Na casa 248, às quatro da manhã; acaba na m0011. O corpo diz «Manoel Carlos» e a margem «Manoel Carlos Nunez». O N00003 (m0306-e-01) tem um Manuel Carlos destes pais nascido a 29/08/1874: tinha onze meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "21",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Ana Lourença",
+        "sexo": "F"
+      },
+      "data_obito": "23/08/1875",
+      "excerto": "Leitura normalizada: óbito 23/08/1875; falecida Maria Ana Lourença; de ano e meio, filha legítima de Manuel Lourenço e de Maria Garcia.",
+      "nota": "N.º 21 de 1875. Folha 5. Às onze da manhã, «nesta freguezia», sem o número da casa. O corpo diz «Maria Anna»; a margem diz «Maria Anna Lourença». O N00003 (m0280-e-01) tem uma Maria Ana destes pais nascida a 27/03/1874: tinha um ano e cinco meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "22",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria dos Anjos Gomes",
+        "sexo": "F"
+      },
+      "data_obito": "29/08/1875",
+      "excerto": "Leitura normalizada: óbito 29/08/1875; falecida Maria dos Anjos Gomes; de um ano, filha legítima de José Gomes e de Maria Mansa.",
+      "nota": "N.º 22 de 1875. Às três da manhã, numa casa da casa dos trinta cujo número não leio com segurança. O corpo diz «Maria dos Anjos» e a margem «Maria dos Anjos Gomes». Não achei o batismo no S8. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0011-e-03",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "23",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel José Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "02/09/1875",
+      "excerto": "Leitura normalizada: óbito 02/09/1875; falecido Manuel José Lourenço; de um ano, filho legítimo de José Lourenço e de Maria Pereira.",
+      "nota": "N.º 23 de 1875. Às cinco da manhã, «nesta freguezia», sem o número da casa. O corpo diz «Manoel José» e a margem «Manoel José Lourenço». O N00003 (m0342-e-01, pendente no S8) tem um Manuel José destes pais nascido a 01/03/1875: teria seis meses, não um ano. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0011-e-04",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 4,
+      "tipo": "obito",
+      "numero_original": "24",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Luísa Soares",
+        "sexo": "F"
+      },
+      "data_obito": "03/09/1875",
+      "excerto": "Leitura normalizada: óbito 03/09/1875; falecida Maria Luísa Soares; fiadeira, de 27 anos, casada com Bernardo Gomes, filha legítima de Domingos Manso e de Maria Soares.",
+      "nota": "N.º 24 de 1875. Na casa 185, às três da manhã; acaba na m0012. Recebeu a extrema-unção. Deixou filhos e não fez testamento. O corpo diz «Maria Luiza Soares»; a margem escreve o segundo nome com letras pouco claras, compatíveis com «Luiza». O C00016 (m0019-e-02, 23/11/1874) casa Bernardo Gomes com Maria Luísa Mansa, filha de Domingos Manso e de Maria Soares. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "25",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Nabais",
+        "sexo": "F"
+      },
+      "data_obito": "04/09/1875",
+      "excerto": "Leitura normalizada: óbito 04/09/1875; falecida Isabel Nabais; proprietária, de 36 anos, casada com José João, filha legítima de José Nabais e de Rita Martins.",
+      "nota": "N.º 25 de 1875. Na casa 71, às quatro da manhã, com os sacramentos. Não fez testamento e deixou filhos. O C00010 (m0014-e-02, 18/07/1868) casa José João com Isabel Nabais, filha de José Nabais e de Rita Martins André; filhos: Manuel (N00003 m0020-e-01, 1870, pendente) e José (N00003 m0132-e-01, 1871). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "26",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel António Dias",
+        "sexo": "M"
+      },
+      "data_obito": "08/09/1875",
+      "excerto": "Leitura normalizada: óbito 08/09/1875; falecido Manuel António Dias; de seis anos, filho legítimo de José Dias e de Maria Rodrigues.",
+      "nota": "N.º 26 de 1875. Na casa 370, às cinco da tarde. O corpo diz «Manoel Antonio» e a margem «Manoel Antonio Diaz». O N00002 (m0640-e-01) tem um Manuel António destes pais nascido a 13/09/1869: tinha quase seis anos, bate. O pai, José Dias, é filho de Joaquim Dias e da Maria Cameja que morreu em 1874 ([O00013](RETOMAR_O00013.md), n.º 41; C00004 m0007-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0012-e-03",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Nunes Ambrósio",
+        "sexo": "M"
+      },
+      "data_obito": "09/09/1875",
+      "excerto": "Leitura normalizada: óbito 09/09/1875; falecido José Nunes Ambrósio; de dezasseis meses, filho legítimo de João Nunes Ambrósio e de Maria Martins.",
+      "nota": "N.º 27 de 1875. Na casa 240, às quatro da tarde; acaba na m0013. O corpo diz «José» e a margem «José Nunes Ambrozio». O N00003 (m0276-e-01) tem um José de João Nunes Ambrósio e de Maria Martins André nascido a 08/03/1874: tinha dezoito meses, não dezasseis. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Soares",
+        "sexo": "M"
+      },
+      "data_obito": "09/09/1875",
+      "excerto": "Leitura normalizada: óbito 09/09/1875; falecido José Soares; de quatro meses, filho legítimo de José Soares e de Maria Martins.",
+      "nota": "N.º 28 de 1875. Folha 6. Na casa 180, às seis da tarde. O corpo diz «José» e a margem «José Soares». O N00003 (m0338-e-02, pendente no S8) tem um José destes pais nascido a 27/01/1875: teria sete meses e meio, não quatro. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0013-e-02",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Antunes",
+        "sexo": "M"
+      },
+      "data_obito": "11/09/1875",
+      "excerto": "Leitura normalizada: óbito 11/09/1875; falecido João Antunes; jornaleiro, de 60 anos, casado com Luísa Vaz, filho natural de Maria Antunes.",
+      "nota": "N.º 29 de 1875. Na casa 116, às cinco da manhã, com os sacramentos. Não fez testamento e deixou filhos. A mulher escreve-se «Luiza Var». O S8 conhece João Antunes Neto e Luísa Vaz como pais de José Antunes Neto, que casa a 28/08/1875 (C00017 m0006-e-02), e de Isabel Antunes (C00024 m0009-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0013-e-03",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Antunes",
+        "sexo": "M"
+      },
+      "data_obito": "13/09/1875",
+      "excerto": "Leitura normalizada: óbito 13/09/1875; falecido Manuel Antunes; de seis anos, filho legítimo de José Antunes e de Maria Nunes.",
+      "nota": "N.º 30 de 1875. Às três da manhã, «nesta freguezia do lugar do Soito», sem o número da casa; acaba na m0014. O corpo diz «Manoel» e a margem «Manoel Antunez». O N00003 (m0023-e-01) tem um Manuel de José Antunes e de Maria Nunes Dias nascido a 12/03/1870: tinha cinco anos e meio, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Martins",
+        "sexo": "F"
+      },
+      "data_obito": "14/09/1875",
+      "excerto": "Leitura normalizada: óbito 14/09/1875; falecida Isabel Martins; de cinco anos, filha legítima de Hilário Martins e de Maria Nunes Dias.",
+      "nota": "N.º 31 de 1875. Na casa 321, às seis da manhã. O corpo diz «Izabel» e a margem «Izabel Martinz». Na mesma casa morreu em 1874 a irmã Maria ([O00013](RETOMAR_O00013.md), n.º 21). Não achei o batismo; o S8 tem filhos de Hilário Martins Nicolau e de Maria Nunes Dias desde 1872 (N00003 m0210-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0014-e-02",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "pendente",
+      "duvidas": [
+        "O apelido da mãe, que a margem dá também à falecida, parece «Moreira», mas as letras do meio não são claras.",
+        "O S8 conhece uma Maria Moreira, solteira, mãe de uma filha natural que morreu em 1862 (O00002 m0101-e-01). Em 1874 morreu outra Piedade, de quatro anos, filha natural de uma Maria com um apelido parecido ([O00013](RETOMAR_O00013.md), n.º 28, pendente). Pode ser a mesma mãe, mas falta ler o apelido com segurança.",
+        "Não achei no S8 o batismo desta Piedade."
+      ],
+      "leitura_parcial": "N.º 32 de 1875, a 15/09/1875, às cinco da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de cinco meses, natural e moradora nesta freguesia, filha natural de Maria com um apelido que parece «Moreira». A margem diz «Piedade» e o mesmo apelido.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00014-m0014-e-03",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Lourenço de Inês",
+        "sexo": "M"
+      },
+      "data_obito": "15/09/1875",
+      "excerto": "Leitura normalizada: óbito 15/09/1875; falecido Manuel Lourenço de Inês; de dezasseis anos, filho legítimo de Manuel Lourenço de Inês e de Maria Rita.",
+      "nota": "N.º 33 de 1875. Às seis da manhã, «nesta freguezia», sem o número da casa. O corpo emenda o nome: «por nome de desaseis digo por nome Manoel»; a margem diz «Manoel Lourenço de Ignez». Não achei o batismo; o S8 conhece o pai como Manuel Lourenço da Inês, casado com Maria Rita Garcia, com filhos desde 1873 (N00003 m0240-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0014-e-04",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 4,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria do Nascimento Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "16/09/1875",
+      "excerto": "Leitura normalizada: óbito 16/09/1875; falecida Maria do Nascimento Garcia; de dois anos, filha legítima de Joaquim Garcia e de Isabel Gonçalves.",
+      "nota": "N.º 34 de 1875. Na casa 80, às cinco da manhã; acaba na m0015. O corpo diz «Maria do Nascimento» e a margem «Maria do Nascimento Garcia». O N00003 (m0260-e-02) tem uma Maria do Nascimento de Joaquim Garcia dos Nabais e de Isabel Gonçalves Garrida nascida a 23/12/1873: tinha um ano e nove meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "35",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Vaz",
+        "sexo": "F"
+      },
+      "data_obito": "17/09/1875",
+      "excerto": "Leitura normalizada: óbito 17/09/1875; falecida Isabel Vaz; de três meses, filha legítima de José Vaz e de Luísa Gonçalves.",
+      "nota": "N.º 35 de 1875. Folha 7. Às quatro da manhã, «nesta freguezia», sem o número da casa. O corpo diz «Izabel» e a margem «Izabel Vár»; o pai escreve-se «José Var». Não achei o batismo no S8. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0015-e-02",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "36",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria da Glória Antunes",
+        "sexo": "F"
+      },
+      "data_obito": "17/09/1875",
+      "excerto": "Leitura normalizada: óbito 17/09/1875; falecida Maria da Glória Antunes; de dois anos, filha legítima de Manuel Antunes e de Luísa Gomes.",
+      "nota": "N.º 36 de 1875. Na casa 84, às quatro da manhã. O corpo diz «Maria da Gloria» e a margem «Maria da Gloria Antunez». O S8 tem uma Maria Antónia destes pais nascida a 06/05/1873 (N00003 m0233-e-01), que teria dois anos e quatro meses, mas com outro nome. Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0015-e-03",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "37",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Garcia de Carvalho",
+        "sexo": "F"
+      },
+      "data_obito": "18/09/1875",
+      "excerto": "Leitura normalizada: óbito 18/09/1875; falecida Ana Garcia de Carvalho; de dois anos, filha legítima de Manuel Garcia de Carvalho e de Francisca Gomes.",
+      "nota": "N.º 37 de 1875. Na casa 94, às cinco da manhã; acaba na m0016. O corpo diz «Anna» e a margem «Anna Garcia de Carvalho». O N00003 (m0258-e-02) tem uma Ana destes pais nascida a 18/11/1873: tinha um ano e dez meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "38",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "data_obito": "19/09/1875",
+      "excerto": "Leitura normalizada: óbito 19/09/1875; falecida Maria dos Anjos; de cinco anos, filha legítima de Bernardo Garcia e de Eufémia Gonçalves.",
+      "nota": "N.º 38 de 1875. Às seis da manhã, «nesta freguezia do lugar do Soito», sem o número da casa. A margem diz «Maria dos Anjos». Não achei o batismo; o S8 tem filhos de Bernardo Garcia e de Eufémia Gonçalves Garrida de 1868 a 1874 (N00002 m0493-e-01, N00003 m0309-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "39",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Alexandrina Fernandes Ruça",
+        "sexo": "F"
+      },
+      "data_obito": "19/09/1875",
+      "excerto": "Leitura normalizada: óbito 19/09/1875; falecida Alexandrina Fernandes Ruça; de seis meses, filha legítima de José Fernandes Ruço e de Maria Ana.",
+      "nota": "N.º 39 de 1875. Na casa 404, às oito da manhã. O corpo diz «Alexandrinha» e a margem «Alexandrina Fernandes Ruça». O N00003 (m0284-e-02, pendente no S8) tem uma Alexandrina de José Fernandes Ruço e de Maria Ana Gomes nascida a 14/05/1874: teria dezasseis meses, não seis. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00014-m0016-e-03",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "40",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Augusto Robalo",
+        "sexo": "M"
+      },
+      "data_obito": "19/09/1875",
+      "excerto": "Leitura normalizada: óbito 19/09/1875; falecido José Augusto Robalo; de dois anos, filho legítimo de Bernardo Robalo e de Maria Pereira.",
+      "nota": "N.º 40 de 1875. Às dez da manhã, «nesta freguezia», sem o número da casa. O corpo diz «José Augusto» e a margem «José Augusto Roballo». Não achei o batismo no S8. Abaixo deste termo a m0016 fica em branco. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-17",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 39, pendentes 1."
+    }
+  ]
+}

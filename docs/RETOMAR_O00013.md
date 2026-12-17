@@ -59,11 +59,12 @@ Casos do lote 1:
 - **n.º 10:** o José Augusto Martinho é irmão do Manuel António que morreu em 1873 ([O00012](RETOMAR_O00012.md), n.º 49); outro Manuel António nasce a 22/12/1874 (N00003 m0326-e-02).
 - **n.os 17 e 19:** morrem nas mesmas casas de óbitos de 1873 (casa 227, O00012 n.º 51; casa 74, O00012 n.º 77).
 - **n.os 6, 10, 11, 14 e 15:** as idades não batem com os batismos do S8. Ficam como divergências, sem fusão.
-- **n.os 1, 2, 4, 7, 9, 16, 17, 18, 21, 23, 24 e 25:** não achei no S8 o batismo.
+- **n.os 2 e 21:** os batismos estão no N00003 (m0248-e-01, pendente, e m0210-e-01); os pais perdem outra filha em 1875 ([O00014](RETOMAR_O00014.md), n.os 13 e 31).
+- **n.os 1, 4, 7, 9, 16, 17, 18, 23, 24 e 25:** não achei no S8 o batismo.
 
 Casos do lote 2:
 
-- **n.º 28 (pendente):** a Piedade, de quatro anos, filha natural de uma Maria, morre a 03/10/1874; o apelido da mãe, que a margem dá também à falecida, parece «Moriça» ou «Morida» e o S8 não conhece nenhuma das formas. Fica pendente, com a leitura e as dúvidas.
+- **n.º 28 (pendente):** a Piedade, de quatro anos, filha natural de uma Maria, morre a 03/10/1874; o apelido da mãe, que a margem dá também à falecida, parece «Moriça» ou «Morida» e o S8 não conhece nenhuma das formas. Fica pendente, com a leitura e as dúvidas. Em 1875 morre outra Piedade, filha natural de uma Maria com um apelido que parece «Moreira» ([O00014](RETOMAR_O00014.md), n.º 32).
 - **n.os 6 e 38:** os irmãos Domingos e Isabel Gonçalves de Matos, filhos de Manuel Gonçalves de Matos e de Ana Vaz, morrem no mesmo ano, em julho e em novembro.
 - **n.os 34 e 35:** morrem no mesmo mês o Manuel Jorge, de 32 anos, que «appareceu morto», filho de Manuel Jorge e de Ana Garcia, e a Isabel Jorge, de quatro anos, filha de Bernardo Jorge e de Ana Garcia. O termo não diz se são parentes.
 - **n.º 30:** o Bernardo Gonçalves Garrido morre «quasi de repente», sem os sacramentos; casou em 1843 com Margarida Rodrigues Penha (C00001 m0067-e-01) e o filho Manuel casa em maio de 1875 (C00017 m0004-e-02).
@@ -71,7 +72,8 @@ Casos do lote 2:
 - **n.º 41:** a Maria Cameja, de 77 anos, natural da Lomba dos Palheiros, é a mulher de Joaquim Dias que o S8 conhece como mãe de José e Narciso Dias (C00004 m0007-e-02 e C00008 m0010-e-02). O apelido escrito pode ler-se «Cameja» ou «Camuja»; fica a forma do S8.
 - **n.º 27:** a Maria da Conceição tem a idade da Maria da Conceição batizada em 1873 (N00003 m0259-e-01), mas esse batismo dá a mãe como Isabel Rodrigues e o termo como Isabel Antunes. Sem fusão.
 - **n.os 29, 33, 35, 36 e 37:** as idades não batem com os batismos do S8 (no n.º 37 também o nome: o batismo de 1869 é de um Manuel António). Ficam como divergências, sem fusão.
-- **n.os 32 e 34:** não achei no S8 o batismo.
+- **n.º 32:** a Maria Augusta, filha de Paulo «Cordeiro» e de Isabel Martins, tem batismo no N00003 (m0148-e-01, pendente) com o pai Paulo Afonso; na mesma casa 66 morre em 1875 o Manuel, filho de Paulo Afonso ([O00014](RETOMAR_O00014.md), n.º 12). Sem fusão.
+- **n.º 34:** não achei no S8 o batismo.
 
 ## Verificação
 
