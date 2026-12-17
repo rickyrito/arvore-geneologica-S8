@@ -8,17 +8,18 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0040.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0048.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/05/1786 a 16/01/1788; visita de 04/06/1786 e novo cura, José Baptista, a partir de 28/06/1786. São 63 óbitos, 61 confirmados e 2 pendentes (uma solteira de julho de 1786 com o nome mal legível e um menino de abril de 1787 a quem o cura não escreveu o nome); 43 dos confirmados são de crianças.
 - **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 24/01/1788 a 20/08/1790; visita de 02/06/1788 e, a partir de 26/07/1790, novo cura, José Bernardo de Aguiar e Silva. São 62 óbitos, 55 confirmados e 7 pendentes (duas datas que não se leem em m0026, dois meninos a quem o cura não escreveu o nome e três crianças batizadas em casa sem se saber o sexo, por isso sem nome); 34 dos confirmados são de crianças.
 - **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 23/08/1790 a 16/12/1791, todos do cura José Bernardo de Aguiar e Silva; visita de 27/05/1791. São 35 óbitos, 33 confirmados e 2 pendentes (um termo de 1790 sem mês e uma criança batizada pela parteira, sem nome); 19 dos confirmados são de crianças.
+- **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 25/12/1791 a 21/01/1793, do cura José Bernardo de Aguiar e Silva. São 33 óbitos, 29 confirmados e 4 pendentes (um dia 8 com o mês emendado, uma criança batizada pela parteira, sem nome, um solteiro morto em Penamacor sem a data da morte e um termo em que o dia do corpo e o da margem não coincidem); 14 dos confirmados são de crianças.
 
-**Estado:** 238 entradas, 225 confirmadas e 13 pendentes. Entram no suplemento 225 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 271 entradas, 254 confirmadas e 17 pendentes. Entram no suplemento 254 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0041.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0049.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -102,3 +103,12 @@ Casos do lote 5:
 - **Cura ausente:** Domingos Gonçalves (09/01/1791) só se confessou ao padre Bernardo de Carvalho, por o cura estar ausente, e não quis comungar nesse dia por ter comido havia pouco; José Dias (27/09/1791) recebeu a santa unção de um padre Bernardo; o nome dele só vem na margem.
 - **Visita de 1791:** na m0037 esquerda, a nota «Visto em Vizita de 27 de Maio de 1791», com assinatura e rubrica; na margem, ao lado, outra nota assinada que começa «Athequi tiradas as …».
 - **Famílias que se repetem:** Gabriel Nunes perde o filho Matias (outubro de 1790) e a mulher, Ana Lourença (dezembro); a Maria Jorge de novembro de 1790 é viúva de Manuel Pires dos Santos, o do pendente m0026-d-02; Manuel Vaz e Maria Ramos perdem mais duas Marias (1790 e 1791); José Carrilho, o moço, e Quitéria Nunes perdem uma criança sem nome batizada pela parteira; os Gonçalves Lucas aparecem em três famílias. Ficam nas notas, sem ligações.
+
+Casos do lote 6:
+
+- **Datas que não batem:** o termo da Ignácia Gonçalves (m0041-e-02) diz «Aos outo dias do mes de» um mês emendado que parece «Dezembro», com o ano 1791, e a margem diz «8 de Janeiro 1792»; o da Maria Mans… Lucas (m0044-e-01) diz «trinta» de abril de 1792 e a margem 29. Os dois ficam pendentes. Em m0047-e-01 o dia «vinte e quatro» está escrito sobre outra palavra riscada, mas a margem confirma 24/10/1792.
+- **Morto fora da terra:** Pedro Garcia, solteiro, natural do Souto, morreu em Penamacor, bispado da Guarda, onde estava a servir; o termo é assinado «Soutto de Abril 16 de 1792» e não diz a data da morte, por isso fica pendente.
+- **Pais que vivem em Espanha:** o Manuel de m0046-e-03 (25/08/1792) é filho de Eusébio Monteiro e de Maria Nunes, naturais do Souto e «assistentes em Val Verde Reino de Espanha».
+- **Duas irmãs no mesmo dia:** a Maria e a Ana, filhas de António José Pires e de Ana Fernandes, morrem a 24/10/1792; no segundo termo o cura começa a escrever «Maria» e emenda «digo Anna».
+- **Mães «Luira» e acrescentos:** a mãe da Maria de m0046-d-02 e a do Manuel de m0047-d-02 saem «Luira», e a mulher de José Gomes (m0048-d-02) lê-se mal; esses nomes ficam fora do resumo. O acrescento «da Luzia» de João Martins, que em 1791 se lia mal, lê-se claro em m0047-d-02.
+- **Famílias que se repetem:** Joaquina Nunes, mulher de António Pereira de Carvalho, perde o João em julho de 1792 e morre em janeiro de 1793; o apelido Manso/Mansa aparece em cinco termos de 1792-1793; há duas Marias Jorge mães de crianças e duas Joaquinas Nunes casadas com homens diferentes. Tudo fica como coincidência anotada, sem fusão.
