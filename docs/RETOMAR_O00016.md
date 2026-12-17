@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 43 entradas, 43 confirmadas e nenhuma pendente. Entram no suplemento 43 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 43 (12/11/1877, m0016). O livro seguinte de óbitos é o 00017 (`PT/ADGRD/PRQ/PSBG33/003/00017`).
+**Leitura concluída.** O último termo é o n.º 43 (12/11/1877, m0016). O livro seguinte de óbitos é o 00017 (`PT/ADGRD/PRQ/PSBG33/003/00017`), ver [RETOMAR_O00017](RETOMAR_O00017.md).
 
 ## Regras aplicadas
 
