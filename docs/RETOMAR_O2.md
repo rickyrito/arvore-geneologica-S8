@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0168.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0176.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -31,10 +31,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 19 (m0145–m0152, 17/12/2026):** óbitos de 02/06/1810 a 16/10/1810, do cura Alexandre Vaz Rodrigues. São 57 óbitos, 48 confirmados e 9 pendentes (duas crianças sem nome, duas com o nome do corpo diferente da margem, uma com os pais do corpo diferentes dos da margem, uma com o nome mal legível, um termo por acabar e dois com a data por decidir); 30 dos confirmados são de crianças.
 - **Lote 20 (m0153–m0160, 17/12/2026):** óbitos de 18/10/1810 a 19/05/1811, do cura Alexandre Vaz Rodrigues. São 59 óbitos, 53 confirmados e 6 pendentes (uma criança sem nome, dois adultos com o nome mal legível, um termo que dá o dia em que o cura soube da morte, um com o dia por decidir e outro que depende desse dia); 5 dos confirmados são de crianças.
 - **Lote 21 (m0161–m0168, 17/12/2026):** óbitos de 22/05/1811 a 16/09/1811, do cura Alexandre Vaz Rodrigues; as duas páginas da m0168 estão em branco. São 58 óbitos, 46 confirmados e 12 pendentes (uma criança sem nome, um termo riscado que repete outro, um com o dia emendado por decidir, dois mortos fora da freguesia, quatro com o nome ou os pais mal legíveis, um com os pais só na margem, um com a data mal legível e outro que depende dele); 10 dos confirmados são de crianças.
+- **Lote 22 (m0169–m0176, 17/12/2026):** óbitos de 18/09/1811 a 10/09/1814; até agosto de 1814 do cura Alexandre Vaz Rodrigues, que morre a 08/09/1814; os últimos termos são de outro padre e do novo cura. São 59 óbitos, 49 confirmados e 10 pendentes (três com o dia «deij»/«dej» por decidir, três com o nome do cônjuge mal legível, dois com o nome da falecida mal legível, um termo muito desbotado e um termo começado e não acabado); 8 dos confirmados são de crianças.
 
-**Estado:** 1031 entradas, 767 confirmadas e 264 pendentes. Entram no suplemento 767 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 1090 entradas, 816 confirmadas e 274 pendentes. Entram no suplemento 816 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0169.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0177.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -265,3 +266,10 @@ Casos do lote 21:
 - **Malina e sepulturas:** quase todos morrem «de malina»; os enterros passam da Matriz para a Santa Casa da Misericórdia e, a partir de julho de 1811, para a Capela do Divino Espírito Santo. Famílias perdem várias pessoas em poucas semanas (Manuel Lourenço, Ângela Martins e o filho José; Paulo Nunes e o filho António; Catarina Lourença e a filha Maria; Rosária Segura, os filhos José e Bernardo e uma filha solteira).
 - **Termos repetidos e emendados:** o óbito de António Lourenço vem escrito duas vezes e a segunda está atravessada por dois traços; o cura emenda datas com «digo» («de Julho digo de Agosto», «dez digo aos treze», «delaseis digo sete»). Quando a emenda é clara e a ordem do livro a confirma, o termo fica confirmado com nota.
 - **Pendentes:** uma criança sem nome, o termo riscado, o termo com «delaseis digo sete» (7 ou 17), a certidão de Navas Frias e a morte em Castela, quatro com o nome ou os pais mal legíveis, um com os pais só na margem, um com a data mal legível e um que depende dele.
+
+Casos do lote 22:
+
+- **Malina, partos e sepulturas:** até 1812 quase todos morrem «de malina»; os enterros fazem-se na Capela do Espírito Santo, na Santa Casa da Misericórdia, na Matriz e, a partir de fevereiro de 1812, na Capela de Santa Bárbara. Várias mulheres morrem «de parto» e alguns morrem sem sacramentos porque não chamaram o cura a tempo.
+- **Famílias que se cruzam:** José Luís perde a filha Maria a 18/07/1812 e morre a 09/08/1812; Ana Nunes e o marido José Pereira morrem em agosto e setembro de 1812; José Nunes «Alfaiate», viúvo de Luísa Gonçalves, morre em julho de 1814 e em setembro morre de sarampo um Domingos filho de José Nunes; Caetano Gonçalves fica viúvo de Teresa e morre em maio de 1813. Tudo fica como coincidência anotada, sem fusão.
+- **Morte do cura:** em 1814 há uma nota «Em Visitação» que manda continuar os termos com a idade e o estado dos defuntos; em agosto os termos passam a outras letras «por impedimento» do cura Alexandre Rodrigues Vaz, que morre a 08/09/1814; depois assinam o padre que o substituía e o novo cura, «Joaq. Affonso».
+- **Pendentes:** três termos com o dia «deij»/«dej» (dois ou dez?), três com o nome do cônjuge mal legível, dois com o nome da falecida mal legível, um termo muito desbotado e o começo de um termo que fica a meio e se repete logo a seguir.
