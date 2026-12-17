@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0136.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0144.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -27,10 +27,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 15 (m0113–m0120, 17/12/2026):** óbitos de 25/06/1775 a 21/08/1777 (folhas 109 verso a 117). São 37 óbitos, todos confirmados; 15 são de crianças.
 - **Lote 16 (m0121–m0128, 17/12/2026):** óbitos de 31/08/1777 a 19/10/1778 (folhas 117 verso a 125). São 47 óbitos, 46 confirmados e 1 pendente; 22 dos confirmados são de crianças.
 - **Lote 17 (m0129–m0136, 17/12/2026):** óbitos de 19/10/1778 a 03/11/1779 (folhas 125 verso a 133). São 47 óbitos, 44 confirmados e 3 pendentes; 25 dos confirmados são de crianças.
+- **Lote 18 (m0137–m0144, 17/12/2026):** óbitos de 05/11/1779 a 08/08/1781 (folhas 133 verso a 141). São 47 óbitos, 44 confirmados e 3 pendentes; 17 dos confirmados são de crianças.
 
-**Estado:** 652 entradas, 639 confirmadas e 13 pendentes. Entram no suplemento 639 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 699 entradas, 683 confirmadas e 16 pendentes. Entram no suplemento 683 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0137.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0145.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -47,7 +48,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0136 = 134). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0144 = 142). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -220,3 +221,11 @@ Casos do lote 17:
 - **Visita de julho de 1779:** na m0133 d o visitador manda que os termos digam quem fica obrigado a cumprir o bem d'alma e os testamentos; a partir daí os termos nomeiam o obrigado (a viúva, os pais, um genro, um Manuel Luís Nabais no óbito de Francisco Lourenço, cuja mulher não é nomeada).
 - **Filhos de pais solteiros:** o João (15/01/1779) e o Manuel (15/03/1779) de m0132 d são filhos de uma Ana Afonso solteira, com pais diferentes; não se sabe se é a mesma mulher.
 - **Famílias que se repetem:** José Martins «do Forte» morre em 02/11/1778 e a filha Luísa em 09/11; Helena Jorge «Seganita» morre em 10/11/1778 e o filho Joaquim em 29/11; José Antunes «Pisoeiro»? morre em 02/09/1779 e o filho Manuel em 13/09; Francisco Garcia e Maria Nunes perdem a Maria solteira e a Isabel inocente em 1779, e um Francisco Garcia é pai do Manuel Garcia solteiro morto em outubro; o Manuel de m0130-d-03 é filho de um António Garcia «o moço» morto um mês antes. Ficam nas notas, sem ligações.
+
+Casos do lote 18:
+
+- **Morte em Castela:** Manuel Lourenço Sagrado morreu em fevereiro de 1781 numa serra do Reino de Castela, onde era pastor; a notícia só chegou vinte ou vinte e cinco dias depois e o termo foi feito a 26/03/1781 sem o dia da morte. Fica pendente, com as dúvidas no registo.
+- **Mais dois pendentes:** a Maria inocente de m0140-d-01 (setembro de 1780) tem as primeiras linhas riscadas, e a Maria Nabais «Meirinha» de m0141-d-01 (novembro de 1780) tem o dia borrado.
+- **Obrigados ao bem d'alma:** depois da visita de 1779 os termos dizem quem fica obrigado a registar: o marido, a mulher, os filhos, os genros, o pai, ou uma herdeira. Os muito pobres não fazem testamento «por não haver de que»; a Maria Pires, natural da Aldeia da Ribeira, foi sepultada na capela da Misericórdia.
+- **Famílias que se repetem:** a Teresa Nunes, viúva de José Antunes «Pisoeiro», morre no mesmo dia que um filho Manuel, e já em setembro de 1779 morrera outro Manuel do casal; Francisco Garcia e Maria Nunes perdem mais dois filhos em 1781; Ana Lopes, viúva de António Garcia «o moço», morre em 1781; o acrescento «do Ferriel»/«do Furriel» repete-se em vários Martins. Ficam nas notas, sem ligações.
+- **Correção no lote 17:** a alcunha do João Gonçalves pendente de m0136-e-01 lê-se «Vigário», como a do pai do Domingos de m0138-d-03 (1780).
