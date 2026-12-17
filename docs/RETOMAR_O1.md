@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0120.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0128.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -25,10 +25,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 13 (m0097–m0104, 17/12/2026):** óbitos de 09/03/1772 a 08/06/1773 (folhas 93 verso a 101). São 44 óbitos, todos confirmados; 24 são de crianças. Corrigida a data de m0096-d-03 (lote 12) para 02/03/1772.
 - **Lote 14 (m0105–m0112, 17/12/2026):** óbitos de 09/07/1773 a 10/06/1775 (folhas 101 verso a 109). São 41 óbitos, todos confirmados; 17 são de crianças.
 - **Lote 15 (m0113–m0120, 17/12/2026):** óbitos de 25/06/1775 a 21/08/1777 (folhas 109 verso a 117). São 37 óbitos, todos confirmados; 15 são de crianças.
+- **Lote 16 (m0121–m0128, 17/12/2026):** óbitos de 31/08/1777 a 19/10/1778 (folhas 117 verso a 125). São 47 óbitos, 46 confirmados e 1 pendente; 22 dos confirmados são de crianças.
 
-**Estado:** 558 entradas, 549 confirmadas e 9 pendentes. Entram no suplemento 549 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 605 entradas, 595 confirmadas e 10 pendentes. Entram no suplemento 595 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0121.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0129.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -45,7 +46,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0120 = 118). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0128 = 126). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -203,3 +204,10 @@ Casos do lote 15:
 - **Mortes violentas e de repente:** o Pedro de m0115-e-01, solteiro, morreu de «uma pancada na cabeça» dada por um José solteiro; recebeu só a extrema-unção e a penitência «sub conditione». O Luís Carrilho «o moço» (m0114-d-01) e o António Vaz «da Vila» (m0119-e-02) morreram de repente; a Maria Afonso de m0115-d-01 foi achada morta em casa, onde vivia só. Em nenhum caso o cura condenou herdeiros.
 - **De fora e pobres:** o Manuel Esteves de m0117-e-02, oficial de pedreiro, era natural do arcebispado de Braga (comarca de Valença), com o lugar incerto; pobre, foi sepultado na capela da Misericórdia.
 - **Famílias que se repetem:** António Pereira e Joaquina Nunes perdem o Paulo e a Maria em 1776, depois da Maria de 1774; Domingos Jorge «de Guimar» e Maria Nunes perdem outro Domingos em 1777; um Francisco Martins «da Esteves» morre dois dias depois da filha Catarina, e um Manuel Jorge «da Mestra»? morre antes do filho Manuel José. O João Martins «Gazão»? de m0116-e-01 era «casado que foi» com uma Maria Fernandes, como a que morreu em 1774. Ficam nas notas, sem ligações.
+
+Casos do lote 16:
+
+- **Mortalidade do outono de 1778:** entre 31/08 e 19/10/1778 há 23 óbitos, e só no dia 08/10 há quatro. Manuel Antunes Ribeiro perde duas filhas e uma Maria Martins sua mulher em três semanas; Manuel Martins Neto perde dois filhos em nove dias.
+- **Pendente:** a Isabel inocente de m0124-d-03 (agosto de 1778) tem o dia ilegível; fica pendente com as dúvidas no registo.
+- **Afogado e páginas manchadas:** o Gabriel de m0123-e-02 morreu afogado e foi sepultado fora, numa igreja do bispado de Castelo Branco. As páginas m0121 d e m0122 e estão muito manchadas pela tinta do verso; os apelidos duvidosos ficam nas notas.
+- **Famílias que se repetem:** Domingos Jorge «de Guimar» e Maria Nunes perdem a Isabel em 1778; um Francisco Gonçalves Garrido morre em abril de 1778 e uma filha de um homónimo em outubro; o António Garcia «o moço» morre em 1778. Ficam nas notas, sem ligações.
