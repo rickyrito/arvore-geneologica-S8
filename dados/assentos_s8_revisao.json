@@ -1,5 +1,5 @@
 {
-  "confirmados": 8096,
+  "confirmados": 8140,
   "pendentes": 1958,
   "por_tipo": {
     "batismo": {
@@ -7,7 +7,7 @@
       "pendentes": 1364
     },
     "obito": {
-      "confirmados": 749,
+      "confirmados": 793,
       "pendentes": 340
     },
     "casamento": {
@@ -15,7 +15,7 @@
       "pendentes": 254
     }
   },
-  "novas_pessoas": 26656,
+  "novas_pessoas": 26700,
   "novos_nucleos": 10057,
   "aplicados": [
     {
@@ -198976,13 +198976,937 @@
         "nome": "Isabel",
         "sexo": "F"
       },
-      "data_obito": "12/03/1772",
-      "excerto": "Leitura normalizada: óbito 12/03/1772; falecida Isabel; inocente, filha legítima de José Martins e de Brígida Martins.",
-      "nota": "Margem «Isabel Ignocente». Dia «dole» (doze). O pai é «José Martins do Famiel»? e a mãe «Brisida Martins o Forte»?, com os acrescentos incertos. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "data_obito": "02/03/1772",
+      "excerto": "Leitura normalizada: óbito 02/03/1772; falecida Isabel; inocente, filha legítima de José Martins e de Brígida Martins.",
+      "nota": "Margem «Isabel Ignocente». Dia «dois» (lido também «dole», doze; a ordem dos termos, entre 26/02 e 09/03, pede dois). O pai é «José Martins do Famiel»? e a mãe «Brisida Martins o Forte»?, com os acrescentos incertos. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
       "livro": "PT/TT/PRQ/PSBG34/003/O1",
       "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0096.jpg",
       "pessoa": 26655,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-e-01",
+      "imagem": "m0097",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Nunes",
+        "sexo": "F"
+      },
+      "data_obito": "09/03/1772",
+      "excerto": "Leitura normalizada: óbito 09/03/1772; falecida Ana Nunes; viúva de Domingos de Carvalho, sem testamento.",
+      "nota": "Margem «Anna Nunes / Sem testam.to». Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26656,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-e-02",
+      "imagem": "m0097",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "21/03/1772",
+      "excerto": "Leitura normalizada: óbito 21/03/1772; falecido Manuel; inocente, filho legítimo de Domingos Jorge e de Maria Nunes.",
+      "nota": "Margem «M.el Ignocente». O pai é «Domingos Jorge de Guimar»; o casal já tinha perdido a Maria (1770) e o Domingos (17/09/1771): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26657,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-e-03",
+      "imagem": "m0097",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel José",
+        "sexo": "M"
+      },
+      "data_obito": "21/03/1772",
+      "excerto": "Leitura normalizada: óbito 21/03/1772; falecido Manuel José; inocente, filho legítimo de Domingos Jorge e de Maria Lourenço.",
+      "nota": "Margem «M.el José Ignocente». «No mesmo dia». O pai é «Domingos Jorge de Pascoa» e a mãe «Maria Lourenço Pedra»?, com o acrescento incerto. Compare o Domingos Jorge «de Páscoa» com Maria Afonso (1769) e com Maria Pires (1771): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26658,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-d-01",
+      "imagem": "m0097",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ângela",
+        "sexo": "F"
+      },
+      "data_obito": "26/03/1772",
+      "excerto": "Leitura normalizada: óbito 26/03/1772; falecida Ângela; solteira, filha legítima de Domingos Jorge e de Guiomar Nunes, sem testamento.",
+      "nota": "Folha 94. Margem «Angela Solt.ra / Sem testam.to». O pai é «Domingos Jorge de Guimar». Compare m0040-d-01 e m0050-d-01 (Guiomar Nunes morreu em 1763): coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26659,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-d-02",
+      "imagem": "m0097",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "03/04/1772",
+      "excerto": "Leitura normalizada: óbito 03/04/1772; falecido Manuel; inocente, filho legítimo de Domingos Martins e de Ana Lopes.",
+      "nota": "Margem «M.el Ignocente». O pai é «Domingos Martins Grenelo»?, com o acrescento incerto; compare o António de 1764, filho de um casal com os mesmos nomes: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26660,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0097-d-03",
+      "imagem": "m0097",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "22/04/1772",
+      "excerto": "Leitura normalizada: óbito 22/04/1772; falecido João; inocente, filho legítimo de José Pires e de Ana Jorge.",
+      "nota": "Margem «João Ignocente». A mãe é «Anna Jorge Lagareta»?, com o acrescento incerto; a Ana de m0089-e-01 (1771) tem os mesmos pais: coincidência anotada, sem fusão. Acaba no alto da m0098. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0097.jpg",
+      "pessoa": 26661,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-e-01",
+      "imagem": "m0098",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Carrilha",
+        "sexo": "F"
+      },
+      "data_obito": "24/04/1772",
+      "excerto": "Leitura normalizada: óbito 24/04/1772; falecida Maria Carrilha; viúva, sem testamento.",
+      "nota": "Margem «M.a Carrilha v.a / Sem testam.to». Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26662,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-e-02",
+      "imagem": "m0098",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Martins",
+        "sexo": "M"
+      },
+      "data_obito": "30/04/1772",
+      "excerto": "Leitura normalizada: óbito 30/04/1772; falecido José Martins; solteiro, filho de … Martins e de Maria Álvares, sem testamento.",
+      "nota": "Margem «José M.ns Solt.ro / Sem testam.to». O nome próprio do pai lê-se «Nicolau»? (lido «Ncaulo»), incerto; fica só o apelido. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26663,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-e-03",
+      "imagem": "m0098",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "30/04/1772",
+      "excerto": "Leitura normalizada: óbito 30/04/1772; falecido António; inocente, filho de Manuel Antunes e de Maria Fernandes.",
+      "nota": "Margem «Ant.o Ignocente». «No mesmo dia». Depois de «Manoel Antunes» vem uma palavra que se lê «Ribeiro»? ou «solteiro»?; o termo diz só «filho de». Acaba no alto da página da direita. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26664,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-d-01",
+      "imagem": "m0098",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "17/05/1772",
+      "excerto": "Leitura normalizada: óbito 17/05/1772; falecida Isabel; inocente, filha de Francisco Gonçalves Garrido e de Maria Jorge.",
+      "nota": "Folha 95. Margem «Isabel Ignocente». O Jerónimo de m0074-d-02 (1768) é filho de Francisco Garrido e de Maria Jorge: coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26665,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-d-02",
+      "imagem": "m0098",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "19/05/1772",
+      "excerto": "Leitura normalizada: óbito 19/05/1772; falecido Manuel Lourenço; muito pobre, sem testamento por não ter de quê.",
+      "nota": "Margem «M.el L.ço Selefom»? / «M.to pobre». Dia «delanove» (dezanove). No termo «Manoel Lourenço Seleiro»? (ofício ou alcunha, incerto). O termo não diz o estado. Recebeu os sacramentos, não fez testamento «por não ter» de quê e foi sepultado na capela da Misericórdia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26666,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0098-d-03",
+      "imagem": "m0098",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernarda",
+        "sexo": "F"
+      },
+      "data_obito": "24/05/1772",
+      "excerto": "Leitura normalizada: óbito 24/05/1772; falecida Bernarda; inocente, filha legítima de José Francisco e de Maria Lopes.",
+      "nota": "Margem «Bernarda Ignocente». O pai é «José Francisco do Freixo»?, com o acrescento incerto. Acaba no alto da m0099. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0098.jpg",
+      "pessoa": 26667,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-e-01",
+      "imagem": "m0099",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "15/06/1772",
+      "excerto": "Leitura normalizada: óbito 15/06/1772; falecido João Garcia; casado com Joaquina Nunes, sem testamento.",
+      "nota": "Margem «João Gracia o moço / Sem testam.to». No termo «João gracia o moço» (Garcia). Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26668,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-e-02",
+      "imagem": "m0099",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Nunes",
+        "sexo": "F"
+      },
+      "data_obito": "27/07/1772",
+      "excerto": "Leitura normalizada: óbito 27/07/1772; falecida Luísa Nunes; viúva de Manuel Nunes, sem testamento.",
+      "nota": "Margem «Luiza Nunes v.a / Sem testam.to»; no termo «Luila» (o z desta mão parece l). Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26669,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-e-03",
+      "imagem": "m0099",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "05/08/1772",
+      "excerto": "Leitura normalizada: óbito 05/08/1772; falecido Manuel; inocente, filho legítimo de Manuel de Carvalho e de Helena Antunes.",
+      "nota": "Margem «M.el Ignocente». O pai é «Manoel de Carvalho do Fiendo»? (do Ferreiro?) e a mãe «Ile-/na Antunes»; o Domingos de m0090-e-02 (1771) é filho de Manuel de Carvalho «do Ferreiro»? e de Helena Antunes: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26670,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-d-01",
+      "imagem": "m0099",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "13/08/1772",
+      "excerto": "Leitura normalizada: óbito 13/08/1772; falecido José; inocente, filho legítimo de Manuel Lopes e de Catarina.",
+      "nota": "Folha 96. Margem «José Ignocente». O pai é «Manoel Lopes Conloto»? (lido também «Combolo»? e «Ca-meeo»?) e a mãe «Catherina Dolos»?, com os apelidos incertos. O casal perde quatro filhos entre 13/08 e 26/09/1772 (m0099-d-01, m0099-d-03, m0100-e-01, m0101-e-01): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26671,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-d-02",
+      "imagem": "m0099",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "20/08/1772",
+      "excerto": "Leitura normalizada: óbito 20/08/1772; falecido Francisco Lopes; sem testamento.",
+      "nota": "Margem «Fr.co Lopes da Clara / Sem testam.to»; no termo «Francisco Lopes da Clara»?, com o acrescento incerto. O termo não diz o estado. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26672,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0099-d-03",
+      "imagem": "m0099",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "20/08/1772",
+      "excerto": "Leitura normalizada: óbito 20/08/1772; falecida Maria; solteira, filha legítima de Manuel Lopes e de Catarina, sem testamento.",
+      "nota": "Margem «M.a Solt.ra Sem testam.to». «No mesmo dia». O pai é «Manoel Lopes Conloto»? (lido também «Combolo»? e «Ca-meeo»?) e a mãe «Catherina Dolos»?, com os apelidos incertos. O casal perde quatro filhos entre 13/08 e 26/09/1772 (m0099-d-01, m0099-d-03, m0100-e-01, m0101-e-01): coincidência anotada, sem fusão. Acaba no alto da m0100. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0099.jpg",
+      "pessoa": 26673,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0100-e-01",
+      "imagem": "m0100",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "data_obito": "29/08/1772",
+      "excerto": "Leitura normalizada: óbito 29/08/1772; falecida Luísa; inocente, filha legítima de Manuel Lopes e de Catarina.",
+      "nota": "Margem «Luiza Ignocente». O pai é «Manoel Lopes Conloto»? (lido também «Combolo»? e «Ca-meeo»?) e a mãe «Catherina Dolos»?, com os apelidos incertos. O casal perde quatro filhos entre 13/08 e 26/09/1772 (m0099-d-01, m0099-d-03, m0100-e-01, m0101-e-01): coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0100.jpg",
+      "pessoa": 26674,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0100-e-02",
+      "imagem": "m0100",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Vicente",
+        "sexo": "M"
+      },
+      "data_obito": "05/09/1772",
+      "excerto": "Leitura normalizada: óbito 05/09/1772; falecido Vicente; inocente, filho legítimo de José Rodrigues Rebelo e de Bárbara Martins.",
+      "nota": "Margem «Vicente Ignocente». Pais José Rodrigues Rebelo e Bárbara Martins, que perdem quatro filhos entre 05/09 e 16/09/1772 (m0100-e-02, m0100-d-01, m0100-d-02, m0100-d-03): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0100.jpg",
+      "pessoa": 26675,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0100-d-01",
+      "imagem": "m0100",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "08/09/1772",
+      "excerto": "Leitura normalizada: óbito 08/09/1772; falecida Isabel; inocente, filha legítima de José Rodrigues Rebelo e de Bárbara Martins.",
+      "nota": "Folha 97. Margem «Isabel Ignocente». Dia «outo» (oito). Pais José Rodrigues Rebelo e Bárbara Martins, que perdem quatro filhos entre 05/09 e 16/09/1772 (m0100-e-02, m0100-d-01, m0100-d-02, m0100-d-03): coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0100.jpg",
+      "pessoa": 26676,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0100-d-02",
+      "imagem": "m0100",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "16/09/1772",
+      "excerto": "Leitura normalizada: óbito 16/09/1772; falecido José; inocente, filho legítimo de José Rodrigues Rebelo e de Bárbara Martins.",
+      "nota": "Margem «José Ignocente». Dia lido «dezaseis». Depois dos pais o termo continua «e foi S. Diogo filho legitimo de Manoel Rodrigues Penla? e de sua molher Mar… Fer…?», e só então «foi sepultado»: o sentido da frase é incerto e não se cria termo para esse Diogo. Pais José Rodrigues Rebelo e Bárbara Martins, que perdem quatro filhos entre 05/09 e 16/09/1772 (m0100-e-02, m0100-d-01, m0100-d-02, m0100-d-03): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0100.jpg",
+      "pessoa": 26677,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0100-d-03",
+      "imagem": "m0100",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "16/09/1772",
+      "excerto": "Leitura normalizada: óbito 16/09/1772; falecida Maria; inocente, filha legítima de José Rodrigues Rebelo e de Bárbara Martins.",
+      "nota": "Margem «M.a Ignocente». «No mesmo dia». Pais José Rodrigues Rebelo e Bárbara Martins, que perdem quatro filhos entre 05/09 e 16/09/1772 (m0100-e-02, m0100-d-01, m0100-d-02, m0100-d-03): coincidência anotada, sem fusão. Acaba no alto da m0101. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0100.jpg",
+      "pessoa": 26678,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0101-e-01",
+      "imagem": "m0101",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Catarina",
+        "sexo": "F"
+      },
+      "data_obito": "26/09/1772",
+      "excerto": "Leitura normalizada: óbito 26/09/1772; falecida Catarina; inocente, filha legítima de Manuel Lopes e de Catarina.",
+      "nota": "Margem «Catherina Ignocente». O pai é «Manoel Lopes Conloto»? (lido também «Combolo»? e «Ca-meeo»?) e a mãe «Catherina Dolos»?, com os apelidos incertos. O casal perde quatro filhos entre 13/08 e 26/09/1772 (m0099-d-01, m0099-d-03, m0100-e-01, m0101-e-01): coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0101.jpg",
+      "pessoa": 26679,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0101-e-02",
+      "imagem": "m0101",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joana",
+        "sexo": "F"
+      },
+      "data_obito": "28/09/1772",
+      "excerto": "Leitura normalizada: óbito 28/09/1772; falecida Joana; casada com Pedro Pinheiro, naturais de São Martinho, bispado de Cidade Rodrigo, reino de Castela; sem testamento.",
+      "nota": "Margem «Joana Moreira»? / «Sem testam.to»; no termo «Joana Morena»?, com o apelido incerto. «Naturais de Som Martinho, Bispado de Cidade Rodrigo, Reino de Castela». Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0101.jpg",
+      "pessoa": 26680,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0101-d-01",
+      "imagem": "m0101",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Jorge",
+        "sexo": "M"
+      },
+      "data_obito": "29/09/1772",
+      "excerto": "Leitura normalizada: óbito 29/09/1772; falecido Francisco Jorge; viúvo de Luzia, sem testamento.",
+      "nota": "Folha 98. Margem «Fr.co Jorge V.o / Sem testam.to»; no termo «casado que foi com Luzia Dolos»?, com o apelido incerto (o mesmo «Dolos»? da mãe das crianças de Manuel Lopes). Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0101.jpg",
+      "pessoa": 26681,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0101-d-02",
+      "imagem": "m0101",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bárbara",
+        "sexo": "F"
+      },
+      "data_obito": "30/09/1772",
+      "excerto": "Leitura normalizada: óbito 30/09/1772; falecida Bárbara; solteira, filha legítima de José Nunes e de Maria, sem testamento.",
+      "nota": "Margem «Barbara Solt.ra / Sem testam.to». O pai é José Nunes com um acrescento e uma alcunha que não se leem bem («Ga-/vril»? ou «Barril»?, «por alcunha» com palavra borrada); a mãe «Maria Aron-»? (Antunes?). Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0101.jpg",
+      "pessoa": 26682,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0101-d-03",
+      "imagem": "m0101",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Pires",
+        "sexo": "F"
+      },
+      "data_obito": "07/10/1772",
+      "excerto": "Leitura normalizada: óbito 07/10/1772; falecida Maria Pires; casada com José Ribeirinho; muito pobre, sem testamento.",
+      "nota": "Margem «M.a Pires Sem testam.to M.to pobre». Dia «sete» sob um borrão. Recebeu os sacramentos, não fez testamento «por ser muito pobre» e foi sepultada na capela da Misericórdia. José Ribeirinho e Maria Pires são os pais do pendente m0095-e-02 (1771) e do Cristóvão de Jesus de m0104-d-02 (1773): coincidência anotada, sem fusão. Acaba no alto da m0102. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0101.jpg",
+      "pessoa": 26683,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0102-e-01",
+      "imagem": "m0102",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernarda",
+        "sexo": "F"
+      },
+      "data_obito": "12/10/1772",
+      "excerto": "Leitura normalizada: óbito 12/10/1772; falecida Bernarda; inocente, filha legítima de Domingos Jorge e de Catarina Nabais.",
+      "nota": "Margem «Bernarda Ignocente». Dia «doze». O pai é «Domingos Jorge Barrolo»?, com o acrescento incerto. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0102.jpg",
+      "pessoa": 26684,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0102-e-02",
+      "imagem": "m0102",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Esteves",
+        "sexo": "M"
+      },
+      "data_obito": "25/10/1772",
+      "excerto": "Leitura normalizada: óbito 25/10/1772; falecido João Esteves; sem testamento.",
+      "nota": "Margem «João Esteves de Lu-/zia Sem testam.to»; no termo «João Esteves da Luzia». O termo não diz o estado. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0102.jpg",
+      "pessoa": 26685,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0102-e-03",
+      "imagem": "m0102",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Esteves",
+        "sexo": "F"
+      },
+      "data_obito": "25/10/1772",
+      "excerto": "Leitura normalizada: óbito 25/10/1772; falecida Maria Esteves; viúva de Sebastião Afonso, sem testamento.",
+      "nota": "Margem «M.a Esteves / Sem testam.to». «No mesmo dia». Acaba no alto da página da direita. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0102.jpg",
+      "pessoa": 26686,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0102-d-01",
+      "imagem": "m0102",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "26/10/1772",
+      "excerto": "Leitura normalizada: óbito 26/10/1772; falecida Ana; solteira, filha legítima de José Gonçalves e de Brígida Jorge, sem testamento.",
+      "nota": "Folha 99. Margem «Anna Solteira / Sem testam.to». Dia «vinte e seis», com o fim da palavra sob um borrão. O pai é «José Gonçalves de Couto»?, com o acrescento incerto. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0102.jpg",
+      "pessoa": 26687,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0102-d-02",
+      "imagem": "m0102",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisca Lourenço",
+        "sexo": "F"
+      },
+      "data_obito": "12/11/1772",
+      "excerto": "Leitura normalizada: óbito 12/11/1772; falecida Francisca Lourenço; casada com João Martins, sem testamento.",
+      "nota": "Margem «Fr.ca Sem testamento». Dia «doce» (doze). O marido é «João Martins Cardador»? (ou «Catador»?), com o acrescento incerto. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0102.jpg",
+      "pessoa": 26688,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-e-01",
+      "imagem": "m0103",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Marcos",
+        "sexo": "M"
+      },
+      "data_obito": "22/11/1772",
+      "excerto": "Leitura normalizada: óbito 22/11/1772; falecido Marcos; inocente, filho legítimo de Gonçalo Martins e de Isabel Fernandes.",
+      "nota": "Margem «M.co Ignocente»; no termo «Marco»? (Marcos), com a leitura do nome um pouco incerta. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26689,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-e-02",
+      "imagem": "m0103",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "07/12/1772",
+      "excerto": "Leitura normalizada: óbito 07/12/1772; falecido António; inocente, filho legítimo de Domingos Gonçalves e de Maria.",
+      "nota": "Margem «Ant.o Ignocente». O pai é «Domingos Gonçalves Calceiro»? e a mãe «Maria Pereira»? (lido «Percio»), com os acrescentos incertos. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26690,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-e-03",
+      "imagem": "m0103",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Rodrigues",
+        "sexo": "M"
+      },
+      "data_obito": "08/12/1772",
+      "excerto": "Leitura normalizada: óbito 08/12/1772; falecido Francisco Rodrigues; cardador, casado com Maria Correia, sem testamento.",
+      "nota": "Margem «Fr.co Rodrigues do Quin-/tam Cardador; Sem testam.to»; no termo «Francisco Rodrigues do Quintão Cardador». Dia «outo» (oito). Acaba no alto da página da direita. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26691,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-d-01",
+      "imagem": "m0103",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "25/12/1772",
+      "excerto": "Leitura normalizada: óbito 25/12/1772; falecido José; inocente, filho legítimo de Manuel Martins e de Maria Gomes.",
+      "nota": "Folha 100. Margem «José Ignocente». O pai é «Manoel Martins de Guimares», com o acrescento como está; o casal perde dois filhos em duas semanas (m0103-d-01 e m0103-d-02). Compare o Domingos Jorge «de Guimar» dos lotes anteriores: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26692,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-d-02",
+      "imagem": "m0103",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Florência",
+        "sexo": "F"
+      },
+      "data_obito": "08/01/1773",
+      "excerto": "Leitura normalizada: óbito 08/01/1773; falecida Florência; inocente, filha legítima de Manuel Martins e de Maria Gomes.",
+      "nota": "Margem «Florencio Ignocente»?, com o fim do nome incerto; no termo «Florencia»?, e «filha legitima» e «sepultada» decidem o feminino. Dia «outo» (oito). O pai é «Manoel Martins de Guimares», com o acrescento como está; o casal perde dois filhos em duas semanas (m0103-d-01 e m0103-d-02). Compare o Domingos Jorge «de Guimar» dos lotes anteriores: coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26693,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0103-d-03",
+      "imagem": "m0103",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "09/01/1773",
+      "excerto": "Leitura normalizada: óbito 09/01/1773; falecido António; inocente, filho legítimo de José Lourenço e de Ana Lopes.",
+      "nota": "Margem «Ant.o Ignocente». O pai é «José Lourenço, o neto da Rainha»? (alcunha incerta) e a mãe «An-/na Lopes»?, com a leitura incerta. Acaba no alto da m0104. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0103.jpg",
+      "pessoa": 26694,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0104-e-01",
+      "imagem": "m0104",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "14/01/1773",
+      "excerto": "Leitura normalizada: óbito 14/01/1773; falecida Maria; solteira, filha de … Martins e de Isabel Nunes, sem testamento.",
+      "nota": "Margem «M.a Solt.ra». Dia «catorle» (catorze). O nome próprio do pai lê-se «Martinlo»? (Martinho?), incerto; fica só o apelido. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0104.jpg",
+      "pessoa": 26695,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0104-e-02",
+      "imagem": "m0104",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Luís",
+        "sexo": "F"
+      },
+      "data_obito": "30/01/1773",
+      "excerto": "Leitura normalizada: óbito 30/01/1773; falecida Isabel Luís; casada com Manuel Lourenço, sem testamento.",
+      "nota": "Margem «Isabel Luis Sem testam.to»; no termo «Isabel Leis» (Luís). Compare o Manuel Lourenço «Seleiro»? de m0098-d-02 (1772): coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0104.jpg",
+      "pessoa": 26696,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0104-d-01",
+      "imagem": "m0104",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Maria",
+        "sexo": "F"
+      },
+      "data_obito": "02/02/1773",
+      "excerto": "Leitura normalizada: óbito 02/02/1773; falecida Ana Maria; inocente.",
+      "nota": "Folha 101. Margem «Anna M.a Ignocente». Depois de «ignocente» lê-se «neta? de Bolte? Joz Martins» (Bento José Martins?), com o parentesco e os nomes incertos; ficam só na nota. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0104.jpg",
+      "pessoa": 26697,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0104-d-02",
+      "imagem": "m0104",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Cristóvão de Jesus",
+        "sexo": "M"
+      },
+      "data_obito": "17/02/1773",
+      "excerto": "Leitura normalizada: óbito 17/02/1773; falecido Cristóvão de Jesus; inocente, filho de José Ribeirinho e de Maria Pires.",
+      "nota": "Margem «Christovam de Jesus Ignocente». Dia «delasete» (dezassete). O termo diz «de sua molher Maria Pires», embora uma Maria Pires casada com José Ribeirinho tenha morrido em m0101-d-03 (1772); o pendente m0095-e-02 (1771, «Chri…vam»?) tem os mesmos pais: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0104.jpg",
+      "pessoa": 26698,
+      "familia": -1
+    },
+    {
+      "id": "S8-O1-m0104-d-03",
+      "imagem": "m0104",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "08/06/1773",
+      "excerto": "Leitura normalizada: óbito 08/06/1773; falecido José; inocente, filho legítimo de Domingos Nabais e de Ana Afonso.",
+      "nota": "Margem «José Ignocente». Dia «outo» (oito), mês «jonlo» (junho); o termo seguinte, na m0105, é de 09/07/1773. Acaba no alto da m0105. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota.",
+      "livro": "PT/TT/PRQ/PSBG34/003/O1",
+      "ficheiro_imagem": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/PT-ADLSB-PRQ-PSBG34-003-O1_m0104.jpg",
+      "pessoa": 26699,
       "familia": -1
     }
   ],
@@ -322356,7 +323280,103 @@
     {
       "imagem": "m0096",
       "lado": "direita",
-      "nota": "Folha 93: óbitos de 06/02, 26/02 e 12/03/1772.",
+      "nota": "Folha 93: óbitos de 06/02, 26/02 e 02/03/1772.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0097",
+      "lado": "esquerda",
+      "nota": "Verso da folha 93: óbitos de 09/03 e 21/03/1772 (dois).",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0097",
+      "lado": "direita",
+      "nota": "Folha 94: óbitos de 26/03, 03/04 e 22/04/1772; o último acaba na m0098.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0098",
+      "lado": "esquerda",
+      "nota": "Verso da folha 94: fim do óbito de 22/04 e óbitos de 24/04 e 30/04/1772 (dois); o último acaba na página da direita.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0098",
+      "lado": "direita",
+      "nota": "Folha 95: fim do óbito de 30/04 e óbitos de 17/05, 19/05 e 24/05/1772; o último acaba na m0099.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0099",
+      "lado": "esquerda",
+      "nota": "Verso da folha 95: fim do óbito de 24/05 e óbitos de 15/06, 27/07 e 05/08/1772; o último acaba na página da direita.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0099",
+      "lado": "direita",
+      "nota": "Folha 96: fim do óbito de 05/08 e óbitos de 13/08 e 20/08/1772 (dois); o último acaba na m0100.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0100",
+      "lado": "esquerda",
+      "nota": "Verso da folha 96: fim do óbito de 20/08 e óbitos de 29/08 e 05/09/1772.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0100",
+      "lado": "direita",
+      "nota": "Folha 97: óbitos de 08/09 e 16/09/1772 (dois); o último acaba na m0101.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0101",
+      "lado": "esquerda",
+      "nota": "Verso da folha 97: fim do óbito de 16/09 e óbitos de 26/09 e 28/09/1772.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0101",
+      "lado": "direita",
+      "nota": "Folha 98: óbitos de 29/09, 30/09 e 07/10/1772; o último acaba na m0102.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0102",
+      "lado": "esquerda",
+      "nota": "Verso da folha 98: fim do óbito de 07/10 e óbitos de 12/10 e 25/10/1772 (dois); o último acaba na página da direita.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0102",
+      "lado": "direita",
+      "nota": "Folha 99: fim do óbito de 25/10 e óbitos de 26/10 e 12/11/1772.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0103",
+      "lado": "esquerda",
+      "nota": "Verso da folha 99: óbitos de 22/11, 07/12 e 08/12/1772; o último acaba na página da direita.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0103",
+      "lado": "direita",
+      "nota": "Folha 100: fim do óbito de 08/12 e óbitos de 25/12/1772, 08/01 e 09/01/1773; o último acaba na m0104.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0104",
+      "lado": "esquerda",
+      "nota": "Verso da folha 100: fim do óbito de 09/01 e óbitos de 14/01 e 30/01/1773.",
+      "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
+    },
+    {
+      "imagem": "m0104",
+      "lado": "direita",
+      "nota": "Folha 101: óbitos de 02/02, 17/02 e 08/06/1773; o último acaba na m0105.",
       "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json"
     }
   ],
