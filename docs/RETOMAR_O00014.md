@@ -8,13 +8,14 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Lidas até agora: m0001 a m0016.
+A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Lidas até agora: m0001 a m0024.
 
 - **Lote 1 (m0001–m0016, 17/12/2026):** capa, abertura e n.os 1 a 40 de 1875 (de 17/01 a 19/09). São 40 óbitos: 39 confirmados e 1 pendente (n.º 32).
+- **Lote 2 (m0017–m0024, 17/12/2026):** n.os 41 a 69 (de 19/09 a 04/10). São 29 óbitos: 27 confirmados e 2 pendentes (n.os 54 e 55).
 
-**Estado:** 40 entradas, 39 confirmadas e 1 pendente.
+**Estado:** 69 entradas, 66 confirmadas e 3 pendentes.
 
-**Retomar na m0017.**
+**Retomar na m0025.**
 
 ## Regras aplicadas
 
@@ -33,10 +34,10 @@ As regras são as do [O00013](RETOMAR_O00013.md), que seguem as do B1, as da [AR
 ## O livro
 
 - **Princípio:** a `m0001` é a capa, com «Anno de 1875» e «Livro dos obitos». A `m0002` está em branco. A `m0003` (folha 1) traz «Obitos 1875», «Duplicado» e o termo de abertura do arcipreste: o livro há-de servir para os assentos dos óbitos da freguesia do Soito, arciprestado do Sabugal, e vai numerado e rubricado por ele, por comissão do vigário-geral da diocese de Pinhel; é datado de Nave, 1.º de janeiro de 1875, e assina o arcipreste António Gomes Corte. A `m0004` está em branco.
-- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7).
-- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06).
+- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7, m0017 = 8, m0019 = 9, m0021 = 10, m0023 = 11).
+- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06). O lote 2 vai de 19/09/1875 (n.º 41) a 04/10/1875 (n.º 69): 29 óbitos em dezasseis dias.
 - **Assentos:** são todos do coadjutor Joaquim Fernandes Monteiro. A margem traz «N.º X» e o nome do falecido. O corpo dá o dia, a hora, a casa (só o número) da freguesia do Soito, concelho do Sabugal, diocese de Pinhel, o sexo, o nome, o ofício, a idade, a naturalidade, a filiação, o estado, os sacramentos, o testamento, os filhos e a sepultura no cemitério público, e fecha «E para constar mandei lavrar em duplicado este assento que asigno. Era ut supra».
-- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. A `m0016` acaba com o fundo em branco.
+- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. No lote 2 começam quatro termos na `m0017`, `m0018`, `m0020`, `m0021` e `m0023`, e três na `m0019`, `m0022` e `m0024`. A `m0016`, a `m0022` e a `m0024` acabam com o fundo em branco.
 
 ## Leitura
 
@@ -45,8 +46,11 @@ A mão é nova: a do coadjutor Joaquim Fernandes Monteiro, e não a do vigário 
 - o z sai às vezes como s («trese» é treze no n.º 10, «desaseis» é dezasseis no n.º 33), e o apelido Vaz sai «Var» ou «Vár» (n.os 14, 29 e 35);
 - no n.º 10 o dia e a idade escrevem-se com a mesma palavra, «trese» (treze): a idade fica treze meses;
 - no n.º 33 o corpo emenda o nome («por nome de desaseis digo por nome Manoel»);
-- nos n.os 4, 14, 18, 21, 23, 30, 32, 33, 35, 38 e 40 o corpo não dá o número da casa («nesta freguezia»);
+- nos n.os 49 e 55 a idade escreve-se «deoito mezes», que pode ser oito ou dezoito meses;
+- nos n.os 4, 14, 18, 21, 23, 30, 32, 33, 35, 38, 40, 42, 44 a 48, 50, 54, 60, 64, 68 e 69 o corpo não dá o número da casa («nesta freguezia»);
 - a margem dá o apelido que o corpo omite (por exemplo n.os 13, 15, 18, 20, 23, 27, 28, 36 e 39).
+
+Casos do lote 1:
 
 - **n.º 32 (pendente):** a Piedade, de cinco meses, filha natural de uma Maria, morre a 15/09/1875; o apelido da mãe, que a margem dá também à falecida, parece «Moreira», mas as letras do meio não são claras. O S8 conhece uma Maria Moreira, solteira, com uma filha natural morta em 1862 (O00002 m0101-e-01), e em 1874 morreu outra Piedade, filha natural de uma Maria com um apelido parecido ([O00013](RETOMAR_O00013.md), n.º 28, pendente). Fica pendente, com a leitura e as dúvidas.
 - **n.º 10:** a Isabel Maria, filha de Domingos Lourenço Logrado e de Luísa Soares, tem a data de 13 de julho, mas o termo vem entre o n.º 9 (10/06) e o n.º 11 (21/06); pode ser engano por junho. Fica a data escrita.
@@ -58,6 +62,16 @@ A mão é nova: a do coadjutor Joaquim Fernandes Monteiro, e não a do vigário 
 - **n.os 15, 17, 23, 27, 28 e 39:** as idades não batem com os batismos do S8; nos n.os 16 e 36 o nome do batismo é outro, e no n.º 18 o apelido do pai. Ficam como divergências, sem fusão.
 - **n.os 2, 8, 10, 14, 22, 31, 33, 35, 38 e 40:** não achei no S8 o batismo.
 
+Casos do lote 2:
+
+- **n.os 54 e 55 (pendentes):** a Maria do n.º 54 (30/09, seis meses) tem os pais da Maria do n.º 42 (20/09, quinze meses), Gregório Fernandes Ruço e Isabel Nunes; a Isabel do n.º 55 (30/09, «deoito mezes», casa 51) tem os pais e a casa da Isabel Maria do n.º 43 (20/09, um ano), Manuel Antunes e Maria Gonçalves. Em cada par as idades não deixam que sejam duas filhas dos mesmos pais. Pode ser o mesmo óbito escrito duas vezes ou um engano; os segundos termos ficam pendentes, com a leitura e as dúvidas.
+- **Famílias com mais de um morto:** Gregório Fernandes Ruço e Isabel Nunes perdem a Maria e o Manuel António (n.os 42 e 45); na casa 51, Manuel Antunes e Maria Gonçalves perdem a Isabel Maria e a Maria (n.os 43 e 62); na casa 53, José Nunes e Catarina Carrilha perdem o Júlio e o Fernando (n.os 58 e 63); Joaquim Garcia e Isabel Gonçalves perdem a Ana Augusta (n.º 60) depois da Maria do Nascimento (n.º 34); José Soares e Maria Martins perdem a Maria (n.º 61) depois do José (n.º 28); o José João (n.º 66) morre um mês depois da mãe, Isabel Nabais (n.º 25).
+- **n.º 44:** a Maria do Carmo Vaz é filha de Manuel Vaz e de uma Isabel cujo apelido pode ser Moreira; o S8 casa Manuel Vaz Fortuno com Isabel Moreira em 1865 (C00007 m0023-e-01). O apelido fica fora do resumo.
+- **n.º 64:** a Isabel Antunes, de 33 anos, casada com Manuel Gonçalves Garrido (C00014 m0006-e-01), morre sem os sacramentos e sem filhos vivos.
+- **n.º 65:** a Maria Luís, viúva de Emídio Nunes, é a noiva do C00001 m0086-e-01 (1846); o S8 conhece três filhos casados.
+- **n.os 42, 48, 52, 58, 63 e 66:** as idades não batem com os batismos do S8 (no n.º 49 a idade fica por ler). Nos n.os 58 e 63 os irmãos Júlio e Fernando têm cinco anos e quinze meses, quando os batismos dão ano e meio ao Júlio César e mais de três anos aos dois Fernandos. Ficam como divergências, sem fusão.
+- **n.os 41, 44, 46, 50, 51, 53, 56, 57, 59, 61 e 67:** não achei no S8 o batismo.
+
 ## Verificação
 
 `node verificar_obi.js O00014 O00014-1875.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -66,4 +80,4 @@ A mão é nova: a do coadjutor Joaquim Fernandes Monteiro, e não a do vigário 
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-Entraram 39 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+Entraram 66 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
