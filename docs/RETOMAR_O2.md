@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0080.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0088.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -20,10 +20,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 8 (m0057–m0064, 17/12/2026):** óbitos de 07/05/1794 a 16/09/1795; os últimos termos do cura António Lopes e, a partir de 05/07/1794, novo cura, Alexandre Vaz Rodrigues («Alex.e Vaz Roiz»). São 47 óbitos, 24 confirmados e 23 pendentes (vinte e uma crianças sem nome, uma criança cujo nome só a margem dá, mal legível, e um adulto com o nome próprio inseguro); 8 dos confirmados são de crianças.
 - **Lote 9 (m0065–m0072, 17/12/2026):** óbitos de 17/09/1795 a 21/10/1796, todos do cura Alexandre Vaz Rodrigues. São 46 óbitos, 27 confirmados e 19 pendentes (dezoito crianças sem nome e uma viúva pobre com o dia da morte mal legível); 7 dos confirmados são de crianças.
 - **Lote 10 (m0073–m0080, 17/12/2026):** óbitos de 25/10/1796 a 23/08/1797, todos do cura Alexandre Vaz Rodrigues. São 41 óbitos, 11 confirmados e 30 pendentes (vinte e sete crianças sem nome, dois adultos com o ano escrito «Cincoenta e sete» e uma solteira de nome mal legível); nenhum dos confirmados é de criança.
+- **Lote 11 (m0081–m0088, 17/12/2026):** óbitos de 06/09/1797 a 28/02/1799, todos do cura Alexandre Vaz Rodrigues. São 51 óbitos, 29 confirmados e 22 pendentes (dezoito crianças sem nome, duas crianças com o nome só na margem, uma viúva com o dia emendado e uma defunta de primeiro nome mal legível); 2 dos confirmados são de crianças.
 
-**Estado:** 442 entradas, 342 confirmadas e 100 pendentes. Entram no suplemento 342 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 493 entradas, 371 confirmadas e 122 pendentes. Entram no suplemento 371 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0081.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0089.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -164,3 +165,11 @@ Casos do lote 10:
 - **Casais em dois termos:** Maria Lopes, mulher de Diogo Martins, morre a 12/04/1797 e Diogo Martins, viúvo de Maria Lopes, a 19/05/1797. Ficam em termos separados, sem ligações.
 - **Estado incerto:** no termo da Isabel Nabais (04/12/1796) não fica claro se ela é viúva ou filha de Francisco Nunes; o resumo diz só «adulta».
 - **Famílias que se repetem:** Manuel de Oliveira e Ana «Rebella» perdem a terceira criança sem nome em dois meses (23/12/1796); voltam José Gomes e Maria de Oliveira, Eusébio Monteiro e Maria Nunes, Agostinho Manso e Maria Garcia, Manuel Vaz e Maria Ramos, Sebastião Antunes e Angélica, e António Garcia e Maria Nunes. Tudo fica como coincidência anotada, sem fusão.
+
+Casos do lote 11:
+
+- **Fólio que falta:** a numeração passa do fólio 80 (m0080) para o 82 (m0081 direita), mas as datas seguem sem falha (23/08/1797 e 06/09/1797); não parece faltar nenhum termo.
+- **Marido e mulher em termos separados:** Manuel Gonçalves «de Antão» morre a 20/06/1798 e a viúva, Isabel Nunes, a 05/09/1798; Matias, marido de Maria Gonçalves, morre a 28/11/1798 e a viúva a 21/02/1799, com o apelido dele mal legível nos dois termos. Ficam em termos separados, sem ligações.
+- **Nome só na margem:** na m0083 duas crianças («Izabel», filha de José Fernandes Velho, e «D.os», filho de Pascoal Fernandes) têm o nome só na margem e ficam pendentes.
+- **Apelidos que se lêem mal:** a mulher de Manuel Carvalho parece chamar-se «Elena» Gonçalves, mas o primeiro nome não é seguro e o resumo diz só o apelido; em vários adultos (Luísa, mulher de Francisco Martins; Maria, mulher de Manuel; João, casado com Maria Gonçalves; Matias) o apelido fica fora do nome.
+- **Famílias que se repetem:** Manuel de Oliveira perde a mulher, Ana Rebela (15/09/1797), depois de três crianças sem nome em 1796; Rita Martins, que desde o lote 1 perde vários filhos com Manuel ou Jacinto Nunes, morre a 30/11/1798; Maria Jacinta, viúva de Francisco Fernandes Claro, morre em 1798; Manuel João e Bernarda Jacinta perdem duas crianças em outubro de 1797; três casais com o apelido Lourenço perdem crianças em 1798-1799. Tudo fica como coincidência anotada, sem fusão.
