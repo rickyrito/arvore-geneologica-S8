@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0096.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0104.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -22,10 +22,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 10 (m0073–m0080, 17/12/2026):** óbitos de 25/10/1796 a 23/08/1797, todos do cura Alexandre Vaz Rodrigues. São 41 óbitos, 11 confirmados e 30 pendentes (vinte e sete crianças sem nome, dois adultos com o ano escrito «Cincoenta e sete» e uma solteira de nome mal legível); nenhum dos confirmados é de criança.
 - **Lote 11 (m0081–m0088, 17/12/2026):** óbitos de 06/09/1797 a 28/02/1799, todos do cura Alexandre Vaz Rodrigues. São 51 óbitos, 29 confirmados e 22 pendentes (dezoito crianças sem nome, duas crianças com o nome só na margem, uma viúva com o dia emendado e uma defunta de primeiro nome mal legível); 2 dos confirmados são de crianças.
 - **Lote 12 (m0089–m0096, 17/12/2026):** óbitos de 11/03/1799 a agosto de 1800, todos do cura Alexandre Vaz Rodrigues. São 46 óbitos, 22 confirmados e 24 pendentes (vinte crianças sem nome, três crianças com o nome só na margem e um adulto com o dia emendado); 2 dos confirmados são de crianças.
+- **Lote 13 (m0097–m0104, 17/12/2026):** óbitos de 19/08/1800 a 24/09/1802, todos do cura Alexandre Vaz Rodrigues. São 63 óbitos, 29 confirmados e 34 pendentes (trinta e duas crianças sem nome, uma criança com o nome só na margem e um adulto com o dia mal legível); nenhum dos confirmados é de criança.
 
-**Estado:** 539 entradas, 393 confirmadas e 146 pendentes. Entram no suplemento 393 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 602 entradas, 422 confirmadas e 180 pendentes. Entram no suplemento 422 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0097.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0105.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -183,3 +184,12 @@ Casos do lote 12:
 - **Nomes e datas a conferir:** três crianças têm o nome só na margem e ficam pendentes; o termo do João Martins tem «e outo»? escrito por cima de «vinte» e fica pendente; o dia do último termo (agosto de 1800) está tapado por um borrão. Na m0094 e na m0095 há muita tinta trespassada, e os apelidos dos pais do Gabriel ficam fora do resumo.
 - **«Faleceu da vida prezente»:** em 1800 alguns termos usam esta fórmula, sem idade; dois termos de março e abril de 1800 dizem «mandei fazer este termo que assignei», com a assinatura do mesmo cura.
 - **Famílias que se repetem:** José Gomes e Maria de Oliveira, Domingos Dias e Maria Martins, Jacinto Nunes e Rita Martins, e Manuel Gonçalves «Balam» voltam a perder crianças; a Maria Gonçalves viúva de Paulino Gonçalves (morto em 1796) e a Ana viúva de Domingos Martins Grancho morrem em 1799. Tudo fica como coincidência anotada, sem fusão.
+
+Casos do lote 13:
+
+- **Fólios repetidos:** depois do fólio 100 (m0099) a numeração passa a 103 na m0100 e repete o 103 na m0101; seguem-se 104 e 105. As datas não têm falha.
+- **Casais em vários termos:** Ana, mulher de Sebastião Vaz, morre a 20/06/1801 e, em janeiro de 1802, morre uma criança de Sebastião Vaz, «viuvo de Anna das B…»; Maria Nabais, mulher de José Lourenço Logrado, morre a 07/09/1802 e uma criança dos dois a 21/09/1802; Manuel Fernandes Claro morre em setembro de 1800 e um Manuel Fernandes, solteiro, filho de Manuel Fernandes Claro e de Ana Garcia, em outubro. Ficam em termos separados, sem ligações.
+- **Viúvas de maridos já lidos:** Maria Correia morre viúva de Manuel Pereira (12/03/1802), os mesmos nomes dos pais do João de 1790; Manuel Nunes, «marido que foi de Rita Martins», morre a 12/09/1802, depois da Rita Martins de 1798. Tudo fica como coincidência anotada, sem fusão.
+- **«Mulher que foi de»:** em três termos (Maria Lourença, Paula Martins e Manuel Nunes) o cura escreve «mulher» ou «marido que foi de»; pode querer dizer viuvez, mas o resumo diz só «mulher de» ou «marido de».
+- **Apelidos que se lêem mal:** o Manuel de 08/09/1802 («Guadratinho»?), a Ana de 15/09/1801 («Paganita»?) e a Maria de 11/10/1801 ficam só com o nome próprio; a mulher do António Pereira (1802) está escrita «gracia» e fica sem apelido no resumo; a Paula Martins de abril de 1802 fica pendente pelo dia.
+- **Famílias que se repetem:** Domingos Dias e Maria Martins, António Garcia e Maria Nunes, José Gonçalves «Balam», João Martins «de Luzia» e Luísa Gonçalves, e José Carrilho (com duas mulheres diferentes) voltam a perder crianças; há vários José Lourenço e vários José Fernandes. Tudo fica como coincidência anotada, sem fusão.
