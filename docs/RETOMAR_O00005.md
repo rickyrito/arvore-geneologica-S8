@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 42 entradas, 41 confirmadas e 1 pendente. Entram no suplemento 41 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 42 (18/12/1866, m0030). O livro seguinte de óbitos é o 00006 (`PT/ADGRD/PRQ/PSBG33/003/00006`).
+**Leitura concluída.** O último termo é o n.º 42 (18/12/1866, m0030). O livro seguinte de óbitos é o 00006 (`PT/ADGRD/PRQ/PSBG33/003/00006`), ver [RETOMAR_O00006](RETOMAR_O00006.md).
 
 ## Regras aplicadas
 

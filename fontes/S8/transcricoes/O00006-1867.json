@@ -1,0 +1,962 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00006/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00006 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00006_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral: a m0001 é a capa («Soito / Livro dos Obitos / Anno de 1867»), a m0002 e a m0004 estão em branco e a m0003 (folha 1) traz «1867 / Fallecidos» e o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Bôa, 22/01/1867). Os termos vão da m0005 à m0029: 40 óbitos (n.os 1 a 40, de 08/01 a 19/12/1867). Na m0029 vem o visto do arcipreste (28/05/1868), na m0036 o termo de encerramento, e a m0030 a m0035, a m0037 e a m0038 estão em branco (as folhas 15 a 17 só com a rubrica). Os termos são do vigário João António Monteiro, que assina «O Vigario João Antonio Monteiro», na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l, o z como r («dore» = doze, «Luira» = Luísa, «trerentos» = trezentos, «Telirarda» = Felizarda) e o F como T («Terrador» = Ferrador). Nomes normalizados como no S8 (Luiza→Luísa, Manoel→Manuel, Izabel→Isabel); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício, a condição de enjeitada e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "revisto_em": "2026-12-17",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032",
+    "m0033",
+    "m0034",
+    "m0035",
+    "m0036",
+    "m0037",
+    "m0038"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa: «Soito / Livro dos Obitos / Anno de 1867»."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Folha 1: «1867 / Fallecidos» e o termo de abertura: «Este Livro hade servir para nelle se lançarem os assentos dos fallecidos da freguezia do Soito deste Arciprestado do Sabugal…», numerado e rubricado com o apelido «Galliano» por comissão do vigário-geral da diocese de Pinhel, Villa Bôa, 22 de janeiro de 1867, arcipreste Manuel Marques da Cunha Galliano."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Verso da folha 1, em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 2. N.º 1 (08/01/1867) e início do N.º 2 (20/02/1867)."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 2 e N.º 3 (23/02/1867)."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 3. N.º 4 (01/04/1867) e início do N.º 5 (01/04/1867)."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 5 e N.º 6 (02/04/1867)."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 4. N.º 7 (07/04/1867) e início do N.º 8 (14/04/1867)."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 8, N.º 9 (16/04/1867) e início do N.º 10 (19/04/1867)."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 5. Fim do N.º 10 e N.º 11 (23/04/1867)."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "N.º 12 (29/04/1867) e início do N.º 13 (09/05/1867)."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 6. Fim do N.º 13 e início do N.º 14 (11/05/1867)."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 14, N.º 15 (24/05/1867) e início do N.º 16 (24/05/1867)."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 7. Fim do N.º 16 e início do N.º 17 (maio de 1867, dia emendado, pendente)."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 17, N.º 18 (03/06/1867) e início do N.º 19 (21/06/1867)."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Folha 8. Fim do N.º 19 e início do N.º 20 (01/07/1867)."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 20, N.º 21 (04/07/1867) e início do N.º 22 (03/08/1867)."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Folha 9. Fim do N.º 22, N.º 23 (08/08/1867) e início do N.º 24 (28/08/1867)."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 24 e início do N.º 25 (28/08/1867)."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Folha 10. Fim do N.º 25, N.º 26 (16/09/1867) e início do N.º 27 (20/09/1867)."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 27 e N.º 28 (22/09/1867)."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 11. N.º 29 (22/09/1867, pendente), N.º 30 (02/10/1867) e início do N.º 31 (03/10/1867)."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 31 e N.º 32 (08/10/1867); o fundo da página está em branco."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 12. N.º 33 (18/10/1867) e início do N.º 34 (02/11/1867)."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 34, N.º 35 (28/11/1867) e início do N.º 36 (08/12/1867)."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Folha 13. Fim do N.º 36 e N.º 37 (11/12/1867); o fundo da página está em branco."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "N.º 38 (12/12/1867) e início do N.º 39 (16/12/1867)."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Folha 14. Fim do N.º 39, N.º 40 (19/12/1867), último do livro, e o visto do arcipreste: «Visto. Julgo estes assentos deste Livro conformes com a legislação vigente e com os do outro exemplar», Villa Bôa, 28 de maio de 1868, assinado «Arcip.te M.el Marques da C.a Galliano»."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Verso da folha 14, em branco (só se vê a tinta da outra face)."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Folha 15, em branco além da rubrica."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0033",
+      "lado": "esquerda",
+      "nota": "Folha 16, em branco além da rubrica."
+    },
+    {
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "nota": "Folha 17, em branco."
+    },
+    {
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "nota": "Em baixo, o termo de encerramento: «Tem este Livro … meias folhas de papel, que todas por mim ficão numeradas e rubricadas. E por verdade faço este Termo», Villa Bôa, 22 de janeiro de 1867, arcipreste Manuel Marques da Cunha Galliano. O número de folhas, por extenso, lê-se mal; a última folha numerada é a 17."
+    },
+    {
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "nota": "Em branco; última imagem do livro."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00006-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria José Luzia",
+        "sexo": "F"
+      },
+      "data_obito": "08/01/1867",
+      "excerto": "Leitura normalizada: óbito 08/01/1867; falecida Maria José Luzia; fiadeira, de 72 anos, viúva de André Soares, filha legítima de João da Luzia, lavrador, e de Luísa Martins.",
+      "nota": "N.º 1 de 1867. Na casa 145, às sete da manhã, com os sacramentos. A margem diz «Maria José Luria», com o z escrito como r nesta letra; o apelido é o do pai, «João da Luzia». O corpo escreve o marido «Anvotre» (André) Soares. Não fez testamento e deixou filhos. O C2 (m0089-d-02, pendente, 11/05/1815) casa André Soares com Maria José, filha de João Martins «Forriel» e de Luísa. Os filhos José Soares (C00001 m0132-e-02, 1856) e Maria José Soares (C00001 m0085-e-01, 1846, que dá à mãe o nome Maria Martins da Luzia) casam no C00001; outro filho, João Soares, casa em 1857 com Isabel Robala, filha de José Robalo e de Leonarda Rodrigues (C00001 m0141-e-01; ver o n.º 13). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Antunes",
+        "sexo": "F"
+      },
+      "data_obito": "20/02/1867",
+      "excerto": "Leitura normalizada: óbito 20/02/1867; falecida Isabel Antunes; fiadeira, de 62 anos, viúva de Domingos Nunes, filha legítima de Pedro Antunes e de Quitéria Gomes.",
+      "nota": "N.º 2 de 1867. Na casa 198, às oito da noite, com os sacramentos; acaba na m0006. Não fez testamento e deixou filhos. O C00001 (m0042-e-02, 17/04/1834) casa Domingos Nunes de Marcos com Isabel Antunes; os filhos casam no C00011 (m0015-e-02 e m0017-e-02, 1869). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Ana Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "23/02/1867",
+      "excerto": "Leitura normalizada: óbito 23/02/1867; falecida Maria Ana Garcia; de ano e meio, filha legítima de Manuel Garcia, lavrador, e de Francisca Gomes, fiadeira.",
+      "nota": "N.º 3 de 1867. Na casa 143, às quatro da tarde. O corpo diz «Mariana» e a margem «Maria Anna Garcia»; o apelido é o do pai. O corpo repete «filho filha» e escreve a mãe «Francisca Gomz». O C00001 (m0134-e-01, 13/09/1856) casa Manuel Garcia com Francisca Gomes. A Maria Ana destes pais do N00002 (m0156-e-01) nasceu a 26/04/1862 e teria quase cinco anos, não ano e meio; o Manuel António nascido a 30/07/1865 (N00002 m0351-e-01, pai Manuel Garcia de Carvalho) tem a idade mas não o nome. Divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "01/04/1867",
+      "excerto": "Leitura normalizada: óbito 01/04/1867; falecido João Garcia; lavrador, de 45 anos, casado com Maria Fernandes Monteira, filho legítimo de Bernardo Garcia e de Bárbara Marques.",
+      "nota": "N.º 4 de 1867. Às seis da tarde, na freguesia dos Forcalhos, deste concelho e diocese; era natural e morador do Soito e foi sepultado no cemitério do Soito. Teve só a extrema-unção. Não fez testamento e deixou filhos. O C00001 (m0110-e-02, 22/02/1851) casa João Garcia, filho de Bernardo Garcia e de Bárbara, com Maria Fernandes, filha de Joaquim Fernandes Monteiro (O00005, n.º 42) e de Rosa Lourença. A mãe, Bárbara Marques, morreu a 05/09/1864 (O00003 m0017-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Maria Gomes",
+        "sexo": "F"
+      },
+      "data_obito": "01/04/1867",
+      "excerto": "Leitura normalizada: óbito 01/04/1867; falecida Isabel Maria Gomes; de três meses, filha legítima de Bernardo Gomes, lavrador, e de Felizarda Gomes, fiadeira.",
+      "nota": "N.º 5 de 1867. Na casa 185, às quatro da tarde; acaba na m0008. O corpo diz «Izabel Maria» e a margem «Izabel Maria Gomz»; o apelido é o do pai. A mãe escreve-se «Telirarda» (o F como T e o z como r). O C00001 (m0088-e-01, 22/08/1846) casa Bernardo Gomes, filho de José Gomes e de Isabel Carvalha, com Felizarda Gomes; a irmã Adelaide Augusta nasceu em 1863 (N00002 m0217). Não achei no S8 o batismo desta criança. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Luís Toldo",
+        "sexo": "M"
+      },
+      "data_obito": "02/04/1867",
+      "excerto": "Leitura normalizada: óbito 02/04/1867; falecido Manuel Luís Toldo; mendigo, de 72 anos, casado com Maria Mansa; pais ignorados.",
+      "nota": "N.º 6 de 1867. Na casa 33, às cinco da manhã, com os sacramentos. Não fez testamento e o termo diz que não deixou filhos. O C00001 (m0067-e-02, 26/04/1843) casa uma Felícia Luís Tolda, filha de Manuel Luís Tolda e de Maria Mansa do Agostinho, o que contradiz o «não deixou filhos»; fica anotado. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Robalo",
+        "sexo": "M"
+      },
+      "data_obito": "07/04/1867",
+      "excerto": "Leitura normalizada: óbito 07/04/1867; falecido Manuel Robalo; de seis meses, filho legítimo de João Robalo, jornaleiro, e de Maria José, tecedeira.",
+      "nota": "N.º 7 de 1867. Na casa 343, às quatro da manhã. O dia escreve-se «seter», lido sete. O corpo diz «Manoel» e a margem «Manoel Robalo»; o apelido é o do pai. O C00003 (m0017-e-01, 31/08/1861) casa João Robalo com Maria José Gonçalves. O Manuel destes pais do N00002 (m0391-e-01) nasceu a 02/04/1866 e teria um ano, não seis meses; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "14/04/1867",
+      "excerto": "Leitura normalizada: óbito 14/04/1867; falecido António Lourenço; de oito anos, filho legítimo de José Lourenço, jornaleiro, e de Maria Clara, costureira.",
+      "nota": "N.º 8 de 1867. Na casa 55, às três da manhã; acaba na m0010. O N00001 (m0035-e-02) batiza a 12/08/1857 um António de José Lourenço de Inês e de Maria Clara, que teria quase dez anos e não oito; divergência anotada, sem fusão. Os irmãos casam no C00016 (m0005-e-01 e m0016-e-02) e no C00018 (m0013-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "16/04/1867",
+      "excerto": "Leitura normalizada: óbito 16/04/1867; falecido José Garcia; lavrador, solteiro, de 28 anos, filho legítimo de José Garcia, lavrador, e de Maria Antónia, fiadeira.",
+      "nota": "N.º 9 de 1867. Na casa 94, às onze da manhã, com os sacramentos. Fez testamento. Não achei no S8 um casamento seguro dos pais. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José de Oliveira",
+        "sexo": "M"
+      },
+      "data_obito": "19/04/1867",
+      "excerto": "Leitura normalizada: óbito 19/04/1867; falecido José de Oliveira; lavrador, casado com Maria Gonçalves Pereira; pais ignorados.",
+      "nota": "N.º 10 de 1867. Às cinco da manhã, com os sacramentos; acaba na m0011. A casa escreve-se «duzentos e cinsenta e seis», provavelmente 256. A idade escreve-se «cento e dois annos» e fica só na nota. Não fez testamento e deixou filhos. Não achei o casal no S8. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Eugénia Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "23/04/1867",
+      "excerto": "Leitura normalizada: óbito 23/04/1867; falecida Eugénia Garcia; de quatro meses, filha legítima de Bernardo Garcia, lavrador, e de Maria Gomes, fiadeira.",
+      "nota": "N.º 11 de 1867. Na casa 142, às quatro da tarde. A família é a de Bernardo Garcia da Nabais e de Maria Gomes de Carvalho (C00034 m0017-e-01; N00002 m0159). A Eugénia destes pais do N00002 (m0367-e-02, mãe Maria de Carvalho) nasceu a 31/10/1865 e teria dezoito meses, não quatro; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José João",
+        "sexo": "M"
+      },
+      "data_obito": "29/04/1867",
+      "excerto": "Leitura normalizada: óbito 29/04/1867; falecido José João; jornaleiro, de 40 anos, casado com Maria Lourença, filho legítimo de Manuel João e de Maria Fernandes Sancha.",
+      "nota": "N.º 12 de 1867. Na casa 190, às quatro da manhã, com os sacramentos. Não fez testamento e deixou filhos. O casamento está no C00002 (m0014-e-01, 01/12/1860); os filhos Maria (1864) e Isabel (1866) estão no N00002 (m0283 e m0395). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Leonarda Rodrigues",
+        "sexo": "F"
+      },
+      "data_obito": "09/05/1867",
+      "excerto": "Leitura normalizada: óbito 09/05/1867; falecida Leonarda Rodrigues; fiadeira, de 75 anos, viúva de José Robalo; pais ignorados.",
+      "nota": "N.º 13 de 1867. Na casa 393, às três da tarde, com os sacramentos; acaba na m0013. A fórmula diz «um indivíduo do sexo masculino», mas o nome (margem «Leonarda Rodrigues») e o resto do termo (viúva, fiadeira, moradora, sepultada) são de mulher; fica o sexo feminino e a nota. Não fez testamento e deixou filhos. No C00001 (m0141-e-01, 1857) a filha Isabel Robala, filha de José Robalo e de Leonarda Rodrigues, casa com João Soares, filho da Maria José do n.º 1. O C2 (m0095-d-01, 1817) casa Manuel Robalo com Leonarda Rodrigues, e o C00001 (m0057-e-01, 1841) dá uma Maria Robala filha deles; o nome do marido diverge e fica anotado. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gomes",
+        "sexo": "F"
+      },
+      "data_obito": "11/05/1867",
+      "excerto": "Leitura normalizada: óbito 11/05/1867; falecida Maria Gomes; tecedeira, solteira, de 28 anos, filha legítima de Lourenço Gomes e de Luísa Fernandes.",
+      "nota": "N.º 14 de 1867. Na casa 342, às quatro da tarde, só com a comunhão («Sacramento da Commonhão tão somente»); acaba na m0014. Não fez testamento. O C00001 (m0059-e-02, 17/02/1841) casa Lourenço Gomes, filho de Manuel Gomes e de Maria Lourença, com Luísa Fernandes Ruça; a idade dá nascimento por 1839, antes desse casamento. Fica anotado. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "24/05/1867",
+      "excerto": "Leitura normalizada: óbito 24/05/1867; falecida Isabel Gonçalves; fiadeira, de 62 anos, casada com Domingos Ferrador; pais ignorados.",
+      "nota": "N.º 15 de 1867. Na casa 386 («trerentos e oitenta e seis»), às nove da noite, com os sacramentos. O marido escreve-se «Terrador» (o F como T). Não fez testamento e deixou filhos. O C00001 (m0032-e-01, 25/01/1830) casa Domingos Martins Ferrador com Isabel Gonçalves Gajona; os filhos casam no C00002 (m0006-e-01), no C00003 (m0014-e-01), no C00012 (m0006-e-02) e no C00016 (m0017-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0014-e-02",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Carvalha",
+        "sexo": "F"
+      },
+      "data_obito": "24/05/1867",
+      "excerto": "Leitura normalizada: óbito 24/05/1867; falecida Isabel Carvalha; fiadeira, solteira, de 16 anos, filha legítima de Manuel Carvalho e de Luísa Martins.",
+      "nota": "N.º 16 de 1867. Na casa 242, à uma da tarde, com os sacramentos; começa no fundo da m0014 e acaba na m0015. A margem diz «Izabel Carvalha». Não fez testamento. O C00001 (m0078-e-01, pendente, 1845) casa Manuel Carvalho, viúvo, com Luísa Martins André; o filho Manuel casa no C00017 (m0005-e-03, 1875). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "pendente",
+      "duvidas": [
+        "O dia está emendado: lê-se «vinte e seis» a tinta escura por cima de outra palavra, que não se lê.",
+        "Os termos vizinhos são de 24/05 (n.º 16) e de 03/06 (n.º 18), o que não decide o dia."
+      ],
+      "leitura_parcial": "N.º 17 de 1867, maio de 1867, sem hora, na casa 312: José Rodrigues, almocreve, de 43 anos, casado com Isabel Nunes, filho legítimo de Diamantino Rodrigues e de Maria Martins; com os sacramentos; não fez testamento e deixou filhos. Acaba na m0016. Os filhos estão no N00001 (m0075-e-02, 1859) e no N00002 (m0172, 1862, e m0279, 1864). É irmão de Domingos Rodrigues e de Maria Antónia Rodrigues (O00005, n.os 19 e 27).",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00006-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luís Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "03/06/1867",
+      "excerto": "Leitura normalizada: óbito 03/06/1867; falecido Luís Carrilho; lavrador, de 78 anos, casado com Maria Nunes; pais ignorados.",
+      "nota": "N.º 18 de 1867. Na casa 240, às dez horas do dia, com os sacramentos. Fez testamento e o termo diz que não deixou filhos. O C00001 tem três filhos de Luís Carrilho e de Maria Nunes: Manuel (m0055-e-01, 1840), Maria Carrilha (m0114-e-01, 1852) e Luísa Carrilha (m0151-e-01, 1834). Contradiz o «não deixou filhos»; fica anotado. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia",
+        "sexo": "F"
+      },
+      "data_obito": "21/06/1867",
+      "excerto": "Leitura normalizada: óbito 21/06/1867; falecida Maria Antónia; tecedeira, de 34 anos, casada com Joaquim Martins, filha legítima de Manuel Nunes e de Ângela Gonçalves.",
+      "nota": "N.º 19 de 1867. Na casa 188, às onze da noite, com os sacramentos; acaba na m0017. «Joaquim» está escrito por cima. Não fez testamento e deixou filhos. O C00005 (m0011-e-02, 23/05/1863) casa Joaquim Martins com Maria Nunes, filha de Manuel Nunes e de Ângela Gonçalves; o nome dela no casamento é Maria Nunes. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "20",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves Vigária",
+        "sexo": "F"
+      },
+      "data_obito": "01/07/1867",
+      "excerto": "Leitura normalizada: óbito 01/07/1867; falecida Maria Gonçalves Vigária; fiadeira, de 67 anos, viúva de António Vaz, filha legítima de José Manso e de Maria Vigária.",
+      "nota": "N.º 20 de 1867. Na casa 380, às quatro da manhã, com os sacramentos; acaba na m0018. A margem diz «Maria Gonçalves Vigaria». Não fez testamento e deixou filhos. O C00001 (m0037-e-03) casa António Vaz Lavrador com uma Maria Gonçalves filha de João Gonçalves Gaião: os pais não batem e não é seguro que seja ela. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "21",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Neves",
+        "sexo": "F"
+      },
+      "data_obito": "04/07/1867",
+      "excerto": "Leitura normalizada: óbito 04/07/1867; falecida Maria Neves; de um ano, filha legítima de Manuel Lourenço Logrado, jornaleiro, e de Maria Garcia, fiadeira.",
+      "nota": "N.º 21 de 1867. Na casa 312, às duas da tarde. A margem diz «Maria Neves». O N00002 (m0408-e-01) tem uma «Maria das Neves» destes pais nascida a 25/07/1866: a idade bate. Os pais casam no C00008 (m0006-e-02, 20/01/1866). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0018-e-02",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "22",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Gonçalves de Matos",
+        "sexo": "M"
+      },
+      "data_obito": "03/08/1867",
+      "excerto": "Leitura normalizada: óbito 03/08/1867; falecido Manuel Gonçalves de Matos; de três meses, filho legítimo de José Gonçalves de Matos, lavrador, e de Maria Martins, fiadeira.",
+      "nota": "N.º 22 de 1867. Na casa 410, às sete da manhã; acaba na m0019. O corpo diz «Manoel» e a margem «Manoel G.lz de Matos»; o apelido é o do pai. Os pais casam no C00005 (m0009-e-02, 16/02/1863). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "23",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Fernandes Ruça",
+        "sexo": "F"
+      },
+      "data_obito": "08/08/1867",
+      "excerto": "Leitura normalizada: óbito 08/08/1867; falecida Luísa Fernandes Ruça; de seis meses, filha legítima de Manuel Fernandes Ruço, lavrador, e de Luísa Gomes, fiadeira.",
+      "nota": "N.º 23 de 1867. Na casa 228, às quatro da manhã. A margem diz «Luiza F.z Ruça». A Luísa destes pais do N00002 (m0427-e-01) nasceu a 27/10/1866 e teria nove meses e meio, não seis; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0019-e-02",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "24",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António José Logrado",
+        "sexo": "M"
+      },
+      "data_obito": "28/08/1867",
+      "excerto": "Leitura normalizada: óbito 28/08/1867; falecido António José Logrado; de um ano, filho legítimo de Bernardo Lourenço Logrado, pastor, e de Ana Fernandes, fiadeira.",
+      "nota": "N.º 24 de 1867. Na casa 366, às cinco da manhã; acaba na m0020. A margem diz «Antonio José Logrado». O António José do N00002 (m0384-e-01), nascido a 13/02/1866, é filho de Bernardo Lourenço Logrado e de Ana Fernandes Sancha e teria ano e meio; outro António José destes pais nasce a 06/12/1867 (m0476). Divergência pequena anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "25",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Martins Teresa",
+        "sexo": "M"
+      },
+      "data_obito": "28/08/1867",
+      "excerto": "Leitura normalizada: óbito 28/08/1867; falecido Manuel Martins Teresa; lavrador, de 51 anos, casado com Maria Nunes, filho legítimo de Manuel Martins e de Maria Lourença.",
+      "nota": "N.º 25 de 1867. Na casa 229, às quatro da tarde, com os sacramentos; acaba na m0021. A margem e o corpo dizem «Manoel Martins Thereza» (escrito «Therera», o z como r). Não fez testamento e deixou filhos. No S8 a família é «da Teresa»: o C00001 (m0085-e-02, 21/06/1846) casa Manuel Martins da Teresa com Maria Nunes Foiqueira, e o C00001 m0071-e-01 dá uma Ana Martins da Teresa, filha de Manuel Martins da Teresa e de Maria Lourença. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0021-e-01",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "26",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António dos Santos Cartaixo",
+        "sexo": "M"
+      },
+      "data_obito": "16/09/1867",
+      "excerto": "Leitura normalizada: óbito 16/09/1867; falecido António dos Santos Cartaixo; de dois anos, filho legítimo de Francisco dos Santos Cartaixo, jornaleiro, e de Maria Antónia, tecedeira.",
+      "nota": "N.º 26 de 1867. Na casa 207, às sete da manhã. A margem diz «Antonio dos Santos Cartaixo». O António do N00002 (m0298-e-01), filho de Francisco dos Santos e de Maria Antónia Rodrigues, nasceu a 21/07/1864 e teria três anos e dois meses; divergência anotada, sem fusão. A mãe morreu a 19/09/1866 (O00005, n.º 27) e o pai voltou a casar com Luísa João a 03/07/1867 (C00009 m0010-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0021-e-02",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Dias",
+        "sexo": "M"
+      },
+      "data_obito": "20/09/1867",
+      "excerto": "Leitura normalizada: óbito 20/09/1867; falecido Manuel Dias; de quatro meses, filho legítimo de António Dias, jornaleiro, e de Maria Antunes, fiadeira.",
+      "nota": "N.º 27 de 1867. Na casa 312, às onze da manhã; acaba na m0022. A margem diz «Manoel Dias». Não achei no S8 o batismo nem o casamento dos pais. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0022-e-01",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Viegas",
+        "sexo": "F"
+      },
+      "data_obito": "22/09/1867",
+      "excerto": "Leitura normalizada: óbito 22/09/1867; falecida Maria Viegas; de um ano, filha legítima de Manuel Viegas, carpinteiro, e de Luísa Rodrigues, tecedeira.",
+      "nota": "N.º 28 de 1867. Na casa 104, às oito da noite. O N00002 tem deste casal um José (m0385-e-01, 1866) e o N00003 outro José (m0043-e-02, 1870), mas nenhuma Maria. O n.º 29 repete o dia, a hora, a casa e o pai, com outra idade e outro apelido da mãe; fica pendente. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0023-e-01",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "pendente",
+      "duvidas": [
+        "Repete o n.º 28 (mesmo dia, hora, casa e pai), com outra idade (três meses e não um ano) e outro apelido da mãe (Martins e não Rodrigues); pode ser o mesmo óbito lançado duas vezes.",
+        "O S8 não tem batismo de uma Maria de Manuel Viegas, que decida entre as duas leituras."
+      ],
+      "leitura_parcial": "N.º 29 de 1867, 22/09/1867, às oito da noite, na casa 104 (folha 11): Maria Viegas, de três meses, filha legítima de Manuel Viegas e de Luísa Martins.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00006-m0023-e-02",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Dias",
+        "sexo": "F"
+      },
+      "data_obito": "02/10/1867",
+      "excerto": "Leitura normalizada: óbito 02/10/1867; falecida Maria Dias; de um mês, filha legítima de Narciso Dias e de Luísa Marques.",
+      "nota": "N.º 30 de 1867. Na casa 21, às quatro da tarde. O corpo diz «Maria» e a margem «Maria Dias»; o apelido é o do pai. Os pais casam no C00008 (m0010-e-02, 03/03/1866); o filho José nasce em 1869 (N00002 m0636-e-01). Não achei no S8 o batismo desta Maria. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0023-e-03",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Maria André",
+        "sexo": "F"
+      },
+      "data_obito": "03/10/1867",
+      "excerto": "Leitura normalizada: óbito 03/10/1867; falecida Isabel Maria André; de ano e meio, filha legítima de Manuel Martins André e de Isabel de Carvalho.",
+      "nota": "N.º 31 de 1867. Na casa 51, às seis da tarde; acaba na m0024. A margem diz «Izabel Maria André». O N00002 (m0383-e-01) tem uma Isabel de Manuel Martins André e de Isabel Carvalha nascida a 03/02/1866, que teria um ano e oito meses; o nome do batismo é só Isabel. Fica anotado, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0024-e-01",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia Martins",
+        "sexo": "F"
+      },
+      "data_obito": "08/10/1867",
+      "excerto": "Leitura normalizada: óbito 08/10/1867; falecida Maria Antónia Martins; de dez meses, filha legítima de Manuel Martins Gaião e de Ana Lourença.",
+      "nota": "N.º 32 de 1867. Na casa 336, às três da manhã. O corpo diz «Maria Antonia» e a margem «Maria Antonia Martins»; o apelido é o do pai. O fundo da m0024 fica em branco depois da assinatura. Os pais casam no C00001 (m0121-e-01, 14/11/1853). A Maria Antónia do N00002 (m0398-e-01, pai Manuel Gaião, mãe Ana Lourença Lograda) nasceu a 02/05/1866 e teria dezassete meses, não dez; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0025-e-01",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Correia",
+        "sexo": "F"
+      },
+      "data_obito": "18/10/1867",
+      "excerto": "Leitura normalizada: óbito 18/10/1867; falecida Isabel Correia; mendiga, solteira, de 34 anos, filha legítima de António Correia e de Ana Afonso.",
+      "nota": "N.º 33 de 1867. Na casa 135, às quatro da manhã, só com a extrema-unção (folha 12). Não fez testamento e deixou um filho. O C00001 (m0111-e-01, 1851) e o C00001 (m0056-e-02, 1841) casam filhos de António Correia e de Ana Afonso (Bernardo Correia e Maria Correia); deve ser irmã deles. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0025-e-02",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Gonçalves de Matos",
+        "sexo": "M"
+      },
+      "data_obito": "02/11/1867",
+      "excerto": "Leitura normalizada: óbito 02/11/1867; falecido Manuel Gonçalves de Matos; lavrador, de 68 anos, casado com Maria Fernandes; pais ignorados.",
+      "nota": "N.º 34 de 1867. Na casa 279, às quatro da manhã, com os sacramentos; acaba na m0026. A margem diz «Manoel Gonçalves de Matos». Fez testamento e deixou filhos. A procura no S8 por Manuel Gonçalves de Matos com Maria Fernandes não deu o casamento. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0026-e-01",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "35",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "28/11/1867",
+      "excerto": "Leitura normalizada: óbito 28/11/1867; falecido Domingos Pereira; de 36 anos, casado com Maria José, filho legítimo de Bernardo Pereira e de Isabel Luís.",
+      "nota": "N.º 35 de 1867. Às duas da tarde, na casa 271 («duzentos setenta e um»), com os sacramentos. Depois de «Maria José» vem uma palavra partida entre linhas, talvez o ofício, que não entra no resumo. Fez testamento e deixou filhos. O C00001 (m0055-e-02, 23/11/1840) casa Domingos Pereira, filho de Bernardo Pereira e de Isabel Luís, com Maria José Garcia; os pais dele casam no C2 (m0078-e-01, 22/05/1811). Com 36 anos teria casado aos nove: a idade não bate e fica anotada, sem mudar a data. Os filhos casam no C00003 (m0004-e-01, 1861), no C00011 (m0013-e-02, 1869) e no C00012 (m0011-e-02, 1870). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0026-e-02",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "36",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Cassiano Martins",
+        "sexo": "M"
+      },
+      "data_obito": "08/12/1867",
+      "excerto": "Leitura normalizada: óbito 08/12/1867; falecido Cassiano Martins; de dois anos, filho legítimo de Francisco Martins e de Catarina Luís.",
+      "nota": "N.º 36 de 1867. Na casa 159, às seis da manhã; acaba na m0027 (folha 13). A margem diz «Cassiano Martins». O N00002 (m0353-e-01) batiza um Cassiano de Francisco Martins Vaz e de Catarina Luís nascido a 15/08/1865: a idade bate. Um irmão também chamado Cassiano nasce a 07/12/1867, véspera deste óbito, e é batizado a 13/12/1867 (N00002 m0477-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0027-e-01",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "37",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antunes",
+        "sexo": "F"
+      },
+      "data_obito": "11/12/1867",
+      "excerto": "Leitura normalizada: óbito 11/12/1867; falecida Maria Antunes; fiadeira, de 68 anos, viúva de Manuel Nunes, filha legítima de José Antunes e de Maria Lourença.",
+      "nota": "N.º 37 de 1867. Na casa 220, às cinco da manhã, com os sacramentos. Não fez testamento e deixou filhos. O C2 (m0092-d-02, 04/05/1816) casa Manuel Nunes Ambrósio com Maria Antunes, filha de José Antunes e de Maria Lourença, e os pais dela casam no C2 (m0041-d-01, 02/11/1798). Os filhos casam no C00001 (m0057-e-02, 1841; m0094-e-01, 1848; m0134-e-02, 1856) e no C00005 (m0008-e-02, 1863). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0028-e-01",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "38",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquina",
+        "sexo": "F"
+      },
+      "data_obito": "12/12/1867",
+      "excerto": "Leitura normalizada: óbito 12/12/1867; falecida Joaquina; enjeitada, de um mês; pais ignorados.",
+      "nota": "N.º 38 de 1867. Na casa 249, às três da tarde. O dia escreve-se «dore» (doze). A margem diz «Joaquina Ingitada» e o corpo «Joaquina Ingitada, de idade de um mês, residente nesta freguesia, seus pais ignora-se»: «enjeitada» é a condição e não um apelido, e fica fora do nome. Não achei no S8 o batismo (procurei expostas e enjeitadas e os batismos de setembro a dezembro de 1867, N00002 m0470–m0475). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0028-e-02",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "39",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Robalo",
+        "sexo": "M"
+      },
+      "data_obito": "16/12/1867",
+      "excerto": "Leitura normalizada: óbito 16/12/1867; falecido João Robalo; lavrador, solteiro, de 15 anos, filho legítimo de Paulino Robalo e de Luísa Marques.",
+      "nota": "N.º 39 de 1867. Na casa 127, às nove da manhã, com os sacramentos; acaba na m0029. A mãe escreve-se «Luira» (o z como r), e «Marques» está a tinta mais escura. Não fez testamento. O C00001 (m0105-e-01, 12/09/1849) casa Paulino Robalo com Luísa Marques; os irmãos estão no N00001 (m0003-e-01, m0033-e-03, m0062-e-02) e no N00002 (m0015-e-01). O S8 não tem o batismo de um João destes pais. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00006-m0029-e-01",
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "40",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Soares",
+        "sexo": "M"
+      },
+      "data_obito": "19/12/1867",
+      "excerto": "Leitura normalizada: óbito 19/12/1867; falecido António Soares; lavrador, de 67 anos, casado com Ana Martins; pais ignorados.",
+      "nota": "N.º 40 de 1867, o último do livro. Na casa 348 («trerentos e quarenta e oito»), às três da manhã, com os sacramentos (folha 14). Fez testamento e deixou filhos. O C00001 (m0007-e-02, 07/01/1822) casa António Soares, filho de António Soares e de Rosária Correia, com Ana Martins, filha de Paulo Martins e de Maria Martins. Os filhos casam no C00001 (m0096-e-02, 1848; m0134-e-02, 1856), no C00003 (m0018-e-01, 1861), no C00004 (m0009-e-02 e m0013-e-02, 1862), no C00005 (m0021-e-02, 1863) e no C00013 (m0020-e-02, 1871). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-17",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 38, pendentes 2."
+    }
+  ]
+}
