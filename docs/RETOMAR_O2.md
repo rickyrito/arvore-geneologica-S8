@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0072.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0080.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -19,10 +19,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 7 (m0049–m0056, 17/12/2026):** a m0049 está em branco; óbitos de 28/01/1793 a 29/04/1794 e novo cura, António Lopes, a partir de 04/07/1793. São 37 óbitos, 26 confirmados e 11 pendentes (dez crianças sem nome e uma criança de nome «Luira»); 7 dos confirmados são de crianças.
 - **Lote 8 (m0057–m0064, 17/12/2026):** óbitos de 07/05/1794 a 16/09/1795; os últimos termos do cura António Lopes e, a partir de 05/07/1794, novo cura, Alexandre Vaz Rodrigues («Alex.e Vaz Roiz»). São 47 óbitos, 24 confirmados e 23 pendentes (vinte e uma crianças sem nome, uma criança cujo nome só a margem dá, mal legível, e um adulto com o nome próprio inseguro); 8 dos confirmados são de crianças.
 - **Lote 9 (m0065–m0072, 17/12/2026):** óbitos de 17/09/1795 a 21/10/1796, todos do cura Alexandre Vaz Rodrigues. São 46 óbitos, 27 confirmados e 19 pendentes (dezoito crianças sem nome e uma viúva pobre com o dia da morte mal legível); 7 dos confirmados são de crianças.
+- **Lote 10 (m0073–m0080, 17/12/2026):** óbitos de 25/10/1796 a 23/08/1797, todos do cura Alexandre Vaz Rodrigues. São 41 óbitos, 11 confirmados e 30 pendentes (vinte e sete crianças sem nome, dois adultos com o ano escrito «Cincoenta e sete» e uma solteira de nome mal legível); nenhum dos confirmados é de criança.
 
-**Estado:** 401 entradas, 331 confirmadas e 70 pendentes. Entram no suplemento 331 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 442 entradas, 342 confirmadas e 100 pendentes. Entram no suplemento 342 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0073.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0081.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -154,3 +155,12 @@ Casos do lote 9:
 - **Datas a conferir:** a Luísa de 08/01/1796 (m0067 esquerda) vem depois de um termo de 13/01/1796 e fica com a data escrita e uma nota; a criança de m0072-e-03 é do dia «nove» de um mês que parece novembro, mas vem antes de termos de 14 e 21/10/1796 e fica pendente; o termo de uma criança de 20/07/1796 tem o ano incompleto («de mil sette centos»).
 - **Pobres na Misericórdia:** Lúcia Esteves, natural da Vila Boa e viúva, e duas Anas, uma solteira e outra mulher de Pascoal Santos, são sepultadas na Santa Casa da Misericórdia (julho e agosto de 1796). O termo da Lúcia fica pendente porque o dia se lê mal.
 - **Famílias que se repetem:** Manuel da Fonseca e Luísa Jorge perdem mais uma criança sem nome (30/09/1795); Francisco Pereira e Luísa Nunes perdem a Luísa e uma criança sem nome; Domingos Dias perde uma filha e a mulher, Luísa Nunes, em janeiro de 1796; Domingos Nunes e uma Catarina perdem a Luísa e o Domingos; Manuel de Oliveira e Ana «Rebella» perdem duas crianças sem nome em outubro de 1796. Um Manuel Lopes Canhoto casado com Maria Mansa perde uma criança em 1796, um ano depois da morte do Manuel Lopes Canhoto casado com Catarina Nunes. Tudo fica como coincidência anotada, sem fusão.
+
+Casos do lote 10:
+
+- **«Cincoenta» por «noventa»:** em quatro termos (m0075 esquerda e m0078 esquerda) o cura escreve o ano «mil sete centos e Cincoenta e seis» ou «e sete». No alto da m0077 esquerda há um termo riscado, igual ao da criança de 10/12/1796 (m0075), com o ano «noventa e seis» e a nota «Fica a folha 75»; mostra que o cura quis escrever noventa. Mesmo assim, os dois adultos de maio de 1797 (Manuel Nunes «Fogueiro» e a mulher, Maria Fernandes, mortos em dias seguidos) ficam pendentes pelo ano escrito.
+- **Termo riscado:** o termo riscado da m0077 não conta como óbito; o da m0075 é o que vale.
+- **Dois termos iguais:** em m0076 há dois termos de 22/02/1797 com os mesmos pais (Paulo Esteves e Isabel Lourença); podem ser gémeos ou o mesmo termo lançado duas vezes. Ficam os dois pendentes, sem fusão. Paulo Martins «de Nicolau» e Maria Martins perdem duas crianças no mesmo dia (03/08/1797).
+- **Casais em dois termos:** Maria Lopes, mulher de Diogo Martins, morre a 12/04/1797 e Diogo Martins, viúvo de Maria Lopes, a 19/05/1797. Ficam em termos separados, sem ligações.
+- **Estado incerto:** no termo da Isabel Nabais (04/12/1796) não fica claro se ela é viúva ou filha de Francisco Nunes; o resumo diz só «adulta».
+- **Famílias que se repetem:** Manuel de Oliveira e Ana «Rebella» perdem a terceira criança sem nome em dois meses (23/12/1796); voltam José Gomes e Maria de Oliveira, Eusébio Monteiro e Maria Nunes, Agostinho Manso e Maria Garcia, Manuel Vaz e Maria Ramos, Sebastião Antunes e Angélica, e António Garcia e Maria Nunes. Tudo fica como coincidência anotada, sem fusão.
