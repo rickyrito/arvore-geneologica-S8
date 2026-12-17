@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 24 entradas, 24 confirmadas e nenhuma pendente. Entram no suplemento 24 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 24 (25/12/1876, m0016). O livro seguinte de óbitos é o 00016 (`PT/ADGRD/PRQ/PSBG33/003/00016`).
+**Leitura concluída.** O último termo é o n.º 24 (25/12/1876, m0016). O livro seguinte de óbitos é o 00016 (`PT/ADGRD/PRQ/PSBG33/003/00016`), ver [RETOMAR_O00016](RETOMAR_O00016.md).
 
 ## Regras aplicadas
 
