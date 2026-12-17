@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0152.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0160.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -29,10 +29,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 17 (m0129–m0136, 17/12/2026):** óbitos de 01/08/1806 a setembro de 1808, do cura Alexandre Vaz Rodrigues. São 49 óbitos, 48 confirmados e 1 pendente (uma criança cujo dia se lê mal); 13 dos confirmados são de crianças.
 - **Lote 18 (m0137–m0144, 17/12/2026):** óbitos de setembro de 1808 a 19/05/1810, do cura Alexandre Vaz Rodrigues. São 46 óbitos, 36 confirmados e 10 pendentes (quatro com o dia ou o mês por decidir, três crianças com o nome mal legível ou diferente na margem, um com o dia emendado, uma criança sem nome e uma mendiga sem nome); 14 dos confirmados são de crianças.
 - **Lote 19 (m0145–m0152, 17/12/2026):** óbitos de 02/06/1810 a 16/10/1810, do cura Alexandre Vaz Rodrigues. São 57 óbitos, 48 confirmados e 9 pendentes (duas crianças sem nome, duas com o nome do corpo diferente da margem, uma com os pais do corpo diferentes dos da margem, uma com o nome mal legível, um termo por acabar e dois com a data por decidir); 30 dos confirmados são de crianças.
+- **Lote 20 (m0153–m0160, 17/12/2026):** óbitos de 18/10/1810 a 19/05/1811, do cura Alexandre Vaz Rodrigues. São 59 óbitos, 53 confirmados e 6 pendentes (uma criança sem nome, dois adultos com o nome mal legível, um termo que dá o dia em que o cura soube da morte, um com o dia por decidir e outro que depende desse dia); 5 dos confirmados são de crianças.
 
-**Estado:** 914 entradas, 668 confirmadas e 246 pendentes. Entram no suplemento 668 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 973 entradas, 721 confirmadas e 252 pendentes. Entram no suplemento 721 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0153.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0161.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -248,3 +249,11 @@ Casos do lote 19:
 - **Bexigas:** de meados de setembro a meados de outubro de 1810 morrem de bexigas mais de trinta pessoas, quase todas crianças, e a maioria é sepultada na Santa Casa da Misericórdia. Várias famílias perdem dois ou três filhos (Manuel Jorge «de Guimarães» e Maria Antónia, José Carvalho e Luísa Nunes, José Francisco e Maria Robala, Gabriel Vaz e Maria Martins). Ficam em termos separados, sem ligações.
 - **Datas difíceis:** um termo «aos dezanove» sem mês nem ano, um dia de setembro mal legível com uma palavra riscada na linha da data, e o primeiro termo de 30/08/1810 sem ano (fica 1810 pela ordem do livro).
 - **Pendentes:** duas crianças sem nome; duas com o nome do corpo diferente do da margem (ou de uma linha por baixo dela); uma com os pais do corpo diferentes dos da margem; uma com o nome mal legível; um termo por acabar, sem assinatura nem margem própria; e os dois termos com a data por decidir.
+
+Casos do lote 20:
+
+- **Guerra com os franceses:** de outubro de 1810 a abril de 1811 o cura regista uma dúzia de pessoas mortas pelos franceses ou «pellos inimigos», homens e mulheres, algumas sepultadas «no Campo»; um homem morre de repente «com o susto dos inimigos», e de Domingos Lourenço, levado pelos franceses, o cura só dá o dia em que soube da morte.
+- **Fim das bexigas:** até 11/11/1810 ainda morrem de bexigas algumas crianças, sepultadas na Santa Casa da Misericórdia; depois quase todos os adultos morrem «de malina».
+- **Homónimos e apelidos que mudam:** morrem duas Luísas Nabais, uma mulher de João Martins e outra de Paulo Martins; este Paulo Martins, com o acrescento «da Logroada»?, morre duas semanas depois como viúvo de Luísa Nunes; há dois Manuel Carrilho, um casado com Luísa Gonçalves «Quinteira» e outro com Luísa Esteves. Ficam nas notas, como coincidência anotada, sem fusão.
+- **Datas difíceis:** o cura escreve «dey» por dez, «dous» por dois e «quinle» por quinze; três termos vêm fora de ordem e ficam com a data escrita; um dia de fevereiro de 1811 lê-se mal e o termo seguinte, «em o mesmo dia acima», depende dele.
+- **Pendentes:** uma criança sem nome, dois adultos com o nome mal legível, o termo de Domingos Lourenço (dá o dia da notícia, não o da morte) e os dois termos de fevereiro de 1811 com o dia por decidir.
