@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 97 entradas, 96 confirmadas e 1 pendente. Entram no suplemento 96 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 97 (31/12/1884, m0060–m0061). O livro seguinte de óbitos é o 00024 (`PT/ADGRD/PRQ/PSBG33/003/00024`).
+**Leitura concluída.** O último termo é o n.º 97 (31/12/1884, m0060–m0061). O livro seguinte de óbitos é o 00024 (`PT/ADGRD/PRQ/PSBG33/003/00024`), ver [RETOMAR_O00024](RETOMAR_O00024.md).
 
 ## Regras aplicadas
 
