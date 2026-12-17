@@ -8,16 +8,17 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0032.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0040.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/03/1761 a 07/11/1761 (folhas 15 verso a 22); a m0021 é uma segunda fotografia da abertura da m0020, sem termos novos. São 35 óbitos, todos confirmados.
 - **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 15/11/1761 a 22/07/1762 (folhas 22 verso a 30). São 36 óbitos, todos confirmados.
+- **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 26/07/1762 a 09/09/1762 (folhas 30 verso a 38). São 42 óbitos, todos confirmados; 36 são de crianças.
 
-**Estado:** 143 entradas, 139 confirmadas e 4 pendentes. Entram no suplemento 139 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 185 entradas, 181 confirmadas e 4 pendentes. Entram no suplemento 181 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0033.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0041.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -34,7 +35,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0032 = 30). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0040 = 38). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -91,3 +92,13 @@ Casos do lote 4:
 - **Domingos Martins:** o de m0022-e-03 (26/09/1761, com testamento) tem a alcunha «Manho» ou «Manso»; o de m0025-e-02 (17/11/1761, sem testamento) «Mouco»?. São dois termos distintos: coincidência anotada, sem fusão.
 - **Carrilha:** Maria Carrilha (m0025-d-02) e Ana Carrilha, solteira (m0027-d-01). A mãe da Angélica de m0020-e-03 foi lida «Carriça»? e deve ser Carrilha.
 - **Capela da Misericórdia:** Manuel Martins «da Valle» (m0028-e-01), Maria Fernandes e a filha Ana (m0030) e Manuel Mendes Gago (m0032-e-01), «por ser muito pobre».
+
+Casos do lote 5:
+
+- **Mortes de crianças em agosto e setembro de 1762:** das 42 entradas do lote, 36 são «innocentes», muitas no mesmo dia ou em dias seguidos. Os termos não dizem a causa.
+- **Termos com duas crianças:** Luzia e Isabel, filhas de Domingos «de Frias»? e de Brígida «Pebos»? (04/09/1762, m0039-e-03 e e-04), e António e Ana, filhos de Francisco Fernandes «Veloso»? e de Maria Gonçalves (08/09/1762, m0040-e-02 e e-03). Cada criança tem a sua entrada, com a mesma data e o mesmo excerto de pais.
+- **Famílias com várias mortes:** Domingos Gonçalves Lucas e Maria Martins perdem Luísa (12/08), Josefa (17/08), Miguel (20/08) e Simão (02/09); José Robalo e Isabel Gonçalves perdem Bernardo (30/08) e Catarina (02/09); Manuel de Oliveira e Ana Jorge perdem Luísa (19/08) e João (30/08); José Gonçalves «de Antam»? e Brígida Nabais perdem Manuel (29/08) e Luísa (09/09); Domingos de Frias e Brígida perdem Luzia, Isabel e Maria Teresa (04/09 e 09/09). Ficam nas notas, sem ligações.
+- **Mães que já tinham morrido?** A Florência de m0038-d-02 (01/09/1762) é filha de Manuel Gonçalves Bolão e de Ana Nabais, e uma Ana Nabais casada com ele morreu a 31/12/1761 (m0027-e-01); a Paula de m0039-d-02 (06/09/1762) é filha de José «Pebos»? e de Maria Fernandes, e uma Maria Fernandes casada com ele morreu a 28/05/1762 (m0030-e-03). O cura pode ter escrito o nome da mãe morta ou serem outras pessoas: coincidência anotada, sem fusão.
+- **Homónimas:** Ana Jorge é mãe da Luísa e do João (mulher de Manuel de Oliveira) e da Brígida de m0036-e-03 (mulher de António Luís «o moço»?).
+- **Forasteira:** Isabel Coelha, «de Aldea da ponte» (m0039-d-01, 05/09/1762), sem testamento, sepultada na igreja matriz.
+- **Manuel Nunes «Furriel»:** m0040-e-01 (08/09/1762), com testamento. «Furriel» pode ser o posto militar ou uma alcunha e fica fora do nome.
