@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 42 entradas, 42 confirmadas e nenhuma pendente. Entram no suplemento 42 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 42 (09/12/1882, m0023–m0024). O livro seguinte de óbitos é o 00022 (`PT/ADGRD/PRQ/PSBG33/003/00022`).
+**Leitura concluída.** O último termo é o n.º 42 (09/12/1882, m0023–m0024). O livro seguinte de óbitos é o 00022 (`PT/ADGRD/PRQ/PSBG33/003/00022`), ver [RETOMAR_O00022](RETOMAR_O00022.md).
 
 ## Regras aplicadas
 
@@ -43,7 +43,7 @@ As regras são as do [O00020](RETOMAR_O00020.md), que seguem as do B1, as da [AR
 
 A mão do pároco Manuel Nunes Garcia é a de 1879 a 1881; os pontos de leitura são estes:
 
-- o N e o F maiúsculos deste pároco parecem outras letras; Nabais (n.º 29), Nunes (n.º 37), Logrado (n.º 30) e Foiqueiro (n.os 12 e 15) ficam porque o S8 os confirma;
+- o N e o F maiúsculos deste pároco parecem outras letras; Nabais (n.º 29), Nunes (n.º 37), Logrado (n.º 30), Soares e Quitéria (n.º 21) e Foiqueiro (n.os 12 e 15) ficam porque o S8 os confirma;
 - no n.º 25 o apelido do marido e no n.º 35 o segundo apelido do marido não se leem; ficam fora do resumo;
 - no n.º 26 a palavra dos meses de idade e no n.º 17 a dos anos leem-se mal; o batismo do n.º 26 dá 13 meses;
 - no n.º 31 o número dos anos parece emendado e no n.º 32 as unidades da idade parecem acrescentadas; não mudam a data nem o nome;
