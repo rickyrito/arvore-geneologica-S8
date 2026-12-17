@@ -8,17 +8,18 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0040.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0048.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/03/1761 a 07/11/1761 (folhas 15 verso a 22); a m0021 é uma segunda fotografia da abertura da m0020, sem termos novos. São 35 óbitos, todos confirmados.
 - **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 15/11/1761 a 22/07/1762 (folhas 22 verso a 30). São 36 óbitos, todos confirmados.
 - **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 26/07/1762 a 09/09/1762 (folhas 30 verso a 38). São 42 óbitos, todos confirmados; 36 são de crianças.
+- **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 14/09/1762 a 03/01/1763 (folhas 38 verso a 46). São 37 óbitos, 35 confirmados e 2 pendentes (um termo datado de 19 de «agosto» entre termos de setembro e outro de «trinta e hum» de setembro).
 
-**Estado:** 185 entradas, 181 confirmadas e 4 pendentes. Entram no suplemento 181 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 222 entradas, 216 confirmadas e 6 pendentes. Entram no suplemento 216 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0041.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0049.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -35,7 +36,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0040 = 38). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0048 = 46). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -102,3 +103,15 @@ Casos do lote 5:
 - **Homónimas:** Ana Jorge é mãe da Luísa e do João (mulher de Manuel de Oliveira) e da Brígida de m0036-e-03 (mulher de António Luís «o moço»?).
 - **Forasteira:** Isabel Coelha, «de Aldea da ponte» (m0039-d-01, 05/09/1762), sem testamento, sepultada na igreja matriz.
 - **Manuel Nunes «Furriel»:** m0040-e-01 (08/09/1762), com testamento. «Furriel» pode ser o posto militar ou uma alcunha e fica fora do nome.
+
+Casos do lote 6:
+
+- **Datas impossíveis ou fora de lugar:** o Manuel de m0042-e-03 está datado de 19 de «agosto» entre termos de 17/09 e 20/09/1762, e o Estêvão de m0043-e-02 de «trinta e hum» de setembro. Ficam pendentes.
+- **Morte de repente:** João «Pebos»?, solteiro (m0043-e-01, 27/09/1762), «não recebeo sacramento algum por morrer de repente», e o cura não condenou os herdeiros «por não terem culpa alguma». Um Sebastião «Pebos»?, nome do pai, morre a 07/11/1762 (m0045-d-02).
+- **Pais já mortos?** O Manuel de m0046-d-02 (12/11/1762) é filho de Manuel Mendes Gago e de Maria Carrilha; uma Maria Carrilha mulher dele morreu a 03/12/1761 e ele a 13/07/1762. Coincidência anotada, sem fusão.
+- **Domingos Nunes:** Maria Martins «grenla»? (m0044-d-01, 09/10/1762) e Ana Nabais (m0045-d-01, 29/10/1762) foram ambas «casada que foi com Domingos Nunes». Coincidência anotada, sem fusão.
+- **Homónimos:** dois Manuel Lopes solteiros, um filho de Ana Lourença, viúva (m0046-e-02, 08/11/1762), e outro criado do padre Francisco Nabais (m0047-d-01, 22/11/1762); José Nabais viúvo (m0046-e-01) e José Nabais «Ruinho»?, pai do José de m0047-e-02.
+- **Correções com «digo»:** em m0046-d-03 e m0047-d-01 o cura escreveu «na Igreja matris, digo na capela da misericordia»; em m0047-d-01 riscou «Setembro» e pôs «digo de novembro» na margem.
+- **Casais que se repetem:** Manuel Garcia («Gracio») de Carvalho e Ana Nunes (Maria, 27/08, e António, 15/09/1762); Paulino Gonçalves e Maria Martins (Manuel, 25/08, e João, 08/10/1762); Diogo Martins e Maria Lopes (Manuel, 1761; Maria, 27/08, e Ventura, 23/11/1762). Ficam nas notas, sem ligações.
+- **De fora:** o Jorge de m0046-d-01 é filho de António «Suares»? e de Antónia Luís, «naturais de Aldea do Bispo».
+- **Capela da Misericórdia:** nove sepulturas neste lote (m0041-e-01, m0042-e-01, m0043-e-01, m0043-d-02, m0045-d-02, m0046-e-01, m0046-d-03, m0047-d-01, m0048-d-02), sem a nota «por ser muito pobre».

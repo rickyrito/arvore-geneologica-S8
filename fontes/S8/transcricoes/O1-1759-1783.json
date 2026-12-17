@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O1/registo.json",
-  "metodo": "Leitura visual do livro de óbitos PT/TT/PRQ/PSBG34/003/O1 (microfilme da Torre do Tombo, ficheiros PT-ADLSB-PRQ-PSBG34-003-O1_mNNNN), duas páginas por imagem, termo a termo, com recortes ampliados de cada página; sem OCR. As imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Leitura por ordem desde a capa (m0001) e o interior da capa (m0002 esquerda, «C. Sabugal / Souto / O-1»); na m0002 direita, folha de rosto com o termo de comissão para numerar e rubricar o livro (Souto, julho de 1757, só em parte legível). Os termos começam na m0003 esquerda (verso da folha 1), a 25/05/1759, e as folhas da direita trazem o número e a rubrica «Tav.es». Lidas até agora as imagens m0001 a m0040 (25/05/1759 a 09/09/1762). Na m0009 esquerda está o visto da visita de 25/05/1760 («Monteyro»); nas m0013 direita e m0014 esquerda, um batismo de 12/10/1760 lançado por engano e riscado, que não entra nos assentos. A m0021 é uma segunda fotografia da abertura da m0020 e não tem termos novos. Um termo com duas crianças dá duas entradas seguidas, com a mesma data. Os termos são do cura Hipólito Tavares, em fórmula fixa: na margem o nome e «innocente» (criança) ou «Sem/Com testamento»; no corpo o dia, o nome, o estado ou a filiação, os sacramentos, o testamento e a sepultura na igreja matriz do Souto (os muito pobres na capela da Misericórdia). Nesta letra «M.i» é Martins, «G.l» Gonçalves, o z sai como l («dose» = doze) e o ç parece um l. Cada termo fica no lado onde começa e a ordem conta só os termos que começam nesse lado. Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Catherina→Catarina); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais e cônjuge ficam no excerto e na nota. As crianças («innocentes») com nome próprio e pais confirmam-se com o nome próprio só. Alcunhas, ofícios e apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "metodo": "Leitura visual do livro de óbitos PT/TT/PRQ/PSBG34/003/O1 (microfilme da Torre do Tombo, ficheiros PT-ADLSB-PRQ-PSBG34-003-O1_mNNNN), duas páginas por imagem, termo a termo, com recortes ampliados de cada página; sem OCR. As imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Leitura por ordem desde a capa (m0001) e o interior da capa (m0002 esquerda, «C. Sabugal / Souto / O-1»); na m0002 direita, folha de rosto com o termo de comissão para numerar e rubricar o livro (Souto, julho de 1757, só em parte legível). Os termos começam na m0003 esquerda (verso da folha 1), a 25/05/1759, e as folhas da direita trazem o número e a rubrica «Tav.es». Lidas até agora as imagens m0001 a m0048 (25/05/1759 a 03/01/1763). Na m0009 esquerda está o visto da visita de 25/05/1760 («Monteyro»); nas m0013 direita e m0014 esquerda, um batismo de 12/10/1760 lançado por engano e riscado, que não entra nos assentos. A m0021 é uma segunda fotografia da abertura da m0020 e não tem termos novos. Um termo com duas crianças dá duas entradas seguidas, com a mesma data. Os termos são do cura Hipólito Tavares, em fórmula fixa: na margem o nome e «innocente» (criança) ou «Sem/Com testamento»; no corpo o dia, o nome, o estado ou a filiação, os sacramentos, o testamento e a sepultura na igreja matriz do Souto (os muito pobres na capela da Misericórdia). Nesta letra «M.i» é Martins, «G.l» Gonçalves, o z sai como l («dose» = doze) e o ç parece um l. Cada termo fica no lado onde começa e a ordem conta só os termos que começam nesse lado. Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel, Catherina→Catarina); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais e cônjuge ficam no excerto e na nota. As crianças («innocentes») com nome próprio e pais confirmam-se com o nome próprio só. Alcunhas, ofícios e apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
   "revisto_em": "2026-12-17",
   "imagens_examinadas": [
     "m0001",
@@ -43,7 +43,15 @@
     "m0037",
     "m0038",
     "m0039",
-    "m0040"
+    "m0040",
+    "m0041",
+    "m0042",
+    "m0043",
+    "m0044",
+    "m0045",
+    "m0046",
+    "m0047",
+    "m0048"
   ],
   "notas_pagina": [
     {
@@ -440,6 +448,86 @@
       "imagem": "m0040",
       "lado": "direita",
       "nota": "Folha 38: fim do termo de 08/09 e óbitos de 09/09/1762 (três); o último acaba na m0041."
+    },
+    {
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "nota": "Verso da folha 38: fim do óbito de 09/09 e óbitos de 14/09/1762 (dois); o último acaba na página da direita."
+    },
+    {
+      "imagem": "m0041",
+      "lado": "direita",
+      "nota": "Folha 39: fim do óbito de 14/09 e óbitos de 14/09 e 15/09/1762."
+    },
+    {
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "nota": "Verso da folha 39: óbitos de 15/09 e 17/09/1762 e um termo datado de 19 de «agosto», pendente."
+    },
+    {
+      "imagem": "m0042",
+      "lado": "direita",
+      "nota": "Folha 40: óbitos de 20/09, 24/09 e 25/09/1762; o último acaba na m0043."
+    },
+    {
+      "imagem": "m0043",
+      "lado": "esquerda",
+      "nota": "Verso da folha 40: fim do óbito de 25/09, óbito de 27/09/1762 e um termo datado de «trinta e hum» de setembro, pendente, que acaba na página da direita."
+    },
+    {
+      "imagem": "m0043",
+      "lado": "direita",
+      "nota": "Folha 41: fim do termo pendente e óbitos de 03/10 e 07/10/1762."
+    },
+    {
+      "imagem": "m0044",
+      "lado": "esquerda",
+      "nota": "Verso da folha 41: óbitos de 08/10 (dois) e 09/10/1762; o último acaba na página da direita. Há um espaço em branco com borrões entre o primeiro e o segundo."
+    },
+    {
+      "imagem": "m0044",
+      "lado": "direita",
+      "nota": "Folha 42: fim do óbito de 09/10 e óbitos de 09/10 e 10/10/1762."
+    },
+    {
+      "imagem": "m0045",
+      "lado": "esquerda",
+      "nota": "Verso da folha 42: óbitos de 16/10, 26/10 e 27/10/1762; o último acaba na página da direita."
+    },
+    {
+      "imagem": "m0045",
+      "lado": "direita",
+      "nota": "Folha 43: fim do óbito de 27/10 e óbitos de 29/10 e 07/11/1762; o último acaba na m0046."
+    },
+    {
+      "imagem": "m0046",
+      "lado": "esquerda",
+      "nota": "Verso da folha 43: fim do óbito de 07/11 e óbitos de 07/11 e 08/11/1762."
+    },
+    {
+      "imagem": "m0046",
+      "lado": "direita",
+      "nota": "Folha 44 (carimbo da Torre do Tombo): óbitos de 09/11, 12/11 e 14/11/1762; o último acaba na m0047."
+    },
+    {
+      "imagem": "m0047",
+      "lado": "esquerda",
+      "nota": "Verso da folha 44: fim do óbito de 14/11 e óbitos de 20/11 e 21/11/1762; o último acaba na página da direita."
+    },
+    {
+      "imagem": "m0047",
+      "lado": "direita",
+      "nota": "Folha 45: fim do óbito de 21/11 e óbitos de 22/11 e 23/11/1762; o último acaba na m0048."
+    },
+    {
+      "imagem": "m0048",
+      "lado": "esquerda",
+      "nota": "Verso da folha 45: fim do óbito de 23/11 e óbitos de 05/12 e 17/12/1762; o último acaba na página da direita."
+    },
+    {
+      "imagem": "m0048",
+      "lado": "direita",
+      "nota": "Folha 46: fim do óbito de 17/12/1762 e óbitos de 02/01 e 03/01/1763."
     }
   ],
   "assentos": [
@@ -3574,6 +3662,628 @@
       "excerto": "Leitura normalizada: óbito 09/09/1762; falecida Maria Teresa; inocente, filha legítima de Domingos de Frias e de Brígida.",
       "nota": "Margem «M.a Tereza innocente». «No mesmo dia supra». Acaba no alto da m0041: «filha legitima de Domingos de Frias e de sua molher Brizida Pebos?». Os mesmos pais perdem a Luzia e a Isabel de m0039 (04/09/1762). Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0041-e-01",
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "14/09/1762",
+      "excerto": "Leitura normalizada: óbito 14/09/1762; falecida Ana Gonçalves; solteira, filha legítima de Manuel Nunes e de Ana Gonçalves, sem testamento.",
+      "nota": "Margem «Anna G.l Solt.ra / Sem testam.to». O pai é «Manoel Nunes Sacaboxo»?, com a alcunha incerta. «Recebeo os Sacramentos de penitencia», não fez testamento e foi sepultada na capela da Misericórdia; o termo não diz porquê. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0041-e-02",
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Silvestre",
+        "sexo": "M"
+      },
+      "data_obito": "14/09/1762",
+      "excerto": "Leitura normalizada: óbito 14/09/1762; falecido Silvestre; inocente, filho legítimo de Francisco Garcia e de Maria Martins.",
+      "nota": "Margem «Silvestre innocente». «No mesmo dia supra». O pai escreve-se «Francisco Gracia». Acaba no alto da página da direita. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0041-d-01",
+      "imagem": "m0041",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "14/09/1762",
+      "excerto": "Leitura normalizada: óbito 14/09/1762; falecido Manuel; inocente, filho legítimo de Sebastião Afonso e de Maria Gonçalves.",
+      "nota": "Folha 39. Margem «M.el innocente». «No mesmo dia supra». Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0041-d-02",
+      "imagem": "m0041",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "15/09/1762",
+      "excerto": "Leitura normalizada: óbito 15/09/1762; falecido Manuel; inocente, filho legítimo de António e de Ana Marques.",
+      "nota": "Margem «M.el innocente». O pai é «Antonio grolio? bro-/co?», com o resto do nome ilegível. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0042-e-01",
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António",
+        "sexo": "M"
+      },
+      "data_obito": "15/09/1762",
+      "excerto": "Leitura normalizada: óbito 15/09/1762; falecido António; inocente, filho legítimo de Manuel Garcia de Carvalho e de Ana Nunes.",
+      "nota": "Margem «Ant.o innocente». «No mesmo dia supra». O pai escreve-se aqui «Manoel Gracio de Carvalho»; os mesmos pais perdem a Maria de m0036-d-02 (27/08/1762). Sepultado na capela da Misericórdia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0042-e-02",
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "data_obito": "17/09/1762",
+      "excerto": "Leitura normalizada: óbito 17/09/1762; falecida Luísa; inocente, filha legítima de Manuel Nunes e de Catarina.",
+      "nota": "Margem «Luiza innocente». Dia «dezasete». O pai é «Manoel Nunes Alfayate» (ofício ou alcunha, fora do nome) e a mãe «Catherina Pebos»?, com o apelido incerto. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0042-e-03",
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "pendente",
+      "duvidas": [
+        "O termo diz claramente «agosto» (19/08/1762), mas está entre os de 17/09 e 20/09/1762. O cura já escreveu «agosto» por «setembro» em m0019-d-02 e m0020-e-01 (aí riscado e corrigido): pode ser 19/09/1762."
+      ],
+      "leitura_parcial": "Margem «M.el innocente». «Aos dezanove dias do mes de agosto de mil sete centos sesenta e dois faleceo Manoel innocente filho legitimo de Gaspar Francisco e de sua molher Maria Jorge», sepultado na igreja matriz.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O1-m0042-d-01",
+      "imagem": "m0042",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "20/09/1762",
+      "excerto": "Leitura normalizada: óbito 20/09/1762; falecido Manuel; inocente, filho legítimo de Francisco Fernandes e de Isabel.",
+      "nota": "Folha 40. Margem «M.el innocente». O pai é «Francisco Fernandes Tavale»? e a mãe «Isabel Barrala»?, ambos com o apelido incerto. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0042-d-02",
+      "imagem": "m0042",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Martins",
+        "sexo": "M"
+      },
+      "data_obito": "24/09/1762",
+      "excerto": "Leitura normalizada: óbito 24/09/1762; falecido Francisco Martins; casado com Maria Domingues, sem testamento.",
+      "nota": "Margem «Fr.co M.i de guimar / Sem Testam.to»; corpo «Francisco Martins de Guimar»?, «casado que foi com Maria Domingues»: «de Guimar» fica fora do nome. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0042-d-03",
+      "imagem": "m0042",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Nabais",
+        "sexo": "M"
+      },
+      "data_obito": "25/09/1762",
+      "excerto": "Leitura normalizada: óbito 25/09/1762; falecido Manuel Nabais; viúvo, sem testamento.",
+      "nota": "Margem «M.el Nabais v.o / Sem Testam.to». Acaba na m0043. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0043-e-01",
+      "imagem": "m0043",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "27/09/1762",
+      "excerto": "Leitura normalizada: óbito 27/09/1762; falecido João; solteiro, filho legítimo de Sebastião e de Maria Gonçalves, morreu de repente.",
+      "nota": "Margem «João Pebos Solt.ro / Sem Testam.to»; o apelido «Pebos»? do filho e do pai é incerto e fica fora do nome. «Não recebeo sacramento algum por morrer de repente», e o cura não condenou os herdeiros «por não terem culpa alguma»; não fez testamento e foi sepultado na capela da Misericórdia. O Sebastião de m0045-d-02 (07/11/1762) tem o mesmo apelido: coincidência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0043-e-02",
+      "imagem": "m0043",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "pendente",
+      "duvidas": [
+        "O dia lê-se «trinta e hum» de setembro, que não existe; o termo está entre os de 27/09 e 03/10/1762 (30/09 ou 01/10/1762?).",
+        "A naturalidade dos pais não se lê."
+      ],
+      "leitura_parcial": "Margem «Estevão innocente». «Aos trinta e hum dias do mes de Setembro de mil sete centos sesenta e dois faleceo Estevão innocente filho legitimo de Estevão Afonso e de sua molher Anna Afonso», naturais de um lugar que não se lê, sepultado na igreja matriz. Acaba no alto da página da direita.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O1-m0043-d-01",
+      "imagem": "m0043",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "03/10/1762",
+      "excerto": "Leitura normalizada: óbito 03/10/1762; falecido Manuel; inocente, filho legítimo de José Lourenço e de Ana Lopes.",
+      "nota": "Folha 41. Margem «M.el innocente». Dia «tres». O pai é «José Lourenço de Arm.o? Neto?», com o resto do nome incerto. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0043-d-02",
+      "imagem": "m0043",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "07/10/1762",
+      "excerto": "Leitura normalizada: óbito 07/10/1762; falecida Maria; inocente, filha legítima de Manuel Jorge e de Brígida Gonçalves.",
+      "nota": "Margem «M.a innocente». O pai é «Manoel Jorge Borralho»?, com o apelido incerto. Sepultada na capela da Misericórdia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0044-e-01",
+      "imagem": "m0044",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Diogo Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "08/10/1762",
+      "excerto": "Leitura normalizada: óbito 08/10/1762; falecido Diogo Lourenço; solteiro, sem testamento.",
+      "nota": "Margem «Diogo L.co Solt.ro / Sem Testam.to». Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0044-e-02",
+      "imagem": "m0044",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "data_obito": "08/10/1762",
+      "excerto": "Leitura normalizada: óbito 08/10/1762; falecido João; inocente, filho legítimo de Paulino Gonçalves e de Maria Martins.",
+      "nota": "Margem «João innocente». «No mesmo dia supra». Os mesmos pais perdem o Manuel de m0036-d-01 (25/08/1762). Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0044-e-03",
+      "imagem": "m0044",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Nunes Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "09/10/1762",
+      "excerto": "Leitura normalizada: óbito 09/10/1762; falecido Manuel Nunes Lopes; casado com Isabel Álvares, sem testamento.",
+      "nota": "Margem «M.el Nunes Lopes / Sem Testam.to»; corpo «casado que foi com Isabel Alvres». Acaba no alto da página da direita. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0044-d-01",
+      "imagem": "m0044",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Martins",
+        "sexo": "F"
+      },
+      "data_obito": "09/10/1762",
+      "excerto": "Leitura normalizada: óbito 09/10/1762; falecida Maria Martins; casada com Domingos Nunes, fez testamento.",
+      "nota": "Folha 42. Margem «M.a M.i grenla? / Com Testam.to»; corpo «Maria Martins grenla?», «casada que foi com Domingos Nunes»: a alcunha fica fora do nome. «No mesmo dia supra». A Ana Nabais de m0045-d-01 (29/10/1762) também foi casada com um Domingos Nunes: coincidência anotada, sem fusão. Recebeu os sacramentos, fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0044-d-02",
+      "imagem": "m0044",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "10/10/1762",
+      "excerto": "Leitura normalizada: óbito 10/10/1762; falecida Maria; inocente, filha legítima de Manuel Luís Nabais e de Francisca Lourença.",
+      "nota": "Margem «M.a innocente». Dia «dez». Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0045-e-01",
+      "imagem": "m0045",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Leonardo José",
+        "sexo": "M"
+      },
+      "data_obito": "16/10/1762",
+      "excerto": "Leitura normalizada: óbito 16/10/1762; falecido Leonardo José; inocente, filho legítimo de João e de Bárbara Gonçalves.",
+      "nota": "Margem «Lionardo José innocente». Dia «dezaseis». O pai é «João Fr.? Neço?» (Fernandes ou Francisco?) e a mãe «Barbara G.l». Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0045-e-02",
+      "imagem": "m0045",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Quitéria",
+        "sexo": "F"
+      },
+      "data_obito": "26/10/1762",
+      "excerto": "Leitura normalizada: óbito 26/10/1762; falecida Quitéria; inocente, filha legítima de Gabriel Fernandes e de Catarina Nunes.",
+      "nota": "Margem «Quiteria innocente». Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0045-e-03",
+      "imagem": "m0045",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "27/10/1762",
+      "excerto": "Leitura normalizada: óbito 27/10/1762; falecida Maria Gonçalves; viúva de Manuel, fez testamento.",
+      "nota": "Margem «M.a G.l v.a / Com Testam.to». O nome do marido parte-se na mudança de página: «viuva de Manoel» e, no alto da direita, «De M.el L…as»? (Lucas?). Acaba na página da direita. Recebeu os sacramentos, fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0045-d-01",
+      "imagem": "m0045",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Nabais",
+        "sexo": "F"
+      },
+      "data_obito": "29/10/1762",
+      "excerto": "Leitura normalizada: óbito 29/10/1762; falecida Ana Nabais; casada com Domingos Nunes, sem testamento.",
+      "nota": "Folha 43. Margem «Anna Nabais / Sem Testam.to»; corpo «casada que foi com Domingos Nunes». A Maria Martins de m0044-d-01 (09/10/1762) também foi casada com um Domingos Nunes: coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0045-d-02",
+      "imagem": "m0045",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Sebastião",
+        "sexo": "M"
+      },
+      "data_obito": "07/11/1762",
+      "excerto": "Leitura normalizada: óbito 07/11/1762; falecido Sebastião; sem testamento.",
+      "nota": "Margem «Sebastião Pebos / Sem Testam.to»; o apelido «Pebos»? é incerto e fica fora do nome. O pai do João de m0043-e-01 (27/09/1762) e da Ana de m0033-d-01 (03/08/1762) é um Sebastião «Pebos»?: coincidência anotada, sem fusão. Acaba na m0046. Recebeu os sacramentos, não fez testamento e foi sepultado na capela da Misericórdia do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0046-e-01",
+      "imagem": "m0046",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Nabais",
+        "sexo": "M"
+      },
+      "data_obito": "07/11/1762",
+      "excerto": "Leitura normalizada: óbito 07/11/1762; falecido José Nabais; viúvo, sem testamento.",
+      "nota": "Margem «José Nabais v.o / Sem Testam.to». «No mesmo dia mes era ut supra». Recebeu os sacramentos, não fez testamento e foi sepultado na capela da Misericórdia do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0046-e-02",
+      "imagem": "m0046",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "08/11/1762",
+      "excerto": "Leitura normalizada: óbito 08/11/1762; falecido Manuel Lopes; solteiro, filho de Ana Lourença, viúva, fez testamento.",
+      "nota": "Margem «M.el Lopes Solt.ro / Com Testam.to». O Manuel Lopes solteiro de m0047-d-01 (22/11/1762) é outro: homónimos, sem fusão. Recebeu os sacramentos, fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0046-d-01",
+      "imagem": "m0046",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Jorge",
+        "sexo": "M"
+      },
+      "data_obito": "09/11/1762",
+      "excerto": "Leitura normalizada: óbito 09/11/1762; falecido Jorge; inocente, filho legítimo de António e de Antónia Luís, de Aldeia do Bispo.",
+      "nota": "Folha 44. Margem «Jorge innocente». O pai é «Antonio Suares»? (Soares?); os pais são «naturais de Aldea do Bispo». Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0046-d-02",
+      "imagem": "m0046",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "12/11/1762",
+      "excerto": "Leitura normalizada: óbito 12/11/1762; falecido Manuel; inocente, filho legítimo de Manuel Mendes Gago e de Maria Carrilha.",
+      "nota": "Margem «M.el innocente». Dia «doze». Uma Maria Carrilha mulher de Manuel Mendes Gago morreu a 03/12/1761 (m0025-d-02) e ele a 13/07/1762 (m0032-e-01); o termo não diz que os pais tinham morrido: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0046-d-03",
+      "imagem": "m0046",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Martins",
+        "sexo": "F"
+      },
+      "data_obito": "14/11/1762",
+      "excerto": "Leitura normalizada: óbito 14/11/1762; falecida Maria Martins; solteira, filha de André Martins, sem testamento.",
+      "nota": "Margem «M.a M.i Solt.ra / Sem Testam.to»; corpo «filha de An-/dre Martins». O cura escreveu «na Igreja matris, digo na capela da misericordia». Acaba na m0047. Recebeu os sacramentos, não fez testamento e foi sepultada na capela da Misericórdia do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0047-e-01",
+      "imagem": "m0047",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Helena Fernandes",
+        "sexo": "F"
+      },
+      "data_obito": "20/11/1762",
+      "excerto": "Leitura normalizada: óbito 20/11/1762; falecida Helena Fernandes; casada com Manuel Pereira, sem testamento.",
+      "nota": "Margem «Ilena Fr. / Sem Testam.to»; corpo «Ilena Fernandes casada que foi com Manoel Pereira». Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0047-e-02",
+      "imagem": "m0047",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "21/11/1762",
+      "excerto": "Leitura normalizada: óbito 21/11/1762; falecido José; inocente, filho legítimo de José Nabais e de Ana Lopes.",
+      "nota": "Margem «José innocente». O pai é «José Nabais Ruinho»? (Ruivo?). O José Nabais viúvo de m0046-e-01 (07/11/1762) é outro termo: coincidência anotada, sem fusão. Acaba no alto da página da direita. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0047-d-01",
+      "imagem": "m0047",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "22/11/1762",
+      "excerto": "Leitura normalizada: óbito 22/11/1762; falecido Manuel Lopes; solteiro, criado do padre Francisco Nabais, sem testamento.",
+      "nota": "Folha 45. Margem «M.el Lopes Solt.ro / Sem Testam.to»; corpo «criado que foi do Padre Francisco Nabais». O mês está escrito «Setembro», riscado, com «digo de novembro» na margem; a sepultura diz «na Igreja matris, digo na capela da misericordia». O Manuel Lopes de m0046-e-02 é outro: homónimos, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultado na capela da Misericórdia do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0047-d-02",
+      "imagem": "m0047",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ventura",
+        "sexo": "M"
+      },
+      "data_obito": "23/11/1762",
+      "excerto": "Leitura normalizada: óbito 23/11/1762; falecido Ventura; inocente, filho legítimo de Diogo Martins e de Maria Lopes.",
+      "nota": "Margem «Ventura innocente». Acaba no alto da m0048. Os pais da Maria de m0037-e-02 (27/08/1762) e do Manuel de m0019-d-03 (1761) têm estes nomes: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0048-e-01",
+      "imagem": "m0048",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos",
+        "sexo": "M"
+      },
+      "data_obito": "05/12/1762",
+      "excerto": "Leitura normalizada: óbito 05/12/1762; falecido Domingos; sem testamento.",
+      "nota": "Margem «Dom.os Manho da Corr.a / Sem Testam.to»; corpo «Domingos Manho da Correira»? (Carreira?): alcunha e lugar ficam fora do nome. O Domingos Martins «Manho» de m0022-e-03 morreu em 1761: coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0048-e-02",
+      "imagem": "m0048",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "17/12/1762",
+      "excerto": "Leitura normalizada: óbito 17/12/1762; falecido Manuel; inocente, filho legítimo de Manuel Fernandes e de Inácia Gonçalves.",
+      "nota": "Margem «M.el innocente». Dia «dezasete». O pai é «Manoel Fernandes da Ignacia» (alcunha?). Acaba no alto da página da direita. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0048-d-01",
+      "imagem": "m0048",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos de Carvalho",
+        "sexo": "M"
+      },
+      "data_obito": "02/01/1763",
+      "excerto": "Leitura normalizada: óbito 02/01/1763; falecido Domingos de Carvalho; fez testamento.",
+      "nota": "Folha 46. Margem «Dom.os de Carvalho / Com Testam.to». Primeiro óbito de 1763. Recebeu os sacramentos, fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O1-m0048-d-02",
+      "imagem": "m0048",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Gonçalves",
+        "sexo": "M"
+      },
+      "data_obito": "03/01/1763",
+      "excerto": "Leitura normalizada: óbito 03/01/1763; falecido Francisco Gonçalves; sem testamento.",
+      "nota": "Margem «Fr.co G.l de Adam / Sem Testam.to»; corpo «Francisco Gonçalves de Adam»? (o «de Antam»? de José Gonçalves, m0037-d-02?): fica fora do nome. Recebeu os sacramentos, não fez testamento e foi sepultado na capela da Misericórdia do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     }
   ],
   "revisoes": [
@@ -3581,7 +4291,7 @@
       "data": "2026-12-17",
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 181, pendentes 4."
+      "observacoes": "Confirmados 216, pendentes 6."
     }
   ]
 }
