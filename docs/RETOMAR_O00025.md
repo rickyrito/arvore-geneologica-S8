@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 69 entradas, 69 confirmadas e nenhuma pendente. Entram no suplemento 69 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 69 (19/11/1886, m0039). O livro seguinte de óbitos é o 00026 (`PT/ADGRD/PRQ/PSBG33/003/00026`).
+**Leitura concluída.** O último termo é o n.º 69 (19/11/1886, m0039). O livro seguinte de óbitos é o 00026 (`PT/ADGRD/PRQ/PSBG33/003/00026`), ver [RETOMAR_O00026](RETOMAR_O00026.md).
 
 ## Regras aplicadas
 
