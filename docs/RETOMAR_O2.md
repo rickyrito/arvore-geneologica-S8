@@ -8,14 +8,15 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0016.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0024.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
+- **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/05/1786 a 16/01/1788; visita de 04/06/1786 e novo cura, José Baptista, a partir de 28/06/1786. São 63 óbitos, 61 confirmados e 2 pendentes (uma solteira de julho de 1786 com o nome mal legível e um menino de abril de 1787 a quem o cura não escreveu o nome); 43 dos confirmados são de crianças.
 
-**Estado:** 78 entradas, 76 confirmadas e 2 pendentes. Entram no suplemento 76 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 141 entradas, 137 confirmadas e 4 pendentes. Entram no suplemento 137 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0017.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0025.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -44,6 +45,12 @@ A mão é a do cura Hipólito Tavares, que assina «O Cura Hippolyto Tavares», 
 - «Mi.» é Martins, «G.l» Gonçalves, «Pr.a» Pereira e «Fr.z» Fernandes;
 - o z sai como l («dole» é doze, «quinle» é quinze) e quatro escreve-se «coatro», com o «tr» ligado.
 
+Na m0017 esquerda, depois do termo de 20/05/1786, vem a nota da visita de 04/06/1786 e a partir de 28/06/1786 escreve um novo cura, José Baptista, que assina «O Cura Jozé Bap.ta das …» com uma rubrica grande:
+
+- a margem traz o nome e «Innocente» ou «menor» com os pais, ou «sem testam.to» e quem «dará satisfação»;
+- «Gracia» é Garcia, «Lucia» é Luzia e outubro escreve-se «vrotubro» ou «outu-/bro»;
+- alguns termos vêm fora da ordem das datas; ficam com a data escrita e uma nota.
+
 Casos do lote 1:
 
 - **Continuação do O1:** o primeiro termo, António Gonçalves, viúvo, é de 03/08/1783, três semanas depois do último do O1 (14/07/1783), e a mão é a mesma, a do cura Hipólito Tavares. O testamento dele tem a nota «não teve validade».
@@ -59,3 +66,12 @@ Casos do lote 2:
 - **O padre António Pires Fernandes** morre a 07/01/1785 (m0010-d-01), com testamento, e é sepultado na capela-mor da igreja matriz.
 - **Mortes súbitas:** Ana Martins (02/02/1785) e Estevão Carrilho (07/04/1785) recebem só um sacramento, por morrerem de repente; Manuel Gonçalves «de Luís» (03/06/1785) morre de repente, sem sacramento algum.
 - **Famílias que se repetem:** Domingos Dias e Luísa Nunes perdem dois filhos em 1785; Manuel João e Páscoa Gonçalves perdem a Helena (1784) e o Leonardo (1786); Maria Correia, mulher de José Garcia, morre em janeiro de 1785 e um filho do casal em agosto; o acrescento «de Bastião» aparece em dois José Nunes (um casado, outro solteiro) e num Manuel Nunes. Ficam nas notas, sem ligações.
+
+Casos do lote 3:
+
+- **Visita e novo cura:** na m0017 esquerda, depois do último termo do cura Hipólito Tavares (20/05/1786), vem a nota da visita de 04/06/1786, que pede ao pároco que declare nos assentos de quem é filho o defunto e com quem era casado. A partir de 28/06/1786 escreve o cura José Baptista, que assina «O Cura Jozé Bap.ta das …» e põe na margem «Innocente» ou «menor» com os pais.
+- **Termos fora de ordem:** o novo cura lança alguns termos depois de outros mais recentes: 12/10/1786 e 19/10/1786 vêm depois dos de novembro de 1786, 08/12/1786 depois dos de abril de 1787 e 08/01/1788 depois dos de 16/01/1788. Ficam com a data escrita e uma nota.
+- **Grafias do novo cura:** «Gracia» é Garcia, «Lucia» é Luzia e outubro sai «vrotubro»/«outu-/bro»; o «outo» do dia em m0024-d-04 é escrito como o «outo» do ano na mesma linha.
+- **Nomes em falta ou trocados:** em m0021-d-01 (17/04/1787) o cura deixou em branco o nome do menino, no corpo e na margem, e o termo fica pendente; em m0019-d-02 (25/02/1787) a margem diz «Modesto filho de Modesto Nunes», que é o termo seguinte, e o resumo segue o corpo (Maria, filha de Manuel Fernandes).
+- **Muitas crianças na primavera de 1787:** de março a junho de 1787 quase todos os óbitos são de crianças. Modesto Nunes e Maria Dias perdem o José, o Modesto e a Bárbara (janeiro a março); José Gomes e Maria de Oliveira perdem o Manuel e o José em abril de 1787 e outro José em janeiro de 1788. Ficam nas notas, sem ligações.
+- **Outras famílias:** Paulo João e Ana Fernandes perdem a Isabel (1786) e o Manuel (1787); José Luís «de Braz», pai da Maria de março de 1787, morre em junho; os acrescentos «do Ambrósio», «Russo» e «Sagrado»?/«da Lograda» repetem-se. Ficam nas notas, sem ligações.
