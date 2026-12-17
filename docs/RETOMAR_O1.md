@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0064.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0072.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -18,10 +18,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 14/09/1762 a 03/01/1763 (folhas 38 verso a 46). São 37 óbitos, 35 confirmados e 2 pendentes (um termo datado de 19 de «agosto» entre termos de setembro e outro de «trinta e hum» de setembro).
 - **Lote 7 (m0049–m0056, 17/12/2026):** óbitos de 20/01/1763 a 23/11/1764 (folhas 46 verso a 54) e o visto de uma visita de 1764. São 34 óbitos, todos confirmados.
 - **Lote 8 (m0057–m0064, 17/12/2026):** óbitos de 25/01/1765 a 10/05/1766 (folhas 54 verso a 62) e dois batismos de dezembro de 1764 riscados. São 36 óbitos, todos confirmados.
+- **Lote 9 (m0065–m0072, 17/12/2026):** óbitos de 24/05/1766 a 07/11/1767 (folhas 62 verso a 70). São 36 óbitos, 35 confirmados e 1 pendente (um nome próprio abreviado que não se lê, em 12/10/1766).
 
-**Estado:** 292 entradas, 286 confirmadas e 6 pendentes. Entram no suplemento 286 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 328 entradas, 321 confirmadas e 7 pendentes. Entram no suplemento 321 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0065.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0073.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -38,7 +39,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0064 = 62). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0072 = 70). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -137,3 +138,12 @@ Casos do lote 8:
 - **Nomes com ofício ou alcunha:** Manuel Pires «Ferrador», Manuel Fernandes «Farinha», Manuel Martins «Libra»?, Manuel Fernandes «de Marcos», António Fernandes «da gudra»?, Domingos Martins «de Guimar»: o acrescento fica na nota.
 - **Casais que se repetem:** Domingos Gonçalves Lucas e Maria Martins (Margarida, 29/12/1765, depois dos quatro filhos de 1762); Manuel Lourenço e Rosa Luís (João, 26/03/1766); António Luís «o moço» e Ana Jorge (João dos Santos, 10/05/1766); Eusébio Afonso e Teodora Nunes (Manuel, 1764; Quitéria, 1766, na m0065). Ficam nas notas, sem ligações.
 - **Dias «des»:** com o d de barriga lê-se dez (m0058, m0062, m0064); sem barriga, «tes», três.
+
+Casos do lote 9:
+
+- **Sepultado fora:** Francisco Fernandes, alfaiate (m0069-d-02, 16/12/1766), recebeu os sacramentos de um padre «de Villar Mayor»? e foi enterrado na igreja «de Aldea da Ribeira»?, com o cura presente; o termo tem palavras riscadas.
+- **Sem sacramentos completos:** João Esteves (m0065-e-02) ficou sem o viático «por ficar privado da fala de repente»; Catarina Jorge (m0065-d-01) só recebeu a extrema-unção; Domingos Gonçalves «de Naves Frias» (m0069-e-01) morreu de repente sem a extrema-unção, e o cura diz que os herdeiros não têm culpa.
+- **Dias com z parecido com l:** «trele» (treze), «dole» (doze), «delasseis» (dezasseis), «delanove» (dezanove), «catorle» (catorze) e «quinte» (quinze); «vinte e lim» e «trinta e hum» são 21 e 31.
+- **Nomes com acrescento incerto:** Domingos Fernandes «Rueo»?, Domingos Jorge «da Lagarta»?, Eusébio «Manso»?, António Antunes «Libeiro»?, João Esteves «Donzelo»?: o acrescento fica na nota e o nome só com o que se lê bem.
+- **Casais que se repetem:** João Luís Nabais com «Guimar Martins» (Afonso, 1766) e com Guiomar Afonso (Maria, 1761; Manuel, 1767); João Antunes e Maria Nunes (duas Luísas Marias, 1765 e 1766); Manuel Jorge Barroso e Brígida Gonçalves (Maria, batizada em 1764, morta em 1767, depois de um Manuel Jorge Barroso morto em 1766); Domingos Dias, agora com Isabel Martins (José, 1767). Ficam nas notas, sem ligações.
+- **Pendente:** m0068-e-01, um Martins «casado q. foy com Maria Fernandes» (12/10/1766), com o nome próprio abreviado («Aff.so»? «Ant.o»?).
