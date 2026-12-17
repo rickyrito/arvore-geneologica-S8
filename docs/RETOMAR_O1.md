@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0104.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0112.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -23,10 +23,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 11 (m0081–m0088, 17/12/2026):** óbitos de 27/08/1769 a 25/07/1771 (folhas 78 verso a 86) e um batismo riscado de 07/07/1771. São 38 óbitos, todos confirmados; 27 são de crianças.
 - **Lote 12 (m0089–m0096, 17/12/2026):** óbitos de 10/08/1771 a 02/03/1772 (folhas 86 verso a 93); a m0093 é uma segunda fotografia da abertura da m0092, sem termos novos. São 38 óbitos, 36 confirmados e 2 pendentes (um dia de outubro de 1771 que tanto pode ser 4 como 24, e um nome próprio mal legível em 26/12/1771); 31 são de crianças.
 - **Lote 13 (m0097–m0104, 17/12/2026):** óbitos de 09/03/1772 a 08/06/1773 (folhas 93 verso a 101). São 44 óbitos, todos confirmados; 24 são de crianças. Corrigida a data de m0096-d-03 (lote 12) para 02/03/1772.
+- **Lote 14 (m0105–m0112, 17/12/2026):** óbitos de 09/07/1773 a 10/06/1775 (folhas 101 verso a 109). São 41 óbitos, todos confirmados; 17 são de crianças.
 
-**Estado:** 480 entradas, 471 confirmadas e 9 pendentes. Entram no suplemento 471 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 521 entradas, 512 confirmadas e 9 pendentes. Entram no suplemento 512 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0105.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0113.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -43,7 +44,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0104 = 102). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0112 = 110). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -187,3 +188,11 @@ Casos do lote 13:
 - **Capela da Misericórdia:** Manuel Lourenço «Seleiro»? (m0098-d-02), sem testamento «por não ter», e Maria Pires (m0101-d-03), «por ser muito pobre».
 - **Correção:** a Isabel de m0096-d-03 (lote 12) passou de 12/03 para 02/03/1772: a palavra lê-se «dois», e a ordem dos termos (o seguinte é de 09/03) não admite doze.
 - **Nomes decididos pelo texto:** a Florência de m0103-d-02 tem na margem «Florencio»?, mas o termo diz «filha legitima» e «sepultada»; o Marcos de m0103-e-01 tem na margem «M.co» e no termo «Marco»?.
+
+Casos do lote 14:
+
+- **Covagens:** na margem da m0111 esquerda (óbito de 03/02/1775) lê-se com clareza «Tiradas até qui as covagens»; confirma a leitura «tiradas» das notas da m0074 e da m0084, que na m0091 se tinha posto em dúvida («Pagadas»?).
+- **Pobres e Misericórdia:** Manuel Martins «Perdido» (m0105-d-02), Maria «Ingreça»? (m0107-e-03, morreu de repente sem sacramentos), Isabel «Manginaria»? (m0108-d-02) e Maria Nunes «Lavradora», viúva «pobrissima» (m0111-d-01), foram sepultados na capela da Misericórdia. A Ana «filha do medico» (m0111-e-03), muito pobre, foi sepultada na igreja matriz.
+- **Testamento incerto:** na Maria Gomes de m0112-e-01 a margem diz «Com testam.to não teve vontade» e o termo tem «não teve vontade» entrelinhado antes de «fes testamento»; o resumo não diz se fez testamento.
+- **Famílias que se repetem:** José Rodrigues Rebelo e Bárbara Martins perdem outro José em 1775 (m0112-e-02), depois dos quatro filhos de 1772; João Gonçalves «Vigario» e Isabel Jorge perdem dois filhos em seis dias de junho de 1775; Domingos Nunes e Ana Nabais são pais do Manuel Nunes (1773) e da Luísa Nunes (1775). Ficam nas notas, sem ligações.
+- **De fora e filiação incompleta:** o Manuel de m0105-d-01 é «de Naves Frias», com testamento; a Maria de m0107-e-01 é filha de pai e mãe solteiros; o Francisco de m0109-d-03 e o António de m0110-e-03 só têm o pai no termo.
