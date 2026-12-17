@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 56 entradas, 56 confirmadas e nenhuma pendente. Entram no suplemento 56 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 56 (29/11/1881, m0026). O livro seguinte de óbitos é o 00021 (`PT/ADGRD/PRQ/PSBG33/003/00021`).
+**Leitura concluída.** O último termo é o n.º 56 (29/11/1881, m0026). O livro seguinte de óbitos é o 00021 (`PT/ADGRD/PRQ/PSBG33/003/00021`), ver [RETOMAR_O00021](RETOMAR_O00021.md).
 
 ## Regras aplicadas
 
