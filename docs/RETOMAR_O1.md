@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0080.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0088.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -20,10 +20,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 8 (m0057–m0064, 17/12/2026):** óbitos de 25/01/1765 a 10/05/1766 (folhas 54 verso a 62) e dois batismos de dezembro de 1764 riscados. São 36 óbitos, todos confirmados.
 - **Lote 9 (m0065–m0072, 17/12/2026):** óbitos de 24/05/1766 a 07/11/1767 (folhas 62 verso a 70). São 36 óbitos, 35 confirmados e 1 pendente (um nome próprio abreviado que não se lê, em 12/10/1766).
 - **Lote 10 (m0073–m0080, 17/12/2026):** óbitos de 25/11/1767 a 16/08/1769 (folhas 70 verso a 78), o visto de uma visita de 14/05/1768 e um batismo riscado de 29/09/1768. São 32 óbitos, todos confirmados.
+- **Lote 11 (m0081–m0088, 17/12/2026):** óbitos de 27/08/1769 a 25/07/1771 (folhas 78 verso a 86) e um batismo riscado de 07/07/1771. São 38 óbitos, todos confirmados; 27 são de crianças.
 
-**Estado:** 360 entradas, 353 confirmadas e 7 pendentes. Entram no suplemento 353 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 398 entradas, 391 confirmadas e 7 pendentes. Entram no suplemento 391 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0081.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0089.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -40,7 +41,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0080 = 78). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0088 = 86). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -156,3 +157,12 @@ Casos do lote 10:
 - **Sem sacramentos completos:** Inácio Botana, Ana Luísa e Ana «Lega»? morreram de repente sem a extrema-unção; Maria Lourenço (m0075-d-01) sem viático nem extrema-unção; Isabel Fernandes e Maria Dias (m0080) só com a extrema-unção. O cura diz quase sempre que não condena os herdeiros.
 - **Batismo riscado e visita:** na m0077 direita há um batismo de 29/09/1768 (Manuel Miguel) lançado por engano; na m0075 esquerda o visto de uma visita de 14/05/1768; na m0074 direita a nota «tiradas até aqui as covagens»?. Ficam só nas notas de página.
 - **Casais que se repetem:** Manuel Gonçalves «Balão»? e Ana Martins (Manuel, 1767; Modesto, 1768) e um Manuel Gonçalves «Balão o Genro»? com Ana Lopes (Maria, 1768); António Garcia «o moço» com Maria Lourenço (Luísa, 1768) e com Ana Lopes? (Maria, 1769); José Pires e Isabel Martins (ela morre em julho de 1768, o filho Francisco em setembro); José Antunes «Viague» e Maria Dias (Manuel, 1766; ela morre em 1769). Ficam nas notas, sem ligações.
+
+Casos do lote 11:
+
+- **Emendas no testamento:** Catarina Nabais (m0081-d-01) tem na margem «Sem testam.to» riscado e «digo com testam.to», e no termo «com testamento» por cima de «não fes testamento»; Isabel Marques (m0084-d-03) tem o contrário, «Com testam.to digo Sem testam.to». Ficam com a emenda.
+- **Morreu de repente:** Isabel Gonçalves, mulher de José Robalo (m0082-e-02, 19/12/1769), só recebeu a penitência; o filho Domingos morreu dois dias depois (m0082-e-03).
+- **Muito pobre:** Rosa, solteira, «filha do Porquiça»? (m0083-e-02, 29/04/1770), foi sepultada na capela da Misericórdia sem testamento «por ser muito pobre»; a Josefa de m0088-d-01 (1771) é filha de Francisco Lourenço «Porquiça».
+- **Domingos Jorge «de Páscoa»:** pai do António de m0082-e-01 (1769, com Maria Afonso) e do José António de m0087-e-01 (1771, com Maria Pires); o «Deposea»? de m0079-e-01, marido da Maria Afonso morta em 1769, é provavelmente o mesmo acrescento. Há ainda Domingos Jorge «de Guimar» com Maria Nunes (m0084-d-01) e Domingos Jorge «Perote»? com Catarina Gonçalves (m0087-e-02). Ficam nas notas, sem ligações.
+- **Casais que se repetem:** Manuel Gonçalves «Balão» e Ana Martins (outro Modesto, 14/12/1770, depois do de 1768); Sebastião Afonso e Maria Gonçalves (Manuel, 1769; Isabel, 1771); Sebastião Martins e Isabel Rodrigues (Quitéria, 1768; José, 1771); João Nabais e Guiomar Afonso (outra Ana, 1769); Manuel João «do Forte»? (a filha Maria João morre em março de 1770, um Manuel João «o Forte»? em novembro). Ficam nas notas, sem ligações.
+- **Batismo riscado:** na m0088 esquerda há um batismo de 07/07/1771 (Quitéria?, filha de Domingos Nunes) riscado «por ser feito por inadvertencia»; fica só na nota de página. Na m0084 esquerda volta a nota «tiradas até aqui as covagens»?.
