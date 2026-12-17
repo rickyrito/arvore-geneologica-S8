@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00011/registo.json",
+  "intervalo_corrigido": {
+    "data_inicial": "1872-02-07",
+    "data_final": "1872-12-30",
+    "motivo": "O catálogo dá 25/02/1872 como data inicial, que é a do n.º 1 (m0005, mês retocado), mas o n.º 2 é de 07/02/1872 («Aos sete dias do mes de Fevereiro»)."
+  },
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00011 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00011_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral, num só lote. A m0001 é a capa («Soito / Livro dos Obitos / Anno de 1872»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1872» e o termo de abertura do arcipreste António Gomes (Nave, 1.º de janeiro). Os termos vão da m0005 à m0013: n.os 1 a 19 de 1872; o n.º 1 fica pendente (mês retocado e fora da ordem), os outros vão de 07/02 a 30/12/1872. A m0013 tem ainda um visto de 1873 e o termo de encerramento; da m0014 à m0017 estão em branco e a m0018 é a contracapa. Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nesta letra o z sai como r («Trerentos» = trezentos, «quinre» = quinze, «trere» = treze, «Rorária» = Rosária, «Rora» = Rosa). Nomes normalizados como no S8 (Manoel→Manuel, Luiza→Luísa, Mathias→Matias, Martelha→Martela); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. Os apelidos de cônjuges que não leio com segurança ficam fora do resumo e vão para a nota (n.os 4 e 7).",
+  "revisto_em": "2026-12-17",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa: «Soito / Livro dos Obitos / Anno de 1872»."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Abertura: «Soito 1872» e o termo do arcipreste, que manda numerar e rubricar o livro por comissão do vigário-geral do bispado de Pinhel; datado de Nave, 1.º de janeiro (o ano não o leio com segurança aqui; o encerramento diz 1872); assina «O Arcipreste» P.e António Gomes, com mais um apelido que não leio com segurança."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 1. Começam o N.º 1 (pendente, mês retocado) e o N.º 2 (07/02/1872)."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Começam o N.º 3 (18/02/1872), o N.º 4 (11/03/1872) e o N.º 5 (19/04/1872)."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 2. Fim do N.º 5; começam o N.º 6 (11/05/1872) e o N.º 7 (01/06/1872)."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 7; começam o N.º 8 (06/08/1872) e o N.º 9 (30/08/1872)."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 3. Fim do N.º 9; começam o N.º 10 (18/09/1872) e o N.º 11 (22/09/1872)."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Começam o N.º 12 (18/10/1872), o N.º 13 (26/10/1872) e o N.º 14 (31/10/1872)."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 4. Fim do N.º 14; começam o N.º 15 (04/11/1872) e o N.º 16 (16/11/1872)."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Começam o N.º 17 e o N.º 18, ambos de 05/12/1872."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 5. O N.º 19 (30/12/1872), o último termo; um visto curto, de Nave, 20 de junho de 1873, com uma rubrica; e o termo de encerramento do arcipreste, que diz as meias folhas numeradas e rubricadas (o número está emendado e não o leio), Nave, 1.º de janeiro de 1872."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Contracapa, sem escrita, com manchas."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00011-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "pendente",
+      "duvidas": [
+        "O mês está retocado: lê-se «Fevereiro», mas a maiúscula e a terceira letra estão a tinta mais escura, por cima do que estava escrito, que não se lê.",
+        "Os termos seguintes são de 07/02 (n.º 2) e de 18/02 (n.º 3): 25 de fevereiro tira o n.º 1 da ordem do livro; 25 de janeiro poria-o na ordem, mas não é o que se lê.",
+        "O catálogo dá 25/02/1872 como data inicial, que é a leitura do mês retocado."
+      ],
+      "leitura_parcial": "N.º 1 de 1872, dia vinte e cinco, mês lido «Fevereiro» (retocado), às sete da manhã, na casa 380 («Trerentos e oitenta»), com os sacramentos: Luísa Gonçalves Pereira (corpo e margem), fiadeira, de 60 anos, viúva de João Esteves, natural e moradora no Soito, filha legítima de Paulo Gonçalves Pereira e de Maria Nunes. Fez testamento e não deixou filhos. O C00001 (m0097-e-01, 15/07/1848) casa João Esteves com Luísa Gonçalves, filha de Paulo Gonçalves e de Maria Nunes; o João Esteves morreu a 12/04/1868 (O00007 m0014-e-01).",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00011-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquim Fernandes da Clara",
+        "sexo": "M"
+      },
+      "data_obito": "07/02/1872",
+      "excerto": "Leitura normalizada: óbito 07/02/1872; falecido Joaquim Fernandes da Clara; jornaleiro, de 77 anos, casado com Maria Lourença, de pais ignorados.",
+      "nota": "N.º 2 de 1872. Na casa 147, às sete da manhã, só com a extrema-unção. Não fez testamento e deixou filhos. O corpo e a margem dizem «Joaquim Fernandes da Clara»; dos pais o termo diz «ignora-se». O «t» de «setenta» está a tinta mais escura, sem mudar a idade. É de 07/02, antes do n.º 1. A filha Luísa Fernandes, filha de Joaquim Fernandes da Clara e de Maria Lourença, casa com Manuel Nunes Foigeiro no C00003 (m0008-e-01, 06/07/1861). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "18/02/1872",
+      "excerto": "Leitura normalizada: óbito 18/02/1872; falecido José Nunes; de três anos, filho legítimo de Manuel Nunes e de Antónia Pereira.",
+      "nota": "N.º 3 de 1872. Na casa 143, às dez da noite. O N00002 (m0503-e-01) tem um José destes pais nascido a 17/02/1868: tinha quatro anos e um dia, não três. Os pais casam no C00008 (m0015-e-02, 28/07/1866). Um irmão Manuel morreu em 1869 (O00008 m0066-e-01) e outro nasceu a 10/08/1871 (N00003 m0131-e-01). Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Dias",
+        "sexo": "F"
+      },
+      "data_obito": "11/03/1872",
+      "excerto": "Leitura normalizada: óbito 11/03/1872; falecida Ana Dias; fiadeira, de 73 anos, viúva de Manuel, de pais ignorados.",
+      "nota": "N.º 4 de 1872. Na casa 364 («Trerentos e sesenta e quatro»), às onze da manhã, com os sacramentos. Fez testamento e deixou filhos. O apelido do marido lê-se talvez «Vas» (Vaz), sem segurança, e fica fora do resumo; dos pais o termo diz «ignora-se». O C2 (m0082-e-02, 11/02/1813) casa Manuel Vaz com Ana Dias, filha de Domingos Dias e de Luísa Nunes, e o B4 tem filhos deste casal (m0103-d-01, 1816; m0252-d-02, 1831). Pode ser ela; sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0006-e-03",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Rodrigues",
+        "sexo": "M"
+      },
+      "data_obito": "19/04/1872",
+      "excerto": "Leitura normalizada: óbito 19/04/1872; falecido Manuel Rodrigues; de quinze dias, filho legítimo de João Rodrigues e de Maria Pereira.",
+      "nota": "N.º 5 de 1872. Na casa 93, às oito da noite; acaba na m0007. A margem diz «Manoel Rodrigues». O N00003 (m0182-e-01) tem um Manuel destes pais nascido a 30/03/1872: tinha vinte dias. Os pais casam no C00009 (m0007-e-02, 24/02/1867). Uma irmã, Maria das Neves, morreu em 1870 (O00009 m0041-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Gonçalves Martela",
+        "sexo": "F"
+      },
+      "data_obito": "11/05/1872",
+      "excerto": "Leitura normalizada: óbito 11/05/1872; falecida Luísa Gonçalves Martela; fiadeira, de 27 anos, casada com João Martins André, filha legítima de Manuel Gonçalves Martelo e de Luísa de Amaral.",
+      "nota": "N.º 6 de 1872. Na casa 85, às quatro da tarde, com os sacramentos. Não fez testamento e não deixou filhos. O corpo escreve «Luiza Gonçalves Martelha». Casou dez meses antes: o C00013 (m0018-e-02, 15/07/1871) casa João Martins André, filho de Manuel Martins André e de Luísa Nunes Alfaiata, com Luísa Gonçalves Martelo, filha de Manuel Gonçalves Martelo e de Luísa de Amaral. O viúvo volta a casar a 01/09/1873 (C00015 m0007-e-02). A irmã Maria é o n.º 15. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Martinho",
+        "sexo": "M"
+      },
+      "data_obito": "01/06/1872",
+      "excerto": "Leitura normalizada: óbito 01/06/1872; falecido Francisco Martinho; jornaleiro, de 45 anos, viúvo, filho legítimo de Manuel Martinho e de Maria Lopes.",
+      "nota": "N.º 7 de 1872. Às onze da manhã, sem número de casa, com os sacramentos; acaba na m0008. Não fez testamento e não deixou filhos. O nome da mulher lê-se «…fina Martins», com o princípio duvidoso (talvez Josefina, com o z escrito como r), e fica fora do resumo. Não achei o casamento. Irmãos no S8, filhos de Manuel do Martinho e de Maria Lopes: Félix (C00001 m0073-e-01), Maria Ramos (C00001 m0073-e-02) e Luísa (C00001 m0119-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "06/08/1872",
+      "excerto": "Leitura normalizada: óbito 06/08/1872; falecido José Carrilho; de um mês, filho legítimo de Bernardo Carrilho e de Ana Pires.",
+      "nota": "N.º 8 de 1872. Na casa 315 («Trerentos e quinre»), às quatro da tarde. A palavra «tarde» tem letras retocadas a tinta mais escura, sem mudar a hora. O N00003 (m0193-e-01, pendente) tem um José destes pais nascido a 06/07/1872: tinha um mês, bate. Os pais casam no C00008 (m0020-e-02, 08/09/1866); um irmão Manuel António nasceu em 1869 (N00002 m0615-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Garcia Foigeiro",
+        "sexo": "M"
+      },
+      "data_obito": "30/08/1872",
+      "excerto": "Leitura normalizada: óbito 30/08/1872; falecido José Garcia Foigeiro; de quinze meses, filho legítimo de José Garcia Foigeiro e de Maria Martins.",
+      "nota": "N.º 9 de 1872. Na casa 250 («durentos e cincoenta»), às quatro da tarde; acaba na m0009. A margem diz «José Garcia Foigeiro» e a idade escreve-se «quinre meses». Os pais casam no C00002 (m0006-e-01, 28/04/1860); filhos no N00002 (m0073-e-01, m0184-e-01, m0287-e-01). Não achei o batismo deste José. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Antunes",
+        "sexo": "M"
+      },
+      "data_obito": "18/09/1872",
+      "excerto": "Leitura normalizada: óbito 18/09/1872; falecido Francisco Antunes; de quinze meses, filho legítimo de José Antunes e de Maria Martins.",
+      "nota": "N.º 10 de 1872. Na casa 304, às oito da manhã. O N00003 (m0117-e-01) tem um Francisco de José Antunes e de Maria Martins Vaz nascido a 21/05/1871: tinha quase dezasseis meses. Os pais casam no C00009 (m0005-e-01, 04/02/1867). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Fernandes Ruço",
+        "sexo": "M"
+      },
+      "data_obito": "22/09/1872",
+      "excerto": "Leitura normalizada: óbito 22/09/1872; falecido Manuel Fernandes Ruço; de ano e meio, filho legítimo de José Fernandes Ruço e de Maria Dias.",
+      "nota": "N.º 11 de 1872. Na casa 334, às oito da manhã. A margem diz «Manoel Fr.z Ruço»; depois do nome do pai vem «Lavrador». O N00003 (m0097-e-01) tem um Manuel de José Fernandes Ruço e de Maria Martins nascido a 07/02/1871: teria um ano e sete meses e meio. O C00010 (m0027-e-02, 07/11/1868) casa José Fernandes Ruço com Maria Martins, filha de Luís Martins e de Maria Dias; o filho José Luís (N00003 m0015-e-01) é o n.º 7 do O00009, morto na mesma casa 334. A mãe aqui é Maria Dias, o nome da avó. Diferença anotada, sem fusão. Outro Manuel destes pais nasce a 20/10/1873 (N00003 m0257-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria dos Anjos",
+        "sexo": "F"
+      },
+      "data_obito": "18/10/1872",
+      "excerto": "Leitura normalizada: óbito 18/10/1872; falecida Maria dos Anjos; filha natural de Luísa Martinho.",
+      "nota": "N.º 12 de 1872. Na casa 55, às oito da noite. A idade não a leio com segurança (talvez «hum mes»). O N00003 (m0201-e-01, pendente) tem uma Maria dos Anjos, filha natural de Luísa Martinho, nascida a 11/09/1872: teria cinco semanas. Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria dos Anjos Soares",
+        "sexo": "F"
+      },
+      "data_obito": "26/10/1872",
+      "excerto": "Leitura normalizada: óbito 26/10/1872; falecida Maria dos Anjos Soares; de quinze dias, filha legítima de João Soares e de Maria Garcia.",
+      "nota": "N.º 13 de 1872. Na casa 93 (a do n.º 5), às nove da noite. O corpo diz «Maria dos Anjos»; a margem dá o apelido Soares. A mãe tem mais um apelido, que não leio com segurança. O N00003 (m0202-e-01) tem uma Maria dos Anjos de João Soares e de Maria Garcia de Oliveira nascida a 14/10/1872: tinha doze dias. Os pais casam no C00013 (m0020-e-02, 09/09/1871): a mãe é filha de João Garcia e de Margarida Gonçalves, talvez os n.os 10 e 12 do O00009, também da casa 93. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0010-e-03",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Florinda Nunes",
+        "sexo": "F"
+      },
+      "data_obito": "31/10/1872",
+      "excerto": "Leitura normalizada: óbito 31/10/1872; falecida Florinda Nunes; de treze anos, filha legítima de José Nunes e de Isabel Mansa.",
+      "nota": "N.º 14 de 1872. Na casa 280, às sete da noite; acaba na m0011. A idade escreve-se «trere» (treze). O S8 tem José Nunes do Baltazar e Isabel Mansa, pais de Maria do Rosário (N00001 m0016-e-03, 1856); podem ser os pais. Não achei o batismo da Florinda. Sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves Martela",
+        "sexo": "F"
+      },
+      "data_obito": "04/11/1872",
+      "excerto": "Leitura normalizada: óbito 04/11/1872; falecida Maria Gonçalves Martela; fiadeira, de 34 anos, casada com Manuel Gonçalves Ambrósio, filha legítima de Manuel Gonçalves Martelo e de Luísa de Amaral.",
+      "nota": "N.º 15 de 1872. Na casa 245 («durentos quarenta e cinco»), às cinco da manhã, com os sacramentos. Não fez testamento e deixou filhos. O casamento está no C00006 (m0008-e-02, 10/09/1864); um filho Manuel nasceu em 1867 (N00002 m0463-e-01). É irmã da Luísa do n.º 6. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Nunes Foigeiro",
+        "sexo": "M"
+      },
+      "data_obito": "16/11/1872",
+      "excerto": "Leitura normalizada: óbito 16/11/1872; falecido Manuel Nunes Foigeiro; de dois anos, filho legítimo de Manuel Nunes Foigeiro e de Ana Martins.",
+      "nota": "N.º 16 de 1872. Na casa 315 («Trerentos e quinre»), a mesma do n.º 8, sem hora. O corpo diz «Manoel Nunes»; a margem dá o apelido Foigeiro. O C00008 (m0005-e-01, 11/01/1866) casa Manuel Nunes Foigueiro com Ana Martins, filha de Luís Martins e de Maria Dias; um filho José nasceu em 1868 (N00002 m0506-e-01). Não achei o batismo deste Manuel. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Matias Vaz da Furriela",
+        "sexo": "M"
+      },
+      "data_obito": "05/12/1872",
+      "excerto": "Leitura normalizada: óbito 05/12/1872; falecido Matias Vaz da Furriela; jornaleiro, de 36 anos, casado com Isabel Dias, filho legítimo de Gabriel Vaz da Furriela e de Ana da Rosária.",
+      "nota": "N.º 17 de 1872. Na casa 3, às onze da manhã, com os sacramentos. Não fez testamento e deixou filhos. A margem diz «Mathias Vas da Furriella». A mãe escreve-se «Anna da Rorária» (o R parece um H e o z sai como r). O B4 (m0285-d-02, 19/06/1838) batiza Matias, filho de Gabriel Vaz e de Ana Sequeira: teria 34 anos. Os pais casam no C00001 (m0008-e-01, 07/01/1822: Gabriel Vaz com Ana da Fonseca, filha de Bernardo da Fonseca Calado e de Rosária Segura). Filhos de Matias Vaz e de Isabel Dias mortos pequenos: Felismina (O00002 m0144-e-01), Felicidade (O00007 m0012-e-01), Manuel (O00008 m0008-e-01), Máxima e Maria Antónia (O00009 m0034-e-01 e m0037-e-01, na mesma casa 3). A irmã Rosária (n.º 18) morre no mesmo dia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Rosária Vaz da Furriela",
+        "sexo": "F"
+      },
+      "data_obito": "05/12/1872",
+      "excerto": "Leitura normalizada: óbito 05/12/1872; falecida Rosária Vaz da Furriela; fiadeira, de 39 anos, casada com Narciso Gonçalves Garrido, filha legítima de Gabriel Vaz da Furriela e de Ana da Rosária.",
+      "nota": "N.º 18 de 1872. Na casa 123, às duas da tarde, com os sacramentos. Não fez testamento e deixou filhos. O nome escreve-se «Rorária» no corpo e na margem (Rosária). O B4 (m0256-e-01) tem a Rosária de Gabriel Vaz e de Ana da Fonseca nascida a 19/01/1832: teria 40 anos. O casamento está no C00001 (m0123-e-01, 12/08/1854); dois filhos morreram pequenos (O00002 m0105-e-01; O00008 m0064-e-01). Morre no mesmo dia que o irmão Matias (n.º 17). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00011-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Martins Nicolau",
+        "sexo": "F"
+      },
+      "data_obito": "30/12/1872",
+      "excerto": "Leitura normalizada: óbito 30/12/1872; falecida Maria Martins Nicolau; de vinte meses, filha legítima de José Martins Nicolau e de Rosa Robala.",
+      "nota": "N.º 19 de 1872, o último do ano. Na casa 179, às quatro da tarde. A mãe escreve-se «Rora Robala» (o z sai como r). O C00010 (m0024-e-02, 19/09/1868) casa José Martins Nicolau com Maria Rosa Robalha; um filho Manuel nasceu em 1869 (N00002 m0629-e-01) e uma filha Maria dos Anjos a 09/12/1872, três semanas antes (N00003 m0211-e-02). Não achei o batismo desta Maria. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-17",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 18, pendentes 1."
+    }
+  ]
+}
