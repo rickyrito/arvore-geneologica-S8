@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0056.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0064.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -17,10 +17,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 23/08/1790 a 16/12/1791, todos do cura José Bernardo de Aguiar e Silva; visita de 27/05/1791. São 35 óbitos, 33 confirmados e 2 pendentes (um termo de 1790 sem mês e uma criança batizada pela parteira, sem nome); 19 dos confirmados são de crianças.
 - **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 25/12/1791 a 21/01/1793, do cura José Bernardo de Aguiar e Silva. São 33 óbitos, 29 confirmados e 4 pendentes (um dia 8 com o mês emendado, uma criança batizada pela parteira, sem nome, um solteiro morto em Penamacor sem a data da morte e um termo em que o dia do corpo e o da margem não coincidem); 14 dos confirmados são de crianças.
 - **Lote 7 (m0049–m0056, 17/12/2026):** a m0049 está em branco; óbitos de 28/01/1793 a 29/04/1794 e novo cura, António Lopes, a partir de 04/07/1793. São 37 óbitos, 26 confirmados e 11 pendentes (dez crianças sem nome e uma criança de nome «Luira»); 7 dos confirmados são de crianças.
+- **Lote 8 (m0057–m0064, 17/12/2026):** óbitos de 07/05/1794 a 16/09/1795; os últimos termos do cura António Lopes e, a partir de 05/07/1794, novo cura, Alexandre Vaz Rodrigues («Alex.e Vaz Roiz»). São 47 óbitos, 24 confirmados e 23 pendentes (vinte e uma crianças sem nome, uma criança cujo nome só a margem dá, mal legível, e um adulto com o nome próprio inseguro); 8 dos confirmados são de crianças.
 
-**Estado:** 308 entradas, 280 confirmadas e 28 pendentes. Entram no suplemento 280 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 355 entradas, 304 confirmadas e 51 pendentes. Entram no suplemento 304 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0057.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0065.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -67,6 +68,12 @@ A m0049 está em branco («Branca»). A partir de 04/07/1793 (m0051 direita) esc
 - dá o dia em que o defunto «se enterrou» ou «se sepultou», e não o da morte; a data guardada é a da sepultura;
 - não fala dos sacramentos;
 - escreve muitas vezes «huma criança» sem nome, e esses termos ficam pendentes.
+
+A partir de 05/07/1794 (m0057 direita) escreve o cura que assina «O Cura Alex.e Vaz Roiz» (Alexandre Vaz Rodrigues; nome por extenso em m0060 direita):
+
+- volta a dar o dia da morte («faleceu da vida presente») e faz o termo no mesmo dia ou no seguinte;
+- escreve «casado» de modo que se lê «Calado»;
+- também deixa muitas crianças sem nome, que ficam pendentes.
 
 Casos do lote 1:
 
@@ -128,3 +135,13 @@ Casos do lote 7:
 - **Mortes fora do comum:** Manuel, solteiro (08/05/1793), foi achado morto na cama pela madrasta, depois de se ter confessado e comungado na véspera; Maria Garcia (17/06/1793) estava sentada à porta, foi deitar-se e já não falava quando o marido acudiu. Manuel Martins, natural da vila de Alfaiates, e Bartolomeu Lourenço, viúvo que «andava pedindo pelas portas a sua esmola», são enterrados na igreja da Misericórdia.
 - **Filha natural:** a Maria de 10/08/1793, «de oito para nove annos», é filha de Perpétua, solteira, e de João Garcia de Carvalho, cuja mulher, Maria Afonso, morrera a 04/07/1793.
 - **Famílias que se repetem:** Jacinto Nunes e Rita Martins perdem o Manuel em janeiro de 1793, depois da criança sem nome de 1792; Agostinho Manso e Maria Garcia perdem a Ana e uma criança sem nome; há quatro Isabéis Gonçalves mães ou mulheres de homens diferentes. Tudo fica como coincidência anotada, sem fusão.
+
+Casos do lote 8:
+
+- **Novo cura em 1794:** o cura António Lopes escreve até 01/06/1794; a partir de 05/07/1794 (m0057 direita) assina «O Cura Alex.e Vaz Roiz», por extenso «Alexandre Vaz Roiz» em m0060 direita (Roiz = Rodrigues). Dá o dia da morte («faleceu da vida presente»), sepulta «dentro da Igreja Matriz deste Povo» e faz o termo no mesmo dia ou no seguinte; na margem põe «Mayor» para os adultos e «Criança» ou «Inocente» para as crianças.
+- **Crianças sem nome:** este cura também escreve muitas vezes «huma criança filha de …» sem nome; vinte e uma ficam pendentes. Outra (21/10/1794) só tem nome na margem, mal legível («Mathias»?), e também fica pendente, tal como um adulto de 02/11/1794 cujo nome próprio pode ser José ou Manuel José.
+- **«Calado» por casado:** em m0061 esquerda e m0064 direita o cura escreve «Calado com», que se lê casado com (s longo); o resumo diz «casado com».
+- **Datas a conferir:** um termo de dia 15 com o mês «Novembro» vem depois de dois de 29/11/1794; em m0063 direita, o termo de 21/08/1795 vem depois de um de 27/08/1795, este com o ano escrito «noventa e nove»; em m0064 direita, um dia «seis»? de setembro vem depois de 10/09/1795. Os de crianças sem nome ficam pendentes e o de Domingos Brás fica com a data escrita e uma nota.
+- **Casal em dois termos:** Jerónimo Pires, pobre, morre a 18/06/1795 e é sepultado na Misericórdia; a mulher, Doroteia Martins, morre a 12/07/1795 e é sepultada no mesmo sítio. No termo dele a mulher parece «Dorothea Pires», por isso o resumo dele guarda só o nome próprio.
+- **Termo começado por engano:** o termo da Brígida (09/06/1795) começa com outro texto, de 29 de abril, que parece o de um batismo feito pelo padre Joaquim Salg.do?, e o cura emenda com «digo aos nove dias do mes de Junho».
+- **Famílias que se repetem:** Manuel da Fonseca e Luísa Jorge perdem crianças em 1788, 1794 e 1795; José Gomes e Maria de Oliveira perdem duas crianças sem nome em quatro dias de janeiro de 1795; duas crianças de 1794 têm por mãe uma Quitéria Nunes, com maridos diferentes. Tudo fica como coincidência anotada, sem fusão.
