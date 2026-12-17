@@ -8,14 +8,15 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Lidas até agora: m0001 a m0024.
+A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Lidas até agora: m0001 a m0032.
 
 - **Lote 1 (m0001–m0016, 17/12/2026):** capa, abertura e n.os 1 a 40 de 1875 (de 17/01 a 19/09). São 40 óbitos: 39 confirmados e 1 pendente (n.º 32).
 - **Lote 2 (m0017–m0024, 17/12/2026):** n.os 41 a 69 (de 19/09 a 04/10). São 29 óbitos: 27 confirmados e 2 pendentes (n.os 54 e 55).
+- **Lote 3 (m0025–m0032, 17/12/2026):** n.os 70 a 97 (de 05/10 a 09/10; o n.º 91 tem a data de 04/10). São 28 óbitos, todos confirmados.
 
-**Estado:** 69 entradas, 66 confirmadas e 3 pendentes.
+**Estado:** 97 entradas, 94 confirmadas e 3 pendentes.
 
-**Retomar na m0025.**
+**Retomar na m0033.**
 
 ## Regras aplicadas
 
@@ -34,10 +35,10 @@ As regras são as do [O00013](RETOMAR_O00013.md), que seguem as do B1, as da [AR
 ## O livro
 
 - **Princípio:** a `m0001` é a capa, com «Anno de 1875» e «Livro dos obitos». A `m0002` está em branco. A `m0003` (folha 1) traz «Obitos 1875», «Duplicado» e o termo de abertura do arcipreste: o livro há-de servir para os assentos dos óbitos da freguesia do Soito, arciprestado do Sabugal, e vai numerado e rubricado por ele, por comissão do vigário-geral da diocese de Pinhel; é datado de Nave, 1.º de janeiro de 1875, e assina o arcipreste António Gomes Corte. A `m0004` está em branco.
-- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7, m0017 = 8, m0019 = 9, m0021 = 10, m0023 = 11).
-- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06). O lote 2 vai de 19/09/1875 (n.º 41) a 04/10/1875 (n.º 69): 29 óbitos em dezasseis dias.
+- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7, m0017 = 8, m0019 = 9, m0021 = 10, m0023 = 11, m0025 = 12, m0027 = 13, m0029 = 14, m0031 = 15).
+- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06). O lote 2 vai de 19/09/1875 (n.º 41) a 04/10/1875 (n.º 69): 29 óbitos em dezasseis dias. O lote 3 vai de 05/10 (n.º 70) a 09/10/1875 (n.º 97): 28 óbitos em cinco dias, dez deles a 05/10 e oito a 08/10. O n.º 91 tem a data de 04/10, depois de termos de 08/10, e declara que ficou por fazer «por esquecimento».
 - **Assentos:** são todos do coadjutor Joaquim Fernandes Monteiro. A margem traz «N.º X» e o nome do falecido. O corpo dá o dia, a hora, a casa (só o número) da freguesia do Soito, concelho do Sabugal, diocese de Pinhel, o sexo, o nome, o ofício, a idade, a naturalidade, a filiação, o estado, os sacramentos, o testamento, os filhos e a sepultura no cemitério público, e fecha «E para constar mandei lavrar em duplicado este assento que asigno. Era ut supra».
-- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. No lote 2 começam quatro termos na `m0017`, `m0018`, `m0020`, `m0021` e `m0023`, e três na `m0019`, `m0022` e `m0024`. A `m0016`, a `m0022` e a `m0024` acabam com o fundo em branco.
+- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. No lote 2 começam quatro termos na `m0017`, `m0018`, `m0020`, `m0021` e `m0023`, e três na `m0019`, `m0022` e `m0024`. No lote 3 começam quatro termos na `m0025`, `m0026`, `m0029` e `m0031`, e três na `m0027`, `m0028`, `m0030` e `m0032`. A `m0016`, `m0022`, `m0024`, `m0025`, `m0028` e `m0032` acabam com o fundo em branco.
 
 ## Leitura
 
@@ -47,6 +48,7 @@ A mão é nova: a do coadjutor Joaquim Fernandes Monteiro, e não a do vigário 
 - no n.º 10 o dia e a idade escrevem-se com a mesma palavra, «trese» (treze): a idade fica treze meses;
 - no n.º 33 o corpo emenda o nome («por nome de desaseis digo por nome Manoel»);
 - nos n.os 49 e 55 a idade escreve-se «deoito mezes», que pode ser oito ou dezoito meses;
+- no n.º 77 o corpo não dá o nome do falecido, e no n.º 92 não dá os pais;
 - nos n.os 4, 14, 18, 21, 23, 30, 32, 33, 35, 38, 40, 42, 44 a 48, 50, 54, 60, 64, 68 e 69 o corpo não dá o número da casa («nesta freguezia»);
 - a margem dá o apelido que o corpo omite (por exemplo n.os 13, 15, 18, 20, 23, 27, 28, 36 e 39).
 
@@ -72,6 +74,16 @@ Casos do lote 2:
 - **n.os 42, 48, 52, 58, 63 e 66:** as idades não batem com os batismos do S8 (no n.º 49 a idade fica por ler). Nos n.os 58 e 63 os irmãos Júlio e Fernando têm cinco anos e quinze meses, quando os batismos dão ano e meio ao Júlio César e mais de três anos aos dois Fernandos. Ficam como divergências, sem fusão.
 - **n.os 41, 44, 46, 50, 51, 53, 56, 57, 59, 61 e 67:** não achei no S8 o batismo.
 
+Casos do lote 3:
+
+- **n.º 77:** o corpo não dá o nome do falecido, só o sexo e a idade; o nome José Antunes vem da margem. O batismo de um José destes pais (N00003 m0137-e-01) dá a mesma idade.
+- **n.º 92:** a Maria Ana Gonçalves, de seis meses, não tem pais no termo; o apelido vem da margem.
+- **n.º 91:** a Isabel Lopes tem a data de 04/10, escrita depois dos termos de 08/10; o termo diz que ficou por fazer «por esquecimento».
+- **n.º 90:** a Maria dos Anjos Lopes, de seis anos, tem a idade da Maria dos Anjos de Manuel Lopes Pereira e de Rosária Martins (N00002 m0628-e-01), mas o termo chama Maria à mãe. Os pais da Isabel do n.º 91 são Manuel Lopes e Rosária Martins. Sem fusão.
+- **Famílias com mais de um morto:** na casa 399, José Manso Rito perde o José (n.º 74) depois da Maria (n.º 41); José Antunes e Maria Dias perdem o José e o Narciso (n.os 77 e 83); Manuel Rodrigues e Maria Gomes perdem o Manuel António e a Piedade (n.os 59 e 93); Manuel Garcia e Maria Nunes perdem a Maria e o José (n.os 53 e 82). Os n.os 85 e 87, de pais diferentes, dão a mesma casa 157.
+- **n.os 70, 78, 79, 84, 86, 96 e 97:** as idades não batem com os batismos do S8. Ficam como divergências, sem fusão.
+- **n.os 71, 72, 73, 74, 75, 76, 80, 83, 85, 87, 88, 89, 91, 92, 93 e 94:** não achei no S8 o batismo.
+
 ## Verificação
 
 `node verificar_obi.js O00014 O00014-1875.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -80,4 +92,4 @@ Casos do lote 2:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-Entraram 66 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+Entraram 94 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
