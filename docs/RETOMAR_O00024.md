@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 36 entradas, 36 confirmadas e nenhuma pendente. Entram no suplemento 36 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 36 (31/12/1885, m0023–m0024). O livro seguinte de óbitos é o 00025 (`PT/ADGRD/PRQ/PSBG33/003/00025`).
+**Leitura concluída.** O último termo é o n.º 36 (31/12/1885, m0023–m0024). O livro seguinte de óbitos é o 00025 (`PT/ADGRD/PRQ/PSBG33/003/00025`), ver [RETOMAR_O00025](RETOMAR_O00025.md).
 
 ## Regras aplicadas
 
