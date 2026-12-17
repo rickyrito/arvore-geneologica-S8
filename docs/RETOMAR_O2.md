@@ -1,4 +1,4 @@
-# Óbitos O2 — leitura em curso
+# Óbitos O2 — leitura integral concluída
 
 Atualizado em 17/12/2026. Comunicar em português.
 
@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0184.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas todas as imagens: m0001 a m0192.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -33,10 +33,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 21 (m0161–m0168, 17/12/2026):** óbitos de 22/05/1811 a 16/09/1811, do cura Alexandre Vaz Rodrigues; as duas páginas da m0168 estão em branco. São 58 óbitos, 46 confirmados e 12 pendentes (uma criança sem nome, um termo riscado que repete outro, um com o dia emendado por decidir, dois mortos fora da freguesia, quatro com o nome ou os pais mal legíveis, um com os pais só na margem, um com a data mal legível e outro que depende dele); 10 dos confirmados são de crianças.
 - **Lote 22 (m0169–m0176, 17/12/2026):** óbitos de 18/09/1811 a 10/09/1814; até agosto de 1814 do cura Alexandre Vaz Rodrigues, que morre a 08/09/1814; os últimos termos são de outro padre e do novo cura. São 59 óbitos, 49 confirmados e 10 pendentes (três com o dia «deij»/«dej» por decidir, três com o nome do cônjuge mal legível, dois com o nome da falecida mal legível, um termo muito desbotado e um termo começado e não acabado); 8 dos confirmados são de crianças.
 - **Lote 23 (m0177–m0184, 17/12/2026):** óbitos de 10/09/1814 a 24/07/1817, todos do novo cura «Joaq. Affonso». São 63 óbitos, 57 confirmados e 6 pendentes (três crianças sem nome, um começo de termo que repete outro, um dia «sez» por decidir e um dia tapado por uma mancha); 48 dos confirmados são de crianças.
+- **Lote 24 (m0185–m0192, 17/12/2026):** óbitos de 16/09/1817 a 19/02/1824 e o fecho do livro; assinam «Joaq. Affonso» até 1819, «João Baptista Gonçalves» de 1819 a 1823 e «Manoel Mrz Vaz» em 1824. São 54 óbitos, 43 confirmados e 11 pendentes (cinco crianças sem nome, uma criança com a data e o nome tapados por uma mancha, um adulto com a data manchada e o nome só na margem, dois termos com a data manchada, um com o dia mal legível e um com o mês tapado por um borrão); 12 dos confirmados são de crianças.
 
-**Estado:** 1153 entradas, 873 confirmadas e 280 pendentes. Entram no suplemento 873 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 1207 entradas, 916 confirmadas e 291 pendentes. Entram no suplemento 916 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0185.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Leitura concluída.**
 
 ## Regras aplicadas
 
@@ -281,3 +282,11 @@ Casos do lote 23:
 - **Famílias que se cruzam:** Joaquim Fernandes e Rosa Lourença perdem três filhos entre 1814 e 1815; Luísa Segura morre em novembro de 1814, dois meses depois da filha Maria; Manuel Pereira e Maria Luís, e Manuel Martins e Maria Lourença, perdem dois filhos cada. Pais com o mesmo nome noutros anos (Francisco Jorge, Matias Dias, José da Fonseca, Paulo Nunes) ficam como coincidência anotada, sem fusão.
 - **Folhas e sepulturas:** a folha que se segue à 185 está numerada 188, mas o texto continua sem falta; há notas de fim e princípio de ano na margem, uma nota de visita de 3 de junho de 1817 e, a partir de junho de 1817, enterros na Casa da Misericórdia e no seu cemitério.
 - **Pendentes:** três crianças sem nome, o começo de um termo que repete outro, um dia «sez» (seis ou dez?) e um dia tapado por uma mancha.
+
+Casos do lote 24:
+
+- **Três curas:** «O Cura Joaq. Affonso» assina até janeiro de 1819; de 1819 a 1823 assina «O Cura João Baptista Gonçalves», que diz se o defunto fez testamento, quem herda e quem dá conta; a partir de fevereiro de 1824 assina «O Cura Manoel Mrz Vaz». Os enterros passam da Misericórdia para o cemitério «designado» («destinado na Vizitação»).
+- **«Mrz» nem sempre é Martins:** um Manuel, filho de Bernardo Garcia e de «Barbora Mrz», morre em 1814; em 1824 morre um João, filho de Bernardo («Gracia»?) e de «Barbora Marques». Por isso, no termo de 1814, o apelido da mãe saiu do resumo e ficou na nota.
+- **Famílias que se cruzam:** Joaquim Fernandes e Rosa Lourença perdem mais um filho em 1819; Hipólito Martins e Vitória perdem duas crianças em 1820 e Vitória morre, «muito pobre», em 1823; a Maria, filha de José Pires Robalo, morre em junho de 1823 e o pai em janeiro de 1824; Paulo João, Paulo Pereira, José Carvalho, Domingos Nunes e Sebastião Vaz aparecem antes como pais. Tudo fica como coincidência anotada, sem fusão.
+- **Fecho do livro:** o último termo é de 19/02/1824 (m0191 direita); segue-se uma nota datada do Sabugal, 8 de maio de 1827, assinada «Brito» e «Pinhar…», e na m0192 a última folha, muito manchada, com outra nota, um selo e uma assinatura que começa por «Manuel».
+- **Pendentes:** cinco crianças sem nome, uma criança com a data e o nome tapados por uma mancha, um adulto com a data manchada e o nome só na margem, dois termos com a data manchada, um com o dia mal legível e um com o mês tapado por um borrão.
