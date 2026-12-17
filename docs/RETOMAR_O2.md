@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0128.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0136.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -26,10 +26,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 14 (m0105–m0112, 17/12/2026):** óbitos de 25/09/1802 a 09/06/1804, todos do cura Alexandre Vaz Rodrigues. São 60 óbitos, 23 confirmados e 37 pendentes (trinta e seis crianças sem nome e uma criança com o nome só na margem); dois dos confirmados são de menores (a Maria, de 12 anos, e a Isabel, inocente).
 - **Lote 15 (m0113–m0120, 17/12/2026):** óbitos de 26/06/1804 a 11/04/1805, quase todos do cura Alexandre Vaz Rodrigues (um está noutra letra). São 53 óbitos, 48 confirmados e 5 pendentes (uma criança sem nome, uma criança com os pais só na margem, duas crianças com o nome mal legível e um adulto com o dia mal legível); 15 dos confirmados são de crianças.
 - **Lote 16 (m0121–m0128, 17/12/2026):** óbitos de 18/04/1805 a 29/07/1806, do cura Alexandre Vaz Rodrigues (um termo está noutra letra, mas assina o cura). São 47 óbitos, 43 confirmados e 4 pendentes (um com o ano escrito «quatro» entre termos de 1805, dois com o dia emendado ou ambíguo e um forasteiro de Castela com o nome mal legível); 8 dos confirmados são de crianças.
+- **Lote 17 (m0129–m0136, 17/12/2026):** óbitos de 01/08/1806 a setembro de 1808, do cura Alexandre Vaz Rodrigues. São 49 óbitos, 48 confirmados e 1 pendente (uma criança cujo dia se lê mal); 13 dos confirmados são de crianças.
 
-**Estado:** 762 entradas, 536 confirmadas e 226 pendentes. Entram no suplemento 536 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 811 entradas, 584 confirmadas e 227 pendentes. Entram no suplemento 584 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0129.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0137.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -222,3 +223,11 @@ Casos do lote 16:
 - **Santa Casa da Misericórdia:** muitos pobres e muitas crianças são sepultados na Santa Casa; os outros, quase sempre dentro da Matriz.
 - **Acrescentos fora do nome:** «Pinha», «da Ferreirinha», «Clara», «de Marcos», «do Outeiro», «Golda» e outros ficam nas notas, porque não se sabe se são apelidos, alcunhas ou lugares; quando se repetem, fica coincidência anotada, sem fusão.
 - **Pendentes:** João Luís, com o ano escrito «quatro» entre termos de 1805; António Gonçalves, com o dia emendado e outro nome na margem; um forasteiro do Reino de Castela com o nome mal legível; e Escolástica Gonçalves, cujo dia se lê «dois» ou «dez».
+
+Casos do lote 17:
+
+- **Famílias com várias mortes:** Manuel Martins, viúvo de Maria Mansa, morre em outubro de 1806 e a filha Maria Martins, solteira, em janeiro de 1808; Páscoa Martins (1806) e Maria Nunes (1808) aparecem ambas como mulheres de Miguel Antunes; Domingos de Matos perde a Maria (com uma Isabel) e o Manuel (com Maria Martins) em 1807. Ficam em termos separados, sem ligações.
+- **Mortes de parto e de repente:** duas mulheres novas, de 26 e 24 anos, morrem de parto em janeiro de 1808; Manuel «do Paço» morre de um acidente, sem sacramentos, e Mateus Dias é achado morto de manhã.
+- **Santa Casa da Misericórdia:** quase todas as crianças e muitos pobres são sepultados na Santa Casa; os outros, dentro da Matriz.
+- **Acrescentos fora do nome:** «Perdido», «Quinteira», «de Páscoa», «do Paço», «Vigaria», «de Ambrósio» e outros ficam nas notas, porque não se sabe se são apelidos, alcunhas ou lugares; quando se repetem, fica coincidência anotada, sem fusão.
+- **Pendentes:** só a Maria, filha de Manuel Martins e de Ana Nunes, cujo dia de setembro de 1808 se lê mal («seis» ou «três»).
