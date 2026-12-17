@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00013/registo.json",
-  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00013 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00013_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura em curso: lote 1, da m0001 à m0015. A m0001 é a capa («Anno de 1874», «Duplicado», «Livro dos Obitos»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1874 Duplicado», «Obitos» e o termo de abertura do arcipreste António Gomes Corte (Nave, 1.º de janeiro de 1874). Os termos começam na m0005: o lote 1 tem 26 óbitos (n.os 1 a 26, de 24/01 a 24/09/1874), todos confirmados. Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nesta letra o z sai como r («durentos» = duzentos, «Trerentos» = trezentos, «quinre» = quinze, «der» = dez, «deroito» = dezoito, «Luira» = Luísa, «Luria» = Luzia, «Ambrorio» = Ambrósio). Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Vas→Vaz); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. A idade emendada do n.º 3 fica só na nota; o nome Elmira do n.º 14 fica como se lê, com a divergência do batismo de Elvira na nota.",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00013 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00013_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral em dois lotes: m0001–m0015 e m0016–m0030. A m0001 é a capa («Anno de 1874», «Duplicado», «Livro dos Obitos»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1874 Duplicado», «Obitos» e o termo de abertura do arcipreste António Gomes Corte (Nave, 1.º de janeiro de 1874). Os termos começam na m0005: o lote 1 tem 26 óbitos (n.os 1 a 26, de 24/01 a 24/09/1874), todos confirmados, e o lote 2 tem 15 (n.os 27 a 41, de 26/09 a 19/12/1874), 14 confirmados e 1 pendente (o n.º 28, com o apelido por ler). Na m0023 está o visto do arcipreste (Nave, 15 de um mês que parece maio de 1875), na m0025 o encerramento (Nave, 1.º de janeiro de 1874) e as outras páginas até à contracapa (m0030) estão em branco. Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nesta letra o z sai como r («durentos» = duzentos, «Trerentos» = trezentos, «quinre» = quinze, «der» = dez, «deroito» = dezoito, «Luira» = Luísa, «Luria» = Luzia, «Ambrorio» = Ambrósio). Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Vas→Vaz); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. A idade emendada do n.º 3 fica só na nota; o nome Elmira do n.º 14 fica como se lê, com a divergência do batismo de Elvira na nota.",
   "revisto_em": "2026-12-17",
   "imagens_examinadas": [
     "m0001",
@@ -18,7 +18,22 @@
     "m0012",
     "m0013",
     "m0014",
-    "m0015"
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030"
   ],
   "notas_pagina": [
     {
@@ -95,6 +110,81 @@
       "imagem": "m0015",
       "lado": "esquerda",
       "nota": "Folha 6. Começam o N.º 24 (20/09/1874), o N.º 25 (22/09/1874) e o N.º 26 (24/09/1874), que acaba na m0016."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 26; começam o N.º 27 (26/09/1874) e o N.º 28 (03/10/1874)."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Folha 7. Fim do N.º 28; começam o N.º 29 e o N.º 30 (ambos de 06/10/1874); o fundo da página fica em branco."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Começam o N.º 31 (07/10/1874), o N.º 32 (11/10/1874) e o N.º 33 (14/10/1874)."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Folha 8. Fim do N.º 33; começam o N.º 34 (14/10/1874) e o N.º 35 (22/10/1874)."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 35; começam o N.º 36 (22/10/1874) e o N.º 37 (09/11/1874); o fundo da página fica em branco."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Folha 9. Começam o N.º 38 (16/11/1874) e o N.º 39 (18/11/1874); o fundo da página fica em branco."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "Começam o N.º 40 (15/12/1874) e o N.º 41 (19/12/1874), o último do ano; no fim, a palavra «Visto»."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 10. Visto do arcipreste: «Visto», uma linha com uma referência legal que não leio com segurança e «Approvado», em Nave, a 15 de um mês que parece maio, de um ano que parece 1875; rubrica. O resto da página fica em branco."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 11. Encerramento: «Encerramento» e o termo do arcipreste, que diz que o livro tem doze meias folhas («dore meias folhas») de papel, todas numeradas e rubricadas por ele; datado de Nave, 1.º de janeiro de 1874; assina o arcipreste António Gomes Corte."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Contracapa, sem texto."
     }
   ],
   "assentos": [
@@ -565,6 +655,274 @@
       "excerto": "Leitura normalizada: óbito 24/09/1874; falecido Manuel Nunes Ambrósio; de quatro anos, filho legítimo de José Nunes Ambrósio e de Maria Fernandes Sancha.",
       "nota": "N.º 26 de 1874. Na casa 16 («deresseis»), às cinco da manhã; acaba na m0016. O corpo diz «Manoel Nunes»; a margem diz «Manoel Nunes Ambrorio» (o s sai como r). O N00003 (m0065-e-01) tem um Manuel destes pais (a mãe lida aí Maria Fernandes Gancha) nascido a 20/11/1870: tinha três anos e dez meses, bate. Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria da Conceição",
+        "sexo": "F"
+      },
+      "data_obito": "26/09/1874",
+      "excerto": "Leitura normalizada: óbito 26/09/1874; falecida Maria da Conceição; de dez meses, filha legítima de Manuel Gonçalves Garrido e de Isabel Antunes.",
+      "nota": "N.º 27 de 1874. Na casa 370 (a mesma do n.º 5), às cinco da manhã. A margem diz «Maria da Conceição». O N00003 (m0259-e-01) tem uma Maria da Conceição de Manuel Gonçalves Garrido e de Isabel Rodrigues nascida a 04/12/1873: teria nove meses e vinte e dois dias, o que bate com a idade, mas o apelido da mãe difere. O C00014 (m0006-e-01, 05/02/1872) casa Manuel Gonçalves Garrido com Isabel Antunes, e o casal batiza uma Maria em 1875 (N00003 m0348-e-01). Apelido da mãe divergente, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "pendente",
+      "duvidas": [
+        "O apelido da mãe, que a margem dá também à falecida, não o leio com segurança: parece «Moriça» ou «Morida», e o S8 não conhece nenhuma das formas.",
+        "O número da margem tem traços emendados; pela sequência (n.os 27 e 29) é o 28.",
+        "Não achei no S8 o batismo de uma Piedade filha natural de uma Maria por volta de 1870."
+      ],
+      "leitura_parcial": "N.º 28 de 1874, a 03/10/1874, às oito da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de quatro anos, natural e moradora nesta freguesia, filha natural de Maria com um apelido que não leio com segurança (parece «Moriça» ou «Morida»). A margem diz «Piedade» e o mesmo apelido. O termo acaba na m0017 só com o fecho e a assinatura do vigário João António Monteiro.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00013-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria da Glória Carrilha",
+        "sexo": "F"
+      },
+      "data_obito": "06/10/1874",
+      "excerto": "Leitura normalizada: óbito 06/10/1874; falecida Maria da Glória Carrilha; de quinze meses, filha legítima de João Carrilho e de Maria Gomes.",
+      "nota": "N.º 29 de 1874. Folha 7. Na casa 365 («trerentos sessenta e cinco»), às oito da manhã. O corpo diz «Maria da Gloria» e «quinre meses»; a margem diz «Maria da Gloria Carrilha». O N00003 (m0254-e-01) tem uma Maria da Glória destes pais nascida a 06/10/1873: fazia um ano no dia da morte, não quinze meses. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0017-e-02",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Gonçalves Garrido",
+        "sexo": "M"
+      },
+      "data_obito": "06/10/1874",
+      "excerto": "Leitura normalizada: óbito 06/10/1874; falecido Bernardo Gonçalves Garrido; jornaleiro, de 57 anos, casado com Margarida Rodrigues, filho legítimo de Manuel Gonçalves Garrido e de Maria Martins.",
+      "nota": "N.º 30 de 1874. Na casa 78 («setenta e oito»), às quatro da tarde; morreu sem os sacramentos, «por fallecer quasi de repente». Não fez testamento e deixou filhos. A margem diz «Bernardo Gonçalves Garrido». O C00001 (m0067-e-01, 23/01/1843) casa Bernardo Gonçalves Garrido, filho de Manuel Gonçalves Garrido e de Maria Martins Ferradora, com Margarida Rodrigues Penha. Filhos no S8: Maria Luísa (B4 m0337-e-03, 1844), José (N00001 m0030-e-02, 1857) e Isabel (N00001 m0081-e-02, 1859); o filho Manuel casa a 15/05/1875 (C00017 m0004-e-02). Abaixo deste termo a m0017 fica em branco. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Fernandes Farinha",
+        "sexo": "M"
+      },
+      "data_obito": "07/10/1874",
+      "excerto": "Leitura normalizada: óbito 07/10/1874; falecido José Fernandes Farinha; de vinte meses, filho legítimo de Manuel Fernandes Farinha e de Isabel Pires.",
+      "nota": "N.º 31 de 1874. Na casa 8 («oito»), às quatro da tarde. O corpo diz «José»; a margem diz «José Fer Farinha», com o apelido Fernandes abreviado. O N00003 (m0220-e-01, pendente no S8) tem um José destes pais nascido a 03/02/1873: tinha vinte meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0018-e-02",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Augusta Cordeira",
+        "sexo": "F"
+      },
+      "data_obito": "11/10/1874",
+      "excerto": "Leitura normalizada: óbito 11/10/1874; falecida Maria Augusta Cordeira; de três anos, filha legítima de Paulo Cordeiro e de Isabel Martins.",
+      "nota": "N.º 32 de 1874. «Aos Onre dias», na casa 66, às quatro da tarde. O corpo diz «Maria Augusta» e repete «um um individuo»; a margem diz «Maria Augusta Cordeira». Não achei no S8 nem o batismo nem o casal. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0018-e-03",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Gomes",
+        "sexo": "M"
+      },
+      "data_obito": "14/10/1874",
+      "excerto": "Leitura normalizada: óbito 14/10/1874; falecido Bernardo Gomes; de oito anos, filho legítimo de Bernardo Gomes e de Isabel Lopes.",
+      "nota": "N.º 33 de 1874. Na casa 183 («cento e oitenta e tres»), às quatro horas; a palavra que diz se é da manhã ou da tarde está escrita por cima de outra, e não a leio com segurança. Acaba na m0019, onde o corpo repete «no no cemiterio». A margem diz «Bernardo Gomes». O N00002 (m0300-e-01) tem um Bernardo de Bernardo Gomes da Leonor e de Isabel Lopes nascido a 09/08/1864: teria dez anos, não oito. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Jorge",
+        "sexo": "M"
+      },
+      "data_obito": "14/10/1874",
+      "excerto": "Leitura normalizada: óbito 14/10/1874; falecido Manuel Jorge; jornaleiro, solteiro, de 32 anos, filho legítimo de Manuel Jorge e de Ana Garcia.",
+      "nota": "N.º 34 de 1874. Folha 8. Às sete da manhã, «nesta freguezia», sem o número da casa; o corpo diz que «appareceu morto». A margem diz «Manoel Jorge». Não achei o batismo; o S8 tem um suprimento de Domingos Jorge, filho de Manuel Jorge e de Ana Garcia, batizado em 1834 (N00002 m0177-e-01, pendente). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0019-e-02",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "35",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Jorge",
+        "sexo": "F"
+      },
+      "data_obito": "22/10/1874",
+      "excerto": "Leitura normalizada: óbito 22/10/1874; falecida Isabel Jorge; de quatro anos, filha legítima de Bernardo Jorge e de Ana Garcia.",
+      "nota": "N.º 35 de 1874. Na casa 99 («noventa e nove»), da manhã; o número da hora está escrito por cima a tinta mais escura e não o leio com segurança. O corpo escreve «do sexo masculino digo do sexo feminino» e diz «Izabel Jorge»; a margem diz «Izabel Jorge», com o apelido reforçado a tinta mais escura. Acaba na m0020. O N00003 (m0125-e-01) tem uma Isabel de Bernardo Jorge e de Ana Garcia de Carvalho nascida a 18/06/1871: teria três anos e quatro meses, não quatro anos. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "36",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Eugénia de Jesus",
+        "sexo": "F"
+      },
+      "data_obito": "22/10/1874",
+      "excerto": "Leitura normalizada: óbito 22/10/1874; falecida Eugénia de Jesus; de dois meses, filha legítima de João Antunes e de Maria Gomes.",
+      "nota": "N.º 36 de 1874. Na casa 84 («oitenta e quatro»), às quatro da tarde. O corpo e a margem escrevem «Eugenia de Jerus» (o J parece um T e o s sai como r). O N00003 (m0313-e-01) tem uma Eugénia de Jesus destes pais nascida a 27/09/1874: teria vinte e cinco dias, não dois meses. Diferença de idade anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0020-e-02",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "37",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "09/11/1874",
+      "excerto": "Leitura normalizada: óbito 09/11/1874; falecido Manuel Carrilho; de quatro anos, filho legítimo de Bernardo Carrilho e de Ana Pires.",
+      "nota": "N.º 37 de 1874. Às seis da manhã, «nesta freguezia», sem o número da casa. O corpo diz «Manoel» e a margem «Manoel Carrilho». O S8 tem um Manuel António destes pais nascido a 16/04/1869 (N00002 m0615-e-01), que teria cinco anos e meio, e um José de 1872 (N00003 m0193-e-01, pendente). Não achei um Manuel de 1870; nome e idade não batem com o de 1869, sem fusão. Abaixo deste termo a m0020 fica em branco. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0021-e-01",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "38",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Gonçalves de Matos",
+        "sexo": "F"
+      },
+      "data_obito": "16/11/1874",
+      "excerto": "Leitura normalizada: óbito 16/11/1874; falecida Isabel Gonçalves de Matos; proprietária, de 45 anos, viúva de Bernardo de Oliveira, filha legítima de Manuel Gonçalves de Matos e de Ana Vaz.",
+      "nota": "N.º 38 de 1874. Folha 9. Às quatro da tarde, «nesta freguezia», sem o número da casa, com os sacramentos. Não fez testamento e deixou filhos. A margem diz «Izabel Gonçalves de Mattos». É irmã do Domingos Gonçalves de Matos que morreu em julho (n.º 6), com os mesmos pais. O N00002 (m0341-e-01) tem um Manuel de Bernardo de Oliveira e de Isabel Gonçalves de Matos nascido a 23/05/1865. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0021-e-02",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "39",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "18/11/1874",
+      "excerto": "Leitura normalizada: óbito 18/11/1874; falecido Bernardo Nunes; almocreve, de 35 anos, casado com Luísa Luís, filho legítimo de Manuel Nunes e de Ângela Gonçalves.",
+      "nota": "N.º 39 de 1874. «Aos deroito dias», às oito da manhã, «nesta freguezia», sem o número da casa; recebeu só a extrema-unção. Não fez testamento e deixou uma filha. A mulher escreve-se «Luira Luis» e a mãe «Angella Gonçalves». A margem diz «Bernardo Nunes». O C00006 (m0003-e-01, 03/02/1864) casa Bernardo Nunes do Gabriel, filho de Manuel Nunes do Gabriel e de Ângela Gonçalves, com Luísa Luís. Filhos: José (N00002 m0316-e-01, 1864), que morreu em 1866 (O00005 m0022-e-02), e Maria Antónia (N00002 m0424-e-01, 1866). Abaixo deste termo a m0021 fica em branco. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0022-e-01",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "40",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Faustina",
+        "sexo": "F"
+      },
+      "data_obito": "15/12/1874",
+      "excerto": "Leitura normalizada: óbito 15/12/1874; falecida Ana Faustina; de três anos, filha legítima de António Faustino e de Maria Fernandes Ruça.",
+      "nota": "N.º 40 de 1874. «Aos quinre dias», às duas da tarde, «nesta freguezia», sem o número da casa. O corpo diz «Anna» e a margem «Anna Faustina». O N00003 (m0174-e-01) tem uma Ana destes pais nascida a 13/02/1872: tinha dois anos e dez meses, bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00013-m0022-e-02",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "41",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Cameja",
+        "sexo": "F"
+      },
+      "data_obito": "19/12/1874",
+      "excerto": "Leitura normalizada: óbito 19/12/1874; falecida Maria Cameja; de 77 anos, viúva de Joaquim Dias, natural da Lomba dos Palheiros, concelho do Sabugal, diocese da Guarda.",
+      "nota": "N.º 41 de 1874, o último do ano. «Aos derenove dias», na casa 174 («cento e setenta e quatro»), às oito da noite, com os sacramentos. Não fez testamento e deixou filhos. O termo não dá os pais. O corpo e a margem escrevem o apelido com uma letra que tanto pode ser e como u («Cameja» ou «Camuja»); fica a forma do S8, que conhece Maria Cameja como mulher de Joaquim Dias e mãe de José Dias (C00004 m0007-e-02, 1862) e de Narciso Dias (C00008 m0010-e-02, 1866). Depois da assinatura do vigário, a palavra «Visto», que começa o visto da m0023. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     }
   ],
   "revisoes": [
@@ -572,7 +930,7 @@
       "data": "2026-12-17",
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
-      "observacoes": "Confirmados 26, pendentes 0."
+      "observacoes": "Confirmados 40, pendentes 1."
     }
   ]
 }
