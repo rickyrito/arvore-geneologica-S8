@@ -1,4 +1,4 @@
-# Óbitos 00014 — leitura em curso
+# Óbitos 00014 — leitura integral concluída
 
 Atualizado em 17/12/2026. Comunicar em português.
 
@@ -8,16 +8,17 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com a página inteira e recortes ampliados, sem OCR. Lidas até agora: m0001 a m0040.
+A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliados, sem OCR, em 5 lotes. Está concluída: as 48 imagens foram vistas.
 
 - **Lote 1 (m0001–m0016, 17/12/2026):** capa, abertura e n.os 1 a 40 de 1875 (de 17/01 a 19/09). São 40 óbitos: 39 confirmados e 1 pendente (n.º 32).
 - **Lote 2 (m0017–m0024, 17/12/2026):** n.os 41 a 69 (de 19/09 a 04/10). São 29 óbitos: 27 confirmados e 2 pendentes (n.os 54 e 55).
 - **Lote 3 (m0025–m0032, 17/12/2026):** n.os 70 a 97 (de 05/10 a 09/10; o n.º 91 tem a data de 04/10). São 28 óbitos, todos confirmados.
 - **Lote 4 (m0033–m0040, 17/12/2026):** n.os 98 a 125 (de 10/10 a 22/10). São 28 óbitos, todos confirmados.
+- **Lote 5 (m0041–m0048, 17/12/2026):** n.os 126 a 143 (de 23/10 a 05/12), visto e encerramento. São 18 óbitos: 16 confirmados e 2 pendentes (n.os 130 e 135).
 
-**Estado:** 125 entradas, 122 confirmadas e 3 pendentes.
+**Resultado final:** 143 entradas, 138 confirmadas e 5 pendentes. Entram no suplemento 138 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0041.**
+**Leitura concluída.** O último termo é o n.º 143 (05/12/1875, m0045). O livro seguinte de óbitos é o 00015 (`PT/ADGRD/PRQ/PSBG33/003/00015`).
 
 ## Regras aplicadas
 
@@ -36,10 +37,11 @@ As regras são as do [O00013](RETOMAR_O00013.md), que seguem as do B1, as da [AR
 ## O livro
 
 - **Princípio:** a `m0001` é a capa, com «Anno de 1875» e «Livro dos obitos». A `m0002` está em branco. A `m0003` (folha 1) traz «Obitos 1875», «Duplicado» e o termo de abertura do arcipreste: o livro há-de servir para os assentos dos óbitos da freguesia do Soito, arciprestado do Sabugal, e vai numerado e rubricado por ele, por comissão do vigário-geral da diocese de Pinhel; é datado de Nave, 1.º de janeiro de 1875, e assina o arcipreste António Gomes Corte. A `m0004` está em branco.
-- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7, m0017 = 8, m0019 = 9, m0021 = 10, m0023 = 11, m0025 = 12, m0027 = 13, m0029 = 14, m0031 = 15, m0033 = 16, m0035 = 17, m0037 = 18, m0039 = 19).
-- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06). O lote 2 vai de 19/09/1875 (n.º 41) a 04/10/1875 (n.º 69): 29 óbitos em dezasseis dias. O lote 3 vai de 05/10 (n.º 70) a 09/10/1875 (n.º 97): 28 óbitos em cinco dias, dez deles a 05/10 e oito a 08/10. O n.º 91 tem a data de 04/10, depois de termos de 08/10, e declara que ficou por fazer «por esquecimento». O lote 4 vai de 10/10 (n.º 98) a 22/10/1875 (n.º 125): 28 óbitos em treze dias, cinco deles a 19/10; a 14/10 e a 16/10 não há termos.
+- **Folhas:** as imagens ímpares com termos são as folhas numeradas (m0005 = folha 2, m0007 = 3, m0009 = 4, m0011 = 5, m0013 = 6, m0015 = 7, m0017 = 8, m0019 = 9, m0021 = 10, m0023 = 11, m0025 = 12, m0027 = 13, m0029 = 14, m0031 = 15, m0033 = 16, m0035 = 17, m0037 = 18, m0039 = 19, m0041 = 20, m0043 = 21, m0045 = 22, m0047 = 23).
+- **Fim:** o último termo é o n.º 143 (05/12/1875, m0045). No fundo da `m0045` começa o visto, que dá os assentos por conformes à lei, e no alto da `m0046` acaba com uma aprovação datada de Nave, em novembro, de um ano que não leio com segurança, e a rubrica do arcipreste; o resto da `m0046` está em branco. A `m0047` (folha 23) tem o encerramento: o livro tem vinte e três meias folhas de papel, numeradas e rubricadas pelo arcipreste; Nave, 1.º de janeiro de 1875; assina António Gomes Corte. A `m0048` é a contracapa.
+- **Datas:** o lote 1 vai de 17/01/1875 (n.º 1) a 19/09/1875 (n.º 40). Entre 09/04 (n.º 7) e 09/06 (n.º 8) não há termos. O n.º 10 tem a data de 13/07/1875, mas está entre o n.º 9 (10/06) e o n.º 11 (21/06). O lote 2 vai de 19/09/1875 (n.º 41) a 04/10/1875 (n.º 69): 29 óbitos em dezasseis dias. O lote 3 vai de 05/10 (n.º 70) a 09/10/1875 (n.º 97): 28 óbitos em cinco dias, dez deles a 05/10 e oito a 08/10. O n.º 91 tem a data de 04/10, depois de termos de 08/10, e declara que ficou por fazer «por esquecimento». O lote 4 vai de 10/10 (n.º 98) a 22/10/1875 (n.º 125): 28 óbitos em treze dias, cinco deles a 19/10; a 14/10 e a 16/10 não há termos. O lote 5 vai de 23/10 (n.º 126) a 05/12/1875 (n.º 143): treze termos até 29/10 (um deles sem efeito) e só cinco depois (08/11, dois a 19/11, 30/11 e 05/12). O n.º 136 tem a data de 28/10, depois do n.º 135, de 29/10.
 - **Assentos:** são todos do coadjutor Joaquim Fernandes Monteiro. A margem traz «N.º X» e o nome do falecido. O corpo dá o dia, a hora, a casa (só o número) da freguesia do Soito, concelho do Sabugal, diocese de Pinhel, o sexo, o nome, o ofício, a idade, a naturalidade, a filiação, o estado, os sacramentos, o testamento, os filhos e a sepultura no cemitério público, e fecha «E para constar mandei lavrar em duplicado este assento que asigno. Era ut supra».
-- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. No lote 2 começam quatro termos na `m0017`, `m0018`, `m0020`, `m0021` e `m0023`, e três na `m0019`, `m0022` e `m0024`. No lote 3 começam quatro termos na `m0025`, `m0026`, `m0029` e `m0031`, e três na `m0027`, `m0028`, `m0030` e `m0032`. No lote 4 começam quatro termos na `m0033`, `m0034`, `m0037` e `m0039`, e três na `m0035`, `m0036`, `m0038` e `m0040`. A `m0016`, `m0022`, `m0024`, `m0025`, `m0028`, `m0032`, `m0036`, `m0038` e `m0040` acabam com o fundo em branco.
+- **Ordem:** cada termo fica na imagem onde começa, e a `ordem` conta só os termos que começam nessa imagem. Na `m0005`, `m0007`, `m0009`, `m0011` e `m0014` começam quatro termos; na `m0006` começam dois; nas outras imagens com termos começam três. No lote 2 começam quatro termos na `m0017`, `m0018`, `m0020`, `m0021` e `m0023`, e três na `m0019`, `m0022` e `m0024`. No lote 3 começam quatro termos na `m0025`, `m0026`, `m0029` e `m0031`, e três na `m0027`, `m0028`, `m0030` e `m0032`. No lote 4 começam quatro termos na `m0033`, `m0034`, `m0037` e `m0039`, e três na `m0035`, `m0036`, `m0038` e `m0040`. No lote 5 começam quatro termos na `m0041`, `m0043` e `m0044`, e três na `m0042` e `m0045`. A `m0016`, `m0022`, `m0024`, `m0025`, `m0028`, `m0032`, `m0036`, `m0038`, `m0040` e `m0042` acabam com o fundo em branco.
 
 ## Leitura
 
@@ -53,7 +55,8 @@ A mão é nova: a do coadjutor Joaquim Fernandes Monteiro, e não a do vigário 
 - nos n.os 99 e 106 o corpo repete a palavra dias na data, e no n.º 103 a hora corrige-se com «digo»;
 - nos n.os 101 e 118 o corpo não dá a idade; no n.º 118 uma nota escrita na vertical, na margem, declara-a, mas o número não é seguro; no n.º 116 a idade tem letras emendadas;
 - no n.º 98 o apelido Corceiro ou Cordeiro tem uma letra quase apagada, e fica fora do nome e do resumo;
-- nos n.os 4, 14, 18, 21, 23, 30, 32, 33, 35, 38, 40, 42, 44 a 48, 50, 54, 60, 64, 68, 69, 71 a 73, 80, 88, 89, 91, 96, 103, 105, 109, 110, 120, 123 e 125 o corpo não dá o número da casa («nesta freguezia»);
+- nos n.os 126, 133 e 141 o corpo corrige-se com «digo» (a casa, o sexo e a filiação); o n.º 135 pára antes do nome e leva «Sem efeito»;
+- nos n.os 4, 14, 18, 21, 23, 30, 32, 33, 35, 38, 40, 42, 44 a 48, 50, 54, 60, 64, 68, 69, 71 a 73, 80, 88, 89, 91, 96, 103, 105, 109, 110, 120, 123, 125, 126, 127, 131, 132, 134 a 138 e 140 a 143 o corpo não dá o número da casa («nesta freguezia»);
 - a margem dá o apelido que o corpo omite (por exemplo n.os 13, 15, 18, 20, 23, 27, 28, 36 e 39).
 
 Casos do lote 1:
@@ -97,6 +100,15 @@ Casos do lote 4:
 - **n.os 98, 103, 105, 106, 107, 109, 113, 115, 117, 120 e 125:** as idades ou o nome não batem com os batismos do S8. Ficam como divergências, sem fusão. O n.º 101 não tem idade para conferir.
 - **n.os 99, 100, 102, 104, 108, 110, 114, 116, 122, 123 e 124:** não achei no S8 o batismo.
 
+Casos do lote 5:
+
+- **n.º 130 (pendente):** a menina de sete anos, filha de José Nunes e de Isabel Mansa, chama-se Emília no corpo e Amélia na margem. Fica pendente, com a leitura e as dúvidas.
+- **n.º 135 (pendente):** o termo começa a 29/10, às duas da manhã, com uma mulher que recebeu os sacramentos, pára antes do nome e leva «Sem efeito». A data, a hora e a fórmula são as do n.º 138 (Maria Rosa, solteira, de 26 anos, de pais ignorados), que deve ser o mesmo óbito escrito por inteiro.
+- **n.º 142:** o Joaquim Garcia do Nabais, jornaleiro, de 47 anos, é o noivo do C00008 m0025-e-02 (01/11/1866) com Isabel Gonçalves Garrida; o casal perdeu a Maria do Nascimento e a Ana Augusta em setembro e outubro (n.os 34 e 60).
+- **Famílias com mais de um morto:** Lourenço Gomes e Rita Gonçalves perdem o José e o Bernardo (n.os 119 e 128); José Lopes Pereira e Cândida Gonçalves perdem o Manuel e a Maria dos Anjos (n.os 124 e 139); Ana Nunes, solteira, perde a Isabel e o José Augusto (n.os 112 e 141), se for a mesma mãe.
+- **n.os 131, 132 e 140:** as idades ou a mãe não batem com os batismos do S8. Ficam como divergências, sem fusão. Nos n.os 126, 128 e 134 o batismo do S8 bate.
+- **n.os 127, 129, 133, 136, 137, 139, 141 e 143:** não achei no S8 o batismo; a Maria Rosa do n.º 138 não a identifiquei.
+
 ## Verificação
 
 `node verificar_obi.js O00014 O00014-1875.json` (pasta de trabalho `~/dev/leitura-c1-trabalho`) compara o `dados_s8.js` com a versão anterior e confere:
@@ -105,4 +117,4 @@ Casos do lote 4:
 - os pendentes ficam fora da árvore;
 - as outras pessoas não mudam.
 
-Entraram 122 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+Entraram 138 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
