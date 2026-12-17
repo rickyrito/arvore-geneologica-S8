@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0088.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0096.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -21,10 +21,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 9 (m0065–m0072, 17/12/2026):** óbitos de 24/05/1766 a 07/11/1767 (folhas 62 verso a 70). São 36 óbitos, 35 confirmados e 1 pendente (um nome próprio abreviado que não se lê, em 12/10/1766).
 - **Lote 10 (m0073–m0080, 17/12/2026):** óbitos de 25/11/1767 a 16/08/1769 (folhas 70 verso a 78), o visto de uma visita de 14/05/1768 e um batismo riscado de 29/09/1768. São 32 óbitos, todos confirmados.
 - **Lote 11 (m0081–m0088, 17/12/2026):** óbitos de 27/08/1769 a 25/07/1771 (folhas 78 verso a 86) e um batismo riscado de 07/07/1771. São 38 óbitos, todos confirmados; 27 são de crianças.
+- **Lote 12 (m0089–m0096, 17/12/2026):** óbitos de 10/08/1771 a 12/03/1772 (folhas 86 verso a 93); a m0093 é uma segunda fotografia da abertura da m0092, sem termos novos. São 38 óbitos, 36 confirmados e 2 pendentes (um dia de outubro de 1771 que tanto pode ser 4 como 24, e um nome próprio mal legível em 26/12/1771); 31 são de crianças.
 
-**Estado:** 398 entradas, 391 confirmadas e 7 pendentes. Entram no suplemento 391 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 436 entradas, 427 confirmadas e 9 pendentes. Entram no suplemento 427 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0089.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0097.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -41,7 +42,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0088 = 86). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0096 = 94). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -166,3 +167,12 @@ Casos do lote 11:
 - **Domingos Jorge «de Páscoa»:** pai do António de m0082-e-01 (1769, com Maria Afonso) e do José António de m0087-e-01 (1771, com Maria Pires); o «Deposea»? de m0079-e-01, marido da Maria Afonso morta em 1769, é provavelmente o mesmo acrescento. Há ainda Domingos Jorge «de Guimar» com Maria Nunes (m0084-d-01) e Domingos Jorge «Perote»? com Catarina Gonçalves (m0087-e-02). Ficam nas notas, sem ligações.
 - **Casais que se repetem:** Manuel Gonçalves «Balão» e Ana Martins (outro Modesto, 14/12/1770, depois do de 1768); Sebastião Afonso e Maria Gonçalves (Manuel, 1769; Isabel, 1771); Sebastião Martins e Isabel Rodrigues (Quitéria, 1768; José, 1771); João Nabais e Guiomar Afonso (outra Ana, 1769); Manuel João «do Forte»? (a filha Maria João morre em março de 1770, um Manuel João «o Forte»? em novembro). Ficam nas notas, sem ligações.
 - **Batismo riscado:** na m0088 esquerda há um batismo de 07/07/1771 (Quitéria?, filha de Domingos Nunes) riscado «por ser feito por inadvertencia»; fica só na nota de página. Na m0084 esquerda volta a nota «tiradas até aqui as covagens»?.
+
+Casos do lote 12:
+
+- **Crianças em série:** entre agosto de 1771 e março de 1772 quase todos os óbitos são de crianças (31 em 38). Francisco Martins «do Famiel»? e Maria Martins perdem quatro filhos em três semanas (Rita, 11/11; Maria, 17/11; Manuel, 25/11; Francisco, 01/12/1771); a 26/12/1771 morrem três crianças no mesmo dia.
+- **Padre:** o P.e Francisco Nabais morreu a 08/12/1771 (m0094-e-01), sem testamento.
+- **Morreram de repente:** António Martins, viúvo «do Forte»? (m0090-e-03), sem a extrema-unção; Teresa Monteira, solteira, «do Couto» (m0094-e-02), sem sacramento algum. O cura diz que se informou e que os herdeiros não tiveram culpa.
+- **De fora:** o Manuel de m0091-d-01 é filho de Manuel Lopes «Moreira»? e de Teodora Martins, ambos «de Aldea do Bispo», mas foi sepultado no Souto.
+- **Pendentes:** m0091-e-01, Maria, filha de António Gonçalves Ramalho e de Maria Páscoa, com o dia 4 ou 24 de outubro de 1771 (o «vinte» parece riscado); m0095-e-02, filho de José Ribeirinho e de Maria Pires, com o nome próprio mal legível («Chri…vam», Cristóvão?).
+- **Fotografia repetida e covagens:** a m0093 repete a abertura da m0092. Na m0091 esquerda a nota da margem lê-se «Pagadas? até qui as covagens», o que talvez corrija o «tiradas»? lido na m0074 e na m0084.
