@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 44 entradas, 44 confirmadas e nenhuma pendente. Entram no suplemento 44 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 44 (31/12/1888, m0028–m0029). O livro seguinte de óbitos é o 00028 (`PT/ADGRD/PRQ/PSBG33/003/00028`).
+**Leitura concluída.** O último termo é o n.º 44 (31/12/1888, m0028–m0029). O livro seguinte de óbitos é o 00028 (`PT/ADGRD/PRQ/PSBG33/003/00028`), ver [RETOMAR_O00028](RETOMAR_O00028.md).
 
 ## Regras aplicadas
 
