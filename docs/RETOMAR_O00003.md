@@ -16,7 +16,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 49 entradas, 49 confirmadas e nenhuma pendente. Entram no suplemento 49 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O livro não tem mais termos depois do n.º 49 de 1864 (m0029). O livro seguinte de óbitos é o 00004 (`PT/ADGRD/PRQ/PSBG33/003/00004`).
+**Leitura concluída.** O livro não tem mais termos depois do n.º 49 de 1864 (m0029). O livro seguinte de óbitos é o 00004 (`PT/ADGRD/PRQ/PSBG33/003/00004`), ver [RETOMAR_O00004](RETOMAR_O00004.md).
 
 ## Regras aplicadas
 

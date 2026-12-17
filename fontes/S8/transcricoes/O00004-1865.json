@@ -1,0 +1,859 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00004/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00004 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00004_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral: a m0001 é a capa («1865 / Soito / Obitos»), a m0002 e a m0004 estão em branco e a m0003 (folha 1) traz o título «Soito 1865 / Fallecidos» e o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Bôa, 25 de janeiro de 1865). Os termos vão da m0005 à m0025: 37 óbitos (n.os 1 a 37, de 07/01 a 01/12/1865). Na m0025 vem o visto do arcipreste, na m0028 o termo de encerramento («treze meias folhas»), e a m0026, a m0027 (folha 13), a m0029 e a m0030 estão em branco. Os termos são do pároco João António Monteiro, que assina «O Vigario» até ao n.º 14 e «O Parocho» a partir do n.º 15, na fórmula fixa do O00003: na margem o número e o nome do falecido («Inn.te» nas crianças); no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l («lara» = casa, «lorceiro» = Corceiro), o z como r («trere» = treze, «durentos» = duzentos) e o F como T («Toigeira» = Foiqueira). Nomes normalizados como no S8 (Luiza→Luísa, Manoel→Manuel, Lianor→Leonor); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "revisto_em": "2026-12-17",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa: «1865 / Soito / Obitos»."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Folha 1: «Soito 1865 / Fallecidos» e o termo de abertura: «Este Livro hade servir, para nelle se lançarem os assentos dos Fallecidos da Freguezia do Soito deste Arciprestado do Sabugal…», Villa Bôa, 25 de janeiro de 1865, arcipreste Manuel Marques da Cunha Galliano («Arcip.te M.el Marques da C.a Galliano»)."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Verso da folha 1, em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 2 (rubrica «2 Galliano»). N.º 1 (07/01/1865) e N.º 2 (10/01/1865)."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "N.º 3 (14/01/1865) e início do N.º 4 (27/01/1865)."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 3. Fim do N.º 4, N.º 5 (05/02/1865) e N.º 6 (14/02/1865)."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "N.º 7 (24/02/1865) e início do N.º 8 (10/03/1865, pendente)."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 4. Fim do N.º 8, N.º 9 (13/03/1865) e início do N.º 10 (28/03/1865)."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 10 e N.º 11 (22/04/1865)."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 5. N.º 12 (17/05/1865) e N.º 13 (23/05/1865)."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "N.º 14 (21/06/1865), o último assinado «O Vigario», e início do N.º 15 (28/07/1865)."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 6. Fim do N.º 15, assinado «O Parocho», N.º 16 (03/08/1865) e N.º 17 (07/08/1865)."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "N.º 18 (12/08/1865) e início do N.º 19 (23/08/1865)."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 7. Fim do N.º 19, N.º 20 (04/09/1865) e início do N.º 21 (08/09/1865)."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 21, N.º 22 (14/09/1865) e início do N.º 23 (21/09/1865)."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Folha 8. Fim do N.º 23, N.º 24 (25/09/1865) e início do N.º 25 (27/09/1865)."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 25, N.º 26 (28/09/1865) e início do N.º 27 (28/09/1865)."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Folha 9. Fim do N.º 27, N.º 28 (04/10/1865) e início do N.º 29 (08/10/1865)."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 29, N.º 30 (14/10/1865) e início do N.º 31 (23/10/1865)."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Folha 10. Fim do N.º 31 e N.º 32 (outubro de 1865, dia duvidoso, pendente)."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "N.º 33 (27/10/1865) e início do N.º 34 (29/10/1865)."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 11. Fim do N.º 34, N.º 35 (07/11/1865) e início do N.º 36 (15/11/1865)."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 36 e início do N.º 37 (01/12/1865)."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 12. Fim do N.º 37, último do livro, e o visto do arcipreste, que julga os assentos conformes com o Decreto de 2 de abril de 1862, assinado «Arcip.te — M.el Marques da Cunha Galliano», em Villa Bôa; o dia e o mês da data não se leem com segurança. O resto da página está em branco."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Verso da folha 12, em branco."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Folha 13 (rubrica «13 Galliano»), em branco."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "Verso da folha 13: em cima em branco; em baixo o termo de encerramento: «Tem este Livro treze meias folhas de papel, que todas por mim ficão numeradas e rubricadas. E para constar fiz este Termo», Villa Bôa, 25 de janeiro de 1865, arcipreste Manuel Marques da Cunha Galliano; «Termos e Rubricas — 210 r.s»."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Em branco; última imagem do livro."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00004-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Martins",
+        "sexo": "F"
+      },
+      "data_obito": "07/01/1865",
+      "excerto": "Leitura normalizada: óbito 07/01/1865; falecida Luísa Martins; de três anos, filha natural de Maria Martins, solteira, fiadeira, e de pai incógnito.",
+      "nota": "N.º 1 de 1865. O corpo diz «Luiza» e a margem «Luiza Martins»; o nome vem da margem, com o apelido da mãe. Na casa 280. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Gonçalves Garrido",
+        "sexo": "M"
+      },
+      "data_obito": "10/01/1865",
+      "excerto": "Leitura normalizada: óbito 10/01/1865; falecido João Gonçalves Garrido; de quatro meses, filho legítimo de Manuel Gonçalves Garrido, pastor, e de Maria Dias, fiadeira.",
+      "nota": "N.º 2 de 1865. O dia escreve-se «des» (dez). Na casa 330. O N00002 (m0294) batiza a 03/07/1864 um João destes pais, nascido a 17/06/1864, que teria quase sete meses e não os quatro do termo; divergência anotada, sem fusão. O C00001 (m0138, 16/02/1857) casa Manuel Gonçalves Garrido com Maria Dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Isabel Martins",
+        "sexo": "F"
+      },
+      "data_obito": "14/01/1865",
+      "excerto": "Leitura normalizada: óbito 14/01/1865; falecida Maria Isabel Martins; de seis meses, filha legítima de Manuel Martins, lavrador, e de Maria Nunes.",
+      "nota": "N.º 3 de 1865. Na casa 65. A mãe escreve-se «Maria Nunes Toigeira»: nesta letra o F sai como T, e é Foiqueira, como no batismo; o apelido fica na nota. O N00002 (m0297) batiza a 27/07/1864 Maria Isabel, nascida a 20/07/1864, filha de Manuel Martins e de Maria Nunes Foiqueira: a idade bate. O C00001 (m0085, 21/06/1846) casa Manuel Martins da Teresa com Maria Nunes Foiqueira. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "27/01/1865",
+      "excerto": "Leitura normalizada: óbito 27/01/1865; falecido Bernardo Pereira; de três anos, filho legítimo de José Pereira, jornaleiro, e de Luísa Gonçalves Garrida.",
+      "nota": "N.º 4 de 1865. Na casa 77; acaba na m0007. O N00002 (m0205) batiza a 02/02/1863 um Bernardo destes pais, nascido a 26/01/1863, que teria dois anos e não três; divergência anotada, sem fusão. Os mesmos pais batizam outro Bernardo, nascido a 15/04/1866 (N00002 m0393). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Narciso Martinho",
+        "sexo": "M"
+      },
+      "data_obito": "05/02/1865",
+      "excerto": "Leitura normalizada: óbito 05/02/1865; falecido Narciso Martinho; de vinte dias, filho legítimo de Patrício Martinho, carpinteiro, e de Maria de Jesus, tecedeira.",
+      "nota": "N.º 5 de 1865. Na casa 210. O N00002 (m0330) batiza a 25/01/1865 Narciso, nascido a 18/01/1865, filho de Patrício Martinho e de Maria João; a idade bate. O C00001 (m0153, 18/05/1859) casa Patrício Martinho com Maria de Jesus, filha de Manuel João: a mãe é a mesma, com o apelido do pai no batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Martins",
+        "sexo": "M"
+      },
+      "data_obito": "14/02/1865",
+      "excerto": "Leitura normalizada: óbito 14/02/1865; falecido José Martins; de dez meses, filho legítimo de José Martins, lavrador, e de Ana Garcia, fiadeira.",
+      "nota": "N.º 6 de 1865. Na casa 13, a dos n.os 17 e 23. O C00001 (m0112, 13/07/1851) casa José Martins com Ana Garcia. O S8 não tem batismo de um José destes pais; tem os gémeos Bernardo e Manuel, nascidos a 30/04/1864 (N00002 m0284 e m0285), que teriam dez meses: o nome não bate. Fica a divergência, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Dias",
+        "sexo": "F"
+      },
+      "data_obito": "24/02/1865",
+      "excerto": "Leitura normalizada: óbito 24/02/1865; falecida Maria Dias; fiadeira, de 63 anos, viúva de Manuel Corceiro, filha legítima de João Dias, lavrador, e de Ana Gonçalves.",
+      "nota": "N.º 7 de 1865. Na casa 151, a do n.º 18. O marido escreve-se «Manoel lorceiro»: nesta letra o C inicial sai como l («lara» é casa). O C00001 (m0025, 21/09/1828) casa Manuel Martins Corceiro com Maria Dias, filha de João Dias e de Ana Gajona, e o C00002 (m0005, 06/02/1860) casa José Martins Corceiro, filho de Manuel Martins Corceiro e de Maria Dias. O C00001 (m0157, 1859) tem uma Maria Loureira, filha de Manuel Loureiro e de Maria Dias, mulher do Narciso Alves do n.º 21. Recebeu os sacramentos. Sem testamento; deixou filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "pendente",
+      "duvidas": [
+        "O sexo não é seguro: as formas são femininas («individua», «moradora», «filha»), mas «masculino» está escrito por cima e o nome é Manoel.",
+        "O nome e a idade não batem com o único batismo destes pais no S8 (Isabel, nascida a 02/05/1864)."
+      ],
+      "leitura_parcial": "N.º 8 de 1865, 10/03/1865, na casa 202: «uma individua do sexo» (com «masculino» escrito por cima), «por nome Manoel», de seis meses, «moradora», «filha legitima» de José Garcia «Fozeiro», almocreve, e de Maria Martins. Acaba na m0009. O C00002 (m0006, 28/04/1860) casa José Garcia Foigeiro com Maria Martins; o N00002 (m0287) batiza a 15/05/1864 uma Isabel destes pais, nascida a 02/05/1864, que teria dez meses.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00004-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "13/03/1865",
+      "excerto": "Leitura normalizada: óbito 13/03/1865; falecido Manuel Pereira; lavrador, de 65 anos, viúvo, filho legítimo de João Pereira e de Maria Antunes.",
+      "nota": "N.º 9 de 1865. Na casa 156. A mulher escreve-se abreviada, «Ter.a» (Teresa?) Gonçalves; fica fora do resumo. Morreu «quasi de repente», sem sacramentos. Sem testamento; deixou filhos. É irmão da Maria Pereira do n.º 10 (mesmos pais). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Pereira",
+        "sexo": "F"
+      },
+      "data_obito": "28/03/1865",
+      "excerto": "Leitura normalizada: óbito 28/03/1865; falecida Maria Pereira; costureira, de 62 anos, casada com José Lopes, filha legítima de João Pereira e de Maria Antunes.",
+      "nota": "N.º 10 de 1865. Na casa 186; acaba na m0010. «fez» está escrito por cima de outra palavra: fez testamento e não deixou filhos. O C00005 (m0006, 29/01/1863) casa José Lopes Pereira com Maria Pereira, filha de João Pereira e de Maria Antunes. É irmã do Manuel Pereira do n.º 9. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Sagas",
+        "sexo": "M"
+      },
+      "data_obito": "22/04/1865",
+      "excerto": "Leitura normalizada: óbito 22/04/1865; falecido Manuel Sagas; de cinco meses, filho legítimo de Salvador Sagas, jornaleiro, e de Maria José.",
+      "nota": "N.º 11 de 1865. A idade é «sinco mezes». Na casa 79. O C00001 (m0085, 12/05/1846) casa Salvador Gonçalves Sagas com Maria José Soares. O N00002 (m0322) batiza uma Luísa destes pais, nascida a 14/12/1864, e o N00001 (m0070) um Manuel em 13/02/1859, que teria seis anos; nenhum bate com o termo. Divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Leonor Alves",
+        "sexo": "F"
+      },
+      "data_obito": "17/05/1865",
+      "excerto": "Leitura normalizada: óbito 17/05/1865; falecida Leonor Alves; de quatro anos, filha legítima de Narciso Alves, lavrador, e de Maria.",
+      "nota": "N.º 12 de 1865. O corpo diz «Lianor Alves». Na casa 215, a dos n.os 13 e 21. A mãe escreve-se «Maria lorceira» (Corceira, pela regra do C inicial; o C00001 m0157 lê Loureira); o apelido fica na nota. O N00002 (m0063) batiza a 13/01/1861 Leonor, nascida a 01/01/1861, filha de Narciso Alves e de Maria Loureira: a idade bate. O pai morre a 08/09/1865 (n.º 21). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Alves",
+        "sexo": "F"
+      },
+      "data_obito": "23/05/1865",
+      "excerto": "Leitura normalizada: óbito 23/05/1865; falecida Isabel Alves; de dois anos, filha legítima de Narciso Alves e de Maria.",
+      "nota": "N.º 13 de 1865. Na casa 215, seis dias depois da irmã Leonor (n.º 12). A mãe é a mesma «Maria lorceira». O N00002 (m0218) batiza a 10/06/1863 Isabel Maria, nascida a 04/06/1863, filha de Narciso Alves e de Maria Loureira: a idade bate. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana da Fonseca",
+        "sexo": "F"
+      },
+      "data_obito": "21/06/1865",
+      "excerto": "Leitura normalizada: óbito 21/06/1865; falecida Ana da Fonseca; fiadeira, de 58 anos, viúva de Gabriel Vaz, filha legítima de Paulo da Fonseca e de Maria Nunes.",
+      "nota": "N.º 14 de 1865. Na casa 45. O pai é dito «Ferreiro» (ofício ou apelido), que fica na nota. Recebeu os sacramentos. Sem testamento; deixou filhos. É o último termo assinado «O Vigario». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "28/07/1865",
+      "excerto": "Leitura normalizada: óbito 28/07/1865; falecido Manuel Garcia; mendigo, de 56 anos, viúvo de Margarida Antunes, filho legítimo de Francisco Garcia e de Maria Mansa.",
+      "nota": "N.º 15 de 1865. Na casa 140; acaba na m0013. Só recebeu a extrema-unção. Sem testamento; deixou filhos. A partir deste termo o pároco assina «O Parocho». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Nunes",
+        "sexo": "F"
+      },
+      "data_obito": "03/08/1865",
+      "excerto": "Leitura normalizada: óbito 03/08/1865; falecida Maria Nunes; de dois anos, filha legítima de João Nunes e de Maria Martins.",
+      "nota": "N.º 16 de 1865. Margem «Maria Nunes Inn.te». Na casa 134. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0013-e-02",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Martins",
+        "sexo": "M"
+      },
+      "data_obito": "07/08/1865",
+      "excerto": "Leitura normalizada: óbito 07/08/1865; falecido Bernardo Martins; de oito meses, filho legítimo de José Martins e de Ana Garcia.",
+      "nota": "N.º 17 de 1865. Na casa 13, a do n.º 6 e do n.º 23. O N00002 (m0284) tem um Bernardo destes pais, nascido a 30/04/1864, que teria quinze meses e não oito; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Corceiro",
+        "sexo": "M"
+      },
+      "data_obito": "12/08/1865",
+      "excerto": "Leitura normalizada: óbito 12/08/1865; falecido José Corceiro; de um mês, filho legítimo de José Corceiro e de Maria Gonçalves.",
+      "nota": "N.º 18 de 1865. O apelido escreve-se «lorceiro» (Corceiro, pela regra do C inicial), no nome e no pai. Na casa 151, a da Maria Dias do n.º 7. O C00002 (m0005, 06/02/1860) casa José Martins Corceiro, filho de Manuel Martins Corceiro e de Maria Dias, com Maria José Gonçalves, filha de Leonardo Gonçalves Lucas. O N00002 (m0276) batiza um José destes pais, nascido a 19/03/1864, que teria dezassete meses; divergência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0014-e-02",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Vaz Fortuno",
+        "sexo": "M"
+      },
+      "data_obito": "23/08/1865",
+      "excerto": "Leitura normalizada: óbito 23/08/1865; falecido José Vaz Fortuno; jornaleiro, de 50 anos, viúvo de Maria Robalo, filho legítimo de Sebastião Vaz e de Luísa Fortuna.",
+      "nota": "N.º 19 de 1865. Na casa 29; acaba na m0015. Só recebeu a extrema-unção. O C00007 (m0023, 21/08/1865), dois dias antes, casa Manuel Vaz Fortuno, filho de José Vaz Fortuno e de Maria Robala. O O2 (m0191-d-01) tem o óbito de Sebastião Vaz, casado com Luísa Fortuna, a 18/02/1824. Coincidências anotadas, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "20",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Pires",
+        "sexo": "M"
+      },
+      "data_obito": "04/09/1865",
+      "excerto": "Leitura normalizada: óbito 04/09/1865; falecido Manuel Pires; jornaleiro, de 68 anos, casado com Maria Nunes; pais ignorados.",
+      "nota": "N.º 20 de 1865. Na casa 157. Recebeu os sacramentos. Sem testamento; deixou filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0015-e-02",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "21",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Narciso Alves",
+        "sexo": "M"
+      },
+      "data_obito": "08/09/1865",
+      "excerto": "Leitura normalizada: óbito 08/09/1865; falecido Narciso Alves; lavrador, de 38 anos, casado com Maria, filho legítimo de José Alves e de Luísa Jorge.",
+      "nota": "N.º 21 de 1865. Na casa 215; acaba na m0016. A mulher escreve-se «Maria lorceira» (ver o n.º 12). Recebeu os sacramentos. Sem testamento; deixou filhos. É o pai da Leonor e da Isabel (n.os 12 e 13). O C00001 casa Narciso Alves, filho de José Alves e de Luísa Jorge, com Ana Soares (m0124, 23/11/1854) e com Maria Loureira (m0157, 01/12/1859). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "22",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Manso",
+        "sexo": "M"
+      },
+      "data_obito": "14/09/1865",
+      "excerto": "Leitura normalizada: óbito 14/09/1865; falecido Domingos Manso; almocreve, de 46 anos, casado com Isabel Nunes, filho legítimo de Manuel Manso, almocreve, e de Luísa Dias.",
+      "nota": "N.º 22 de 1865. Na casa 129. Só recebeu a extrema-unção. O O2 (m0184-d-01, pendente) tem em 1817 um inocente Joaquim, filho de Manuel Manso (leitura incerta) e de Luísa Dias: coincidência anotada, sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "23",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "21/09/1865",
+      "excerto": "Leitura normalizada: óbito 21/09/1865; falecida Maria Gonçalves; de dois anos, filha legítima de José Gonçalves Antão, lavrador, e de Ana Nunes.",
+      "nota": "N.º 23 de 1865. Margem «Maria G.lz Inn.te». Na casa 13, a dos n.os 6 e 17; acaba na m0017. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "24",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel António Quintanejo",
+        "sexo": "M"
+      },
+      "data_obito": "25/09/1865",
+      "excerto": "Leitura normalizada: óbito 25/09/1865; falecido Manuel António Quintanejo; de dois meses, filho legítimo de José Martins Quintanejo, pastor, e de Maria Nunes.",
+      "nota": "N.º 24 de 1865. O nome vem da margem, com o apelido do pai. Na casa 264. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0017-e-02",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "25",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Lourenço",
+        "sexo": "M"
+      },
+      "data_obito": "27/09/1865",
+      "excerto": "Leitura normalizada: óbito 27/09/1865; falecido João Lourenço; de quatro anos, filho legítimo de José Lourenço de Inês, jornaleiro, e de Maria Clara.",
+      "nota": "N.º 25 de 1865. Na casa 52; acaba na m0018. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "26",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia",
+        "sexo": "F"
+      },
+      "data_obito": "28/09/1865",
+      "excerto": "Leitura normalizada: óbito 28/09/1865; falecida Maria Antónia; de quinze meses, filha legítima de Manuel Nabais, lavrador, e de Bárbara Gonçalves.",
+      "nota": "N.º 26 de 1865. Na casa 10. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0018-e-02",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves Lucas",
+        "sexo": "F"
+      },
+      "data_obito": "28/09/1865",
+      "excerto": "Leitura normalizada: óbito 28/09/1865; falecida Maria Gonçalves Lucas; de 70 anos, casada com José, filha legítima de João Gonçalves, lavrador, e de Bárbara Carrilha.",
+      "nota": "N.º 27 de 1865. Na casa 64; acaba na m0019. O apelido do marido lê-se mal («la-Nathro»?) e fica fora do resumo. Recebeu os sacramentos. Sem testamento; deixou filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Robalo",
+        "sexo": "M"
+      },
+      "data_obito": "04/10/1865",
+      "excerto": "Leitura normalizada: óbito 04/10/1865; falecido José Robalo; de dois anos, filho legítimo de Bonifácio Robalo, lavrador, e de Maria Carvalha.",
+      "nota": "N.º 28 de 1865. Na casa 166. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0019-e-02",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria João",
+        "sexo": "F"
+      },
+      "data_obito": "08/10/1865",
+      "excerto": "Leitura normalizada: óbito 08/10/1865; falecida Maria João; de 32 anos, casada com Bernardo Carrilho, filha legítima de Domingos João, lavrador, e de Luísa Nunes.",
+      "nota": "N.º 29 de 1865. Na casa 225; acaba na m0020. Só recebeu a extrema-unção. «não» está escrito por cima em «não fez testamento»; deixou filhos. É a mãe do Domingos Carrilho do n.º 35, na mesma casa. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "14/10/1865",
+      "excerto": "Leitura normalizada: óbito 14/10/1865; falecida Maria Garcia; de dois meses, filha legítima de Domingos Garcia, lavrador, e de Maria Martins.",
+      "nota": "N.º 30 de 1865. Na casa 217. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0020-e-02",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Fernandes Farinha",
+        "sexo": "M"
+      },
+      "data_obito": "23/10/1865",
+      "excerto": "Leitura normalizada: óbito 23/10/1865; falecido José Fernandes Farinha; de um mês, filho legítimo de Manuel Fernandes Farinha, jornaleiro, e de Isabel Pires.",
+      "nota": "N.º 31 de 1865. Na casa 6; acaba na m0021. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0021-e-01",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "pendente",
+      "duvidas": [
+        "O dia não é seguro: a palavra depois de «vinte» pode ser «dous» (22, antes do n.º 31) ou «seis» (26)."
+      ],
+      "leitura_parcial": "N.º 32 de 1865, outubro de 1865 («Aos vinte d…s dias do mes de outubro»), às três da tarde, na casa 263: Luísa Lourença, solteira, de 20 anos, filha de pai incógnito e de Maria Lourença; recebeu os sacramentos. Fica entre o n.º 31 (23/10) e o n.º 33 (27/10).",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00004-m0022-e-01",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Nunes Alfaiate",
+        "sexo": "M"
+      },
+      "data_obito": "27/10/1865",
+      "excerto": "Leitura normalizada: óbito 27/10/1865; falecido José Nunes Alfaiate; mendigo, de 68 anos, casado com Teresa Fernandes Sancha, filho legítimo de Manuel Nunes e de Maria Martins.",
+      "nota": "N.º 33 de 1865. Margem «José Nunes Alffaiata»; Alfaiate é apelido de família no S8. Às quatro da tarde, na casa 162. Recebeu os sacramentos. Sem testamento; deixou filhos. O C00001 (m0016, 20/10/1824) casa José Nunes, filho de José Nunes Alfaiate e de Luísa Fernandes, com Teresa Fernandes, filha de Manuel Fernandes Sancho: a mulher bate, os pais não; fica anotado, sem corrigir o termo. É o pai do António Nunes Alfaiate do O00003 (n.º 44 de 1864, m0026-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0022-e-02",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Antunes",
+        "sexo": "M"
+      },
+      "data_obito": "29/10/1865",
+      "excerto": "Leitura normalizada: óbito 29/10/1865; falecido Bernardo Antunes; de dois anos, filho legítimo de Bernardo Antunes, moleiro, e de Maria Luísa.",
+      "nota": "N.º 34 de 1865. Na casa 91; acaba na m0023. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0023-e-01",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "35",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "07/11/1865",
+      "excerto": "Leitura normalizada: óbito 07/11/1865; falecido Domingos Carrilho; de sete meses, filho legítimo de Bernardo Carrilho, jornaleiro, e de Maria João.",
+      "nota": "N.º 35 de 1865. Na casa 225. A mãe morreu a 08/10/1865 (n.º 29), na mesma casa. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0023-e-02",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "36",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "15/11/1865",
+      "excerto": "Leitura normalizada: óbito 15/11/1865; falecido Bernardo Pereira; tecelão, de 78 anos, viúvo de Isabel Luís; pais ignorados.",
+      "nota": "N.º 36 de 1865. Na casa 270; acaba na m0024. Recebeu os sacramentos. Fez testamento; deixou filhos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00004-m0024-e-01",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "37",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Antunes",
+        "sexo": "F"
+      },
+      "data_obito": "01/12/1865",
+      "excerto": "Leitura normalizada: óbito 01/12/1865; falecida Luísa Antunes; fiadeira, de 52 anos, viúva de Joaquim Pereira, filha legítima de Pedro Antunes, moleiro, e de Quitéria Gomes.",
+      "nota": "N.º 37 de 1865, o último do livro. Na casa 95; acaba na m0025. Recebeu os sacramentos. Sem testamento; deixou filhos. O C00001 (m0046, 21/02/1838) casa Joaquim Pereira, filho de Domingos Pereira e de Maria Nunes, com Luísa Antunes, filha de Pedro Antunes e de Quitéria Gomes; o marido morreu a 29/11/1864 (O00003, n.º 41, m0024-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-17",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 35, pendentes 2."
+    }
+  ]
+}
