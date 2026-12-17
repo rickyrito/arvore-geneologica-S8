@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0048.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0056.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -16,10 +16,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 24/01/1788 a 20/08/1790; visita de 02/06/1788 e, a partir de 26/07/1790, novo cura, José Bernardo de Aguiar e Silva. São 62 óbitos, 55 confirmados e 7 pendentes (duas datas que não se leem em m0026, dois meninos a quem o cura não escreveu o nome e três crianças batizadas em casa sem se saber o sexo, por isso sem nome); 34 dos confirmados são de crianças.
 - **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 23/08/1790 a 16/12/1791, todos do cura José Bernardo de Aguiar e Silva; visita de 27/05/1791. São 35 óbitos, 33 confirmados e 2 pendentes (um termo de 1790 sem mês e uma criança batizada pela parteira, sem nome); 19 dos confirmados são de crianças.
 - **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 25/12/1791 a 21/01/1793, do cura José Bernardo de Aguiar e Silva. São 33 óbitos, 29 confirmados e 4 pendentes (um dia 8 com o mês emendado, uma criança batizada pela parteira, sem nome, um solteiro morto em Penamacor sem a data da morte e um termo em que o dia do corpo e o da margem não coincidem); 14 dos confirmados são de crianças.
+- **Lote 7 (m0049–m0056, 17/12/2026):** a m0049 está em branco; óbitos de 28/01/1793 a 29/04/1794 e novo cura, António Lopes, a partir de 04/07/1793. São 37 óbitos, 26 confirmados e 11 pendentes (dez crianças sem nome e uma criança de nome «Luira»); 7 dos confirmados são de crianças.
 
-**Estado:** 271 entradas, 254 confirmadas e 17 pendentes. Entram no suplemento 254 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 308 entradas, 280 confirmadas e 28 pendentes. Entram no suplemento 280 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0049.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0057.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -60,6 +61,12 @@ A visita de 02/06/1788 (m0026 direita) chama a atenção do cura para os termos 
 - dá a idade das crianças («menor de sete anos»);
 - nesta letra alguns nomes próprios de mães leem-se mal («Luira», «Leirra») e ficam fora do resumo;
 - assina «Ag.ar e S.a», que é Aguiar e Silva (nome por extenso em m0034 esquerda).
+
+A m0049 está em branco («Branca»). A partir de 04/07/1793 (m0051 direita) escreve o cura António Lopes (o último apelido da assinatura parece «Raposo»?, por confirmar):
+
+- dá o dia em que o defunto «se enterrou» ou «se sepultou», e não o da morte; a data guardada é a da sepultura;
+- não fala dos sacramentos;
+- escreve muitas vezes «huma criança» sem nome, e esses termos ficam pendentes.
 
 Casos do lote 1:
 
@@ -112,3 +119,12 @@ Casos do lote 6:
 - **Duas irmãs no mesmo dia:** a Maria e a Ana, filhas de António José Pires e de Ana Fernandes, morrem a 24/10/1792; no segundo termo o cura começa a escrever «Maria» e emenda «digo Anna».
 - **Mães «Luira» e acrescentos:** a mãe da Maria de m0046-d-02 e a do Manuel de m0047-d-02 saem «Luira», e a mulher de José Gomes (m0048-d-02) lê-se mal; esses nomes ficam fora do resumo. O acrescento «da Luzia» de João Martins, que em 1791 se lia mal, lê-se claro em m0047-d-02.
 - **Famílias que se repetem:** Joaquina Nunes, mulher de António Pereira de Carvalho, perde o João em julho de 1792 e morre em janeiro de 1793; o apelido Manso/Mansa aparece em cinco termos de 1792-1793; há duas Marias Jorge mães de crianças e duas Joaquinas Nunes casadas com homens diferentes. Tudo fica como coincidência anotada, sem fusão.
+
+Casos do lote 7:
+
+- **Páginas em branco:** a m0049 tem as duas páginas em branco, marcadas «Branca»; os termos continuam na m0050, sem falta de datas (21/01/1793 antes, 28/01/1793 depois).
+- **Novo cura em 1793:** o cura José Bernardo de Aguiar e Silva escreve até 17/06/1793; a partir de 04/07/1793 (m0051 direita) assina «O Cura Antonio Lopes» com um último apelido que parece «Raposo»? e que fica por confirmar. Este cura não fala dos sacramentos e dá o dia em que o defunto «se enterrou» ou «se sepultou»: a data guardada é a da sepultura.
+- **Crianças sem nome:** o novo cura escreve muitas vezes «huma criança» ou «hum menino varão», filho ou filha de tal, sem nome; esses dez termos ficam pendentes. Uma criança de 15/04/1793 chama-se «Luira», como a mãe, e também fica pendente.
+- **Mortes fora do comum:** Manuel, solteiro (08/05/1793), foi achado morto na cama pela madrasta, depois de se ter confessado e comungado na véspera; Maria Garcia (17/06/1793) estava sentada à porta, foi deitar-se e já não falava quando o marido acudiu. Manuel Martins, natural da vila de Alfaiates, e Bartolomeu Lourenço, viúvo que «andava pedindo pelas portas a sua esmola», são enterrados na igreja da Misericórdia.
+- **Filha natural:** a Maria de 10/08/1793, «de oito para nove annos», é filha de Perpétua, solteira, e de João Garcia de Carvalho, cuja mulher, Maria Afonso, morrera a 04/07/1793.
+- **Famílias que se repetem:** Jacinto Nunes e Rita Martins perdem o Manuel em janeiro de 1793, depois da criança sem nome de 1792; Agostinho Manso e Maria Garcia perdem a Ana e uma criança sem nome; há quatro Isabéis Gonçalves mães ou mulheres de homens diferentes. Tudo fica como coincidência anotada, sem fusão.
