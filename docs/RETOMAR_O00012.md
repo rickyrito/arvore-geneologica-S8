@@ -16,7 +16,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 79 entradas, 76 confirmadas e 3 pendentes. Entram no suplemento 76 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 79 (23/12/1873, m0034). O livro seguinte de óbitos é o 00013 (`PT/ADGRD/PRQ/PSBG33/003/00013`).
+**Leitura concluída.** O último termo é o n.º 79 (23/12/1873, m0034). O livro seguinte de óbitos é o 00013 (`PT/ADGRD/PRQ/PSBG33/003/00013`), ver [RETOMAR_O00013](RETOMAR_O00013.md).
 
 ## Regras aplicadas
 
