@@ -1,0 +1,52 @@
+# Óbitos O2 — leitura em curso
+
+Atualizado em 17/12/2026. Comunicar em português.
+
+- **Livro:** registo de óbitos do Souto de 1783 a 1824, referência `PT/TT/PRQ/PSBG34/003/O2`, microfilme da Torre do Tombo com 192 imagens de página dupla (catálogo: 1783 a 1824). Continua o [O1](RETOMAR_O1.md).
+- **Transcrição:** `fontes/S8/transcricoes/O2-1783-1824.json`, com IDs `S8-O2-mNNNN-e-NN` (página esquerda) e `S8-O2-mNNNN-d-NN` (página direita).
+- **Imagens:** no repositório irmão `arvore-geneologica-S8`, em `fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O2/` (ficheiros `PT-ADLSB-PRQ-PSBG34-003-O2_mNNNN.jpg`).
+
+## Estado e retoma
+
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0008.
+
+- **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 33 confirmados e 2 pendentes (um nome próprio mal legível, «Nilulao»?, em 15/01/1784, e um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças.
+
+**Estado:** 35 entradas, 33 confirmadas e 2 pendentes. Entram no suplemento 33 pessoas, sem núcleos. Não repetir os confirmados.
+
+**Retomar na m0009.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+
+## Regras aplicadas
+
+As regras são as do [O1](RETOMAR_O1.md), que seguem as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do [O00002](RETOMAR_O00002.md). Para a página dupla, as do [C2](RETOMAR_C2.md).
+
+- **Confirmação:** um termo só se confirma com nome, sexo e data do óbito legíveis no corpo.
+- **Pessoa criada:** cada óbito confirmado cria só a pessoa falecida (nome, sexo e data do óbito), sem núcleo.
+- **Excerto e nota:** pais, cônjuge, estado, testamento e sepultura ficam no excerto normalizado e na nota. Os parentes citados não criam ligações.
+- **Crianças:** os «ynocentes» com nome próprio e pais confirmam-se só com o nome próprio. Sem nome próprio, o termo fica pendente com «Criança sem nome próprio no assento.», como no B1.
+- **Apelidos e alcunhas:** os apelidos incertos, as alcunhas e os ofícios ficam fora do nome e vão para a nota, com a grafia lida.
+- **Dúvidas:** nome, sexo ou data duvidosos deixam o termo pendente, com as dúvidas concretas. Quando não se distingue «coatro» (quatro) de «outo» (oito), o dia fica duvidoso.
+- **Lado e ordem:** cada termo fica no lado (esquerda ou direita) onde começa, e a `ordem` conta só os termos que começam nesse lado.
+
+## O livro
+
+- **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «20»). Na `m0002` a página esquerda está escura; na direita, a folha de rosto tem as notas posteriores «Souto / Obi. 1783-1824» e «Sabugal O-2», a rubrica «Rib.o» e o termo de abertura: «Este livro que ha de servir p.a se lançarem os assentos dos obitos na igr.a e freg.a do Souto, vai numerado e rubricado com meu sobrenome de Ribr.o, de que uso…». A data lê-se só em parte e a assinatura parece «Manoel Luis Ribr.o».
+- **Estado:** as imagens trazem o aviso «páginas manchadas». Há manchas sobre algumas linhas e a tinta do verso vê-se através da folha.
+- **Datas:** o primeiro termo é de 03/08/1783 (m0003 esquerda), três semanas depois do último termo do O1.
+
+## Leitura
+
+A mão é a do cura Hipólito Tavares, que assina «O Cura Hippolyto Tavares», a mesma do O1:
+
+- a margem traz o nome e «ynocente» (criança) ou «Sem testam.to» / «Com testam.to»;
+- o corpo diz «Aos … dias do mes de … de mil setecentos … faleceo …», o estado ou a filiação, os sacramentos, o testamento e «foi sepultado na igr.a matris desta freg.a do Souto de q fis este termo dia mes era ut supra»;
+- «Mi.» é Martins, «G.l» Gonçalves, «Pr.a» Pereira e «Fr.z» Fernandes;
+- o z sai como l («dole» é doze, «quinle» é quinze) e quatro escreve-se «coatro», com o «tr» ligado.
+
+Casos do lote 1:
+
+- **Continuação do O1:** o primeiro termo, António Gonçalves, viúvo, é de 03/08/1783, três semanas depois do último do O1 (14/07/1783), e a mão é a mesma, a do cura Hipólito Tavares. O testamento dele tem a nota «não teve validade».
+- **Morte súbita:** João Nunes, sapateiro (m0003-e-03, 20/08/1783), recebeu só a extrema-unção «por falecer de repente privado de todos os sentidos».
+- **Famílias que se repetem:** Manuel Nunes «do Alferes»? e Rita Martins perdem a Ana e o Francisco em 1783; um João Luís Nabais morre três semanas depois da Maria, filha de João Luís Nabais e de Guiomar Martins; os acrescentos «de Flora»? (ou «de Fora»), «do Poleiro»/«da Poleira», «do Sagrado»? e «Ambrósio» repetem-se em várias famílias, e há dois Carrilho solteiros em 1784. Ficam nas notas, sem ligações.
+- **Margem emendada:** em m0007-d-03 (01/08/1784) a margem começa por outra filiação, «Mel f.o de Ant.o Fr. … o moço e de Vitoria Lu-/is»?, e emenda com «digo Mel Ignocente»; o resumo segue o corpo, que dá os pais Manuel Gonçalves «Lucas»? e Isabel Gonçalves.
+- **Filho natural:** o Manuel de m0007-e-01 (02/04/1784) é filho de José Lopes, solteiro, e de Maria Dias, solteira.

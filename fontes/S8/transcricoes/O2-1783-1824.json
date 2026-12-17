@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-TT-PRQ-PSBG34-003-O2/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/TT/PRQ/PSBG34/003/O2 (microfilme da Torre do Tombo, ficheiros PT-ADLSB-PRQ-PSBG34-003-O2_mNNNN), duas páginas por imagem, termo a termo, com recortes ampliados de cada página; sem OCR. As imagens trazem o aviso «páginas manchadas». Leitura por ordem desde a capa (m0001, etiqueta «20») e a folha de rosto (m0002 direita, «Souto / Obi. 1783-1824», «Sabugal O-2»), com o termo de abertura, rubricado «Ribr.o». Os termos começam na m0003 esquerda, a 03/08/1783, três semanas depois do último termo do O1 (14/07/1783). Lidas até agora as imagens m0001 a m0008 (03/08/1783 a 07/09/1784). Os termos são do cura Hipólito Tavares, o mesmo do O1, em fórmula fixa: na margem o nome e «ynocente» (criança) ou «Sem/Com testamento»; no corpo o dia, o nome, o estado ou a filiação, os sacramentos, o testamento e a sepultura na igreja matriz do Souto. Nesta letra «Mi.» é Martins, «G.l» Gonçalves, «Pr.a» Pereira, «Fr.z» Fernandes, o z sai como l («dole» = doze, «quinle» = quinze) e quatro escreve-se «coatro». Cada termo fica no lado onde começa e a ordem conta só os termos que começam nesse lado. Nomes normalizados como no S8 (Anna→Ana, Izabel→Isabel, Joze→José, Manoel→Manuel); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais e cônjuge ficam no excerto e na nota. As crianças («ynocentes») com nome próprio e pais confirmam-se com o nome próprio só. Alcunhas, ofícios e apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
+  "revisto_em": "2026-12-17",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa exterior do livro, ilegível, com a etiqueta «20». Sem termos."
+    },
+    {
+      "imagem": "m0001",
+      "lado": "direita",
+      "nota": "Capa exterior (mesma fotografia). Sem termos."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Página escura (interior da capa), sem texto legível. Sem termos."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "direita",
+      "nota": "Folha de rosto, com as notas posteriores «Souto / Obi. 1783-1824» e «Sabugal O-2», a etiqueta «PÁGINAS MANCHADAS» e a rubrica «Rib.o» no canto superior direito. Termo de abertura: «Este livro que ha de servir p.a se lançarem os assentos dos obitos na igr.a e freg.a do Souto, vai numerado e rubricado com meu sobrenome de Ribr.o, de que uso. Em fé do q.e fis este, q assignei…»; a data lê-se só em parte e a assinatura parece «Manoel Luis Ribr.o». Sem termos de óbito."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Primeira página de termos: três termos de 03/08/1783 a 20/08/1783, do cura Hipólito Tavares, o mesmo do O1. O terceiro acaba na página da direita."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "direita",
+      "nota": "No alto, o fim do termo do João Nunes (m0003-e-03); depois três termos de 29/08/1783 a 22/09/1783. O último acaba na m0004."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "No alto, o fim do termo da Maria (m0003-d-03); três termos de 01/10/1783 a 12/10/1783. O último acaba na página da direita."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "direita",
+      "nota": "No alto, o fim do termo da Isabel Pires (m0004-e-03); três termos de 12/10/1783 a 17/11/1783. O último acaba na m0005."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "No alto, o fim do termo da Maria (m0004-d-03); três termos de 25/11/1783 a 19/12/1783."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "direita",
+      "nota": "Três termos de 21/12/1783 a 14/01/1784."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Três termos de 15/01/1784 a 24/01/1784; o primeiro tem o nome próprio mal legível e fica pendente."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "direita",
+      "nota": "Três termos de 17/02/1784 a 18/03/1784."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Três termos de 02/04/1784 a 24/05/1784."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "direita",
+      "nota": "Três termos de 06/06/1784 a 01/08/1784; o primeiro, com os pais mal legíveis, fica pendente."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Três termos de 10/08/1784 a 27/08/1784. O último acaba na página da direita."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "direita",
+      "nota": "No alto, o fim do termo da Maria (m0008-e-03); dois termos de 31/08/1784 e 07/09/1784. O resto da página fica em branco."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O2-m0003-e-01",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Gonçalves",
+        "sexo": "M"
+      },
+      "data_obito": "03/08/1783",
+      "excerto": "Leitura normalizada: óbito 03/08/1783; falecido António Gonçalves; viúvo; fez testamento, que não teve validade.",
+      "nota": "Primeiro termo do livro. No corpo «Ant.o G.l de Le-/na v.o»; o acrescento «de Lena»? fica fora do nome. Fez testamento, mas na entrelinha e na margem está «não teve validade». Recebeu os sacramentos e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0003-e-02",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "14/08/1783",
+      "excerto": "Leitura normalizada: óbito 14/08/1783; falecida Maria; inocente, filha legítima de António Fernandes, o moço, e de Vitória Lopes.",
+      "nota": "Margem «M.a ynocente». Dia «catorze» («catorle»). O pai é «Ant.o Fernandes de Flora? o moço»; o acrescento fica fora do resumo. O acrescento «de Flora»? (ou «de Fora», «du foro») aparece em António Fernandes, o moço (m0003-e-02, 1783), em José Lopes (m0007-e-01, 1784) e em Manuel Lopes (m0008-e-02, 1784): coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0003-e-03",
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Nunes",
+        "sexo": "M"
+      },
+      "data_obito": "20/08/1783",
+      "excerto": "Leitura normalizada: óbito 20/08/1783; falecido João Nunes; sapateiro, sem testamento; só recebeu a extrema-unção, por morrer de repente.",
+      "nota": "No termo «João Nunes çapateiro». O corpo diz que recebeu só a extrema-unção «por falecer de repente privado de todos os sentidos»; segue-se uma frase sobre o testamento que se lê mal («consta porq não …dener os erdeiros»?). No O1, o Francisco de m0147-e-02 (1781) era filho de um João Nunes çapateiro: coincidência anotada, sem fusão. Acaba na página da direita; sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0003-d-01",
+      "imagem": "m0003",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "29/08/1783",
+      "excerto": "Leitura normalizada: óbito 29/08/1783; falecida Ana; inocente, filha legítima de Manuel Nunes e de Rita Martins.",
+      "nota": "O pai é «Mel Nunes da Alferes»? («do Alferes»); o acrescento fica fora do resumo. A Ana de m0003-d-01 (29/08/1783) e o Francisco de m0004-e-01 (01/10/1783) são ambos filhos de Manuel Nunes «do Alferes»? e de Rita Martins: coincidência anotada, sem fusão. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0003-d-02",
+      "imagem": "m0003",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "05/09/1783",
+      "excerto": "Leitura normalizada: óbito 05/09/1783; falecido Manuel; inocente, filho legítimo de Manuel Gonçalves e de Isabel de Oliveira.",
+      "nota": "O pai é «Mel G.l Ambrosio»; a mãe «Isabel dioliveira». O acrescento «Ambrósio»/«Ambrósia» aparece no pai do Manuel de m0003-d-02 (1783) e na Maria Ambrósia de m0007-e-03 (1784); no O1 já aparecia em várias famílias: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0003-d-03",
+      "imagem": "m0003",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "22/09/1783",
+      "excerto": "Leitura normalizada: óbito 22/09/1783; falecida Maria; solteira, filha legítima de João Luís Nabais e de Guiomar Martins, sem testamento.",
+      "nota": "O corpo dá só o nome próprio; a mãe é «Guimar Mi.». A Maria solteira de m0003-d-03 (22/09/1783) é filha de João Luís Nabais e de «Guimar Mi.» (Guiomar Martins), e um João Luís Nabais morre em m0004-d-01 (12/10/1783): coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Acaba na m0004. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-e-01",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco",
+        "sexo": "M"
+      },
+      "data_obito": "01/10/1783",
+      "excerto": "Leitura normalizada: óbito 01/10/1783; falecido Francisco; inocente, filho legítimo de Manuel Nunes e de Rita Martins.",
+      "nota": "Dia «O primeiro dia» de outubro. O pai é «Mel Nunes do Alferes»; o acrescento fica fora do resumo. A Ana de m0003-d-01 (29/08/1783) e o Francisco de m0004-e-01 (01/10/1783) são ambos filhos de Manuel Nunes «do Alferes»? e de Rita Martins: coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-e-02",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "08/10/1783",
+      "excerto": "Leitura normalizada: óbito 08/10/1783; falecida Maria Garcia; casada com Manuel Gomes, sem testamento.",
+      "nota": "No corpo «gor-/cia». Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-e-03",
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Pires",
+        "sexo": "F"
+      },
+      "data_obito": "12/10/1783",
+      "excerto": "Leitura normalizada: óbito 12/10/1783; falecida Isabel Pires; casada com Domingos Dias, sem testamento.",
+      "nota": "No corpo «Isabel L.ço Pires»; o «L.ço» (Lourenço?) fica fora do nome. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Acaba na página da direita. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-d-01",
+      "imagem": "m0004",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Luís Nabais",
+        "sexo": "M"
+      },
+      "data_obito": "12/10/1783",
+      "excerto": "Leitura normalizada: óbito 12/10/1783; falecido João Luís Nabais; sem testamento.",
+      "nota": "«No mesmo dia» que a Isabel Pires (m0004-e-03). O termo não diz o estado. A Maria solteira de m0003-d-03 (22/09/1783) é filha de João Luís Nabais e de «Guimar Mi.» (Guiomar Martins), e um João Luís Nabais morre em m0004-d-01 (12/10/1783): coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-d-02",
+      "imagem": "m0004",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "12/11/1783",
+      "excerto": "Leitura normalizada: óbito 12/11/1783; falecida Isabel; inocente, filha legítima de Manuel Gonçalves e de Ana Martins.",
+      "nota": "Dia «doze» («dole»). O pai é «Mel G.l da Correia»?; o acrescento fica fora do resumo. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0004-d-03",
+      "imagem": "m0004",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "17/11/1783",
+      "excerto": "Leitura normalizada: óbito 17/11/1783; falecida Maria; inocente, filha legítima de Manuel Gonçalves e de Isabel Martins.",
+      "nota": "Dia «dezasete». O pai é «Mel G.l de Antão»?; o acrescento fica fora do resumo. Sepultada na igreja matriz; acaba no alto da m0005. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-e-01",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Martins",
+        "sexo": "M"
+      },
+      "data_obito": "25/11/1783",
+      "excerto": "Leitura normalizada: óbito 25/11/1783; falecido Francisco Martins; com testamento.",
+      "nota": "No corpo «Fr.co Mi-/da logrado»? («do Sagrado»?); o acrescento fica fora do nome. O acrescento «do Sagrado»? (escrito «logrado», «Sagra-/do») aparece em Francisco Martins (m0005-e-01, 1783) e no Manuel Nunes pai do Luís de m0005-d-01 (1783): coincidência anotada, sem fusão. Recebeu os sacramentos, fez testamento e foi sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-e-02",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Esteves",
+        "sexo": "F"
+      },
+      "data_obito": "12/12/1783",
+      "excerto": "Leitura normalizada: óbito 12/12/1783; falecida Ana Esteves; casada com Manuel, sem testamento.",
+      "nota": "O marido é «Mel Montio do poleiro»?, com o apelido incerto; fica só o nome próprio no resumo. O acrescento «do Poleiro»/«da Poleira» aparece no marido da Ana Esteves, «Mel Montio do poleiro» (m0005-e-02, 1783), e no pai da Maria de m0008-e-03, «José Mon-/so? da Poleira, o moço» (1784): coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-e-03",
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "19/12/1783",
+      "excerto": "Leitura normalizada: óbito 19/12/1783; falecido Manuel; inocente, filho legítimo de Modesto Nunes e de Maria Dias.",
+      "nota": "A mãe «M.a Di-/as». No O1, Ana Gonçalves, casada com Modesto Nunes, morre a 18/12/1782 (m0152-e-03): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-d-01",
+      "imagem": "m0005",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luís",
+        "sexo": "M"
+      },
+      "data_obito": "21/12/1783",
+      "excerto": "Leitura normalizada: óbito 21/12/1783; falecido Luís; inocente, filho legítimo de Manuel Nunes e de Maria Gonçalves.",
+      "nota": "O pai é «Mel Nunes o? Sagra-/do»; o acrescento fica fora do resumo. A mãe «M.a Gl.». O acrescento «do Sagrado»? (escrito «logrado», «Sagra-/do») aparece em Francisco Martins (m0005-e-01, 1783) e no Manuel Nunes pai do Luís de m0005-d-01 (1783): coincidência anotada, sem fusão. Sepultado na igreja matriz «deste lugar do Souto». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-d-02",
+      "imagem": "m0005",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luís",
+        "sexo": "M"
+      },
+      "data_obito": "24/12/1783",
+      "excerto": "Leitura normalizada: óbito 24/12/1783; falecido Luís; inocente, filho legítimo de António Pereira e de Joaquina Nunes.",
+      "nota": "Dia «vinte e coatro», com o «a» visível. O cura escreve «quatro» como «coatro», com o «tr» ligado (parece «b»). O pai é «Ant.o Pr.a». Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0005-d-03",
+      "imagem": "m0005",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Fernandes",
+        "sexo": "M"
+      },
+      "data_obito": "14/01/1784",
+      "excerto": "Leitura normalizada: óbito 14/01/1784; falecido Manuel Fernandes; sem testamento, muito pobre.",
+      "nota": "No corpo «Mel Fr.z Ramajolo»?; a alcunha, incerta, fica fora do nome. Não fez testamento; o termo diz que era muito pobre. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "pendente",
+      "duvidas": [
+        "O nome próprio lê-se «Nilulao» na margem e no corpo; pode ser Nicolau («Nicolao»), mas não se lê com segurança."
+      ],
+      "leitura_parcial": "15/01/1784 («quinze», escrito «quinle»): «Nilulao»? Martins («Mi.»), viúvo; recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz. Margem «Nilulao Mi. v.o / Sem testam.to» e, ao lado, «a lavagem paga».",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O2-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Josefa",
+        "sexo": "F"
+      },
+      "data_obito": "21/01/1784",
+      "excerto": "Leitura normalizada: óbito 21/01/1784; falecida Josefa; inocente, filha legítima de Pedro Garcia e de Luísa de Oliveira.",
+      "nota": "Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0006-e-03",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "data_obito": "24/01/1784",
+      "excerto": "Leitura normalizada: óbito 24/01/1784; falecida Luísa; inocente, filha legítima de José Rodrigues e de Bárbara Martins.",
+      "nota": "Margem «Luisa ynocente». Dia «vinte e coatro». O cura escreve «quatro» como «coatro», com o «tr» ligado (parece «b»). O pai é «José Rodrigues Ra…lo»?, com a alcunha mal legível e fora do resumo; a mãe «Barbara Mi.». Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0006-d-01",
+      "imagem": "m0006",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "data_obito": "17/02/1784",
+      "excerto": "Leitura normalizada: óbito 17/02/1784; falecida Luísa; inocente, filha legítima de Manuel Vaz e de Rita Nunes.",
+      "nota": "Margem «Luisa ynocente». Dia «dezasete». O pai é «Mel Vaz Salvador»? (ou «Lavrador»?); o acrescento fica fora do resumo. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0006-d-02",
+      "imagem": "m0006",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Pascoal Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "16/03/1784",
+      "excerto": "Leitura normalizada: óbito 16/03/1784; falecido Pascoal Carrilho; solteiro, sem testamento.",
+      "nota": "Margem «Pascoal carrilho sol-/teiro. Sem testam.to». Dia «dezaseis». Pascoal Carrilho, solteiro, morre em m0006-d-02 (16/03/1784) e Manuel Carrilho, solteiro, filho de outro Manuel Carrilho, em m0008-d-01 (31/08/1784); no O1 há outros Carrilho: coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0006-d-03",
+      "imagem": "m0006",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Vaz",
+        "sexo": "M"
+      },
+      "data_obito": "18/03/1784",
+      "excerto": "Leitura normalizada: óbito 18/03/1784; falecido António Vaz; sem testamento.",
+      "nota": "Margem «Ant.o Vas lavrador / Sem testam.to»; «lavrador» (ofício ou alcunha) fica fora do nome. Dia «dezoito». O termo não diz o estado. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "02/04/1784",
+      "excerto": "Leitura normalizada: óbito 02/04/1784; falecido Manuel; inocente, filho de José Lopes, solteiro, e de Maria Dias, solteira.",
+      "nota": "Margem «Mel ynocente». Filho natural: «f.o de José Lopes de Flora? solt.ro e de M.a Dias solt.ra». O acrescento «de Flora»? (ou «de Fora», «du foro») aparece em António Fernandes, o moço (m0003-e-02, 1783), em José Lopes (m0007-e-01, 1784) e em Manuel Lopes (m0008-e-02, 1784): coincidência anotada, sem fusão. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "data_obito": "07/05/1784",
+      "excerto": "Leitura normalizada: óbito 07/05/1784; falecida Isabel; inocente, filha legítima de João Martins e de Ana Garcia.",
+      "nota": "Margem «Isabel ynocente». O pai é «João Mi. garçoõ»? (Garção?), com o acrescento fora do resumo; o nome da mãe, «Anna», está escrito sobre outra palavra. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0007-e-03",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Ambrósia",
+        "sexo": "F"
+      },
+      "data_obito": "24/05/1784",
+      "excerto": "Leitura normalizada: óbito 24/05/1784; falecida Maria Ambrósia; solteira, sem testamento.",
+      "nota": "Margem «M.a Imbrosia solt.a / Sem testam.to»; corpo «M.a ambrozia solt.ra não fes testam.to». O acrescento «Ambrósio»/«Ambrósia» aparece no pai do Manuel de m0003-d-02 (1783) e na Maria Ambrósia de m0007-e-03 (1784); no O1 já aparecia em várias famílias: coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultada na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0007-d-01",
+      "imagem": "m0007",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "pendente",
+      "duvidas": [
+        "Os nomes dos pais não se leem com segurança: o pai parece «Paulo João da Fonte» e a mãe «Ana Pereira», mas a linha está manchada.",
+        "O dia parece «seis», mas a palavra também pode ser «dois»."
+      ],
+      "leitura_parcial": "06/06/1784 («Aos seis»?): Manuel inocente, filho legítimo de «Paulo Jcoõ dofonte»? e de sua mulher «An… Pr.a»?; sepultado na igreja matriz.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O2-m0007-d-02",
+      "imagem": "m0007",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "15/06/1784",
+      "excerto": "Leitura normalizada: óbito 15/06/1784; falecida Maria; inocente, filha legítima de Manuel Gonçalves e de Maria Gonçalves.",
+      "nota": "Margem «M.a ynocente». Dia «quinze» («quinle»). O pai é «Mel G.l de Reis»?; o acrescento fica fora do resumo. Sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0007-d-03",
+      "imagem": "m0007",
+      "lado": "direita",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "01/08/1784",
+      "excerto": "Leitura normalizada: óbito 01/08/1784; falecido Manuel; inocente, filho legítimo de Manuel Gonçalves e de Isabel Gonçalves.",
+      "nota": "«O primeiro dia» de agosto. A margem começa por outra filiação, «Mel f.o de Ant.o Fr. … o moço e de Vitoria Lu-/is»?, e emenda com «digo Mel Ignocente»; o corpo dá os pais «Mel G.l Lucas»? e «Isabel G.l», e é o corpo que fica no resumo. O acrescento «Lucas»? fica fora. Sepultado na igreja matriz «deste lugar do Souto». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "10/08/1784",
+      "excerto": "Leitura normalizada: óbito 10/08/1784; falecido Manuel; inocente, filho legítimo de Manuel Martins e de Luísa Martins.",
+      "nota": "Margem «Mel ynocente». Dia «dez» («des»). O pai é «Mel Mi. Mecrendo»? (ou «Meirendo»), com o acrescento fora do resumo. Sepultado na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos",
+        "sexo": "M"
+      },
+      "data_obito": "20/08/1784",
+      "excerto": "Leitura normalizada: óbito 20/08/1784; falecido Domingos; inocente, filho legítimo de Manuel Lopes e de Teodora Gonçalves.",
+      "nota": "Margem «Dom.os ynocente», com uma letra riscada. O pai é «Mel Lo-/pes du foro»? («de Fora»?), com o acrescento fora do resumo; a mãe «Theodora G.l». O acrescento «de Flora»? (ou «de Fora», «du foro») aparece em António Fernandes, o moço (m0003-e-02, 1783), em José Lopes (m0007-e-01, 1784) e em Manuel Lopes (m0008-e-02, 1784): coincidência anotada, sem fusão. Sepultado na igreja matriz «deste lugar do Souto». Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0008-e-03",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 3,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "27/08/1784",
+      "excerto": "Leitura normalizada: óbito 27/08/1784; falecida Maria; inocente, filha legítima de José, o moço, e de Maria Gonçalves.",
+      "nota": "Margem «M.a ynocente». O pai é «José Mon-/so? da Poleira o moço»; o apelido lê-se mal e fica fora do resumo. O acrescento «do Poleiro»/«da Poleira» aparece no marido da Ana Esteves, «Mel Montio do poleiro» (m0005-e-02, 1783), e no pai da Maria de m0008-e-03, «José Mon-/so? da Poleira, o moço» (1784): coincidência anotada, sem fusão. Sepultada na igreja matriz; acaba no alto da página da direita. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0008-d-01",
+      "imagem": "m0008",
+      "lado": "direita",
+      "ordem": 1,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "31/08/1784",
+      "excerto": "Leitura normalizada: óbito 31/08/1784; falecido Manuel Carrilho; solteiro, filho legítimo de Manuel Carrilho e de Luísa Gonçalves, sem testamento.",
+      "nota": "Margem «Mel carrilho solt.o / Sem testam.to». Dia «trinta e hum» (escrito «triata e hum»), depois do termo de 27 de agosto. Pascoal Carrilho, solteiro, morre em m0006-d-02 (16/03/1784) e Manuel Carrilho, solteiro, filho de outro Manuel Carrilho, em m0008-d-01 (31/08/1784); no O1 há outros Carrilho: coincidência anotada, sem fusão. Recebeu os sacramentos, não fez testamento e foi sepultado na igreja matriz do Souto. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O2-m0008-d-02",
+      "imagem": "m0008",
+      "lado": "direita",
+      "ordem": 2,
+      "tipo": "obito",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "07/09/1784",
+      "excerto": "Leitura normalizada: óbito 07/09/1784; falecida Maria Gonçalves; casada com Manuel Gonçalves, com testamento.",
+      "nota": "Margem «M.a G.l com testam.to»; corpo «casada q foi com Mel G.l de Luis»?, com o acrescento fora do resumo. Recebeu os sacramentos, fez testamento e foi sepultada na igreja matriz. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-17",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 33, pendentes 2."
+    }
+  ]
+}
