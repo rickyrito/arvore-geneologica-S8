@@ -16,7 +16,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 101 entradas, 98 confirmadas e 3 pendentes. Entram no suplemento 98 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 101 (18/12/1869, m0084). O livro seguinte de óbitos é o 00009 (`PT/ADGRD/PRQ/PSBG33/003/00009`).
+**Leitura concluída.** O último termo é o n.º 101 (18/12/1869, m0084). O livro seguinte de óbitos é o 00009 (`PT/ADGRD/PRQ/PSBG33/003/00009`), ver [RETOMAR_O00009](RETOMAR_O00009.md).
 
 ## Regras aplicadas
 
