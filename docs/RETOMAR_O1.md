@@ -8,15 +8,16 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0024.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0032.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/03/1761 a 07/11/1761 (folhas 15 verso a 22); a m0021 é uma segunda fotografia da abertura da m0020, sem termos novos. São 35 óbitos, todos confirmados.
+- **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 15/11/1761 a 22/07/1762 (folhas 22 verso a 30). São 36 óbitos, todos confirmados.
 
-**Estado:** 107 entradas, 103 confirmadas e 4 pendentes. Entram no suplemento 103 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 143 entradas, 139 confirmadas e 4 pendentes. Entram no suplemento 139 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0025.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0033.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -33,7 +34,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0024 = 22). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0032 = 30). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -79,3 +80,14 @@ Casos do lote 3:
 - **Capela da Misericórdia:** Maria Esteves de Mendonça (m0019-e-02, 25/08/1761) «não fes testamento por não ter de quê, por ser muito pobre».
 - **Engrácia:** a margem de m0024-e-01 escreve «Ingracia» e o corpo «Igracia Lourença»: lê-se Engrácia Lourença.
 - **Meses corrigidos:** em m0019-d-02 e m0020-e-01 o cura escreveu «agosto», riscou-o e pôs «Setembro».
+
+Casos do lote 4:
+
+- **Junho e julho:** quando o cura parte «Ju-/nho» na mudança de linha, o fim «nho» parece «lo» (m0017-d-01, m0030-d-02); «julho» escreve-se «jullo». O Bernardo de m0030-d-02 morreu a 26/06/1762.
+- **Fora de ordem:** Maria Nabais, viúva de Francisco Lourenço, morreu a 27/01/1762 e o termo vem depois do de 30/01 (m0028-d-02).
+- **Manuel Mendes Gago e Maria Carrilha:** ela morre a 03/12/1761 (m0025-d-02) e ele a 13/07/1762, muito pobre (m0032-e-01); os filhos Angélica (m0020-e-03), João (m0026-e-02) e Miguel (m0028-d-01) dizem os mesmos pais. Ficam nas notas, sem ligações.
+- **Mãe e filha no mesmo dia:** Maria Fernandes, mulher de José «Pebos»?, e a filha Ana morrem a 28/05/1762, ambas sepultadas na capela da Misericórdia (m0030-e-03 e m0030-d-01).
+- **Gonçalo Martins e Maria Lopes:** ela morre a 29/03/1762 (m0029-e-01) e a filha Isabel a 12/05/1762 (m0030-e-01). Há outra Maria Lopes, mulher de Manuel Nunes «dos Fojos»? (m0029-e-02): homónimas.
+- **Domingos Martins:** o de m0022-e-03 (26/09/1761, com testamento) tem a alcunha «Manho» ou «Manso»; o de m0025-e-02 (17/11/1761, sem testamento) «Mouco»?. São dois termos distintos: coincidência anotada, sem fusão.
+- **Carrilha:** Maria Carrilha (m0025-d-02) e Ana Carrilha, solteira (m0027-d-01). A mãe da Angélica de m0020-e-03 foi lida «Carriça»? e deve ser Carrilha.
+- **Capela da Misericórdia:** Manuel Martins «da Valle» (m0028-e-01), Maria Fernandes e a filha Ana (m0030) e Manuel Mendes Gago (m0032-e-01), «por ser muito pobre».
