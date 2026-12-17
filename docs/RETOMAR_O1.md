@@ -1,6 +1,6 @@
 # Óbitos O1 — leitura em curso
 
-Atualizado em 16/12/2026. Comunicar em português.
+Atualizado em 17/12/2026. Comunicar em português.
 
 - **Livro:** registo de óbitos do Souto de 1759 a 1783, referência `PT/TT/PRQ/PSBG34/003/O1`, microfilme da Torre do Tombo com 154 imagens de página dupla (catálogo: 1759 a 1783).
 - **Transcrição:** `fontes/S8/transcricoes/O1-1759-1783.json`, com IDs `S8-O1-mNNNN-e-NN` (página esquerda) e `S8-O1-mNNNN-d-NN` (página direita).
@@ -8,14 +8,15 @@ Atualizado em 16/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0016.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0024.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
+- **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/03/1761 a 07/11/1761 (folhas 15 verso a 22); a m0021 é uma segunda fotografia da abertura da m0020, sem termos novos. São 35 óbitos, todos confirmados.
 
-**Estado:** 72 entradas, 68 confirmadas e 4 pendentes. Entram no suplemento 68 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 107 entradas, 103 confirmadas e 4 pendentes. Entram no suplemento 103 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0017.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0025.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -32,7 +33,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0016 = 15). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0024 = 22). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -67,3 +68,14 @@ Casos do lote 2:
 - **Mãe e filha:** Isabel Vila, mulher de António Vaz (m0014-e-01, 03/10/1760), e Maria Vila, solteira, filha de António Vaz e de Isabel Vila (m0014-e-02, 20/11/1760). O termo da filha diz quem é a mãe; fica na nota, sem ligação.
 - **Mesmo dia:** os termos que começam «No mesmo dia mes era ut supra» tomam a data do termo anterior (m0012-e-01, m0012-d-01, m0013-e-02, m0014-d-01).
 - **Pendentes:** José Luís (m0014-d-02, novembro de 1760) e Ana Antunes, solteira, «Vinagre» (m0015-e-03, dezembro de 1760), com o dia sob borrões.
+
+Casos do lote 3:
+
+- **Imagem repetida:** a m0021 é uma segunda fotografia da abertura da m0020 (folhas 18 verso e 19). Tem só a nota de página.
+- **Isabel Garcia:** morre a 17/08/1761, casada com Manuel Jorge «de Páscoa»? (m0018-d-02). Os pais das crianças de m0005-d-01 (1759) e m0011-d-02 (1760) têm estes nomes: coincidência anotada, sem fusão.
+- **Casais que se repetem:** Manuel Lourenço Nabais e Rosa Luís (o José de m0019-d-01, 29/08/1761, e o de m0009-e-02, 1760); Francisco Fernandes «Veloso»? e Maria Gonçalves «Jacinta»? (Maria, m0023-d-01, e Miguel José, m0024-d-01); António «Dias»/«Luís»? Lavrador e Maria Nunes (António, m0023-d-02, e o de m0010-e-01). Coincidências anotadas, sem fusão.
+- **José Lourenço e Maria Antunes:** Maria Antunes, viúva de José Lourenço, morre a 06/10/1761 (m0023-e-02); a 03/11/1761 morre o José, filho de José Lourenço e de Maria Antunes «Vinagre» (m0024-d-02). Pode tratar-se de homónimos: coincidência anotada, sem fusão.
+- **Fabião Rodrigues:** a Catarina «Abreu»? de m0022-d-02 (03/10/1761) parece ter sido casada com ele, e a Isabel Rodrigues de m0024-e-02 (27/10/1761) é filha dele. Fica nas notas, sem ligação.
+- **Capela da Misericórdia:** Maria Esteves de Mendonça (m0019-e-02, 25/08/1761) «não fes testamento por não ter de quê, por ser muito pobre».
+- **Engrácia:** a margem de m0024-e-01 escreve «Ingracia» e o corpo «Igracia Lourença»: lê-se Engrácia Lourença.
+- **Meses corrigidos:** em m0019-d-02 e m0020-e-01 o cura escreveu «agosto», riscou-o e pôs «Setembro».
