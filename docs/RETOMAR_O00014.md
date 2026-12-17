@@ -18,7 +18,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 143 entradas, 138 confirmadas e 5 pendentes. Entram no suplemento 138 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 143 (05/12/1875, m0045). O livro seguinte de óbitos é o 00015 (`PT/ADGRD/PRQ/PSBG33/003/00015`).
+**Leitura concluída.** O último termo é o n.º 143 (05/12/1875, m0045). O livro seguinte de óbitos é o 00015 (`PT/ADGRD/PRQ/PSBG33/003/00015`), ver [RETOMAR_O00015](RETOMAR_O00015.md).
 
 ## Regras aplicadas
 
