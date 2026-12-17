@@ -8,15 +8,16 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0024.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0032.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
 - **Lote 3 (m0017–m0024, 17/12/2026):** óbitos de 20/05/1786 a 16/01/1788; visita de 04/06/1786 e novo cura, José Baptista, a partir de 28/06/1786. São 63 óbitos, 61 confirmados e 2 pendentes (uma solteira de julho de 1786 com o nome mal legível e um menino de abril de 1787 a quem o cura não escreveu o nome); 43 dos confirmados são de crianças.
+- **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 24/01/1788 a 20/08/1790; visita de 02/06/1788 e, a partir de 26/07/1790, novo cura, José Bernardo de Aguiar e Sá. São 62 óbitos, 55 confirmados e 7 pendentes (duas datas que não se leem em m0026, dois meninos a quem o cura não escreveu o nome e três crianças batizadas em casa sem se saber o sexo, por isso sem nome); 34 dos confirmados são de crianças.
 
-**Estado:** 141 entradas, 137 confirmadas e 4 pendentes. Entram no suplemento 137 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 203 entradas, 192 confirmadas e 11 pendentes. Entram no suplemento 192 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0025.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0033.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -51,6 +52,12 @@ Na m0017 esquerda, depois do termo de 20/05/1786, vem a nota da visita de 04/06/
 - «Gracia» é Garcia, «Lucia» é Luzia e outubro escreve-se «vrotubro» ou «outu-/bro»;
 - alguns termos vêm fora da ordem das datas; ficam com a data escrita e uma nota.
 
+A visita de 02/06/1788 (m0026 direita) chama a atenção do cura para os termos fora de ordem e manda lançar o assento de Manuel Martins Ruim, morto na Covilhã. A partir de 26/07/1790 (m0032 esquerda) escreve o cura José Bernardo de Aguiar e Sá:
+
+- rubrica as notas de margem e escreve «faleceu da vida presente»;
+- dá a idade das crianças («menor de sete anos»);
+- nesta letra alguns nomes próprios de mães leem-se mal e ficam fora do resumo.
+
 Casos do lote 1:
 
 - **Continuação do O1:** o primeiro termo, António Gonçalves, viúvo, é de 03/08/1783, três semanas depois do último do O1 (14/07/1783), e a mão é a mesma, a do cura Hipólito Tavares. O testamento dele tem a nota «não teve validade».
@@ -75,3 +82,12 @@ Casos do lote 3:
 - **Nomes em falta ou trocados:** em m0021-d-01 (17/04/1787) o cura deixou em branco o nome do menino, no corpo e na margem, e o termo fica pendente; em m0019-d-02 (25/02/1787) a margem diz «Modesto filho de Modesto Nunes», que é o termo seguinte, e o resumo segue o corpo (Maria, filha de Manuel Fernandes).
 - **Muitas crianças na primavera de 1787:** de março a junho de 1787 quase todos os óbitos são de crianças. Modesto Nunes e Maria Dias perdem o José, o Modesto e a Bárbara (janeiro a março); José Gomes e Maria de Oliveira perdem o Manuel e o José em abril de 1787 e outro José em janeiro de 1788. Ficam nas notas, sem ligações.
 - **Outras famílias:** Paulo João e Ana Fernandes perdem a Isabel (1786) e o Manuel (1787); José Luís «de Braz», pai da Maria de março de 1787, morre em junho; os acrescentos «do Ambrósio», «Russo» e «Sagrado»?/«da Lograda» repetem-se. Ficam nas notas, sem ligações.
+
+Casos do lote 4:
+
+- **Visita de 1788:** na m0026 direita, a nota «Visto em visita» de 02/06/1788 manda ao cura escrever os termos a tempo e por ordem, «como lhe succedeu no da defuncta supra, q escreveu fora da sua ordem, e mez», e lançar o assento de Manuel Martins Ruim, morto na Covilhã. O assento vem logo a seguir (m0027-e-01, 15/03/1788). Os dois termos da m0026 direita ficam pendentes: um tem o dia apagado, o outro tem o mês debaixo da rubrica do visitador.
+- **Termos fora de ordem:** mesmo depois da visita, o cura José Baptista lança termos fora da ordem das datas: 08/02/1788, 06/04/1789, 19/06/1789 e 06/08/1789 vêm depois de termos mais recentes. Ficam com a data escrita e uma nota.
+- **Crianças sem nome:** dois meninos ficam com o nome em branco (m0027-e-02, 1788, e m0029-e-03, 1789); três crianças morrem sem nome porque foram batizadas em casa «ao tempo que não se conhecia se era varão ou fêmea»: um gémeo da Maria de 04/07/1788, um filho de Modesto Nunes e Maria Dias (29/10/1788) e um filho de José Gonçalves (18/01/1790). Ficam todos pendentes.
+- **Mortes fora do comum:** José Garcia de Carvalho (29/03/1790), muito pobre, é sepultado na igreja da Misericórdia; António Nunes (15/05/1790) não recebe sacramento algum «por se achar afogado em huma Ribeira»; Anselmo Nunes (20/04/1789) recebe os sacramentos menos o viático.
+- **Novo cura em 1790:** a partir de 26/07/1790 (m0032 esquerda) escreve José Bernardo de Aguiar e Sá, que rubrica as notas de margem, escreve «faleceu da vida presente», dá a idade das crianças («menor de sete anos») e situa a igreja «do Lugar do Soutto cima Coa, Bispado de Pinhel», de Nossa Senhora da Conceição. Algumas mães têm o nome próprio mal legível nesta letra e ficam fora do resumo.
+- **Famílias que se repetem:** Modesto Nunes e Maria Dias perdem mais três crianças (1788-1789); Manuel Nunes e Rita Martins perdem o José e a Isabel em dezembro de 1788; Pascoal Pires e Ana Pereira perdem duas crianças em março de 1789; Manuel Vaz e Maria Ramos perdem o José (1788) e o Manuel (1789); o João Pereira de 1790 tem os mesmos pais que a Maria «Pr.a»? pendente de 1788; o acrescento «de Lara» aparece em várias famílias. Ficam nas notas, sem ligações.
