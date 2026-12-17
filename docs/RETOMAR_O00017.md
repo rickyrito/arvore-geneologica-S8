@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 37 entradas, 37 confirmadas e nenhuma pendente. Entram no suplemento 37 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 37 (26/12/1878, m0015). O livro seguinte de óbitos é o 00018 (`PT/ADGRD/PRQ/PSBG33/003/00018`).
+**Leitura concluída.** O último termo é o n.º 37 (26/12/1878, m0015). O livro seguinte de óbitos é o 00018 (`PT/ADGRD/PRQ/PSBG33/003/00018`), ver [RETOMAR_O00018](RETOMAR_O00018.md).
 
 ## Regras aplicadas
 
