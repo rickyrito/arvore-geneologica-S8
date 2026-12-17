@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0120.
+A leitura visual, termo a termo, faz-se com cada página em metades e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0128.
 
 - **Lote 1 (m0001–m0008, 17/12/2026):** capa, folha de rosto e termo de abertura; óbitos de 03/08/1783 a 07/09/1784. São 35 óbitos, 34 confirmados e 1 pendente (um Manuel inocente de junho de 1784 com os pais e o dia mal legíveis); 19 dos confirmados são de crianças. O viúvo «Nilulao» Martins (15/01/1784), pendente no lote 1, foi confirmado no lote 2 como Nicolau Martins.
 - **Lote 2 (m0009–m0016, 17/12/2026):** óbitos de 28/09/1784 a 01/05/1786; a partir da m0012 as páginas da direita trazem a rubrica «Rib.o». São 43 óbitos, 42 confirmados e 1 pendente (um dia de fevereiro de 1786 borrado); 27 dos confirmados são de crianças.
@@ -25,10 +25,11 @@ A leitura visual, termo a termo, faz-se com cada página em metades e recortes a
 - **Lote 13 (m0097–m0104, 17/12/2026):** óbitos de 19/08/1800 a 24/09/1802, todos do cura Alexandre Vaz Rodrigues. São 63 óbitos, 29 confirmados e 34 pendentes (trinta e duas crianças sem nome, uma criança com o nome só na margem e um adulto com o dia mal legível); nenhum dos confirmados é de criança.
 - **Lote 14 (m0105–m0112, 17/12/2026):** óbitos de 25/09/1802 a 09/06/1804, todos do cura Alexandre Vaz Rodrigues. São 60 óbitos, 23 confirmados e 37 pendentes (trinta e seis crianças sem nome e uma criança com o nome só na margem); dois dos confirmados são de menores (a Maria, de 12 anos, e a Isabel, inocente).
 - **Lote 15 (m0113–m0120, 17/12/2026):** óbitos de 26/06/1804 a 11/04/1805, quase todos do cura Alexandre Vaz Rodrigues (um está noutra letra). São 53 óbitos, 48 confirmados e 5 pendentes (uma criança sem nome, uma criança com os pais só na margem, duas crianças com o nome mal legível e um adulto com o dia mal legível); 15 dos confirmados são de crianças.
+- **Lote 16 (m0121–m0128, 17/12/2026):** óbitos de 18/04/1805 a 29/07/1806, do cura Alexandre Vaz Rodrigues (um termo está noutra letra, mas assina o cura). São 47 óbitos, 43 confirmados e 4 pendentes (um com o ano escrito «quatro» entre termos de 1805, dois com o dia emendado ou ambíguo e um forasteiro de Castela com o nome mal legível); 8 dos confirmados são de crianças.
 
-**Estado:** 715 entradas, 493 confirmadas e 222 pendentes. Entram no suplemento 493 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 762 entradas, 536 confirmadas e 226 pendentes. Entram no suplemento 536 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0121.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0129.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -213,3 +214,11 @@ Casos do lote 15:
 - **Famílias com várias mortes:** José Francisco e Maria Robala perdem dois filhos de peito em duas semanas (Bernardino e Alexandre); José Lourenço «Pastor», marido de Maria Vaz, morre em outubro de 1804 e um José, filho de José Lourenço e de Maria Vaz, em novembro; Manuel Nabais morre viúvo de Catarina Nunes; Rosária Jorge morre viúva de Manuel Manso. Ficam em termos separados, sem ligações.
 - **Termo noutra letra:** o de José Lourenço (20/10/1804) tem outra letra e uma assinatura que não é a do cura; fica confirmado, com nota.
 - **Pendentes:** uma criança sem nome de Jacinto Nunes (já defunto) e de Rita Martins; uma Maria com os pais só na margem; duas crianças com o nome mal legível («Hermi…»? e «Joanne»?); e Florência Martins, cujo dia está escrito «Vite» (vinte ou oito).
+
+Casos do lote 16:
+
+- **Famílias com várias mortes:** Luísa, mulher de Manuel Jorge, morre de parto em janeiro de 1806 e a filha Luísa, de peito, um mês depois; Isabel Nunes, mulher de Domingos Lourenço, morre de parto em março de 1806 e a filha Isabel, de peito, em junho; José Carvalho morre em dezembro de 1805 e a filha Rita, solteira, em abril de 1806; Isabel Nabais morre em 1805 e o marido, Domingos Martins «do Outeiro», em 1806. Ficam em termos separados, sem ligações.
+- **Doenças da época:** quase todos os termos dão a doença: malina, terçã, hidropesia, estupor, carbúnculo; três mulheres morrem «de parto», duas delas com 50 e 53 anos (fica como está escrito, com nota).
+- **Santa Casa da Misericórdia:** muitos pobres e muitas crianças são sepultados na Santa Casa; os outros, quase sempre dentro da Matriz.
+- **Acrescentos fora do nome:** «Pinha», «da Ferreirinha», «Clara», «de Marcos», «do Outeiro», «Golda» e outros ficam nas notas, porque não se sabe se são apelidos, alcunhas ou lugares; quando se repetem, fica coincidência anotada, sem fusão.
+- **Pendentes:** João Luís, com o ano escrito «quatro» entre termos de 1805; António Gonçalves, com o dia emendado e outro nome na margem; um forasteiro do Reino de Castela com o nome mal legível; e Escolástica Gonçalves, cujo dia se lê «dois» ou «dez».
