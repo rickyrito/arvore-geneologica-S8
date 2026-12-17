@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 55 entradas, 55 confirmadas e nenhuma pendente. Entram no suplemento 55 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 55 (15/12/1879, m0018). O livro seguinte de óbitos é o 00019 (`PT/ADGRD/PRQ/PSBG33/003/00019`).
+**Leitura concluída.** O último termo é o n.º 55 (15/12/1879, m0018). O livro seguinte de óbitos é o 00019 (`PT/ADGRD/PRQ/PSBG33/003/00019`), ver [RETOMAR_O00019](RETOMAR_O00019.md).
 
 ## Regras aplicadas
 
