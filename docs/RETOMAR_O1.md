@@ -1,4 +1,4 @@
-# Óbitos O1 — leitura em curso
+# Óbitos O1 — leitura integral concluída
 
 Atualizado em 17/12/2026. Comunicar em português.
 
@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0144.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas todas as imagens: m0001 a m0154.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -28,10 +28,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 16 (m0121–m0128, 17/12/2026):** óbitos de 31/08/1777 a 19/10/1778 (folhas 117 verso a 125). São 47 óbitos, 46 confirmados e 1 pendente; 22 dos confirmados são de crianças.
 - **Lote 17 (m0129–m0136, 17/12/2026):** óbitos de 19/10/1778 a 03/11/1779 (folhas 125 verso a 133). São 47 óbitos, 44 confirmados e 3 pendentes; 25 dos confirmados são de crianças.
 - **Lote 18 (m0137–m0144, 17/12/2026):** óbitos de 05/11/1779 a 08/08/1781 (folhas 133 verso a 141). São 47 óbitos, 44 confirmados e 3 pendentes; 17 dos confirmados são de crianças.
+- **Lote 19 (m0145–m0154, 17/12/2026):** óbitos de 10/08/1781 a 14/07/1783 (folhas 141 verso a 150), visto da visita de 27/06/1782 e termo de encerramento (m0154). São 52 óbitos, 49 confirmados e 3 pendentes (três dias incertos); 16 dos confirmados são de crianças. Fim do livro.
 
-**Estado:** 699 entradas, 683 confirmadas e 16 pendentes. Entram no suplemento 683 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 751 entradas, 732 confirmadas e 19 pendentes. Entram no suplemento 732 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0145.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Leitura concluída.**
 
 ## Regras aplicadas
 
@@ -48,7 +49,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0144 = 142). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0092 = 90; a m0093 repete a m0092, e daí em diante a folha é o número da imagem menos 3: m0094 = 91, …, m0153 = 150; a m0154 traz o termo de encerramento). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -229,3 +230,10 @@ Casos do lote 18:
 - **Obrigados ao bem d'alma:** depois da visita de 1779 os termos dizem quem fica obrigado a registar: o marido, a mulher, os filhos, os genros, o pai, ou uma herdeira. Os muito pobres não fazem testamento «por não haver de que»; a Maria Pires, natural da Aldeia da Ribeira, foi sepultada na capela da Misericórdia.
 - **Famílias que se repetem:** a Teresa Nunes, viúva de José Antunes «Pisoeiro», morre no mesmo dia que um filho Manuel, e já em setembro de 1779 morrera outro Manuel do casal; Francisco Garcia e Maria Nunes perdem mais dois filhos em 1781; Ana Lopes, viúva de António Garcia «o moço», morre em 1781; o acrescento «do Ferriel»/«do Furriel» repete-se em vários Martins. Ficam nas notas, sem ligações.
 - **Correção no lote 17:** a alcunha do João Gonçalves pendente de m0136-e-01 lê-se «Vigário», como a do pai do Domingos de m0138-d-03 (1780).
+
+Casos do lote 19:
+
+- **Capela da Misericórdia:** em 1781–1782 quatro defuntos muito pobres ou forasteiros foram sepultados na capela da Misericórdia: Custódio e Francisco, solteiros, Benito Fernandes, «galego velhinho da cidade de Compostella», e João Rodrigues Penha; nos três últimos o termo diz primeiro igreja matriz e emenda com «digo».
+- **«coatro» e «outo»:** o cura escreve quatro como «coatro», com o «tr» ligado, que se confunde com «outo» (oito). Os dois casos em que não se distingue (Miguel, julho de 1782, e Bernardo, fevereiro de 1783) ficam pendentes; um Manuel inocente de agosto de 1782, com o dia e os pais mal legíveis, também.
+- **Famílias que se repetem:** Francisco Nunes «o moço» e «o velho» morrem com sete semanas de intervalo; Ana Gonçalves, mulher de Modesto Nunes, e um filho Manuel morrem no mesmo dia (18/12/1782); Domingos Jorge de Guimar morre dois meses depois da filha Bárbara; Manuel Nabais e Catarina Gonçalves «Ambrósia» perdem dois filhos em julho de 1782. Ficam nas notas, sem ligações.
+- **Fim do livro:** o último óbito é de 14/07/1783 (Isabel inocente, m0153 direita); a m0154 tem o termo de encerramento, assinado Manuel Pereira, e a contracapa em branco.
