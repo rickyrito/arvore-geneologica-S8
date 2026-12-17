@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 40 entradas, 38 confirmadas e 2 pendentes. Entram no suplemento 38 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 40 (19/12/1867, m0029). O livro seguinte de óbitos é o 00007 (`PT/ADGRD/PRQ/PSBG33/003/00007`).
+**Leitura concluída.** O último termo é o n.º 40 (19/12/1867, m0029). O livro seguinte de óbitos é o 00007 (`PT/ADGRD/PRQ/PSBG33/003/00007`), ver [RETOMAR_O00007](RETOMAR_O00007.md).
 
 ## Regras aplicadas
 
