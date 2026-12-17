@@ -8,7 +8,7 @@ Atualizado em 17/12/2026. Comunicar em português.
 
 ## Estado e retoma
 
-A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0048.
+A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampliados, sem OCR, em lotes de cerca de 6 a 8 imagens. Lidas até agora: m0001 a m0056.
 
 - **Lote 1 (m0001–m0008, 16/12/2026):** capa, rosto e termo de comissão (1757); óbitos de 25/05/1759 a 25/05/1760 (folhas 1 verso a 7). São 33 óbitos, 31 confirmados e 2 pendentes (um dia de janeiro de 1760 ilegível e um nome ilegível em 27/03/1760).
 - **Lote 2 (m0009–m0016, 16/12/2026):** visto da visita de 25/05/1760; óbitos de 04/06/1760 a 23/02/1761 (folhas 7 verso a 15) e um batismo riscado. São 39 óbitos, 37 confirmados e 2 pendentes (dois dias sob borrões, em novembro e dezembro de 1760).
@@ -16,10 +16,11 @@ A leitura visual, termo a termo, faz-se com cada página inteira e recortes ampl
 - **Lote 4 (m0025–m0032, 17/12/2026):** óbitos de 15/11/1761 a 22/07/1762 (folhas 22 verso a 30). São 36 óbitos, todos confirmados.
 - **Lote 5 (m0033–m0040, 17/12/2026):** óbitos de 26/07/1762 a 09/09/1762 (folhas 30 verso a 38). São 42 óbitos, todos confirmados; 36 são de crianças.
 - **Lote 6 (m0041–m0048, 17/12/2026):** óbitos de 14/09/1762 a 03/01/1763 (folhas 38 verso a 46). São 37 óbitos, 35 confirmados e 2 pendentes (um termo datado de 19 de «agosto» entre termos de setembro e outro de «trinta e hum» de setembro).
+- **Lote 7 (m0049–m0056, 17/12/2026):** óbitos de 20/01/1763 a 23/11/1764 (folhas 46 verso a 54) e o visto de uma visita de 1764. São 34 óbitos, todos confirmados.
 
-**Estado:** 222 entradas, 216 confirmadas e 6 pendentes. Entram no suplemento 216 pessoas, sem núcleos. Não repetir os confirmados.
+**Estado:** 256 entradas, 250 confirmadas e 6 pendentes. Entram no suplemento 250 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Retomar na m0049.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
+**Retomar na m0057.** Os termos que começam numa imagem e acabam na seguinte ficam na imagem onde começam; ver a nota da última página lida.
 
 ## Regras aplicadas
 
@@ -36,7 +37,7 @@ As regras são as do B1, as da [ARCHITECTURE](ARCHITECTURE.md), §7–8, e as do
 ## O livro
 
 - **Capa e rosto:** a `m0001` é a capa exterior (etiqueta «10»). Na `m0002` esquerda, o interior da capa diz «C. Sabugal / Souto / O-1». Na `m0002` direita, a folha 1 tem a nota posterior «Souto / Obi 1759-83» e o termo de comissão para numerar e rubricar o livro «que ha de servir p.a nelle se lançarem os assentos dos defuntos desta freg.a do Soutto». É datado do Souto, 3? de julho de 1757, assinado «Almeida»?, e só se lê em parte.
-- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0048 = 46). As da esquerda são os versos.
+- **Folhas:** as páginas da direita trazem o número da folha e a rubrica «Tav.es» no canto superior direito (m0003 direita = folha 2, m0004 = 3, …, m0020 = 19; a m0021 repete a m0020, e daí em diante a folha é o número da imagem menos 2: m0022 = 20, …, m0056 = 54). As da esquerda são os versos.
 - **Estado:** as imagens trazem os avisos «páginas manchadas», «páginas deterioradas» e «tinta transpassada». Há borrões sobre alguns nomes e a tinta do verso vê-se através da folha.
 - **Datas:** o primeiro termo é de 25/05/1759 (m0003 esquerda). Na m0009 esquerda está o visto da visita («V.to em v.ão»?, isto é, visto em visitação, Souto, 25 de maio de 1760, «Monteyro»); as notas marginais «Card.o» de m0006 e m0008 (uma de 8 de maio de 1760) devem ser da mesma visita.
 - **Batismo riscado:** no fim da m0013 direita e no alto da m0014 esquerda está um batismo de 12/10/1760 (Domingos, filho de José Lourenço e de Maria Nunes) lançado por engano e riscado, com nota na margem. Fica só na nota da página e não entra nos assentos.
@@ -115,3 +116,14 @@ Casos do lote 6:
 - **Casais que se repetem:** Manuel Garcia («Gracio») de Carvalho e Ana Nunes (Maria, 27/08, e António, 15/09/1762); Paulino Gonçalves e Maria Martins (Manuel, 25/08, e João, 08/10/1762); Diogo Martins e Maria Lopes (Manuel, 1761; Maria, 27/08, e Ventura, 23/11/1762). Ficam nas notas, sem ligações.
 - **De fora:** o Jorge de m0046-d-01 é filho de António «Suares»? e de Antónia Luís, «naturais de Aldea do Bispo».
 - **Capela da Misericórdia:** nove sepulturas neste lote (m0041-e-01, m0042-e-01, m0043-e-01, m0043-d-02, m0045-d-02, m0046-e-01, m0046-d-03, m0047-d-01, m0048-d-02), sem a nota «por ser muito pobre».
+
+Casos do lote 7:
+
+- **Visita de 1764:** no alto da m0054 direita (folha 52) está um visto de visita, «V.ta em v.am»? … «Souto 12 de …? de 1764», com rubrica, entre os termos de 02/06 e 14/06/1764; no alto da m0055 esquerda há duas linhas riscadas que parecem repeti-lo, e na margem da m0053 esquerda uma nota «Tirados the qui? … de 1764». Ficam só nas notas de página.
+- **Mortes de repente:** José Martins Dias, solteiro (m0052-e-01, 08/10/1763), «não recebeo sacramento algum por morrer de repente».
+- **Mãe e filho:** Maria Vila, mulher de Manuel Rodrigues «Benta»? (m0055-e-02, 19/07/1764), morre uma semana depois do filho Francisco (m0055-e-01, 12/07/1764). Fica nas notas, sem ligação.
+- **Manuel Pereira:** Helena Fernandes, mulher dele, morreu a 20/11/1762; o Domingos de m0050-d-02 (29/07/1763) é filho de Manuel Pereira e de Helena Fernandes, e o Manuel de m0056-e-01 (29/09/1764) de Manuel Pereira e de Maria Gonçalves Correia. Coincidências anotadas, sem fusão.
+- **Domingos Dias:** José Martins Dias (m0052-e-01) é filho de um Domingos Dias, e Maria Antunes «bastiona»? (m0052-d-01, 21/12/1763) foi casada com um Domingos Dias. Coincidência anotada, sem fusão.
+- **Meses:** «De-/lembro» é dezembro (o z do cura parece l, m0052-d-01); «junlo» é junho (m0054); «jullo» é julho (m0050). O Francisco de m0055-e-01 tem o mês sob os riscos das linhas anuladas; lê-se «…llo» e a ordem dos termos confirma julho.
+- **Casais que se repetem:** José Robalo e Isabel Gonçalves (Domingos, 31/10/1764); José Fernandes «da Mansa»? e Catarina Garcia (Domingos, 23/11/1764); Domingos Martins «Greno/grenelo»? e Ana Lopes (António, 29/07/1764); António Fernandes «de Clara»? (Maria, 12/03/1764). Ficam nas notas, sem ligações.
+- **De fora:** o Francisco de m0051-e-01 é filho de Alexandre Gonçalves e de «Ursela»? Monteira, «naturais de Albergaria».
