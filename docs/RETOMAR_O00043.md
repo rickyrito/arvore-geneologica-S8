@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 85 entradas, 85 confirmadas e nenhuma pendente. Entram no suplemento 85 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 85 (20/12/1904, m0070 a m0071). O livro seguinte de óbitos é o 00044 (`PT/ADGRD/PRQ/PSBG33/003/00044`).
+**Leitura concluída.** O último termo é o n.º 85 (20/12/1904, m0070 a m0071). O livro seguinte de óbitos é o 00044 (`PT/ADGRD/PRQ/PSBG33/003/00044`), ver [RETOMAR_O00044](RETOMAR_O00044.md).
 
 ## Regras aplicadas
 
