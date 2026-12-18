@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 63 entradas, 62 confirmadas e 1 pendente. Entram no suplemento 62 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 63 (31/12/1892, m0053–m0054). O livro seguinte de óbitos é o 00032 (`PT/ADGRD/PRQ/PSBG33/003/00032`).
+**Leitura concluída.** O último termo é o n.º 63 (31/12/1892, m0053–m0054). O livro seguinte de óbitos é o 00032 (`PT/ADGRD/PRQ/PSBG33/003/00032`), ver [RETOMAR_O00032](RETOMAR_O00032.md).
 
 ## Regras aplicadas
 
