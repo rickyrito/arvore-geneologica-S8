@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 61 entradas, 61 confirmadas e nenhuma pendente. Entram no suplemento 61 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 61 (21/12/1897, m0035–m0036). O livro seguinte de óbitos é o 00037 (`PT/ADGRD/PRQ/PSBG33/003/00037`).
+**Leitura concluída.** O último termo é o n.º 61 (21/12/1897, m0035–m0036). O livro seguinte de óbitos é o 00037 (`PT/ADGRD/PRQ/PSBG33/003/00037`), ver [RETOMAR_O00037](RETOMAR_O00037.md).
 
 ## Regras aplicadas
 
