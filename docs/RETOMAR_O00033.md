@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 46 entradas, 46 confirmadas e nenhuma pendente. Entram no suplemento 46 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 46 (18/12/1894, m0030). O livro seguinte de óbitos é o 00034 (`PT/ADGRD/PRQ/PSBG33/003/00034`).
+**Leitura concluída.** O último termo é o n.º 46 (18/12/1894, m0030). O livro seguinte de óbitos é o 00034 (`PT/ADGRD/PRQ/PSBG33/003/00034`), ver [RETOMAR_O00034](RETOMAR_O00034.md).
 
 ## Regras aplicadas
 
