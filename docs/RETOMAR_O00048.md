@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 87 entradas, 87 confirmadas e nenhuma pendente. Entram no suplemento 87 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 87 (21/12/1909, m0047). O livro seguinte de óbitos é o 00049 (`PT/ADGRD/PRQ/PSBG33/003/00049`).
+**Leitura concluída.** O último termo é o n.º 87 (21/12/1909, m0047). O livro seguinte de óbitos é o 00049 (`PT/ADGRD/PRQ/PSBG33/003/00049`), ver [RETOMAR_O00049](RETOMAR_O00049.md).
 
 ## Regras aplicadas
 
