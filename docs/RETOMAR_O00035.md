@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 27 entradas, 27 confirmadas e nenhuma pendente. Entram no suplemento 27 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 27 (28/12/1896, m0020). O livro seguinte de óbitos é o 00036 (`PT/ADGRD/PRQ/PSBG33/003/00036`).
+**Leitura concluída.** O último termo é o n.º 27 (28/12/1896, m0020). O livro seguinte de óbitos é o 00036 (`PT/ADGRD/PRQ/PSBG33/003/00036`), ver [RETOMAR_O00036](RETOMAR_O00036.md).
 
 ## Regras aplicadas
 
