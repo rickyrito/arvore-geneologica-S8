@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 34 entradas, 29 confirmadas e 5 pendentes. Entram no suplemento 29 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 34 (31/12/1906, m0031 a m0032). O livro seguinte de óbitos é o 00046 (`PT/ADGRD/PRQ/PSBG33/003/00046`).
+**Leitura concluída.** O último termo é o n.º 34 (31/12/1906, m0031 a m0032). O livro seguinte de óbitos é o 00046 (`PT/ADGRD/PRQ/PSBG33/003/00046`), ver [RETOMAR_O00046](RETOMAR_O00046.md).
 
 ## Regras aplicadas
 
