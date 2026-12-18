@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 50 entradas, 50 confirmadas e nenhuma pendente. Entram no suplemento 50 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 50 (29/12/1895, m0036–m0037). O livro seguinte de óbitos é o 00035 (`PT/ADGRD/PRQ/PSBG33/003/00035`).
+**Leitura concluída.** O último termo é o n.º 50 (29/12/1895, m0036–m0037). O livro seguinte de óbitos é o 00035 (`PT/ADGRD/PRQ/PSBG33/003/00035`), ver [RETOMAR_O00035](RETOMAR_O00035.md).
 
 ## Regras aplicadas
 
