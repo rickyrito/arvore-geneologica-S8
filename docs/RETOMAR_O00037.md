@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 48 entradas, 48 confirmadas e nenhuma pendente. Entram no suplemento 48 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 48 (25/12/1898, m0030–m0031). O livro seguinte de óbitos é o 00038 (`PT/ADGRD/PRQ/PSBG33/003/00038`).
+**Leitura concluída.** O último termo é o n.º 48 (25/12/1898, m0030–m0031). O livro seguinte de óbitos é o 00038 (`PT/ADGRD/PRQ/PSBG33/003/00038`), ver [RETOMAR_O00038](RETOMAR_O00038.md).
 
 ## Regras aplicadas
 

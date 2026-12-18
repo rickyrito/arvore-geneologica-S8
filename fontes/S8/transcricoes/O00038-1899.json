@@ -1,0 +1,1495 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00038/registo.json",
+  "intervalo_corrigido": {
+    "data_inicial": "1899-01-01",
+    "data_final": "1899-12-31",
+    "motivo": "O catálogo dá 30/12/1899 como data final, mas o n.º 65, o último do livro (m0043), é de 31/12/1899 (trinta e um de dezembro)."
+  },
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00038 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00038_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0050). A m0001 é a capa marmoreada com rótulo; a m0002 é o interior da capa com a guarda e as m0003 e m0004 são guardas de papel pardo; a m0005 (folha 1, rubrica Nunes) tem o termo de abertura do arcipreste Bernardo Nunes (Nave, outubro de 1898; o dia lê-se mal); a m0006 está em branco. Os termos vão da m0007 (folha 2) à m0043 (folha 20): 65 óbitos (de 20/01 a 31/12/1899), em geral dois por página, todos do pároco, que assina O Vigário Manuel Garcia (Manuel Nunes Garcia) e que dá só a rua da casa. A m0043 acaba com o visto do arcipreste Bernardo Nunes (Nave, 4 de janeiro de 1900); a m0044 está em branco; a m0045 (folha 21) só tem a rubrica; a m0046 tem o encerramento do arcipreste (Nave, outubro de 1898), com o número de folhas por extenso; as m0047 a m0049 são guardas e o interior da capa e a m0050 a capa de trás. Na margem o número e o nome do falecido; no corpo a hora, a casa, a freguesia do Souto, o concelho do Sabugal, a diocese da Guarda, os sacramentos, o nome, o ofício, o estado, a idade, a naturalidade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Nepto→Neto, Louza→Lousa, Seraiva→Saraiva, Palla→Pala, Fonceca→Fonseca, Lionor→Leonor, Fojeiro→Fogeiro, Vlas→Vaz, Himídio→Emídio, Furriella→Furriela, Roballo→Robalo, Martello→Martelo, Martella→Martela, Lugrado→Logrado, Felipe→Filipe, Nazareth→Nazaré, Barbora→Bárbara); a grafia lida fica na nota quando diverge. Algumas letras do vigário confundem-se com outras (o z e o s parecem um r, o R parece um N, o V de Vaz parece Vl, dez escreve-se com s). A dezena da idade dos n.os 17, 25, 28 e 48 lê-se mal e a idade fica fora. Quando um dado não se lê com segurança fica fora, com nota: um apelido do pai no n.º 8, o último apelido da mãe nos n.os 17 e 48, o ofício do pai no n.º 29, o apelido a seguir a Lopes no n.º 32, o nome da quinta no n.º 33 e o apelido a seguir a Jorge no n.º 49. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades, os nomes e os pais que não batem com o S8 ficam anotados, sem fusão (n.os 3, 6, 20, 30, 37, 47, 49, 57 e 64). Não há pendentes neste livro.",
+  "revisto_em": "2026-12-18",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032",
+    "m0033",
+    "m0034",
+    "m0035",
+    "m0036",
+    "m0037",
+    "m0038",
+    "m0039",
+    "m0040",
+    "m0041",
+    "m0042",
+    "m0043",
+    "m0044",
+    "m0045",
+    "m0046",
+    "m0047",
+    "m0048",
+    "m0049",
+    "m0050"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa marmoreada com rótulo com Óbitos, o ano de 1899 e o nome do Souto."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Interior da capa e guarda, em branco."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Guarda de papel pardo, em branco."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Guarda de papel pardo, em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 1, rubrica Nunes. Termo de abertura do arcipreste Bernardo Nunes: o livro serve para os óbitos de 1899 da freguesia do Souto; Nave, outubro de 1898 (o dia lê-se mal)."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Em branco."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 2. Começam aqui os N.os 1 e 2."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 3 e 4."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 3. Começam aqui os N.os 5 e 6."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 7 e 8."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 4. Começam aqui os N.os 9 e 10."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 11 e 12."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 5. Começa aqui o N.º 13."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 14 e 15."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 6. Começam aqui os N.os 16 e 17."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 18 e 19."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Folha 7. Começam aqui os N.os 20 e 21."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 22 e 23."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Folha 8. Começa aqui o N.º 24."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 25 e 26."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Folha 9. Começam aqui os N.os 27 e 28."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 29."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 10. Começam aqui os N.os 30 e 31."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 32 e 33."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 11. Começa aqui o N.º 34."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 35 e 36."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Folha 12. Começam aqui os N.os 37 e 38."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 39 e 40."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Folha 13. Começa aqui o N.º 41."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 42 e 43."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Folha 14. Começam aqui os N.os 44 e 45."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 46 e 47."
+    },
+    {
+      "imagem": "m0033",
+      "lado": "esquerda",
+      "nota": "Folha 15. Começa aqui o N.º 48."
+    },
+    {
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 49 e 50."
+    },
+    {
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "nota": "Folha 16. Começa aqui o N.º 51."
+    },
+    {
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 52 e 53."
+    },
+    {
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "nota": "Folha 17. Começam aqui os N.os 54 e 55."
+    },
+    {
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 56 e 57."
+    },
+    {
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "nota": "Folha 18. Começam aqui os N.os 58 e 59."
+    },
+    {
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 60 e 61."
+    },
+    {
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "nota": "Folha 19. Começa aqui o N.º 62."
+    },
+    {
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 63 e 64."
+    },
+    {
+      "imagem": "m0043",
+      "lado": "esquerda",
+      "nota": "Folha 20. Fim do N.º 64 e o N.º 65 (o último do ano), seguido do visto do arcipreste Bernardo Nunes, na Nave a 4 de janeiro de 1900."
+    },
+    {
+      "imagem": "m0044",
+      "lado": "esquerda",
+      "nota": "Página pautada, em branco."
+    },
+    {
+      "imagem": "m0045",
+      "lado": "esquerda",
+      "nota": "Folha 21, rubrica Nunes: página pautada, sem termos."
+    },
+    {
+      "imagem": "m0046",
+      "lado": "esquerda",
+      "nota": "Termo de encerramento do arcipreste Bernardo Nunes, no fundo da página: dá o número de folhas por extenso (parece cinquenta), todas numeradas e rubricadas com o apelido Nunes; Nave, outubro de 1898 (o dia lê-se mal). As imagens mostram as folhas 1 a 21 e esta página."
+    },
+    {
+      "imagem": "m0047",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0048",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0049",
+      "lado": "esquerda",
+      "nota": "Interior da capa de trás."
+    },
+    {
+      "imagem": "m0050",
+      "lado": "esquerda",
+      "nota": "Capa de trás, marmoreada."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00038-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Antunes Neto",
+        "sexo": "M"
+      },
+      "data_obito": "20/01/1899",
+      "excerto": "Leitura normalizada: óbito 20/01/1899; falecido Manuel Antunes Neto; de 4 anos e meio, filho legítimo de José Antunes Neto e de Ana Antunes, jornaleiros.",
+      "nota": "N.º 1. Folha 2. Numa casa da Rua do Pereiro, às cinco da tarde. O corpo e a margem escrevem Nepto. Batizado como Manuel, nascido a 11/07/1894 e batizado em casa nesse dia, com os santos óleos a 22/07/1894, filho de José Antunes e de Ana Antunes (N00021 m0033-e-01), o que dá 4 anos, 6 meses e 9 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0007-e-02",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel de Oliveira",
+        "sexo": "M"
+      },
+      "data_obito": "26/01/1899",
+      "excerto": "Leitura normalizada: óbito 26/01/1899; falecido Manuel de Oliveira; de 18 meses, filho legítimo de José de Oliveira e de Maria Antónia Antunes Lousa, proprietários.",
+      "nota": "N.º 2. Numa casa da Rua da Misericórdia, às onze da noite. A hora e a idade escrevem-se com z parecido com r (onze, dezoito). O corpo escreve Louza. Batizado como Manuel, nascido a 09/07/1897 e batizado a 18/07/1897, filho de José de Oliveira e de Maria Antónia Antunes (N00024 m0037-e-01), o que dá 1 ano, 6 meses e 17 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Antunes Lousa",
+        "sexo": "M"
+      },
+      "data_obito": "07/02/1899",
+      "excerto": "Leitura normalizada: óbito 07/02/1899; falecido Domingos Antunes Lousa; proprietário, de 70 anos, viúvo de Maria Pereira, filho legítimo de Bernardo Antunes Lousa e de Bárbara Nunes, proprietários; recebeu a extrema-unção; não fez testamento e deixou filhos.",
+      "nota": "N.º 3. Numa casa da Rua do Meio, às duas da tarde. A margem diz Domingos Antunes. O corpo escreve Louza. Um Domingos, filho de Bernardo da Páscoa e de Bárbara Nunes, foi batizado a 26/10/1828 (B4 m0225-e-02), o que dá 70 anos; o apelido do pai não bate e fica sem fusão. Pai do José e da Maria batizados em 1856 e 1858, filhos de Domingos Antunes e de Maria Pereira (N00001 m0014-e-02 e N00001 m0045-e-02); a Maria tem os avós paternos Bernardo Antunes e Bárbara Nunes. Não se acha no S8 o casamento. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0008-e-02",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João António",
+        "sexo": "M"
+      },
+      "data_obito": "08/02/1899",
+      "excerto": "Leitura normalizada: óbito 08/02/1899; falecido João António; de 3 anos, filho legítimo de Jacinto Saraiva, jornaleiro, natural de Pala, concelho de Pinhel, desta diocese, e de Isabel Correia, jornaleira, natural desta freguesia, onde são moradores.",
+      "nota": "N.º 4, de m0008 a m0009. Numa casa da Rua de Santo Amaro, às três da tarde. O corpo e a margem escrevem Seraiva; o corpo escreve Palla. A margem diz João António Saraiva. Batizado em casa a 02/07/1895, dia em que nasceu, com os santos óleos a 11/08/1895 (N00022 m0042-e-01), o que dá 3 anos, 7 meses e 6 dias. Pais casados a 16/05/1894 (C00036 m0011-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Gomes da Leonor",
+        "sexo": "F"
+      },
+      "data_obito": "12/02/1899",
+      "excerto": "Leitura normalizada: óbito 12/02/1899; falecida Luísa Gomes da Leonor; proprietária, de 80 anos, viúva de Manuel Garcia Fogeiro, filha legítima de Manuel Gomes da Leonor e de Maria Vaz, proprietários; recebeu os sacramentos; fez testamento e deixou filhos.",
+      "nota": "N.º 5. Folha 3. Numa casa da Rua da Praça, às três da manhã. O dia escreve-se com z parecido com r (doze). O corpo escreve Lionor, Fojeiro e Vlas. Casou a 06/04/1845 com Manuel Garcia, natural da Nave, como Luísa Gomes, filha de Manuel Gomes da Leonor e de Maria Vaz da Furriela (C00001 m0078-e-02). Mãe do João Garcia Fogeiro e da Maria de Jesus Garcia que casaram em 1881 e 1882 (C00023 m0005-e-01 e C00024 m0008-e-01). Não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0009-e-02",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Augusto Correia",
+        "sexo": "M"
+      },
+      "data_obito": "26/02/1899",
+      "excerto": "Leitura normalizada: óbito 26/02/1899; falecido José Augusto Correia; de 3 anos e meio, filho legítimo de José Emílio Correia e de Isabel Maria Nunes Ambrósia, jornaleiros.",
+      "nota": "N.º 6, de m0009 a m0010. Numa casa da Rua do Pereiro, às doze da manhã. A hora escreve-se com z parecido com r (doze). A margem diz José Augusto Correia. Um José Augusto, filho de Emílio Correia e de Isabel Maria Nunes Ambrósia, nasceu a 15/06/1895 e foi batizado a 30/06/1895 (N00022 m0031-e-01), o que dá 3 anos, 8 meses e 11 dias; o nome do pai não bate por inteiro e fica sem fusão. O Manuel Correia que morreu em 1898 era filho de Emílio Correia e da mesma mãe (O00037 m0021-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Rita Nunes Emídia",
+        "sexo": "F"
+      },
+      "data_obito": "27/02/1899",
+      "excerto": "Leitura normalizada: óbito 27/02/1899; falecida Maria Rita Nunes Emídia; de 5 anos, filha legítima de Manuel Nunes Emídio e de Mariana Pires dos Santos, taberneiros.",
+      "nota": "N.º 7. Numa casa da Rua de São Modesto, às doze da manhã. A hora escreve-se com z parecido com r (doze). O corpo e a margem escrevem Himídia e Himídio. Batizada como Maria Rita, nascida a 28/12/1893 e batizada a 07/01/1894, filha de Manuel Nunes Himídio e de Mariana dos Santos (N00021 m0007-e-01), o que dá 5 anos e 2 meses. Os pais batizaram outra Maria Rita em abril de 1899 (N00026 m0026-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0010-e-02",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Augusto",
+        "sexo": "M"
+      },
+      "data_obito": "07/03/1899",
+      "excerto": "Leitura normalizada: óbito 07/03/1899; falecido José Augusto; de 17 meses, filho legítimo de Narciso Nunes e de Maria Augusta da Fonseca, jornaleiros.",
+      "nota": "N.º 8, de m0010 a m0011. Numa casa da Rua da Praça, às nove da noite. O pai tem mais um apelido que se lê mal e fica fora; a margem dá ao filho os mesmos apelidos. O corpo escreve Fonceca. Nascido a 08/10/1897 e batizado a 24/10/1897 (N00024 m0049-e-02), o que dá 1 ano, 4 meses e 27 dias. Pais casados a 30/10/1886 (C00028 m0013-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Nunes Emídia",
+        "sexo": "F"
+      },
+      "data_obito": "08/03/1899",
+      "excerto": "Leitura normalizada: óbito 08/03/1899; falecida Luísa Nunes Emídia; solteira, governanta de casa, de 17 anos, filha legítima de Manuel Nunes Emídio e de Maria de Jesus Nunes, proprietários; recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 9. Folha 4. Numa casa da Rua do Forte, às onze da manhã. A hora e a idade escrevem-se com s no lugar do z (onze, dezassete). O corpo dá só Luísa; fica o nome da margem, que escreve Himídia; o corpo escreve Himídio. Não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Garcia de Carvalho",
+        "sexo": "M"
+      },
+      "data_obito": "15/03/1899",
+      "excerto": "Leitura normalizada: óbito 15/03/1899; falecido José Garcia de Carvalho; proprietário, de 38 anos, casado com Maria Vaz da Furriela, filho legítimo de Manuel Garcia de Carvalho e de Francisca Gomes, proprietários; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 10, de m0011 a m0012. Numa casa da Rua do Meio, às sete da tarde. O dia escreve-se com s no lugar do z (quinze). O corpo escreve Vlas e Furriella. Nascido a 26/08/1860 e batizado a 05/09/1860 (N00002 m0034-e-01), o que dá 38 anos e 6 meses. Casou a 25/10/1893, de 33 anos, com Maria Vaz da Furriela (C00035 m0018-e-01). Pai do Manuel José e da Ana batizados em 1895 e 1897 (N00022 m0034-e-01 e N00024 m0031-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Augusta",
+        "sexo": "F"
+      },
+      "data_obito": "25/05/1899",
+      "excerto": "Leitura normalizada: óbito 25/05/1899; falecida Isabel Augusta; de 15 meses, filha legítima de Manuel Robalo, sapateiro, e de Isabel Maria da Fonseca, padeira.",
+      "nota": "N.º 11. Numa casa da Rua da Veiga, à uma da tarde. A idade escreve-se com s no lugar do z (quinze). O corpo escreve Roballo e Fonceca. A margem diz Isabel Augusta Robalo. Batizada em casa a 05/02/1898, dia em que nasceu, com os santos óleos a 27/02/1898, filha de Manuel Robalo Santos e de Isabel Maria da Fonseca (N00025 m0011-e-02), o que dá 1 ano, 3 meses e 20 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0012-e-02",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João José Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "17/06/1899",
+      "excerto": "Leitura normalizada: óbito 17/06/1899; falecido João José Pereira; de 27 meses, filho legítimo de Manuel Pereira e de Maria Antónia Martins Ferradora, proprietários.",
+      "nota": "N.º 12, de m0012 a m0013. Numa casa da Rua do Adro, às três da manhã. Batizado como João José, em casa a 04/03/1897, dia em que nasceu, com os santos óleos a 21/03/1897, filho de Manuel Pereira e de Maria Antónia Martins (N00024 m0020-e-01), o que dá 2 anos, 3 meses e 13 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia Vaz",
+        "sexo": "F"
+      },
+      "data_obito": "24/06/1899",
+      "excerto": "Leitura normalizada: óbito 24/06/1899; falecida Maria Antónia Vaz; de 14 meses, filha legítima de Manuel Vaz, natural da freguesia da Nave, deste concelho e diocese, e de Maria Martins, natural desta freguesia, proprietários.",
+      "nota": "N.º 13. Folha 5. Numa casa da Rua do Pereiro, às nove da noite. A idade escreve-se com z parecido com r (quatorze). O corpo escreve Vlas. Batizada como Maria Antónia, em casa a 23/04/1898, dia em que nasceu, com os santos óleos a 23/05/1898 (N00025 m0022-e-02), o que dá 1 ano, 2 meses e 1 dia. Pais casados a 06/04/1891 (C00033 m0009-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "César Augusto",
+        "sexo": "M"
+      },
+      "data_obito": "24/06/1899",
+      "excerto": "Leitura normalizada: óbito 24/06/1899; falecido César Augusto; exposto na roda do Sabugal, de 3 meses, de naturalidade e paternidade ignoradas, morador nesta freguesia.",
+      "nota": "N.º 14. Numa casa da Rua do Curro, às nove da noite. A margem diz César Augusto, exposto. Não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0014-e-02",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "25/06/1899",
+      "excerto": "Leitura normalizada: óbito 25/06/1899; falecido Bernardo Lopes; de 2 anos, filho legítimo de José Lopes e de Maria de Jesus Antunes, jornaleiros.",
+      "nota": "N.º 15. Numa casa da Rua do Pereiro, às sete da tarde. Batizado como Bernardo, nascido a 31/08/1897 e batizado a 03/10/1897 (N00024 m0045-e-01), o que dá 1 ano, 9 meses e 25 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Joaquim Damas",
+        "sexo": "M"
+      },
+      "data_obito": "26/06/1899",
+      "excerto": "Leitura normalizada: óbito 26/06/1899; falecido António Joaquim Damas; de 2 anos, natural da freguesia da Nave, deste concelho e diocese, morador nesta freguesia, filho legítimo de Francisco Damas, jornaleiro, natural da Nave, e de Conceição Pereira, jornaleira, natural da freguesia de Rendo, deste concelho e diocese.",
+      "nota": "N.º 16. Folha 6. Numa casa da Rua do Pereiro, às cinco da manhã. Pais casados a 14/02/1899 (C00041 m0011-e-01). Nasceu na Nave; não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0015-e-02",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquina João",
+        "sexo": "F"
+      },
+      "data_obito": "04/07/1899",
+      "excerto": "Leitura normalizada: óbito 04/07/1899; falecida Joaquina João; proprietária, viúva de José de Oliveira, filha legítima de Manuel João e de Maria Fernandes, proprietários; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 17, de m0015 a m0016. Numa casa da Rua da Praça, às três da tarde. A dezena da idade lê-se mal e a idade fica fora. A mãe tem mais um apelido que se lê mal e fica fora. Casou a 21/05/1863, de 30 anos, com José de Oliveira, como Joaquina João da Florência, filha de Manuel João da Florência e de Maria Fernandes (C00005 m0010-e-02), o que dá cerca de 66 anos. Mãe da Maria de Oliveira que casou em 1887 (C00029 m0012-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "data_obito": "06/07/1899",
+      "excerto": "Leitura normalizada: óbito 06/07/1899; falecida Isabel Maria; de 11 meses, filha legítima de José Vaz Lavrador, natural desta freguesia, e de Delfina Martins, natural da freguesia de Vilar Maior, deste concelho e diocese, jornaleiros.",
+      "nota": "N.º 18. Numa casa da Rua do Pereiro, às duas da tarde. A idade escreve-se com z parecido com r (onze). O corpo escreve Vlas. A margem diz Isabel Maria Vaz Lavradora. Nascida a 22/08/1898 e batizada a 04/09/1898 (N00025 m0028-e-01), o que dá 10 meses e 14 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0016-e-02",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel António",
+        "sexo": "M"
+      },
+      "data_obito": "09/07/1899",
+      "excerto": "Leitura normalizada: óbito 09/07/1899; falecido Manuel António; de 5 anos, filho legítimo de José Manso Rito, pastor, natural desta freguesia, e de Joaquina dos Santos, jornaleira, natural da freguesia do Rosmaninhal, concelho de Idanha-a-Nova, diocese de Portalegre.",
+      "nota": "N.º 19, de m0016 a m0017. Numa casa da Rua do Fundo, às doze da manhã; a hora escreve-se com z parecido com r. A margem diz Manuel António Manso Rito. Nascido a 08/12/1894 e batizado a 16/12/1894 (N00021 m0057-e-01), o que dá 4 anos, 7 meses e 1 dia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "20",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "11/07/1899",
+      "excerto": "Leitura normalizada: óbito 11/07/1899; falecida Maria; de 1 ano, filha legítima de António de Oliveira e de Felicidade Pereira, jornaleiros.",
+      "nota": "N.º 20. Folha 7. Numa casa da Rua do Pereiro, às quatro da tarde. A margem diz Maria de Oliveira. Uma Maria, filha de António de Oliveira e de Piedade Pereira, nasceu a 27/03/1898 e foi batizada a 10/04/1898 (N00025 m0017-e-01), o que dá 1 ano, 3 meses e 14 dias; o nome da mãe não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0017-e-02",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "21",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Martins Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "13/07/1899",
+      "excerto": "Leitura normalizada: óbito 13/07/1899; falecido José Martins Garcia; de 3 anos, filho legítimo de João Martins Garcia e de Maria José Martins Garcia, proprietários.",
+      "nota": "N.º 21, de m0017 a m0018. Numa casa da Rua do Pereiro, às três da tarde. O dia escreve-se com z parecido com r (treze). Batizado como José, nascido a 25/11/1895 e batizado a 09/12/1895 (N00022 m0054-e-01), o que dá 3 anos, 7 meses e 18 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "22",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Fernandes Ruça",
+        "sexo": "F"
+      },
+      "data_obito": "13/07/1899",
+      "excerto": "Leitura normalizada: óbito 13/07/1899; falecida Maria Fernandes Ruça; proprietária, de 60 anos, casada com António Faustino, filha legítima de José Fernandes Ruço e de Maria Nunes, proprietários; recebeu os sacramentos; fez testamento e deixou filhos.",
+      "nota": "N.º 22. Numa casa da Rua do Forte, às oito da tarde. No corpo, o R de Ruça e de Ruço parece N. Batizada a 21/08/1839, filha de José Fernandes Ruço e de Maria Nunes (B4 m0296-e-03), o que dá 59 anos e 11 meses. Casou a 22/04/1871, de 30 anos, viúva de Joaquim Lourenço, com António Faustino (C00013 m0009-e-02). Mãe do Joaquim Faustino batizado em 1878 e casado em 1902 (N00005 m0027-e-01 e C00044 m0014-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0018-e-02",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "23",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Augusta",
+        "sexo": "F"
+      },
+      "data_obito": "16/07/1899",
+      "excerto": "Leitura normalizada: óbito 16/07/1899; falecida Maria Augusta; de 2 anos, natural e moradora nesta freguesia, filha legítima de José Martins Vaz e de Maria Antunes Lousa, proprietários, naturais desta freguesia.",
+      "nota": "N.º 23, de m0018 a m0019. Numa casa da Rua do Curro, às três da manhã. O dia escreve-se com z parecido com r (dezasseis). O corpo escreve Vlas, e Lousa com o s parecido com r. A margem diz Maria Augusta Martins Vaz. Nascida a 12/03/1897 e batizada a 28/03/1897, filha de José Martins Vaz e de Maria Antunes (N00024 m0021-e-01), o que dá 2 anos, 4 meses e 4 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "24",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa",
+        "sexo": "F"
+      },
+      "data_obito": "22/07/1899",
+      "excerto": "Leitura normalizada: óbito 22/07/1899; falecida Luísa; de 6 meses, natural e moradora nesta freguesia, filha legítima de José Fernandes Sancho e de Maria Lourença, proprietários, naturais desta freguesia.",
+      "nota": "N.º 24. Folha 8. Numa casa da Rua do Pereiro, às três da manhã. A margem diz Luísa Fernandes Sancha. Nascida a 28/01/1899 e batizada a 12/02/1899, filha de José Fernandes Sancho e de Maria Lourença Lograda (N00026 m0012-e-01), o que dá 5 meses e 24 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "25",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Miguel Martins Grencho",
+        "sexo": "M"
+      },
+      "data_obito": "28/07/1899",
+      "excerto": "Leitura normalizada: óbito 28/07/1899; falecido Miguel Martins Grencho; proprietário, viúvo de Rita Nunes, natural e morador nesta freguesia, filho legítimo de Luís Martins Grencho e de Bernarda Carrilha, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 25. Numa casa da Rua da Veiga, às três da manhã. A dezena da idade lê-se mal e a idade fica fora. Um Miguel, filho de Luís Martins e de Bernarda Gonçalves, recebeu os santos óleos a 15/10/1808, depois de batizado em casa (B4 m0043-d-02), o que dá 90 anos e 9 meses. Pai da Maria Martins Grencha, da Maria Antónia Martins Grencha, do Manuel Martins Grencho e do Domingos Martins Grencho, que casaram em 1862, 1881, 1883 e 1884 (C00004 m0004-e-02, C00023 m0010-e-01, C00025 m0013-e-01 e C00026 m0009-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0020-e-02",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "26",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Narciso",
+        "sexo": "M"
+      },
+      "data_obito": "30/07/1899",
+      "excerto": "Leitura normalizada: óbito 30/07/1899; falecido Narciso; de 2 anos, natural e morador nesta freguesia, filho legítimo de João Gonçalves Martelo e de Maria Gomes, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 26, de m0020 a m0021. Numa casa da Rua do Adro, às onze da manhã; a hora escreve-se com s no lugar do z. O corpo escreve Martello. A margem diz Narciso Gonçalves Martelo. Nascido a 06/07/1897 e batizado a 25/07/1897 (N00024 m0038-e-02), o que dá 2 anos e 24 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0021-e-01",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Gonçalves Martelo",
+        "sexo": "M"
+      },
+      "data_obito": "30/07/1899",
+      "excerto": "Leitura normalizada: óbito 30/07/1899; falecido João Gonçalves Martelo; de 2 anos, natural e morador nesta freguesia, filho legítimo de Manuel Gonçalves Martelo e de Maria José Vaz Lavradora, proprietários, naturais desta freguesia.",
+      "nota": "N.º 27. Folha 9. Numa casa da Rua da Macieira, às dez da noite; a hora escreve-se com s no lugar do z. O corpo escreve Martello e Vlas. A margem diz João, filho de Manuel Gonçalves Martelo. Batizado como João, nascido a 14/07/1897 e batizado a 18/07/1897 (N00024 m0036-e-01), o que dá 2 anos e 16 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0021-e-02",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Lourença Lograda",
+        "sexo": "F"
+      },
+      "data_obito": "01/08/1899",
+      "excerto": "Leitura normalizada: óbito 01/08/1899; falecida Maria Lourença Lograda; proprietária, casada com José Fernandes Sancho, natural e moradora nesta freguesia, filha legítima de João Lourenço Logrado e de Isabel Martins Furriela, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 28, de m0021 a m0022. Numa casa da Rua do Pereiro, às oito da noite. O corpo escreve Lugrada, Lugrado e Furriella. A dezena da idade lê-se mal e a idade fica fora. Casou a 11/01/1879, de 29 anos, com José Fernandes Sancho (C00021 m0003-e-02), o que dá cerca de 49 anos. Mãe da Isabel Maria, da Maria da Piedade, da Piedade, do João e da Luísa, batizados de 1881 a 1899 (N00008 m0011-e-02, N00009 m0040-e-01, N00012 m0051-e-02, N00014 m0058-e-02 e N00026 m0012-e-01); a Luísa é a do n.º 24. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0022-e-01",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Lourenço da Inês",
+        "sexo": "M"
+      },
+      "data_obito": "04/08/1899",
+      "excerto": "Leitura normalizada: óbito 04/08/1899; falecido João Lourenço da Inês; de 27 meses, natural e morador nesta freguesia, filho legítimo de Manuel Lourenço da Inês e de Isabel Sagas, jornaleira, naturais desta freguesia.",
+      "nota": "N.º 29. Numa casa da Rua da Moreira, às cinco da tarde. O ofício do pai lê-se mal e fica fora. Batizado como João, nascido a 02/06/1897 e batizado a 27/06/1897 (N00024 m0034-e-01), o que dá 2 anos, 2 meses e 2 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0023-e-01",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria de Jesus",
+        "sexo": "F"
+      },
+      "data_obito": "08/08/1899",
+      "excerto": "Leitura normalizada: óbito 08/08/1899; falecida Maria de Jesus; de 8 meses, natural e moradora nesta freguesia, filha legítima de José Baptista Martins da Josefa e de Isabel Gonçalves Filipe, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 30. Folha 10. Numa casa da Rua da Moreira, às onze da noite; a hora escreve-se com z parecido com r. O corpo escreve Felipe. Uma Maria de Jesus, filha dos mesmos pais, nasceu a 23/08/1898 e foi batizada a 11/09/1898 (N00025 m0029-e-02), o que dá 11 meses e 16 dias; a idade não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0023-e-02",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Luís",
+        "sexo": "M"
+      },
+      "data_obito": "11/08/1899",
+      "excerto": "Leitura normalizada: óbito 11/08/1899; falecido João Luís; de 2 anos e 9 meses, natural e morador nesta freguesia, filho legítimo de José Pereira da Paula e de Maria Martins André, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 31, de m0023 a m0024. Numa casa da Rua da Fonte, às cinco da manhã. O dia escreve-se com z parecido com r (onze). A margem diz João Luís Pereira da Paula. Nascido a 21/12/1896 e batizado a 03/01/1897 (N00024 m0007-e-01), o que dá 2 anos, 7 meses e 21 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0024-e-01",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Francisco Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "11/08/1899",
+      "excerto": "Leitura normalizada: óbito 11/08/1899; falecido Francisco Lopes; negociante, de 33 anos, casado com Maria Augusta Rodrigues, natural da freguesia de Aldeia do Bispo, deste concelho e diocese, morador nesta freguesia, filho legítimo de Bernardino Lopes, magarefe, e de Rita Luís, governanta de sua casa, naturais de Aldeia do Bispo; recebeu a extrema-unção; não fez testamento e não deixou filhos.",
+      "nota": "N.º 32. Numa casa da Rua de São Modesto, às oito da noite. O dia escreve-se com z parecido com r (onze). O corpo e a margem dão mais um apelido depois de Lopes, que se lê mal e fica fora. Casou a 03/08/1892, de 26 anos, com Maria Augusta Rodrigues, como Francisco Lopes, filho de Bernardino Lopes e de Rita Luís (C00034 m0012-e-01), o que dá cerca de 33 anos. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0024-e-02",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Monteiro",
+        "sexo": "M"
+      },
+      "data_obito": "12/08/1899",
+      "excerto": "Leitura normalizada: óbito 12/08/1899; falecido António Monteiro; de 16 meses, natural de uma quinta da freguesia de Pêra do Moço, concelho e diocese da Guarda, morador nesta freguesia, filho legítimo de Francisco Monteiro, barbeiro, natural da Cabreira, concelho de Almeida, desta diocese, e de Guiomar de Jesus, governanta de sua casa, natural da Arrifana, concelho e diocese da Guarda.",
+      "nota": "N.º 33, de m0024 a m0025. Numa casa da Rua do Pereiro, às três da manhã. A idade escreve-se com z parecido com r (dezasseis). O nome da quinta lê-se mal e fica fora. Nasceu fora da freguesia; não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0025-e-01",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Barbosa",
+        "sexo": "F"
+      },
+      "data_obito": "13/08/1899",
+      "excerto": "Leitura normalizada: óbito 13/08/1899; falecida Isabel Barbosa; de 2 anos e meio, natural e moradora nesta freguesia, filha legítima de Manuel Barbosa e de Rosária Rodrigues, proprietários, naturais desta freguesia.",
+      "nota": "N.º 34. Folha 11. Numa casa da Rua da Moreira, às nove da manhã. O dia escreve-se com z parecido com r (treze). O corpo e a margem escrevem Barbosa com o s parecido com r. Batizada como Isabel, nascida a 08/04/1897 e batizada a 18/04/1897 (N00024 m0023-e-01), o que dá 2 anos, 4 meses e 5 dias. Não é a Isabel, filha dos mesmos pais, que morreu em 1895 (O00034 m0022-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0026-e-01",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "35",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Benedita",
+        "sexo": "F"
+      },
+      "data_obito": "22/08/1899",
+      "excerto": "Leitura normalizada: óbito 22/08/1899; falecida Benedita; de 4 anos, natural e moradora nesta freguesia, filha legítima de Manuel Gonçalves Garrido e de Isabel Gonçalves Martela, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 35. Numa casa da Rua do Meio, às quatro da manhã. O corpo escreve Martella. A margem diz Benedita Gonçalves Garrida. Nascida a 08/07/1895 e batizada a 21/07/1895 (N00022 m0036-e-01), o que dá 4 anos, 1 mês e 14 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0026-e-02",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "36",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Alfredo Vaz",
+        "sexo": "M"
+      },
+      "data_obito": "22/08/1899",
+      "excerto": "Leitura normalizada: óbito 22/08/1899; falecido Alfredo Vaz; de 2 anos, natural e morador nesta freguesia, filho legítimo de Manuel Vaz e de Mariana Garcia Fogeira, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 36, de m0026 a m0027. Numa casa da Rua do Forte, às quatro da manhã. O corpo escreve Vlas e Fojeira. Batizado como Alfredo, nascido a 28/03/1897 e batizado a 04/04/1897 (N00024 m0022-e-01), o que dá 2 anos, 4 meses e 25 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0027-e-01",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "37",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "30/08/1899",
+      "excerto": "Leitura normalizada: óbito 30/08/1899; falecida Maria Garcia; solteira, governanta de sua casa, de 58 anos, natural e moradora nesta freguesia, filha legítima de Bonifácio Garcia e de Ana Martins, jornaleiros, naturais desta freguesia; recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 37. Folha 12. Numa casa da Rua do Forte, às duas da manhã. Uma Maria, filha de Bonifácio Garcia e de Ana Martins Caçadora, foi batizada a 12/10/1838 (B4 m0289-e-03), o que dá 60 anos e 10 meses; a idade não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0027-e-02",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "38",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Martins Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "30/08/1899",
+      "excerto": "Leitura normalizada: óbito 30/08/1899; falecido João Martins Garcia; de 8 meses, natural e morador nesta freguesia, filho legítimo de João Martins Garcia e de Maria José Martins Garcia, proprietários, naturais desta freguesia.",
+      "nota": "N.º 38, de m0027 a m0028. Numa casa da Rua do Pereiro, às dez da noite; a hora escreve-se com s no lugar do z. Batizado como João, nascido a 07/12/1898, batizado em casa e com os santos óleos a 16/12/1898 (N00025 m0042-e-01), o que dá 8 meses e 23 dias. Irmão do José Martins Garcia do n.º 21. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0028-e-01",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "39",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Garcia",
+        "sexo": "F"
+      },
+      "data_obito": "03/09/1899",
+      "excerto": "Leitura normalizada: óbito 03/09/1899; falecida Ana Garcia; de 2 anos, natural e moradora nesta freguesia, filha legítima de Manuel Garcia e de Isabel Arménia, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 39. Numa casa da Rua do Pereiro, às cinco da manhã. Batizada como Ana, nascida a 18/08/1897 e batizada a 12/09/1897, filha de Manuel Garcia Pereira e de Isabel Arménia (N00024 m0043-e-01), o que dá 2 anos e 16 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0028-e-02",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "40",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Rodrigues",
+        "sexo": "M"
+      },
+      "data_obito": "04/09/1899",
+      "excerto": "Leitura normalizada: óbito 04/09/1899; falecido Bernardo Rodrigues; lavrador, viúvo de Isabel Luís, de 70 anos, natural e morador nesta freguesia, filho legítimo de Diamantino Rodrigues e de Maria Martins André, proprietários, naturais desta freguesia; recebeu os sacramentos; fez testamento e deixou filhos.",
+      "nota": "N.º 40, de m0028 a m0029. Numa casa da Rua da Praça, às sete da tarde. Nascido a 15/09/1827 e batizado a 23/09/1827, filho de Diamantino Rodrigues e de Maria Martins (B4 m0213-e-01), o que dá 71 anos, 11 meses e 20 dias. Casou a 18/11/1848 com Isabel Luís (C00001 m0101-e-01). Pai da Maria Rodrigues e da Rosária Rodrigues, que casaram em 1876 e 1881 (C00018 m0014-e-01 e C00023 m0017-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0029-e-01",
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "41",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "05/09/1899",
+      "excerto": "Leitura normalizada: óbito 05/09/1899; falecida Maria; de 6 meses, natural e moradora nesta freguesia, filha legítima de João Gonçalves e de Mariana Gomes, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 41. Folha 13. Numa casa da Rua do Pereiro, às três da tarde. A idade escreve-se com o s parecido com r (seis). A margem diz Maria Gonçalves. Nascida a 06/03/1899 e batizada a 12/03/1899 (N00026 m0017-e-01), o que dá 5 meses e 30 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0030-e-01",
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "42",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "06/09/1899",
+      "excerto": "Leitura normalizada: óbito 06/09/1899; falecido José Pereira; de 21 meses, natural e morador nesta freguesia, filho legítimo de Abílio de Nazaré Pereira e de Maria dos Anjos Gonçalves Martela, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 42. Numa casa da Rua do Pereiro, às duas da manhã. O dia escreve-se com o s parecido com r (seis). O corpo escreve Nazareth e Martella. Batizado como José, nascido a 06/12/1897 e batizado a 19/12/1897, filho de Maria dos Anjos Gonçalves Martela e de um pai cujo nome próprio o batismo não decide (N00024 m0059-e-02), o que dá 1 ano e 9 meses. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0030-e-02",
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "43",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria de Jesus Gomes",
+        "sexo": "F"
+      },
+      "data_obito": "06/09/1899",
+      "excerto": "Leitura normalizada: óbito 06/09/1899; falecida Maria de Jesus Gomes; de 2 anos, natural e moradora nesta freguesia, filha legítima de Manuel Gomes e de Isabel da Piedade Martins da Teresa, proprietários, naturais desta freguesia.",
+      "nota": "N.º 43, de m0030 a m0031. Numa casa da Rua do Forte, às quatro da manhã. O dia escreve-se com o s parecido com r (seis). Batizada como Maria de Jesus, gémea, em casa a 20/08/1897, dia em que nasceu, com os santos óleos a 26/09/1897 (N00024 m0044-e-02), o que dá 2 anos e 17 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0031-e-01",
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "44",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Gregório Fernandes Ruço",
+        "sexo": "M"
+      },
+      "data_obito": "06/09/1899",
+      "excerto": "Leitura normalizada: óbito 06/09/1899; falecido Gregório Fernandes Ruço; jornaleiro, de 53 anos, casado com Isabel Nunes Alfaiata, natural e morador nesta freguesia, filho legítimo de Joaquim Fernandes Ruço e de Eufémia Fernandes Monteira, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 44. Folha 14. Numa casa da Rua da Fonte, às quatro da tarde. O dia escreve-se com o s parecido com r (seis). No corpo e na margem, o R de Ruço parece N. Batizado a 02/10/1845, filho de Joaquim Fernandes Ruço e de Eufémia Fernandes Monteira (B4 m0354-d-02), o que dá 53 anos e 11 meses. Casou a 13/10/1870 com Isabel Nunes (C00012 m0020-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0031-e-02",
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "45",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Baptista Sanches",
+        "sexo": "M"
+      },
+      "data_obito": "12/09/1899",
+      "excerto": "Leitura normalizada: óbito 12/09/1899; falecido João Baptista Sanches; de 3 meses, natural e morador nesta freguesia, filho legítimo de António Sanches, natural da freguesia de Aldeia Velha, deste concelho e diocese, e de Maria Garcia, natural desta freguesia, jornaleiros.",
+      "nota": "N.º 45, de m0031 a m0032. Numa casa da Rua de São Modesto, à uma da manhã. O dia escreve-se com z parecido com r (doze). Batizado como João Baptista, gémeo, particularmente a 21/06/1899, nascido na véspera, com os santos óleos a 16/07/1899, filho de António Sanches e de Maria Garcia da Moreira (N00026 m0041-e-01), o que dá 2 meses e 23 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0032-e-01",
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "46",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Jorge",
+        "sexo": "M"
+      },
+      "data_obito": "16/09/1899",
+      "excerto": "Leitura normalizada: óbito 16/09/1899; falecido Manuel Jorge; de 3 meses, natural e morador nesta freguesia, filho legítimo de José Jorge, natural desta freguesia, e de Leopoldina Augusta, natural da freguesia de Vila do Touro, deste concelho e diocese, jornaleiros.",
+      "nota": "N.º 46. Numa casa da Rua da Praça, às onze da manhã; a hora escreve-se com z parecido com r. O dia escreve-se com z parecido com r (dezasseis). Batizado como Manuel, nascido a 27/05/1899, batizado particularmente a 30/05/1899 e com os santos óleos a 29/06/1899 (N00026 m0039-e-01), o que dá 3 meses e 20 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0032-e-02",
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "47",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Martins",
+        "sexo": "M"
+      },
+      "data_obito": "17/09/1899",
+      "excerto": "Leitura normalizada: óbito 17/09/1899; falecido Manuel Martins; proprietário, de 70 anos, viúvo de Maria Antónia Alves, natural e morador nesta freguesia, filho legítimo de José Martins, natural da freguesia de Vale de Espinho, deste concelho e diocese, e de Isabel Carvalha, natural desta freguesia, proprietários; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 47, de m0032 a m0033. Numa casa da Rua do Pereiro, às sete da tarde. O dia escreve-se com z parecido com r (dezassete). Batizado a 26/10/1823, filho de José Martins e de Isabel Carvalha (B4 m0173-d-03), o que dá 75 anos e 11 meses; a idade não bate e fica sem fusão. Casou a 15/05/1850 com Maria Antónia, filha de José Alves (C00001 m0107-e-01). Pai do José Martins, do Manuel Martins e da Maria Martins que casaram em 1874 e 1876 (C00016 m0009-e-02, C00016 m0015-e-02 e C00018 m0017-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0033-e-01",
+      "imagem": "m0033",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "48",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Joaquina Martins André",
+        "sexo": "F"
+      },
+      "data_obito": "25/09/1899",
+      "excerto": "Leitura normalizada: óbito 25/09/1899; falecida Joaquina Martins André; proprietária, casada com Manuel Soares Gandaio, natural e moradora nesta freguesia, filha legítima de Manuel Martins André e de Maria Antunes, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 48, de m0033 a m0034. Folha 15. Numa casa da Rua do Pereiro, às oito da tarde. A dezena da idade lê-se mal e a idade fica fora. A mãe tem mais um apelido que se lê mal e fica fora. Casou a 02/06/1862, de 28 anos, com Manuel Soares (C00004 m0009-e-02), o que dá cerca de 65 anos. Mãe da Isabel Maria Soares e do Manuel Soares Gandaio que casaram em 1889 e 1901 (C00031 m0007-e-01 e C00043 m0014-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0034-e-01",
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "49",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Jorge",
+        "sexo": "F"
+      },
+      "data_obito": "25/09/1899",
+      "excerto": "Leitura normalizada: óbito 25/09/1899; falecida Maria Jorge; solteira, proprietária, de 23 anos, natural e moradora nesta freguesia, filha legítima de Bernardo Jorge e de Ana Garcia de Carvalho, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 49. Numa casa da Rua da Misericórdia, às oito da noite. O corpo e a margem dão a ela e ao pai mais um apelido depois de Jorge, que se lê mal e fica fora. Uma Maria Augusta, filha de Bernardo Jorge e de Ana Garcia, nasceu a 02/01/1876 (N00003 m0373-e-02), o que dá 23 anos e 8 meses; o nome não bate e fica sem fusão. Os mesmos pais batizaram uma Maria em 1874 (N00003 m0288-e-01). Pais casados a 29/07/1865 (C00007 m0018-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0034-e-02",
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "50",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Martins da Josefa",
+        "sexo": "F"
+      },
+      "data_obito": "27/09/1899",
+      "excerto": "Leitura normalizada: óbito 27/09/1899; falecida Maria Martins da Josefa; solteira, mendiga, de 83 anos, natural e moradora nesta freguesia, filha legítima de António Martins da Josefa e de Quitéria Garcia, jornaleiros, naturais desta freguesia; recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 50, de m0034 a m0035. Numa casa da Rua do Pereiro, às doze da manhã; a hora escreve-se com z parecido com r. Batizada a 30/09/1815, filha de António Martins da Josefa e de Quitéria Garcia (B4 m0094-d-02), o que dá 83 anos, 11 meses e 28 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0035-e-01",
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "51",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Miguel Augusto",
+        "sexo": "M"
+      },
+      "data_obito": "01/10/1899",
+      "excerto": "Leitura normalizada: óbito 01/10/1899; falecido Miguel Augusto; exposto na roda do Sabugal, de 2 anos e meio, de naturalidade e paternidade ignoradas, morador nesta freguesia.",
+      "nota": "N.º 51. Folha 16. Numa casa da Rua da Praça, às quatro da tarde. A margem diz Miguel Augusto, exposto. Não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0036-e-01",
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "52",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria de Jesus",
+        "sexo": "F"
+      },
+      "data_obito": "03/10/1899",
+      "excerto": "Leitura normalizada: óbito 03/10/1899; falecida Maria de Jesus; de 3 anos e meio, natural e moradora nesta freguesia, filha legítima de José Nunes Dias, pastor, e de Mariana Antunes, governanta de sua casa, naturais desta freguesia.",
+      "nota": "N.º 52. Numa casa da Rua da Veiga, às nove da manhã. A margem diz Maria de Jesus Nunes Dias. Nascida a 26/04/1896 e batizada a 03/05/1896 (N00023 m0021-e-02), o que dá 3 anos, 5 meses e 7 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0036-e-02",
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "53",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Carrilho",
+        "sexo": "M"
+      },
+      "data_obito": "04/10/1899",
+      "excerto": "Leitura normalizada: óbito 04/10/1899; falecido José Carrilho; de 5 anos, natural e morador nesta freguesia, filho legítimo de José Carrilho e de Mariana Carrilha, proprietários, naturais desta freguesia.",
+      "nota": "N.º 53, de m0036 a m0037. Numa casa da Rua da Praça, às quatro da manhã. Batizado como José, nascido a 29/08/1894 e batizado a 09/09/1894 (N00021 m0045-e-02), o que dá 5 anos, 1 mês e 5 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0037-e-01",
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "54",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Baptista Garcia Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "04/10/1899",
+      "excerto": "Leitura normalizada: óbito 04/10/1899; falecido João Baptista Garcia Pereira; de 5 meses, natural e morador nesta freguesia, filho legítimo de João Garcia Pereira e de Maria das Neves Pereira, tecelões, naturais desta freguesia.",
+      "nota": "N.º 54. Folha 17. Numa casa da Rua da Praça, às cinco da tarde. Batizado como João Baptista, nascido a 28/04/1899 e batizado a 07/05/1899 (N00026 m0029-e-01), o que dá 5 meses e 6 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0037-e-02",
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "55",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Manuel Luís",
+        "sexo": "M"
+      },
+      "data_obito": "11/10/1899",
+      "excerto": "Leitura normalizada: óbito 11/10/1899; falecido António Manuel Luís; de 17 meses, natural e morador nesta freguesia, filho legítimo de Bernardo Luís e de Ana Nunes, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 55, de m0037 a m0038. Numa casa da Rua de Santo Amaro, às duas da manhã. O dia e a idade escrevem-se com z parecido com r (onze, dezassete). Batizado como António Manuel, nascido a 25/05/1898 e batizado a 12/06/1898 (N00025 m0023-e-01), o que dá 1 ano, 4 meses e 16 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0038-e-01",
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "56",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Joaquim Lopes",
+        "sexo": "M"
+      },
+      "data_obito": "14/10/1899",
+      "excerto": "Leitura normalizada: óbito 14/10/1899; falecido Manuel Joaquim Lopes; de 5 anos, natural e morador nesta freguesia, filho legítimo de Manuel José Lopes, natural de Vale de Espinho, deste concelho e diocese, e de Luísa Jorge, natural desta freguesia, proprietários.",
+      "nota": "N.º 56. Numa casa da Rua do Pereiro, às onze da manhã; a hora escreve-se com z parecido com r. O dia escreve-se com z parecido com r (catorze). Batizado como Manuel Joaquim, nascido a 01/03/1895 e batizado a 19/03/1895 (N00022 m0020-e-01), o que dá 4 anos, 7 meses e 13 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0038-e-02",
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "57",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Alves",
+        "sexo": "M"
+      },
+      "data_obito": "21/10/1899",
+      "excerto": "Leitura normalizada: óbito 21/10/1899; falecido José Alves; de 2 anos e meio, natural e morador nesta freguesia, filho legítimo de Manuel Carvalho e de Isabel Maria Garcia da Nabais, proprietários, naturais desta freguesia.",
+      "nota": "N.º 57, de m0038 a m0039. Numa casa da Rua do Forte, às sete da manhã. A margem diz José Alves Carvalho. Um José Alves, filho dos mesmos pais, nasceu a 07/01/1897 e foi batizado a 31/01/1897 (N00024 m0009-e-01), o que dá 2 anos, 9 meses e 14 dias; a idade não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0039-e-01",
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "58",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "João Nunes Dias",
+        "sexo": "M"
+      },
+      "data_obito": "31/10/1899",
+      "excerto": "Leitura normalizada: óbito 31/10/1899; falecido João Nunes Dias; de 2 meses e meio, natural e morador nesta freguesia, filho legítimo de José Nunes Dias, pastor, e de Mariana Antunes, governanta de sua casa, naturais desta freguesia.",
+      "nota": "N.º 58. Folha 18. Numa casa da Rua da Veiga, às onze da manhã; a hora escreve-se com z parecido com r. Batizado como João, nascido a 14/08/1899 e batizado a 24/08/1899 (N00026 m0048-e-01), o que dá 2 meses e 17 dias. Irmão da Maria de Jesus do n.º 52. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0039-e-02",
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "59",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Joaquim Vaz Fazenda",
+        "sexo": "M"
+      },
+      "data_obito": "10/11/1899",
+      "excerto": "Leitura normalizada: óbito 10/11/1899; falecido José Joaquim Vaz Fazenda; de 2 anos e 1 mês, natural e morador nesta freguesia, filho legítimo de Manuel Vaz Fazenda e de Amélia Gonçalves Garrida, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 59, de m0039 a m0040. Numa casa da Rua da Fonte, à uma da tarde. O dia escreve-se com s no lugar do z (dez). O corpo escreve Vlas, e Fazenda com o z parecido com r. Batizado como José Joaquim, nascido a 15/10/1897 e batizado a 31/10/1897 (N00024 m0051-e-01), o que dá 2 anos e 26 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0040-e-01",
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "60",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "13/11/1899",
+      "excerto": "Leitura normalizada: óbito 13/11/1899; falecido Manuel; de 21 meses, natural e morador nesta freguesia, filho legítimo de Manuel de Oliveira e de Isabel Fernandes Farinha, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 60. Numa casa da Rua da Fonte, às dez da noite; a hora escreve-se com s no lugar do z. O dia escreve-se com z parecido com r (treze). A margem diz Manuel de Oliveira. Nascido a 03/02/1898 e batizado a 20/02/1898 (N00025 m0011-e-01), o que dá 1 ano, 9 meses e 10 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0040-e-02",
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "61",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "23/11/1899",
+      "excerto": "Leitura normalizada: óbito 23/11/1899; falecida Ana; de 2 anos, natural e moradora nesta freguesia, filha legítima de José Garcia de Carvalho e de Maria Vaz da Furriela, proprietários, naturais desta freguesia.",
+      "nota": "N.º 61, de m0040 a m0041. Numa casa da Rua do Meio, às seis da manhã. O corpo escreve Vlas e Furriella. A margem diz Ana Garcia de Carvalho. Nascida a 25/05/1897 e batizada a 06/06/1897 (N00024 m0031-e-02), o que dá 2 anos, 5 meses e 29 dias. Filha do José Garcia de Carvalho do n.º 10. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0041-e-01",
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "62",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "26/11/1899",
+      "excerto": "Leitura normalizada: óbito 26/11/1899; falecida Isabel Gonçalves; governanta de sua casa, casada com Manuel dos Santos, de 70 anos, natural e moradora nesta freguesia, filha legítima de Manuel Gonçalves da Bárbara e de Matilde Lourença, jornaleiros, naturais desta freguesia; recebeu a extrema-unção; não fez testamento e deixou filhos.",
+      "nota": "N.º 62, de m0041 a m0042. Folha 19. Numa casa da Rua do Vale, às nove da manhã. O corpo escreve Barbora. Mãe da Maria Rosa dos Santos, da Mariana dos Santos, do Manuel José dos Santos e do António Júlio dos Santos, que casaram em 1880, 1883, 1889 e 1900 (C00022 m0004-e-01, C00025 m0011-e-01, C00031 m0014-e-01 e C00042 m0016-e-01). Não se acha no S8 o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0042-e-01",
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "63",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria de Jesus Lopes",
+        "sexo": "F"
+      },
+      "data_obito": "28/11/1899",
+      "excerto": "Leitura normalizada: óbito 28/11/1899; falecida Maria de Jesus Lopes; de 6 anos, natural e moradora nesta freguesia, filha legítima de João Baptista Lopes e de Maria de Oliveira, proprietários, naturais desta freguesia.",
+      "nota": "N.º 63. Numa casa da Rua da Praça, às sete da tarde. A idade escreve-se com o s parecido com r (seis). Batizada como Maria de Jesus, nascida a 22/02/1894 e batizada a 25/02/1894 (N00021 m0014-e-01), o que dá 5 anos, 9 meses e 6 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0042-e-02",
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "64",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "23/12/1899",
+      "excerto": "Leitura normalizada: óbito 23/12/1899; falecido Manuel; de 9 anos e meio, natural e morador nesta freguesia, filho legítimo de Manuel Martins e de Maria Martins Garcia, proprietários, naturais desta freguesia.",
+      "nota": "N.º 64, de m0042 a m0043. Numa casa da Rua do Pereiro, às duas da manhã. A margem diz Manuel Martins Garcia. Um Manuel Joaquim, filho dos mesmos pais, nasceu a 22/06/1890 e foi batizado a 29/06/1890 (N00017 m0030-e-01), o que dá 9 anos, 6 meses e 1 dia; o nome não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00038-m0043-e-01",
+      "imagem": "m0043",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "65",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "data_obito": "31/12/1899",
+      "excerto": "Leitura normalizada: óbito 31/12/1899; falecido Manuel; de 26 meses, natural e morador nesta freguesia, filho legítimo de João Gonçalves e de Mariana Gomes, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 65. Numa casa da Rua do Pereiro, às onze da noite; a hora escreve-se com z parecido com r. A idade escreve-se com o s parecido com r (vinte e seis). A margem diz Manuel, filho de João Gonçalves e de Mariana Gomes. Nascido a 20/10/1897 e batizado a 31/10/1897 (N00024 m0052-e-02), o que dá 2 anos, 2 meses e 11 dias. Irmão da Maria do n.º 41. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-18",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 65, pendentes 0."
+    }
+  ]
+}
