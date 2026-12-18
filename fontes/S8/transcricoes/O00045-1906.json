@@ -1,0 +1,864 @@
+{
+  "schema": 1,
+  "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00045/registo.json",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00045 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00045_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0042). A m0001 é a capa com um rótulo, fotografada com uma escala de cores; a m0002 é o interior da capa e as m0003 e m0004 são guardas; a m0005 (folha 1, rubrica Nunes) tem o termo de abertura do arcipreste Bernardo Nunes (Nave, 20/12/1905). Os termos vão da m0006 à m0032: 34 óbitos (de 25/01 a 31/12/1906), numerados de 1 a 34, um ou dois por página. Há três mãos: o pároco José da Silva Elvas (n.os 1 a 12), que dá a rua da casa; o encarregado da freguesia João Bernardo (n.os 13 a 26), que não dá a rua; e o pároco António Francisco Gonçalves (n.os 27 a 34), que diz que a morte foi na casa dos pais ou na da residência. A m0032 acaba com o visto do arcipreste Bernardo Nunes (Nave, 2 de junho de 1907); seguem-se páginas pautadas sem termos (m0033 a m0037, com as rubricas das folhas 15, 16 e 40; as folhas 17 a 39 não foram fotografadas), o encerramento do arcipreste na m0038 (Nave, 20/12/1905), que dá quarenta folhas, as guardas m0039 e m0040, o interior da capa de trás (m0041) e a capa de trás (m0042). Na margem o número e o nome do falecido; no corpo a hora, a casa, a freguesia do Soito, o concelho do Sabugal, a diocese da Guarda, os sacramentos, o nome, o ofício, o estado, a idade, a naturalidade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. As datas seguem a ordem dos números, salvo o n.º 24, lavrado a 23/10/1906 com autorização do prelado para um óbito de 03/08/1906. Nomes normalizados como no S8 (Russa→Ruça, Roballo→Robalo, Balthazar→Baltasar, Ritto→Rito, Matthias→Matias, Nabaes→Nabais, Louza→Lousa, Luiz→Luís); a grafia lida fica na nota quando diverge. Quando um apelido não se lê com segurança fica fora, com nota: o da mãe no n.º 12 e o da mulher no n.º 24. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades e os nomes que não batem com o S8 ficam anotados, sem fusão (n.os 2, 6, 8, 9, 10, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 26, 29 e 34). Ficam pendentes os cinco óbitos de crianças sem nome (n.os 27, 28, 30, 31 e 32).",
+  "revisto_em": "2026-12-18",
+  "imagens_examinadas": [
+    "m0001",
+    "m0002",
+    "m0003",
+    "m0004",
+    "m0005",
+    "m0006",
+    "m0007",
+    "m0008",
+    "m0009",
+    "m0010",
+    "m0011",
+    "m0012",
+    "m0013",
+    "m0014",
+    "m0015",
+    "m0016",
+    "m0017",
+    "m0018",
+    "m0019",
+    "m0020",
+    "m0021",
+    "m0022",
+    "m0023",
+    "m0024",
+    "m0025",
+    "m0026",
+    "m0027",
+    "m0028",
+    "m0029",
+    "m0030",
+    "m0031",
+    "m0032",
+    "m0033",
+    "m0034",
+    "m0035",
+    "m0036",
+    "m0037",
+    "m0038",
+    "m0039",
+    "m0040",
+    "m0041",
+    "m0042"
+  ],
+  "notas_pagina": [
+    {
+      "imagem": "m0001",
+      "lado": "esquerda",
+      "nota": "Capa, com um rótulo (Soito, 1906, óbitos), fotografada com uma escala de cores."
+    },
+    {
+      "imagem": "m0002",
+      "lado": "esquerda",
+      "nota": "Interior da capa."
+    },
+    {
+      "imagem": "m0003",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0004",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0005",
+      "lado": "esquerda",
+      "nota": "Folha 1, rubrica Nunes. Termo de abertura do arcipreste Bernardo Nunes: o livro serve para os assentos dos óbitos de 1906 da freguesia do Soito; para os duplicados há outro, ambos numerados e rubricados por ele; Nave, 20/12/1905. O 6 de 1906 está escrito por cima de outro algarismo."
+    },
+    {
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 1 e 2."
+    },
+    {
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "nota": "Folha 2. Começa aqui o N.º 3."
+    },
+    {
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 4."
+    },
+    {
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "nota": "Folha 3. Começa aqui o N.º 5."
+    },
+    {
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 6."
+    },
+    {
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "nota": "Folha 4. Começam aqui os N.os 7 e 8."
+    },
+    {
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 9."
+    },
+    {
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "nota": "Folha 5. Começa aqui o N.º 10."
+    },
+    {
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 11."
+    },
+    {
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "nota": "Folha 6. Começa aqui o N.º 12."
+    },
+    {
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 13."
+    },
+    {
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "nota": "Folha 7. Começam aqui os N.os 14 e 15."
+    },
+    {
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 16."
+    },
+    {
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "nota": "Folha 8. Começam aqui os N.os 17 e 18."
+    },
+    {
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 19 e 20."
+    },
+    {
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "nota": "Folha 9. Começa aqui o N.º 21."
+    },
+    {
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 22 e 23."
+    },
+    {
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "nota": "Folha 10. Começa aqui o N.º 24."
+    },
+    {
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 25."
+    },
+    {
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "nota": "Folha 11. Começa aqui o N.º 26."
+    },
+    {
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 27."
+    },
+    {
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "nota": "Folha 12. Começam aqui os N.os 28 e 29."
+    },
+    {
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "nota": "Começa aqui o N.º 30."
+    },
+    {
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "nota": "Folha 13. Começa aqui o N.º 31."
+    },
+    {
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "nota": "Começam aqui os N.os 32 e 33."
+    },
+    {
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "nota": "Folha 14. Começa aqui o N.º 34."
+    },
+    {
+      "imagem": "m0032",
+      "lado": "esquerda",
+      "nota": "Fim do N.º 34 (o último do ano), seguido do visto do arcipreste Bernardo Nunes, na Nave a 2 de junho de 1907. O resto da página está em branco."
+    },
+    {
+      "imagem": "m0033",
+      "lado": "esquerda",
+      "nota": "Folha 15, rubrica Nunes: página pautada, sem termos."
+    },
+    {
+      "imagem": "m0034",
+      "lado": "esquerda",
+      "nota": "Página pautada, em branco."
+    },
+    {
+      "imagem": "m0035",
+      "lado": "esquerda",
+      "nota": "Folha 16, rubrica Nunes: página pautada, sem termos."
+    },
+    {
+      "imagem": "m0036",
+      "lado": "esquerda",
+      "nota": "Página pautada, em branco."
+    },
+    {
+      "imagem": "m0037",
+      "lado": "esquerda",
+      "nota": "Folha 40, rubrica Nunes: página pautada, sem termos. As folhas 17 a 39 não foram fotografadas."
+    },
+    {
+      "imagem": "m0038",
+      "lado": "esquerda",
+      "nota": "Termo de encerramento do arcipreste Bernardo Nunes, no fundo da página pautada: o livro tem quarenta folhas, todas numeradas e rubricadas por ele com o apelido Nunes; Nave, 20/12/1905."
+    },
+    {
+      "imagem": "m0039",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0040",
+      "lado": "esquerda",
+      "nota": "Guarda, em branco."
+    },
+    {
+      "imagem": "m0041",
+      "lado": "esquerda",
+      "nota": "Interior da capa de trás."
+    },
+    {
+      "imagem": "m0042",
+      "lado": "esquerda",
+      "nota": "Capa de trás."
+    }
+  ],
+  "assentos": [
+    {
+      "id": "S8-O00045-m0006-e-01",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "1",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Nunes Dias",
+        "sexo": "F"
+      },
+      "data_obito": "25/01/1906",
+      "excerto": "Leitura normalizada: óbito 25/01/1906; falecida Luísa Nunes Dias; de 20 anos, tecedeira, solteira, natural e moradora nesta freguesia, filha legítima de José Nunes Dias, lavrador, e de Maria Fernandes Ruça, já falecida, ambos naturais desta freguesia; não recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 1. Numa casa da Rua do Pereiro, às nove e meia da manhã. O corpo escreve Russa. No fim, a ressalva «Diz a entrelinha e seis», que é a do ano. Nascida a 29/03/1887 e batizada a 03/04/1887 (N00014 m0021-e-01), o que dá 18 anos e 10 meses. A mãe morreu a 13/03/1905 (O00044 m0011-e-02) e a irmã Isabel (N00009 m0018-e-01) dois dias depois (O00044 m0012-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0006-e-02",
+      "imagem": "m0006",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "2",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Quitéria João",
+        "sexo": "F"
+      },
+      "data_obito": "25/01/1906",
+      "excerto": "Leitura normalizada: óbito 25/01/1906; falecida Quitéria João; de 70 anos, viúva de João Gomes, governante de casa, natural e moradora nesta freguesia, filha legítima de Manuel João, jornaleiro, e de Ana Dias, governante de casa, ambos naturais desta freguesia; não recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 2, de m0006 a m0007. Numa casa da Rua do Pereiro, às nove e meia da manhã. Casou a 17/01/1857 com João Gomes, filha de Manuel João e de Ana Dias (C00001 m0137-e-01); o termo não dá a idade. Há duas Quitérias, filhas de Manuel João e de Ana Dias, batizadas a 06/05/1824 (B4 m0177-d-03) e a 10/01/1830 (B4 m0238-e-03), o que dá 81 e 76 anos; a idade não bate e fica sem fusão. Filhos casados: José Gomes (C00036 m0009-e-01) e Mariana Gomes (C00051 m0006-e-01). É a mãe do n.º 13. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0007-e-01",
+      "imagem": "m0007",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "3",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel dos Santos",
+        "sexo": "M"
+      },
+      "data_obito": "25/01/1906",
+      "excerto": "Leitura normalizada: óbito 25/01/1906; falecido Manuel dos Santos; de 9 meses, natural e morador nesta freguesia, filho legítimo de Manuel Robalo, jornaleiro, e de Isabel Maria Gonçalves, governante de casa, ambos naturais desta freguesia.",
+      "nota": "N.º 3, de m0007 a m0008. Folha 2. Numa casa da Rua do Fundo, às onze da manhã. Nascido a 20/04/1905 e batizado a 30/04/1905 (N00032 m0019-e-01), o que dá 9 meses e 5 dias. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0008-e-01",
+      "imagem": "m0008",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "4",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Mansa Rita",
+        "sexo": "F"
+      },
+      "data_obito": "04/02/1906",
+      "excerto": "Leitura normalizada: óbito 04/02/1906; falecida Isabel Mansa Rita; governante de casa, de 75 anos, viúva de José Nunes Baltasar, natural e moradora nesta freguesia, filha legítima de Manuel Manso Rito, almocreve, e de Luísa Dias, governante de casa, ambos naturais desta freguesia e já falecidos; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 4, de m0008 a m0009. Numa casa da Rua do Forte, à uma da tarde. O corpo escreve Balthazar e Ritto. Nascida a 23/07/1831 (B4 m0252-e-02), o que dá 74 anos e 6 meses. Os pais são os da Bárbara Mansa que morreu a 11/12/1904 (O00043 m0069-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0009-e-01",
+      "imagem": "m0009",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "5",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Augusta",
+        "sexo": "F"
+      },
+      "data_obito": "24/02/1906",
+      "excerto": "Leitura normalizada: óbito 24/02/1906; falecida Isabel Augusta; de 18 meses, natural e moradora nesta freguesia, filha legítima de Manuel Martins Nicolau, sapateiro, e de Maria dos Anjos Soares Gandaia, governante de casa, ambos naturais e moradores nesta freguesia.",
+      "nota": "N.º 5, de m0009 a m0010. Folha 3. Numa casa da Rua do Forte, às duas da tarde. Batizada como Isabel: nascida a 28/08/1904 e batizada a 11/09/1904 (N00031 m0062-e-01), o que dá 17 meses e 27 dias. Os pais casaram a 28/11/1903 (C00045 m0042-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0010-e-01",
+      "imagem": "m0010",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "6",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "António Gonçalves Ambrósio",
+        "sexo": "M"
+      },
+      "data_obito": "08/03/1906",
+      "excerto": "Leitura normalizada: óbito 08/03/1906; falecido António Gonçalves Ambrósio; mendigo, de 63 anos, casado com Isabel Antunes, natural e morador nesta freguesia, filho legítimo de José Gonçalves Ambrósio, jornaleiro, e de Ana Ambrósia, governante de casa, ambos naturais desta freguesia e já falecidos; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 6, de m0010 a m0011. Na Rua do Forte, onde morava, à uma da manhã. Casou a 28/08/1875, de 30 anos, com Isabel Antunes, filho de José Maria Gonçalves Ambrósio e de Ana João (C00017 m0007-e-02), o que dá cerca de 60 anos e meio; o nome da mãe e a idade não batem e fica sem fusão. Um filho, Manuel, foi batizado a 04/06/1876 (N00003 m0388-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0011-e-01",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "7",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Glória",
+        "sexo": "F"
+      },
+      "data_obito": "14/03/1906",
+      "excerto": "Leitura normalizada: óbito 14/03/1906; falecida Glória; de 2 anos, natural e moradora nesta freguesia, filha legítima de Manuel José Martins Furriel, lavrador, e de Maria Antónia Garcia de Carvalho, governante de casa, ambos naturais e moradores nesta freguesia.",
+      "nota": "N.º 7. Folha 4. Numa casa da Rua do Meio, às quatro da manhã. Nascida a 11/01/1904 e batizada a 17/01/1904 (N00031 m0009-e-01), o que dá 2 anos e 2 meses. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0011-e-02",
+      "imagem": "m0011",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "8",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Domingos Gonçalves",
+        "sexo": "M"
+      },
+      "data_obito": "19/03/1906",
+      "excerto": "Leitura normalizada: óbito 19/03/1906; falecido Domingos Gonçalves; casado com Isabel Gonçalves Ambrósia, jornaleiro, de 57 anos, natural e morador nesta freguesia, filho legítimo de José Bernardo Gonçalves, jornaleiro, e de Maria Rodrigues, governante de casa, já falecidos e naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 8, de m0011 a m0012. Numa casa da Rua de Santo Amaro, às doze da tarde. Batizado a 11/11/1846, filho de José Bernardo e de Maria Rodrigues Penha (B4 m0366-d-02), o que dá 59 anos e 4 meses; casou a 29/11/1873, de 27 anos, com Isabel Gonçalves Ambrósia (C00015 m0019-e-02), o que dá cerca de 59 anos; a idade não bate e fica sem fusão. Filhos José Augusto, batizados a 13/12/1885 (N00012 m0056-e-01) e a 09/09/1888 (N00015 m0034-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0012-e-01",
+      "imagem": "m0012",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "9",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel José",
+        "sexo": "M"
+      },
+      "data_obito": "21/03/1906",
+      "excerto": "Leitura normalizada: óbito 21/03/1906; falecido Manuel José; de 15 meses, natural e morador nesta freguesia, filho legítimo de José Gonçalves Gaião, lavrador, e de Maria da Luz Afonso, governante de casa, ambos naturais e moradores nesta freguesia.",
+      "nota": "N.º 9, de m0012 a m0013. Numa casa da Rua do Vale, às duas da tarde. Um José, filho de Manuel Gonçalves Gaião e de Maria da Luz Afonsa, nascido a 08/12/1904 e batizado a 29/12/1904 (N00031 m0095-e-01), daria 15 meses e 13 dias; o nome do pai não bate e fica sem fusão. Irmãos Isabel (N00028 m0071-e-01) e José, nascido a 24/11/1906 (N00033 m0062-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0013-e-01",
+      "imagem": "m0013",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "10",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Dias",
+        "sexo": "F"
+      },
+      "data_obito": "24/03/1906",
+      "excerto": "Leitura normalizada: óbito 24/03/1906; falecida Isabel Dias; governante de casa, de 64 anos, natural e moradora nesta freguesia, viúva de Matias Vaz, filha legítima de Modesto Dias e de Maria Robala, jornaleiros, naturais desta freguesia; não recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 10, de m0013 a m0014. Folha 5. Numa casa da Rua do Fundo, às seis da manhã. O corpo escreve Matthias e Roballa. Uma Isabel, filha de Modesto Nunes Dias e de Maria Antónia Robala, foi batizada a 15/03/1844 (B4 m0338-d-02), o que dá 62 anos; a idade não bate e fica sem fusão. Filhos com Matias Vaz da Furriela: N00002 m0211-e-01, N00002 m0293-e-01, N00002 m0455-e-01 e C00037 m0010-e-01. Os pais são os da Maria Dias que morreu a 04/01/1904 (O00043 m0008-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0014-e-01",
+      "imagem": "m0014",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "11",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Nunes Alfaiata",
+        "sexo": "F"
+      },
+      "data_obito": "30/03/1906",
+      "excerto": "Leitura normalizada: óbito 30/03/1906; falecida Maria Nunes Alfaiata; governante de casa, de 62 anos, natural e moradora nesta freguesia, filha legítima de José Nunes Alfaiata e de Belizanda Vaz, jornaleiros, naturais desta freguesia, viúva de Manuel Garcia Bonifácio; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 11, de m0014 a m0015. Numa casa da Rua do Forte, às dez da manhã. O corpo diz «a quem dei o nome de digo por nome de». O S8 escreve o pai Alfaiate. Batizada a 18/12/1842 (B4 m0326-e-03), o que dá 63 anos e 3 meses; casou a 06/10/1866, de 24 anos, com Manuel Garcia, filho de Bonifácio Garcia (C00008 m0023-e-02), o que dá cerca de 63 anos e meio. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0015-e-01",
+      "imagem": "m0015",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "12",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana Robala",
+        "sexo": "F"
+      },
+      "data_obito": "25/04/1906",
+      "excerto": "Leitura normalizada: óbito 25/04/1906; falecida Ana Robala; governante de casa, solteira, natural e moradora nesta freguesia, de 55 anos, filha legítima de José Robalo da Sebastiana, tecelão, e de Maria Antunes, governante de casa, ambos naturais desta freguesia; recebeu os sacramentos; não fez testamento e não deixou filhos.",
+      "nota": "N.º 12, de m0015 a m0016. Folha 6. Numa casa da Rua do Vale, às três da manhã. O corpo diz «a quem dei o nome de digo por nome de» e escreve «Roballo da Sebastianna». A mãe tem depois de Antunes um apelido que não se lê com segurança e fica fora. Não se encontrou o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0016-e-01",
+      "imagem": "m0016",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "13",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Augusto Gomes",
+        "sexo": "M"
+      },
+      "data_obito": "31/05/1906",
+      "excerto": "Leitura normalizada: óbito 31/05/1906; falecido José Augusto Gomes; casado com Isabel Maria Esteves, mendigo, de 29 anos, natural e morador nesta freguesia, filho legítimo de João Gomes e de Quitéria João, jornaleiros, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 13, de m0016 a m0017. Primeiro termo do encarregado da freguesia João Bernardo, que não dá a rua; às quatro da tarde. Um José Augusto, filho de João Gomes e de Quitéria João, nascido a 09/11/1873 e batizado a 16/11/1873 (N00003 m0258-e-01), daria 32 anos e 6 meses; a idade não bate e fica sem fusão. Filhos João Augusto (N00029 m0082-e-01), que morreu a 24/09/1904 (O00043 m0052-e-01), e João (N00031 m0088-e-01). É filho do n.º 2. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0017-e-01",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "14",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Felicidade Robala dos Santos",
+        "sexo": "F"
+      },
+      "data_obito": "26/06/1906",
+      "excerto": "Leitura normalizada: óbito 26/06/1906; falecida Felicidade Robala dos Santos; casada com António Júlio dos Santos, governante de sua casa, de 27 anos, natural e moradora nesta freguesia, filha legítima de José Robalo dos Santos e de Isabel Martinha, almocreves, naturais desta freguesia; não recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 14. Folha 7. Às sete da manhã. Casou a 19/05/1900, de 24 anos, com António Júlio dos Santos, filha de José Robalo e de Isabel Martinha (C00042 m0016-e-01), o que dá cerca de 30 anos; a idade não bate e fica sem fusão. O batismo foi suprido em 1900 (N00027 m0023-e-01). Um filho, António José, nasceu a 04/11/1901 (N00028 m0083-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0017-e-02",
+      "imagem": "m0017",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "15",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Luísa Marques",
+        "sexo": "F"
+      },
+      "data_obito": "09/07/1906",
+      "excerto": "Leitura normalizada: óbito 09/07/1906; falecida Luísa Marques; viúva de Narciso Dias, falecido nesta freguesia, de profissão almocreve, de 72 anos, governante de sua casa, natural e moradora nesta freguesia, filha legítima de José Marques e de Ana Nunes Paulina Robala, proprietários e moradores que foram nesta freguesia; recebeu a Santa Unção; não fez testamento e deixou filhos.",
+      "nota": "N.º 15, de m0017 a m0018. Às sete da tarde. Casou a 03/03/1866, de 36 anos, viúva de Paulino Robalo, com Narciso Dias, filha de José Marques e de Ana Nunes (C00008 m0010-e-02), o que dá cerca de 76 anos; a idade não bate e fica sem fusão. Narciso Dias morreu a 24/09/1904 (O00043 m0051-e-02). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0018-e-01",
+      "imagem": "m0018",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "16",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Ambrósia",
+        "sexo": "F"
+      },
+      "data_obito": "02/08/1906",
+      "excerto": "Leitura normalizada: óbito 02/08/1906; falecida Maria Ambrósia; de ocupação doméstica, casada com Manuel Fernandes Farinha, de 55 anos, natural e moradora nesta freguesia, filha legítima de António Ambrósio e de Isabel Gonçalves, proprietários, naturais desta freguesia; recebeu os sacramentos; fez testamento e não deixou filhos.",
+      "nota": "N.º 16. Às dez da manhã. O apelido do marido está escrito apertado e lê-se mal; o casamento dá Farinha. Casou a 18/07/1874, de 21 anos, como Maria Nunes Ambrósia, filha de António Nunes Ambrósio e de Isabel Gonçalves, com Manuel Fernandes Farinha (C00016 m0012-e-02), o que dá cerca de 53 anos; a idade não bate e fica sem fusão. O viúvo voltou a casar a 01/08/1907 (C00049 m0010-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0019-e-01",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "17",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Glória Robala",
+        "sexo": "F"
+      },
+      "data_obito": "08/08/1906",
+      "excerto": "Leitura normalizada: óbito 08/08/1906; falecida Glória Robala; governante de sua casa, casada com António José Carrilho, lavrador, de 30 anos, natural e moradora nesta freguesia, filha legítima de Manuel Robalo e de Luísa Carrilha, proprietários, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 17. Folha 8. Às oito da noite. Na margem há uma nota que remete para o casamento de 1898. Batizada como Maria da Glória a 03/02/1878 (N00005 m0008-e-01), o que dá 28 anos e 6 meses; casou como Maria da Glória Robala a 05/02/1898, de 20 anos, com António José Carrilho (C00040 m0009-e-01), o que dá cerca de 28 anos e meio. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0019-e-02",
+      "imagem": "m0019",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "18",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Joaquim",
+        "sexo": "M"
+      },
+      "data_obito": "19/08/1906",
+      "excerto": "Leitura normalizada: óbito 19/08/1906; falecido José Joaquim; de 8 meses, filho legítimo de José Augusto Carrilho, lavrador, e de Isabel Maria Lourença Lograda, de ocupação doméstica, naturais e moradores nesta freguesia.",
+      "nota": "N.º 18, de m0019 a m0020. Às sete da tarde. Um José Joaquim, filho de José Augusto Carrilho e de Isabel Maria Fernandes Sancha, nascido a 10/12/1905 e batizado a 14/01/1906 (N00033 m0007-e-01), daria 8 meses e 9 dias; o nome da mãe não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0020-e-01",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "19",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Nunes Meirinha",
+        "sexo": "F"
+      },
+      "data_obito": "06/09/1906",
+      "excerto": "Leitura normalizada: óbito 06/09/1906; falecida Maria Nunes Meirinha; casada com Manuel Nunes Dias, lavrador, de 58 anos, de ocupação doméstica, natural e moradora nesta freguesia, filha legítima de Domingos Nunes Meirinho e de Isabel Gonçalves Ambrósia, proprietários e moradores que foram nesta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 19. Às oito da manhã. Casou a 29/01/1883, de 34 anos, com Manuel Nunes Dias, filha de Domingos Nunes Meirinho e de Isabel Gonçalves Ambrósia (C00025 m0007-e-01), o que dá cerca de 57 anos e meio. Filhos Isabel Maria (N00013 m0013-e-01), Maria Genoveva (N00015 m0021-e-01) e Manuel (N00017 m0062-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0020-e-02",
+      "imagem": "m0020",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "20",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Joaquim",
+        "sexo": "M"
+      },
+      "data_obito": "22/09/1906",
+      "excerto": "Leitura normalizada: óbito 22/09/1906; falecido José Joaquim; de 12 meses, natural e morador nesta freguesia, filho legítimo de António Joaquim, jornaleiro, e de Isabel Maria Nunes Ambrósia, de ocupação doméstica, naturais e moradores nesta freguesia.",
+      "nota": "N.º 20, de m0020 a m0021. Às doze da manhã. Depois do nome, por cima da linha, está escrito Nunes, sem ressalva; o nome fica José Joaquim, como na margem. Um José Joaquim, filho de António Joaquim Martins e de Maria Nunes Ambrósia, nascido a 09/04/1906 (N00033 m0048-e-01), daria 5 meses; a idade e o nome da mãe não batem e fica sem fusão. Outro José Joaquim, filho de António Joaquim Martins, morreu a 30/04/1903 (O00042 m0014-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0021-e-01",
+      "imagem": "m0021",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "21",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Antunes Pedro",
+        "sexo": "M"
+      },
+      "data_obito": "04/10/1906",
+      "excerto": "Leitura normalizada: óbito 04/10/1906; falecido José Antunes Pedro; jornaleiro, casado com Maria Martins Vaz, governante de sua casa, de 75 anos, natural e morador nesta freguesia, filho legítimo de Manuel Antunes Pedro e de Luísa Robala, proprietários e moradores que foram nesta freguesia; não recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 21. Folha 9. Às seis da tarde. Casou como José Antunes a 04/02/1867, de 32 anos, com Maria Martins Vaz, filho de Manuel Antunes e de Luísa Robala (C00009 m0005-e-01), o que dá cerca de 72 anos; a idade não bate e fica sem fusão. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0022-e-01",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "22",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Luís Tolda",
+        "sexo": "M"
+      },
+      "data_obito": "09/10/1906",
+      "excerto": "Leitura normalizada: óbito 09/10/1906; falecido José Luís Tolda; comerciante, casado com Maria Robala, de 50 anos, natural e morador nesta freguesia, filho legítimo de Manuel Tolda e de Maria Tolda, proprietários, naturais e moradores que foram nesta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 22. Às seis da manhã. O corpo escreve Luiz e Roballa. Casou a 27/11/1880, de 24 anos, com Maria Adelaide Robalo, filho de Manuel Luís Tolda e de Maria Gonçalves (C00022 m0013-e-01), o que dá cerca de 50 anos; o nome da mãe não bate e fica sem fusão. Filhos Mariana (N00009 m0023-e-01), José Joaquim (N00011 m0053-e-01) e Miguel Augusto (N00013 m0036-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0022-e-02",
+      "imagem": "m0022",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "23",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel Gonçalves Ambrósio",
+        "sexo": "M"
+      },
+      "data_obito": "12/10/1906",
+      "excerto": "Leitura normalizada: óbito 12/10/1906; falecido Manuel Gonçalves Ambrósio; casado com Maria Antunes, jornaleiro, de 70 anos, natural e morador nesta freguesia, filho legítimo de José Gonçalves e de Ana Antunes, jornaleiros; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 23, de m0022 a m0023. Às duas da manhã. Casou a 26/04/1873, de 33 anos, viúvo de Maria Gonçalves, com Maria Antunes, filho de José Gonçalves Ambrósio e de Ana João (C00015 m0005-e-01), o que dá cerca de 66 anos e meio; a idade e o nome da mãe não batem e fica sem fusão. Filhos José (N00004 m0018-e-01) e Manuel António, que casou a 16/09/1899 (C00041 m0021-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0023-e-01",
+      "imagem": "m0023",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "24",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Garcia",
+        "sexo": "M"
+      },
+      "data_obito": "03/08/1906",
+      "excerto": "Leitura normalizada: óbito 03/08/1906; falecido José Garcia; proprietário, de 70 anos, natural e morador nesta freguesia, casado com Maria Lopes, de ocupação doméstica, filho legítimo de Manuel Garcia e de Luísa Antunes, proprietários e moradores que foram nesta freguesia; não recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 24, de m0023 a m0024. Folha 10. Fora da ordem: o termo foi lavrado a 23/10/1906, com autorização do Arcebispo-Bispo da Guarda, e diz que devia estar entre os N.os 16 e 17, a folhas oito. Morreu a 03/08/1906, às quatro da tarde. A mulher tem depois de Lopes um apelido que não se lê com segurança. Casou a 26/09/1874, de 30 anos, com Maria Lopes, filho de Manuel Garcia e de Margarida Antunes (C00016 m0018-e-02), o que dá cerca de 62 anos; a idade e o nome da mãe não batem e fica sem fusão. Filhos Francisco Manuel (N00012 m0016-e-01), António José (C00046 m0017-e-01) e Bernardo (C00048 m0021-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0024-e-01",
+      "imagem": "m0024",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "25",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Manuel José dos Santos",
+        "sexo": "M"
+      },
+      "data_obito": "24/10/1906",
+      "excerto": "Leitura normalizada: óbito 24/10/1906; falecido Manuel José dos Santos; taberneiro, de 39 anos, natural e morador nesta freguesia, casado com Luísa Ambrósia, de ocupação doméstica, filho legítimo de Manuel dos Santos e de Isabel Gonçalves, jornaleiros, naturais e moradores nesta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 25, de m0024 a m0025. Às duas da manhã. Nascido a 25/08/1867 e batizado a 01/09/1867, filho de Manuel dos Santos e de Isabel Gonçalves da Bárbara (N00002 m0465-e-01), o que dá 39 anos e 2 meses; casou a 14/09/1889, de 22 anos, com Luísa Nunes Ambrósia (C00031 m0014-e-01). Filhos N00018 m0041-e-01, N00020 m0029-e-02, N00022 m0007-e-01, N00023 m0049-e-01 e N00030 m0017-e-01. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0025-e-01",
+      "imagem": "m0025",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "26",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Antónia Mansa Lucas",
+        "sexo": "F"
+      },
+      "data_obito": "07/11/1906",
+      "excerto": "Leitura normalizada: óbito 07/11/1906; falecida Maria Antónia Mansa Lucas; de ocupação doméstica, de 76 anos, natural e moradora nesta freguesia, viúva de Manuel Martins Corceiro, filha legítima de Manuel Manso Lucas e de Maria Jorge, proprietários e naturais desta freguesia; recebeu os sacramentos; fez testamento e deixou filhos.",
+      "nota": "N.º 26, de m0025 a m0026. Folha 11. Às três da tarde. Casou como Maria Antónia Lucas a 03/02/1864, de 32 anos, com Manuel Martins Corceiro, filha de Manuel Manso Lucas e de Sebastiana Jorge (C00006 m0004-e-02), o que dá cerca de 75 anos; o nome da mãe não bate e fica sem fusão. O n.º 83 de 1904, Justiniano Martins Corceiro (O00043 m0068-e-01), é filho de Manuel Martins Corceiro. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0026-e-01",
+      "imagem": "m0026",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "27",
+      "estado": "pendente",
+      "duvidas": [
+        "Criança sem nome próprio no assento."
+      ],
+      "leitura_parcial": "N.º 27 de 1906, a 09/12/1906, às sete da noite, na casa da residência de seus pais: faleceu uma menina de uma hora, natural e moradora nesta freguesia, filha legítima de Narciso Martins Nicolau e de Maria Fernandes Lousa (o corpo escreve Louza), lavradores, naturais desta freguesia. A margem diz «Sem nome». Primeiro termo do pároco António Francisco Gonçalves.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00045-m0027-e-01",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "28",
+      "estado": "pendente",
+      "duvidas": [
+        "Criança sem nome próprio no assento."
+      ],
+      "leitura_parcial": "N.º 28 de 1906, folha 12, a 11/12/1906, às duas da manhã, na casa dos pais: faleceu um menino de onze dias, sem nome, filho legítimo de José Gonçalves Garrido e de Maria Luís, jornaleiros, naturais desta freguesia. Os pais casaram a 24/07/1905 (C00047 m0019-e-01), onde o pai se chama José Augusto Gonçalves Garrido.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00045-m0027-e-02",
+      "imagem": "m0027",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "29",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Isabel Augusta",
+        "sexo": "F"
+      },
+      "data_obito": "21/12/1906",
+      "excerto": "Leitura normalizada: óbito 21/12/1906; falecida Isabel Augusta; de 23 meses, natural e moradora nesta freguesia, filha legítima de Manuel de Oliveira, jornaleiro, e de Isabel Fernandes Farinha, de ocupação doméstica, naturais desta freguesia.",
+      "nota": "N.º 29, de m0027 a m0028. Às duas da tarde, na casa da residência de seus pais. Uma Isabel Augusta dos mesmos pais, nascida a 16/03/1905 e batizada a 26/03/1905 (N00032 m0015-e-01), daria 21 meses; a idade não bate e fica sem fusão. Os pais casaram a 11/11/1886 (C00028 m0016-e-01). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0028-e-01",
+      "imagem": "m0028",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "30",
+      "estado": "pendente",
+      "duvidas": [
+        "Criança sem nome próprio no assento."
+      ],
+      "leitura_parcial": "N.º 30 de 1906, de m0028 a m0029, a 21/12/1906, às três da tarde, na casa dos pais: faleceu uma menina de um dia, sem nome, filha legítima de José Gonçalves Martela (Martelo) e de Isabel Martins André, jornaleiros, naturais desta freguesia. Os pais casaram a 26/08/1905 (C00047 m0027-e-01).",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00045-m0029-e-01",
+      "imagem": "m0029",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "31",
+      "estado": "pendente",
+      "duvidas": [
+        "Criança sem nome próprio no assento."
+      ],
+      "leitura_parcial": "N.º 31 de 1906, folha 13, de m0029 a m0030, a 22/12/1906, às onze da noite, na casa dos pais: faleceu uma menina de uma hora, sem nome, natural e moradora nesta freguesia, filha legítima de João Silvestre, pedreiro, e de Maria José Boavida, dona de casa, naturais da freguesia da Orca, concelho do Fundão, diocese da Guarda. Os mesmos pais batizaram um Joaquim em 1910 (N00037 m0048-e-01).",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00045-m0030-e-01",
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "32",
+      "estado": "pendente",
+      "duvidas": [
+        "Criança sem nome próprio no assento."
+      ],
+      "leitura_parcial": "N.º 32 de 1906, a 24/12/1906, à uma da tarde, na casa da residência paterna: faleceu um menino de quatro meses, sem nome, natural e morador nesta freguesia, filho legítimo de Manuel Soares Gandaio e de Isabel Martins, jornaleiros, naturais desta freguesia. Não se encontrou o batismo; os pais têm uma Maria dos Anjos de 1903 (N00030 m0023-e-01).",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+    },
+    {
+      "id": "S8-O00045-m0030-e-02",
+      "imagem": "m0030",
+      "lado": "esquerda",
+      "ordem": 2,
+      "tipo": "obito",
+      "numero_original": "33",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "data_obito": "26/12/1906",
+      "excerto": "Leitura normalizada: óbito 26/12/1906; falecida Maria; de 5 meses, natural e moradora nesta freguesia, filha legítima de Bernardo Correia e de Isabel Maria Gonçalves Ambrósia, jornaleiros, naturais desta freguesia.",
+      "nota": "N.º 33, de m0030 a m0031. Às nove da noite, na casa dos pais. Nascida a 25/07/1906 e batizada em particular a 28/07/1906 (N00033 m0054-e-01), o que dá 5 meses e 1 dia. Os pais casaram a 14/10/1905 (C00047 m0030-e-01), onde a mãe se chama Isabel Maria Martins Ambrósia. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    },
+    {
+      "id": "S8-O00045-m0031-e-01",
+      "imagem": "m0031",
+      "lado": "esquerda",
+      "ordem": 1,
+      "tipo": "obito",
+      "numero_original": "34",
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Bernardo Garcia de Nabais",
+        "sexo": "M"
+      },
+      "data_obito": "31/12/1906",
+      "excerto": "Leitura normalizada: óbito 31/12/1906; falecido Bernardo Garcia de Nabais; de 70 anos, viúvo de Maria Gomes de Carvalho, natural e morador nesta freguesia, filho legítimo de António Garcia de Nabais e de Maria Nunes Baltasar, naturais desta freguesia, já falecidos; faleceu de repente, sem os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 34, de m0031 a m0032. Folha 14. Às seis da manhã, na casa da sua residência. O corpo escreve Nabaes e Balthazar. Um Bernardo, filho de António Garcia e de Maria Nunes, foi batizado a 06/10/1827 (B4 m0213-d-01), o que dá 79 anos; a idade não bate e fica sem fusão. Filhos com Maria Gomes ou Maria de Carvalho: N00002 m0159-e-01, N00002 m0367-e-02, N00002 m0471-e-01 e C00034 m0017-e-01. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+    }
+  ],
+  "revisoes": [
+    {
+      "data": "2026-12-18",
+      "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
+      "assentos_anteriores": [],
+      "observacoes": "Confirmados 29, pendentes 5."
+    }
+  ]
+}

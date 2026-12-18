@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 47 entradas, 47 confirmadas e nenhuma pendente. Entram no suplemento 47 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 47 (17/12/1905, m0045 a m0046). O livro seguinte de óbitos é o 00045 (`PT/ADGRD/PRQ/PSBG33/003/00045`).
+**Leitura concluída.** O último termo é o n.º 47 (17/12/1905, m0045 a m0046). O livro seguinte de óbitos é o 00045 (`PT/ADGRD/PRQ/PSBG33/003/00045`), ver [RETOMAR_O00045](RETOMAR_O00045.md).
 
 ## Regras aplicadas
 
