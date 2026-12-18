@@ -14,7 +14,7 @@ A leitura visual, termo a termo, fez-se com a página inteira e recortes ampliad
 
 **Resultado final:** 65 entradas, 65 confirmadas e nenhuma pendente. Entram no suplemento 65 pessoas, sem núcleos. Não repetir os confirmados.
 
-**Leitura concluída.** O último termo é o n.º 65 (31/12/1899, m0043). O livro seguinte de óbitos é o 00039 (`PT/ADGRD/PRQ/PSBG33/003/00039`).
+**Leitura concluída.** O último termo é o n.º 65 (31/12/1899, m0043). O livro seguinte de óbitos é o 00039 (`PT/ADGRD/PRQ/PSBG33/003/00039`), ver [RETOMAR_O00039](RETOMAR_O00039.md).
 
 ## Regras aplicadas
 
