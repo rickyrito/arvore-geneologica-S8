@@ -234,7 +234,6 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 |---|---|---|
 | `S8-C2-m0003-d-01` | 13/08/1785 | Manuel Lopes Canhoto × Maria João. O nome da mãe do noivo está sob uma mancha («Joan.a? Cr…? es Pata?») |
 | `S8-C2-m0005-e-01` | 12/01/1786 | Hierónimo Pires × Doroteia «G?olos». A inicial do apelido da noiva e do pai (Galos? Palos?) não é segura e o S8 não tem um casal António Galos/Palos × Catarina; o apelido da mãe da noiva não se lê |
-| `S8-C2-m0005-e-02` | 14/01/1786 | Domingos Gonçalves de Matos × Isabel Gonçalves Fortes. Os pais da noiva não se leem com segurança («M.el / Jcoõ»?, «M.a Fr.? G.l Fortes») |
 | `S8-C2-m0009-d-01` | 10/09/1786 | Manuel Fernandes da Mansa × Maria Fernandes. O nome do pai do noivo («Adre»?, André?) não é seguro |
 | `S8-C2-m0013-e-01` | 20/05/1790 | Gabriel Vaz × Maria Martins. O pai da noiva é Manuel Martins Furriel |
 | `S8-C2-m0013-d-01` | 10/01/1790 | João Martins Furriel × Luísa Nabais. O noivo e o pai são Furriel |
@@ -243,7 +242,6 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 | `S8-C2-m0016-d-01` | 15/11/1790 | Manuel Fernandes Claro × Maria Nunes. A mãe do noivo foi emendada para «Maria Nunes», e o S8 B2 e o C1 dão Maria Martins |
 | `S8-C2-m0020-d-01` | 05/09/1791 | Francisco Rodrigues × Bernarda Gonçalves. O nome próprio do pai do noivo está sob uma mancha (José, pelo B3 `m0062`?) e o da mãe («Ilaroza»?) não se lê |
 | `S8-C2-m0021-d-01` | 22/01 ou 22/02/1792 | José Antunes × Quitéria Gracia. O corpo diz fevereiro e a margem janeiro |
-| `S8-C2-m0023-e-01` | 16/06/1792 | João Gracia × Maria Martins. O corpo não nomeia a noiva, que só a margem dá, sem pais |
 | `S8-C2-m0024-e-01` | 15/09/1792 | Manuel Manso × Ana Nunes. O apelido do pai da noiva («N…hes») e o nome da mãe («Maria Igres»?) não são seguros |
 | `S8-C2-m0024-d-01` | 02/03/1793 | Domingos Martins do Reduto × Catarina Esteves. A mãe do noivo está emendada e borrada («Maria M…»?), e o C1 `m0105-e-01` dá Catarina Fernandes |
 | `S8-C2-m0026-d-01` | 23/10/1793 | Manuel Gonçalves Balão × Francisca Fernandes. O pai do noivo tem o nome do padrinho (Manuel Gonçalves Correia) e a mãe foi emendada com «digo»; o C1 `m0104-e-01` dá José Gonçalves Balão e Maria Afonso |
@@ -271,7 +269,6 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 | `S8-C2-m0054-d-01` | 08/08/1804 | António Martins × Ana Martins. O pai da noiva é Manuel Martins Furriel |
 | `S8-C2-m0054-d-02` | 07/10/1804 | José Gonçalves de Ambrósio × Maria Martins. O pai da noiva é António Martins Furriel |
 | `S8-C2-m0055-e-01` | 03/11/1804 | António Martins × Ana? Jorge. A noiva é «Cosmina?» no corpo e «Anna» na margem |
-| `S8-C2-m0055-e-02` | 11/11/1804 | Paulo Gonçalves × Maria Nunes. A mãe do noivo lê-se «Marta? Pereira» e o S8 B4 `m0074` dá Maria Oliveira; o apelido do pai não se lê |
 | `S8-C2-m0056-d-02` | 13/05/1805 | Manuel Lourenço × Maria das Neves, do Bispado da Guarda. Os pais da noiva («Paulo Ca-/simiro?» e «Rita Neves?») não se leem com segurança |
 | `S8-C2-m0058-e-02` | 13/01/1806 | Domingos Martins Furriel × Maria Martins. O noivo e o pai são Furriel |
 | `S8-C2-m0064-d-01` | 04/07/1807 | Luís Lourenço × Eufémia Garcia. Os nomes dos pais da noiva («Fran.co?»/«Frontyl?» Garcia e Maria «Velhy?»/«Neves?») não são seguros |
@@ -296,8 +293,6 @@ Os quatro que não aparecem no B3 só existem neste livro. Se um dia se quiser i
 | `S8-C2-m0086-d-02` | maio de 1814 | José Balão × Maria Paula. O dia não se lê («Vinte e Clonte»; provável 25, porque o termo seguinte é de 26/05/1814) |
 | `S8-C2-m0087-d-01` | 06/06/1814 | José … (Vaz?), viúvo, de Alfaiates × Luísa Jorge. O nome e os apelidos do noivo não se leem; a nota marginal de licença fica por ler |
 | `S8-C2-m0089-d-02` | 11/05/1815 | André Soares × Maria José. O pai da noiva é João Martins Forriel; o apelido da mãe da noiva não se lê |
-| `S8-C2-m0091-e-02` | 16/09/1815 | Domingos Luís × Maria Lourença. O nome da mãe do noivo («Mã-/no Pereira»?) não se lê |
-| `S8-C2-m0099-e-01` | 11/09/1819 | Manuel Lopes Canhoto × Isabel «Manta» (Mansa). O apelido do pai da noiva («José da Roza»?) não é seguro e o S8 não tem nenhum José da Rosa; o casal está no S8 B4 e no C00001 como pais |
 | `S8-C2-m0101-e-01` | 22/10/1821? | Manuel de Matos × Ana Garcia. A mãe da noiva é Maria Martins «Furriella»; uma mancha de tinta tapa parte do dia e do mês |
 | `S8-C2-m0101-e-03` | 28/11/1821 | Domingos Martins × Luzia Nunes. O nome do pai do noivo fica num canto rasgado («M.el Fern…/…noel Martins») |
 
@@ -313,3 +308,13 @@ Em 14/12/2026, com o lote 9 (fim do livro), a verificação deu estes resultados
   - os 251 confirmados e os seus 868 pais batem com o JSON;
   - dos 296 assentos dos lotes 1–8, 294 ficam iguais no JSON; mudam de propósito `m0090-d-01` (pendente → confirmado) e `m0095-d-01` (nota);
   - além das seis pessoas de `m0095-d-01`, a única falha é o aviso de reciprocidade já conhecido (874), que vem da base `dados.js` e é igual antes e depois.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. Cada palavra duvidosa foi comparada com a mesma palavra noutros termos da mesma mão e, nos nomes, com os batismos e casamentos do S8 da mesma família. Promove-se quando os noivos e a data se leem no corpo e os pais duvidosos têm apoio no S8 (batismos dos filhos do casal, com os avós); quando o corpo e o S8 divergem, vale o corpo e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os termos da família Furriel ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_c2_dec.py`, aplicadas por `aplicar_rev_c2.py`.
+
+- 1785–1795 (m0003–m0029): 2 dos 19 pendentes promovidos. Os pais da noiva de 14/01/1786, mal escritos, são Manuel João e Maria Gonçalves, como nos batismos dos netos; a noiva de 16/06/1792, que o corpo esquece, é Maria Martins, pela margem, sem pais nos campos. Ficam pendentes a mancha na mãe do noivo de 1785, o «G?olos» de 1786, o pai «Adre» da Mansa (José da Mansa no S8), os três termos com Furriel, o ano e o mês que divergem entre o corpo e a margem, as mães emendadas ou borradas, o pai do noivo de 1793 escrito com o nome do padrinho, a noiva emendada de 1795 e os dias emendados.
+- 1796–1804 (m0032–m0054): nenhum dos 18 pendentes promovido. Ficam a mãe «Anna de Matta», o dia «seteȝ», a repetição do casamento de Domingos Robalo depois da dispensa, a tinta transpassada de 1800, os pais sem leitura («Breabonte», «Marco[s]? …nez», «da Felisa», «Di… Maria Afonso»), o dia borrado de 1801, o mês «Delembro» fora de ordem com o apelido Correia ou Pereira, e seis termos com Furriel.
+- 1804–1821 (m0054–m0101): 3 dos 31 pendentes promovidos. A mãe do noivo de 11/11/1804 lê-se Marta Pereira (o batismo de 1816 dá Maria Pereira; vale o corpo); a de 16/09/1815, escrita «Ma-/no Pereira», é Maria Pereira, como em quatro batismos dos netos; o pai da noiva de 11/09/1819 é José da Rosa, como no batismo de 1820. Ficam as manchas e rasgões de 1807–1813, os noivos que divergem entre o corpo e a margem («Cosmina» ou Ana, «Antoni…» ou André, João ou Manuel), o casamento repetido de Luís Gonçalves Louceiro, as mães sem leitura ou com o S8 dividido («Ma-/sra», «Gilva», «Iſteves», «da Ne…»), o dia «Vinte e Clonte» e os termos com Furriel.
+
+Estado depois da revisão: **256 confirmadas e 63 pendentes**.
