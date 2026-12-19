@@ -66,4 +66,6 @@ Estado depois da revisão: **463 confirmadas e 14 pendentes**.
 
 Promovido o n.º 62 de 1876 (S8-N00003-m0429-e-01): Maria José, batizada a 14/10/1876, filha natural de José Viriato e Maria José Leitão. Os dois apelidos do pai que se seguem a Viriato continuam por ler e ficam fora do nome, como na irmã Lucinda do 00005 (n.º 38), promovida na revisão dos batismos anuais. É a Maria José Viriato que casa em 02/02/1893 com António José Pereira (S8-C00035-m0007-e-01); a pergunta sobre o nome completo do pai fica na lista do Carlos.
 
+Corrigido também o termo de 16/03/1870 (S8-N00003-m0022-e-01): o pai «José Vas» passa a José Vaz, como no casamento de 19/02/1868 (C00010 m0007-e-02).
+
 Estado depois da revisão: **464 confirmadas e 13 pendentes**.
