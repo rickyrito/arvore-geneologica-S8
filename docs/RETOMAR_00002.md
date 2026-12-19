@@ -4,7 +4,7 @@ Atualizado em 05/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-0000
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 434 confirmadas e 68 pendentes** (392 e 110 antes das regras dos santos óleos e do pai incógnito).
+Inventário m0001–m0652 completo: **502 entradas, 447 confirmadas e 55 pendentes** (392 e 110 antes das regras dos santos óleos e do pai incógnito).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirmaram-se 39 termos: m0027-e-01, m0071-e-01, m0072-e-01, m0083-e-01, m0086-e-01, m0089-e-01, m0101-e-01, m0207-e-01, m0211-e-02, m0273-e-01, m0280-e-01, m0284-e-01, m0285-e-01, m0303-e-02, m0307-e-01, m0313-e-01, m0321-e-02, m0334-e-01, m0349-e-01, m0366-e-01, m0372-e-01, m0413-e-01, m0415-e-01, m0418-e-01, m0420-e-01, m0470-e-01, m0475-e-01, m0525-e-01, m0529-e-01, m0536-e-01, m0541-e-01, m0560-e-01, m0607-e-01, m0621-e-01, m0622-e-01, m0623-e-01, m0634-e-01, m0638-e-01 e m0644-e-01. Em m0349-e-01, m0475-e-01 e m0607-e-01 o dia do nascimento é de leitura provável e não se registou. Continua pendente m0087-e-01 (complemento paterno «Balão?»). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -537,3 +537,11 @@ No fecho de 1868: **5392 entradas, 3308 confirmadas e 2084 pendentes**; suplemen
 Totais atuais dos sete livros, após 1869 e com o livro 00002 concluído: **5392 entradas, 3348 confirmadas e 2044 pendentes**. Suplemento **9880 pessoas/3287 núcleos**. Aplicação **32 087 pessoas/12 540 famílias**. Cache **90**.
 
 Originais só de consulta: `/Users/ricardorito/dev/arvore-geneologica-S8/fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00002/`. Não copiar imagens para o repositório. Só confirmados entram na árvore.
+
+## Revisão dos pendentes (19/12/2026)
+
+Pedido do utilizador: «sim, começa pelo N00003 e continua a revir tudo» e, sobre as dúvidas, «podes promover, no entanto tiramos as dúvidas com o ti carlos». Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. O apelido ou nome duvidoso foi comparado com a mesma palavra noutros pontos do termo (avós, margem, padrinhos) e com os casamentos e batismos do S8 dos mesmos pais e avós. O vigário João António Monteiro escreve o s e o z como r («Luira», «Rorária», «onre»), faz o F como T («Turiella», Furriela), o J como T e o C como l («lorceiro», Corceiro); «do Jerus» é de Jesus. Os suprimentos com dia e despacho escrito, sem termo no B4, entram com a data histórica do batismo (regra de 15/12/2026); os que dizem só «por todo o mês» ficam pendentes. As leituras que dependem da comparação ficam na lista de perguntas ao Carlos, em `~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`, e na nota de cada termo.
+
+- 1860–1861 (m0007–m0104): 13 promovidos e 5 mantidos. Entre os promovidos estão quatro suprimentos com dia e despacho escrito, lançados com a data histórica do batismo: Maria (30/11/1837), Manuel Nabais (15/02/1837), Maria José (15/02/1835) e Manuel Pires (01/03/1833). O suprimento de Belisanda (1832) fica pendente: diz «Por todo o mes de» fevereiro, sem dia.
+
+Estado depois da revisão: **447 confirmadas e 55 pendentes**.
