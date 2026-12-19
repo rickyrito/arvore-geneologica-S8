@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00031/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00031 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00031_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0060). A m0001 é a capa marmoreada com rótulo e as m0002 a m0004 estão em branco; a m0005 (folha 1, rubrica Nunes) tem o termo de abertura do arcipreste Bernardo Nunes (Nave, 30 de novembro de 1891), que numerou e rubricou o livro como manda a Pastoral do Bispo de 14 de outubro de 1891; a m0006 está em branco. Os termos vão da m0007 (folha 2) à m0054: 63 óbitos (de 01/01 a 31/12/1892), todos do pároco, que assina como vigário, Manuel Nunes Garcia, em geral dois por página. A m0054 acaba com o visto do arcipreste (Nave, 3 de janeiro de 1893); a m0055 (folha 26) é só a moldura pautada; a m0056 tem o encerramento do arcipreste (cinquenta folhas rubricadas com o apelido Nunes; 30 de novembro de 1891), embora as imagens só mostrem as folhas 1 a 26; as m0057 a m0059 estão em branco e a m0060 é a capa de trás. Na margem o número e o nome do falecido, às vezes com a filiação; no corpo a hora, a casa (só a rua), a freguesia do Souto, o concelho do Sabugal, a diocese da Guarda, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Russo→Ruço, Lugrado→Logrado, Martello→Martelo, Fojeira→Fogeira, Callado→Calado, Roballo→Robalo, Lianor→Leonor, Ines→Inês, Himídio→Emídio, Felipe→Filipe, Josepha→Josefa, Mattos→Matos); a grafia lida fica na nota quando diverge. Algumas letras deste pároco confundem-se com outras (o F parece um T, o G um F, o R um B, o z um r, e o V de Vaz parece Bl); os nomes que o S8 confirma ficam na forma do S8 (Vaz nos n.os 34, 38, 41, 47, 49 e 55, Grencho no n.º 42). As dezenas de sessenta e setenta confundem-se; nos n.os 24, 29 e 50 fica a leitura do termo, com nota. Quando um apelido não se lê com segurança (n.os 4, 21 e 57) fica fora, com nota; no n.º 59 a idade está emendada e fica fora. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades e os pais que não batem com o S8 ficam anotados, sem fusão. O n.º 60, um menino que morreu sem nome dez minutos depois de nascer, fica pendente.",
-  "revisto_em": "2026-12-18",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1443,7 +1443,7 @@
         "O pai tem o nome do n.º 36 deste livro, José Gomes da Leonor, casado com Mariana Robala Pires, que morreu a 11/05/1892; o termo não diz se o pai já era falecido."
       ],
       "leitura_parcial": "N.º 60 de 1892, a 14 de dezembro de 1892, às seis da noite, numa casa da Rua do Meio: faleceu um menino que não teve nome, dez minutos depois de nascer, filho legítimo de José Gomes da Leonor e de Mariana Pires, jornaleiros; sepultado no cemitério público. A margem só tem o número.",
-      "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "19/12/2026: revisão dos pendentes; corpo e margem reconferidos na página e em recortes ampliados, sem OCR: o assento não dá nome próprio à criança, e o S8 não tem batismo de um filho dos mesmos pais nascido perto desta data. Mantém-se pendente pela dúvida indicada."
     },
     {
       "id": "S8-O00031-m0051-e-01",
@@ -1506,6 +1506,41 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 62, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0050",
+        "m0051"
+      ],
+      "metodo": "Revisão dirigida dos pendentes dos óbitos ADGRD 00016–00049: página inteira e recortes ampliados, com contraste, sem OCR; procura no S8 de batismos dos mesmos pais perto da data. Confirmados só com nome, sexo e data legíveis no corpo; as crianças sem nome próprio ficam pendentes, como no B1.",
+      "assentos_revistos": [
+        "S8-O00031-m0050-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00031-m0050-e-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00031-m0050-e-01",
+          "imagem": "m0050",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "60",
+          "estado": "pendente",
+          "duvidas": [
+            "Criança sem nome: fica pendente, como os outros óbitos de crianças sem nome.",
+            "O pai tem o nome do n.º 36 deste livro, José Gomes da Leonor, casado com Mariana Robala Pires, que morreu a 11/05/1892; o termo não diz se o pai já era falecido."
+          ],
+          "leitura_parcial": "N.º 60 de 1892, a 14 de dezembro de 1892, às seis da noite, numa casa da Rua do Meio: faleceu um menino que não teve nome, dez minutos depois de nascer, filho legítimo de José Gomes da Leonor e de Mariana Pires, jornaleiros; sepultado no cemitério público. A margem só tem o número.",
+          "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Pendente revisto 1 (N.º 60, menino sem nome): mantém-se pendente. Confirmados 62, pendentes 1."
     }
   ]
 }

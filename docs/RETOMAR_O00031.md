@@ -1,6 +1,6 @@
 # Óbitos 00031 — leitura integral concluída
 
-Atualizado em 18/12/2026. Comunicar em português.
+Atualizado em 19/12/2026 (revisão dos pendentes). Comunicar em português.
 
 - **Livro:** registo de óbitos do Soito de 1892, referência `PT/ADGRD/PRQ/PSBG33/003/00031`, com 60 imagens de página única (catálogo: 01/01/1892 a 31/12/1892).
 - **Transcrição:** `fontes/S8/transcricoes/O00031-1892.json`, com IDs `S8-O00031-mNNNN-e-NN`.
@@ -53,6 +53,10 @@ A mão do pároco Manuel Nunes Garcia é a dos livros anteriores; os pontos de l
 - **n.os 29 e 35:** Ana Fernandes Monteira morre a 22 de março; o neto António José, filho da filha Rosa, a 2 de maio.
 - **n.º 63:** Isabel Maria Nunes Dias morre a 31 de dezembro, onze dias depois de dar à luz uma filha (N00019 m0064-e-01).
 - **n.os 8, 9, 11, 16, 18, 19, 23, 24, 33, 44, 45, 50, 53, 55, 57, 59 e 63:** a idade, o nome ou os pais não batem com o S8; fica anotado, sem fusão.
+
+## Revisão dos pendentes (19/12/2026)
+
+O único pendente, o n.º 60 (`S8-O00031-m0050-e-01`, 14/12/1892), foi revisto na página e em recortes ampliados, sem OCR, com a continuação na `m0051`. O corpo diz que o menino morreu «não tendo nome» e dez minutos depois de nascer, filho de José Gomes da Leonor («Lianor») e de Mariana Pires; a margem só tem o número. O S8 não tem batismo deste casal perto da data. Fica pendente como criança sem nome; continua anotado que o pai tem o nome do n.º 36.
 
 ## Verificação
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00023/registo.json",
-  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00023 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00023_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0068). A m0001 é a capa, a m0002 a contracapa marmoreada, a m0003 a folha de rosto (duplicado, Souto, 1884, óbitos) e a m0004 está em branco; a m0005 tem o título e o termo de abertura do próprio pároco (Souto, 1 de janeiro de 1884), feito segundo as Instruções de 4 de novembro de 1882; a m0006 está em branco. Os termos vão da m0007 (folha 1) à m0061 (folha 28): 97 óbitos (de 06/01 a 31/12/1884), todos do pároco, agora vigário, Manuel Nunes Garcia, em geral dois por página. A m0061 acaba com o visto do arcipreste (Nave, 5 de janeiro de 1885); a m0062 está em branco, a m0063 (folha 29) também, a m0064 tem o encerramento (vinte e nove folhas rubricadas com o apelido Garcia; 1 de janeiro de 1884), as m0065 e m0066 estão em branco e as m0067 e m0068 são a contracapa e a capa de trás. Na margem o número e o nome do falecido, com a filiação; no corpo a hora, a casa (número e rua), a freguesia do Souto, o concelho do Sabugal, a diocese da Guarda, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Russa→Ruça, Roballo→Robalo); a grafia lida fica na nota quando diverge. Como nos anos anteriores, algumas maiúsculas deste pároco confundem-se com outras letras (o N parece um A, o R um P, o F um T, o V um M) e o z parece um r: Nabeiro (n.º 47), Rita (n.º 61), Furriel (n.º 1), Vaz (n.º 20), Nabais (n.º 91) e Fazenda (n.º 94) ficam porque o S8 os confirma. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades, os nomes e os pais que não batem com o S8 ficam anotados, sem fusão. O n.º 19 fica pendente porque o mês tanto pode ser junho como julho; o último apelido da mãe do n.º 82 fica fora do resumo.",
-  "revisto_em": "2026-12-17",
+  "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00023 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00023_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0068). A m0001 é a capa, a m0002 a contracapa marmoreada, a m0003 a folha de rosto (duplicado, Souto, 1884, óbitos) e a m0004 está em branco; a m0005 tem o título e o termo de abertura do próprio pároco (Souto, 1 de janeiro de 1884), feito segundo as Instruções de 4 de novembro de 1882; a m0006 está em branco. Os termos vão da m0007 (folha 1) à m0061 (folha 28): 97 óbitos (de 06/01 a 31/12/1884), todos do pároco, agora vigário, Manuel Nunes Garcia, em geral dois por página. A m0061 acaba com o visto do arcipreste (Nave, 5 de janeiro de 1885); a m0062 está em branco, a m0063 (folha 29) também, a m0064 tem o encerramento (vinte e nove folhas rubricadas com o apelido Garcia; 1 de janeiro de 1884), as m0065 e m0066 estão em branco e as m0067 e m0068 são a contracapa e a capa de trás. Na margem o número e o nome do falecido, com a filiação; no corpo a hora, a casa (número e rua), a freguesia do Souto, o concelho do Sabugal, a diocese da Guarda, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Russa→Ruça, Roballo→Robalo); a grafia lida fica na nota quando diverge. Como nos anos anteriores, algumas maiúsculas deste pároco confundem-se com outras letras (o N parece um A, o R um P, o F um T, o V um M) e o z parece um r: Nabeiro (n.º 47), Rita (n.º 61), Furriel (n.º 1), Vaz (n.º 20), Nabais (n.º 91) e Fazenda (n.º 94) ficam porque o S8 os confirma. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades, os nomes e os pais que não batem com o S8 ficam anotados, sem fusão. O n.º 19 ficou pendente na leitura porque o mês tanto podia ser junho como julho; na revisão dos pendentes de 19/12/2026 confirmou-se com julho, por comparação com a letra do mesmo vigário (ver a nota). O último apelido da mãe do n.º 82 fica fora do resumo.",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -747,13 +747,16 @@
       "ordem": 1,
       "tipo": "obito",
       "numero_original": "19",
-      "estado": "pendente",
-      "duvidas": [
-        "O mês está por baixo da marca de água e parte da palavra é cortada por um traço de outra linha; tanto pode ser junho como julho. Os termos vizinhos são de 19/05 (N.º 18) e de 12/07 (N.º 20), e os dois meses cabem na ordem.",
-        "Não achei o batismo desta Ana; o S8 tem outros filhos do casal, como N00009 m0030-e-01 (1882)."
-      ],
-      "leitura_parcial": "N.º 19 de 1884, a 9 de junho ou de julho de 1884, às nove da noite, na casa 35 da Rua do Pereiro: faleceu Ana, de um ano, natural e moradora na freguesia, filha legítima de José Gonçalves Filipe e de Catarina Nunes, jornaleiros; sepultada no cemitério público. A margem dá Ana e os mesmos pais.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Ana",
+        "sexo": "F"
+      },
+      "data_obito": "09/07/1884",
+      "excerto": "Leitura normalizada: óbito 09/07/1884; falecida Ana; de 1 ano, filha legítima de José Gonçalves Filipe e de Catarina Nunes, jornaleiros.",
+      "nota": "N.º 19. Na casa 35 da Rua do Pereiro, à noite (às onze, leitura provável; a palavra é pequena e também pode ser nove); «de idade d'um anno»; sepultada no cemitério público. A margem dá Ana e os mesmos pais. O mês está por baixo da marca de água. Na revisão de 19/12/2026 a palavra foi comparada com o «Julho» do N.º 20, na mesma página, e com o «Junho» do N.º 11 de 1883 (O00022 m0009-e-02), ambos do mesmo vigário. Tem, como «Julho», um só u depois do J e dois traços altos (l e h) antes do o; «Junho» tem as hastes de «un» e um só traço alto. Lê-se julho. O traço que corta a palavra é a perna do J, como no N.º 20. Nascida a 22/08/1883 (N00010 m0030-e-02), o que dá dez meses e meio. Nesse batismo a mãe é «Catherina etunes» no corpo e na margem; os avós são Manuel José Gonçalves Filipe e Maria Lopes e Emídio Nunes e Maria Luís, os mesmos do casamento dos pais (C00018 m0005-e-02), onde o avô é só Manuel Gonçalves Filipe. Irmãos N00004 m0019-e-01, N00007 m0032-e-01 e N00009 m0030-e-01; a irmã Maria dos Anjos morre a 17/10/1884 (N.º 68). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; o mês foi lido por comparação com o «Julho» do N.º 20 e com o «Junho» de O00022 m0009-e-02, da mesma mão, em recortes ampliados, sem OCR; falecida, sexo e data fixados conforme a nota."
     },
     {
       "id": "S8-O00023-m0017-e-02",
@@ -1634,7 +1637,7 @@
       },
       "data_obito": "17/10/1884",
       "excerto": "Leitura normalizada: óbito 17/10/1884; falecida Maria dos Anjos; de 7 anos, filha legítima de José Gonçalves Filipe e de Catarina Nunes, jornaleiros.",
-      "nota": "N.º 68. Na casa 27 da Rua do Pereiro, às quatro da manhã. A palavra da idade está emendada e a leitura sete é provável. Nascida a 14/05/1877 (N00004 m0019-e-01), o que dá sete anos e cinco meses. Irmãos N00007 m0032-e-01 e N00009 m0030-e-01; a irmã Ana do N.º 19 (pendente) morava na casa 35. Parentes citados não criam ligações genealógicas.",
+      "nota": "N.º 68. Na casa 27 da Rua do Pereiro, às quatro da manhã. A palavra da idade está emendada e a leitura sete é provável. Nascida a 14/05/1877 (N00004 m0019-e-01), o que dá sete anos e cinco meses. Irmãos N00007 m0032-e-01, N00009 m0030-e-01 e N00010 m0030-e-02; a irmã Ana do N.º 19 morava na casa 35. Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     },
     {
@@ -2166,6 +2169,61 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 96, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0017"
+      ],
+      "metodo": "Revisão dirigida dos pendentes dos óbitos ADGRD 00016–00049: página inteira e recortes ampliados, com contraste, sem OCR; procura no S8 de batismos dos mesmos pais perto da data. Confirmados só com nome, sexo e data legíveis no corpo; as crianças sem nome próprio ficam pendentes, como no B1.",
+      "assentos_revistos": [
+        "S8-O00023-m0017-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00023-m0017-e-01",
+        "S8-O00023-m0045-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-O00023-m0017-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00023-m0017-e-01",
+          "imagem": "m0017",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "19",
+          "estado": "pendente",
+          "duvidas": [
+            "O mês está por baixo da marca de água e parte da palavra é cortada por um traço de outra linha; tanto pode ser junho como julho. Os termos vizinhos são de 19/05 (N.º 18) e de 12/07 (N.º 20), e os dois meses cabem na ordem.",
+            "Não achei o batismo desta Ana; o S8 tem outros filhos do casal, como N00009 m0030-e-01 (1882)."
+          ],
+          "leitura_parcial": "N.º 19 de 1884, a 9 de junho ou de julho de 1884, às nove da noite, na casa 35 da Rua do Pereiro: faleceu Ana, de um ano, natural e moradora na freguesia, filha legítima de José Gonçalves Filipe e de Catarina Nunes, jornaleiros; sepultada no cemitério público. A margem dá Ana e os mesmos pais.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00023-m0045-e-01",
+          "imagem": "m0045",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "68",
+          "estado": "confirmado",
+          "duvidas": [],
+          "falecido": {
+            "nome": "Maria dos Anjos",
+            "sexo": "F"
+          },
+          "data_obito": "17/10/1884",
+          "excerto": "Leitura normalizada: óbito 17/10/1884; falecida Maria dos Anjos; de 7 anos, filha legítima de José Gonçalves Filipe e de Catarina Nunes, jornaleiros.",
+          "nota": "N.º 68. Na casa 27 da Rua do Pereiro, às quatro da manhã. A palavra da idade está emendada e a leitura sete é provável. Nascida a 14/05/1877 (N00004 m0019-e-01), o que dá sete anos e cinco meses. Irmãos N00007 m0032-e-01 e N00009 m0030-e-01; a irmã Ana do N.º 19 (pendente) morava na casa 35. Parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+        }
+      ],
+      "observacoes": "Pendente revisto 1. Promovido o N.º 19 (Ana, 09/07/1884): o mês, sob a marca de água, lê-se julho por comparação com o «Julho» do N.º 20 e o «Junho» de O00022 m0009-e-02, da mesma mão; batismo N00010 m0030-e-02. Nota do N.º 68 ajustada (irmã Ana). Confirmados 97, pendentes 0."
     }
   ]
 }

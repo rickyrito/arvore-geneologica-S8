@@ -1,6 +1,6 @@
 # Livro 00010 — leitura integral concluída
 
-Atualizado em 08/12/2026. Comunicar em português. Batismos do Soito de 1883, referência `PT/ADGRD/PRQ/PSBG33/001/00010`, com 62 imagens. Transcrição `fontes/S8/transcricoes/N00010-1883.json`; IDs `S8-N00010-…`. As imagens estão no repositório irmão `arvore-geneologica-S8`, em `fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00010/`. Têm resolução baixa (cerca de 940 × 1500) e não há cópia melhor.
+Atualizado em 08/12/2026; correção de 19/12/2026 no n.º 39. Comunicar em português. Batismos do Soito de 1883, referência `PT/ADGRD/PRQ/PSBG33/001/00010`, com 62 imagens. Transcrição `fontes/S8/transcricoes/N00010-1883.json`; IDs `S8-N00010-…`. As imagens estão no repositório irmão `arvore-geneologica-S8`, em `fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00010/`. Têm resolução baixa (cerca de 940 × 1500) e não há cópia melhor.
 
 ## Estado e retoma
 
@@ -68,6 +68,10 @@ O n.º 71 é da família Furriel/Farriel que ficou pendente no N00006 (n.º 43),
 - **Coincidências com livros anteriores:** muitos casais repetem-se nos livros N00004 a N00009, com os mesmos avós (por exemplo, o n.º 61 no N00004, N00005, N00007 e N00009; o n.º 67 no N00006 e N00009). Estão anotadas na nota de cada assento, sem fusão.
 - **Normalizações**, com a forma escrita guardada na nota: Fojeiro → Fogeiro, Nepto → Neto, Izabel → Isabel, Lianor → Leonor, Luitéria → Quitéria, Piadade → Piedade, Josepha → Josefa, Roballo → Robalo (homens), Eliza → Elisa. Mantêm-se como escritos «Roballa», «Carrilha» e «Mansa».
 - **Averbamentos:** os averbamentos marginais posteriores (casamentos, óbitos, cotas «foi passada cédula em …») não criam eventos nem ligam pessoas.
+
+## Correção de 19/12/2026
+
+Na revisão dos pendentes dos óbitos ADGRD, ao procurar o batismo da Ana do óbito `S8-O00023-m0017-e-01`, reviu-se o n.º 39 (`S8-N00010-m0030-e-02`, Ana, nascida a 22/08/1883). A mãe estava lida como Quitéria Nunes («Luitéria etunes»), mas o corpo diz «e Catherina etunes» e a margem «Cathe / rina etunes». Os avós são Manuel José Gonçalves Filipe e Maria Lopes, e Emídio Nunes e Maria Luís, os do casamento dos pais (`S8-C00018-m0005-e-02`). A mãe passa a Catarina Nunes. A regra do Q parecido a L continua válida nos outros termos do livro.
 
 ## Validação e totais
 

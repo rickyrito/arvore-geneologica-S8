@@ -1,6 +1,6 @@
 # Óbitos 00046 — leitura integral concluída
 
-Atualizado em 18/12/2026. Comunicar em português.
+Atualizado em 19/12/2026 (revisão dos pendentes). Comunicar em português.
 
 - **Livro:** registo de óbitos do Soito de 1907, referência `PT/ADGRD/PRQ/PSBG33/003/00046`, com 38 imagens de página única (catálogo: 04/02/1907 a 26/12/1907).
 - **Transcrição:** `fontes/S8/transcricoes/O00046-1907.json`, com IDs `S8-O00046-mNNNN-e-NN`.
@@ -55,6 +55,10 @@ Escreve uma só mão, a do pároco António Francisco Gonçalves, a mesma do fim
 - **n.º 43:** João dos Santos, mendigo de 75 anos, natural de Quintela da Lapa (Moimenta da Beira, diocese de Lamego), morre em casa do irmão, Manuel dos Santos.
 - **agosto:** nove óbitos, oito deles de crianças.
 - **n.os 1, 2, 3, 6, 9, 11, 21, 26, 30, 31, 32 e 38:** a idade ou um nome não bate com o batismo ou o casamento do S8; fica anotado, sem fusão.
+
+## Revisão dos pendentes (19/12/2026)
+
+Os seis pendentes, os n.os 16, 20, 27, 35, 39 e 40 (`S8-O00046-m0014-e-02`, `m0016-e-02`, `m0020-e-01`, `m0024-e-01`, `m0026-e-01` e `m0026-e-02`), foram revistos na página e em recortes ampliados, sem OCR. Em todos, o corpo diz «sem nome» e a margem «(Sem nome)»; as idades são um mês, uma hora, uma hora, doze dias, meia hora e quatro dias. O S8 não tem batismo dos mesmos pais perto destas datas. Ficam pendentes como crianças sem nome.
 
 ## Verificação
 

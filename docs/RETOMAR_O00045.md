@@ -1,6 +1,6 @@
 # Óbitos 00045 — leitura integral concluída
 
-Atualizado em 18/12/2026. Comunicar em português.
+Atualizado em 19/12/2026 (revisão dos pendentes). Comunicar em português.
 
 - **Livro:** registo de óbitos do Soito de 1906, referência `PT/ADGRD/PRQ/PSBG33/003/00045`, com 42 imagens de página única (catálogo: 25/01/1906 a 31/12/1906).
 - **Transcrição:** `fontes/S8/transcricoes/O00045-1906.json`, com IDs `S8-O00045-mNNNN-e-NN`.
@@ -57,6 +57,10 @@ Escrevem três mãos: a do pároco José da Silva Elvas, a mesma de 1905, a do e
 - **n.º 31:** os pais da menina sem nome são naturais da Orca, concelho do Fundão.
 - **n.º 34:** Bernardo Garcia de Nabais, de 70 anos, morre de repente a 31 de dezembro.
 - **n.os 2, 6, 8, 9, 10, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 26, 29 e 34:** a idade ou um nome não bate com o batismo ou o casamento do S8; fica anotado, sem fusão.
+
+## Revisão dos pendentes (19/12/2026)
+
+Os cinco pendentes, os n.os 27, 28, 30, 31 e 32 (`S8-O00045-m0026-e-01` a `S8-O00045-m0030-e-01`), foram revistos na página e em recortes ampliados, sem OCR. Em todos, o corpo diz «sem nome» e a margem «(Sem nome)»; as idades são uma hora, onze dias, um dia, uma hora e quatro meses. O S8 não tem batismo dos mesmos pais perto destas datas; o filho seguinte de Manuel Soares Gandaio e de Isabel Martins (n.º 32) é o João nascido a 15/09/1907 (`S8-N00034-m0060-e-01`). Ficam pendentes como crianças sem nome.
 
 ## Verificação
 
