@@ -318,3 +318,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 - 1804–1821 (m0054–m0101): 3 dos 31 pendentes promovidos. A mãe do noivo de 11/11/1804 lê-se Marta Pereira (o batismo de 1816 dá Maria Pereira; vale o corpo); a de 16/09/1815, escrita «Ma-/no Pereira», é Maria Pereira, como em quatro batismos dos netos; o pai da noiva de 11/09/1819 é José da Rosa, como no batismo de 1820. Ficam as manchas e rasgões de 1807–1813, os noivos que divergem entre o corpo e a margem («Cosmina» ou Ana, «Antoni…» ou André, João ou Manuel), o casamento repetido de Luís Gonçalves Louceiro, as mães sem leitura ou com o S8 dividido («Ma-/sra», «Gilva», «Iſteves», «da Ne…»), o dia «Vinte e Clonte» e os termos com Furriel.
 
 Estado depois da revisão: **256 confirmadas e 63 pendentes**.
+
+## Casamentos Furriel (19/12/2026)
+
+Por decisão do utilizador («promove os casamentos Furriel como nos batismos»), os termos que ficaram pendentes só pelo apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) foram promovidos, com o apelido normalizado como nos batismos promovidos (a forma feminina Furriela fica quando o termo a escreve). As outras regras mantêm-se: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes, e os complementos inseguros ficam fora do nome, na nota. As dúvidas vão para a lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_furriel_cas_dec.py`.
+
+11 dos 13 termos com Furriel promovidos: 10/01/1790, João Martins Furriel com Luísa Nabais; 19/06/1790, Sebastião Gonçalves Ambrósio com Maria Martins; 24/02/1800, Manuel Martins com Maria Gonçalves; 29/06/1800, José Martins com Maria Martins; 05/06/1802, Manuel Nunes com Ana Martins; 16/02/1803, Manuel Nabais com Maria Martins; 07/08/1804, Manuel Martins Furriel com Ana Nabais; 08/08/1804, António Martins com Ana Martins; 07/10/1804, José Gonçalves de Ambrósio com Maria Martins; 13/01/1806, Domingos Martins Furriel com Maria Martins; 22/10/1821, Manuel de Matos com Ana Garcia. Fica pendente o de 20/05/1790, com a data fora da ordem do livro. Fica pendente o de 11/05/1815, com a mãe da noiva só com o nome próprio.
+
+Estado depois da revisão: **267 confirmadas e 52 pendentes**.

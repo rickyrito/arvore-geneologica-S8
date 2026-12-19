@@ -434,13 +434,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
-      "leitura_parcial": "Dia 18 de julho de 1900, sem hora, na igreja paroquial do Souto, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha presença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento. Receberam-se por marido e mulher e o vigário uniu-os em matrimónio segundo o rito da Santa Madre Igreja Católica Apostólica Romana. José Garcia Fogeiro («Fojeiro»), de 22 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de José Garcia Fogeiro («Fojeiro») e de Maria Antónia Martins Ferradora, naturais desta freguesia; com Maria Vaz da Furriela («Furriella»), de 32 anos, governanta de sua casa, viúva de José Garcia de Carvalho, falecido nesta freguesia, natural, moradora e baptizada nesta freguesia, filha de Manuel Vaz da Furriela e de Ana Jorge, naturais desta freguesia. O primeiro marido não se liga ao José Garcia de Carvalho do n.º 13 do livro de 1899, que casou com uma Isabel Martins Furriela (sem fusão). Testemunhas: José Vaz da Furriela e sua mulher Maria Alves, proprietários, moradores nesta freguesia. Fecha com «lavrei em duplicado este assento», lido e conferido perante os cônjuges e as testemunhas. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. No duplicado vai colado um selo de cem réis, devidamente inutilizado. Fecha com «Era ut supra» e a assinatura «O vigario Manuel Garcia». Margem com o número e os nomes dos noivos. Começa em m0018 (verso da folha 7) e acaba no alto de m0020.",
-      "duvidas": [
-        "A noiva, o pai dela e a testemunha José Vaz levam o apelido Furriel/Furriela. Pela regra dos apelidos, Furriel/Furriela num nubente ou progenitor deixa o termo pendente; a leitura fica na leitura parcial."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+      "leitura_anterior": "Dia 18 de julho de 1900, sem hora, na igreja paroquial do Souto, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha presença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento. Receberam-se por marido e mulher e o vigário uniu-os em matrimónio segundo o rito da Santa Madre Igreja Católica Apostólica Romana. José Garcia Fogeiro («Fojeiro»), de 22 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de José Garcia Fogeiro («Fojeiro») e de Maria Antónia Martins Ferradora, naturais desta freguesia; com Maria Vaz da Furriela («Furriella»), de 32 anos, governanta de sua casa, viúva de José Garcia de Carvalho, falecido nesta freguesia, natural, moradora e baptizada nesta freguesia, filha de Manuel Vaz da Furriela e de Ana Jorge, naturais desta freguesia. O primeiro marido não se liga ao José Garcia de Carvalho do n.º 13 do livro de 1899, que casou com uma Isabel Martins Furriela (sem fusão). Testemunhas: José Vaz da Furriela e sua mulher Maria Alves, proprietários, moradores nesta freguesia. Fecha com «lavrei em duplicado este assento», lido e conferido perante os cônjuges e as testemunhas. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. No duplicado vai colado um selo de cem réis, devidamente inutilizado. Fecha com «Era ut supra» e a assinatura «O vigario Manuel Garcia». Margem com o número e os nomes dos noivos. Começa em m0018 (verso da folha 7) e acaba no alto de m0020.",
+      "duvidas": [],
+      "noivo": "José Garcia Fogeiro",
+      "noiva": "Maria Vaz da Furriela",
+      "data_casamento": "18/07/1900",
+      "pai_noivo": "José Garcia Fogeiro",
+      "mae_noivo": "Maria Antónia Martins Ferradora",
+      "pai_noiva": "Manuel Vaz da Furriela",
+      "mae_noiva": "Ana Jorge",
+      "excerto": "Leitura normalizada: casamento 18/07/1900; noivo José Garcia Fogeiro, filho de José Garcia Fogeiro e de Maria Antónia Martins Ferradora; noiva Maria Vaz da Furriela, filha de Manuel Vaz da Furriela e de Ana Jorge.",
+      "nota": "Promovido em 19/12/2026 por decisão do utilizador («promove os casamentos Furriel como nos batismos»): apelido Furriel da família normalizado como nos batismos promovidos. N.º 10. A noiva, de 32 anos, é viúva de José Garcia de Carvalho; provavelmente o que casou a 25/10/1893 com Maria Vaz da Furriela, filha dos mesmos pais (S8-C00035-m0018-e-01), sem fusão.",
+      "nota_revisao": "19/12/2026: revisão dos casamentos Furriel (decisão do utilizador de os promover como nos batismos); leitura integral anterior, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00042-m0020-e-01",
@@ -641,6 +648,41 @@
         }
       ],
       "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 17, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0018"
+      ],
+      "metodo": "Revisão de 19/12/2026 dos casamentos pendentes pela regra do Furriel, por decisão do utilizador («promove os casamentos Furriel como nos batismos»): o apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) normaliza-se como nos batismos promovidos. Mantêm-se as outras regras: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes; complementos inseguros ficam fora do nome. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00042-m0018-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-C00042-m0018-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-C00042-m0018-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00042-m0018-e-01",
+          "imagem": "m0018",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "Dia 18 de julho de 1900, sem hora, na igreja paroquial do Souto, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha presença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento. Receberam-se por marido e mulher e o vigário uniu-os em matrimónio segundo o rito da Santa Madre Igreja Católica Apostólica Romana. José Garcia Fogeiro («Fojeiro»), de 22 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de José Garcia Fogeiro («Fojeiro») e de Maria Antónia Martins Ferradora, naturais desta freguesia; com Maria Vaz da Furriela («Furriella»), de 32 anos, governanta de sua casa, viúva de José Garcia de Carvalho, falecido nesta freguesia, natural, moradora e baptizada nesta freguesia, filha de Manuel Vaz da Furriela e de Ana Jorge, naturais desta freguesia. O primeiro marido não se liga ao José Garcia de Carvalho do n.º 13 do livro de 1899, que casou com uma Isabel Martins Furriela (sem fusão). Testemunhas: José Vaz da Furriela e sua mulher Maria Alves, proprietários, moradores nesta freguesia. Fecha com «lavrei em duplicado este assento», lido e conferido perante os cônjuges e as testemunhas. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. No duplicado vai colado um selo de cem réis, devidamente inutilizado. Fecha com «Era ut supra» e a assinatura «O vigario Manuel Garcia». Margem com o número e os nomes dos noivos. Começa em m0018 (verso da folha 7) e acaba no alto de m0020.",
+          "duvidas": [
+            "A noiva, o pai dela e a testemunha José Vaz levam o apelido Furriel/Furriela. Pela regra dos apelidos, Furriel/Furriela num nubente ou progenitor deixa o termo pendente; a leitura fica na leitura parcial."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+        }
+      ],
+      "observacoes": "Casamentos Furriel promovidos como nos batismos (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 18, pendentes 0."
     }
   ]
 }

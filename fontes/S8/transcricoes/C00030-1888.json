@@ -350,13 +350,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
-      "leitura_parcial": "Dia 12 de setembro de 1888, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, dispensados no terceiro grau dobrado de consanguinidade; «lavrei em duplicado este assento». O vigário uniu-os segundo o rito da Igreja Católica Apostólica Romana. José Vaz da Furriela («Joze Vas da Furriella»), de 24 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de Manuel Vaz da Furriela («Manoel Vas da Furriella») e de Ana Jorge («Anna Jorge»); com Maria Alves, de 23 anos, solteira, governanta de sua casa, natural, moradora e baptizada nesta freguesia, filha de José Alves e de Maria Luísa Carrilha («Maria Luiza Carrilha»). Todos os pais são naturais desta freguesia. Testemunhas: Bernardo Jorge e Ana Garcia («Anna Garcia»), proprietários, naturais e residentes nesta freguesia. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 10 / Joze Vas da Furriella, e Maria Alves». Começa no fundo de m0014 e acaba a meio de m0015 (folha 6, com a rubrica «6 Garcia»).",
-      "duvidas": [
-        "O noivo e o pai dele levam «da Furriella» (Furriela); pela regra dos apelidos, Furriel num nubente ou progenitor deixa o termo pendente até se resolver o alcance de «Furriel». Os batismos S8 de 1862 a 1884 têm o casal Manuel Vaz da Furriela e Ana Jorge. A noiva é filha dos pais do noivo do n.º 9 (irmã provável, sem fusão), e os batismos S8 de 1863 a 1881 têm o casal José Alves e Maria Luísa Carrilha."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+      "leitura_anterior": "Dia 12 de setembro de 1888, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, dispensados no terceiro grau dobrado de consanguinidade; «lavrei em duplicado este assento». O vigário uniu-os segundo o rito da Igreja Católica Apostólica Romana. José Vaz da Furriela («Joze Vas da Furriella»), de 24 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de Manuel Vaz da Furriela («Manoel Vas da Furriella») e de Ana Jorge («Anna Jorge»); com Maria Alves, de 23 anos, solteira, governanta de sua casa, natural, moradora e baptizada nesta freguesia, filha de José Alves e de Maria Luísa Carrilha («Maria Luiza Carrilha»). Todos os pais são naturais desta freguesia. Testemunhas: Bernardo Jorge e Ana Garcia («Anna Garcia»), proprietários, naturais e residentes nesta freguesia. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 10 / Joze Vas da Furriella, e Maria Alves». Começa no fundo de m0014 e acaba a meio de m0015 (folha 6, com a rubrica «6 Garcia»).",
+      "duvidas": [],
+      "noivo": "José Vaz da Furriela",
+      "noiva": "Maria Alves",
+      "data_casamento": "12/09/1888",
+      "pai_noivo": "Manuel Vaz da Furriela",
+      "mae_noivo": "Ana Jorge",
+      "pai_noiva": "José Alves",
+      "mae_noiva": "Maria Luísa Carrilha",
+      "excerto": "Leitura normalizada: casamento 12/09/1888; noivo José Vaz da Furriela, filho de Manuel Vaz da Furriela e de Ana Jorge; noiva Maria Alves, filha de José Alves e de Maria Luísa Carrilha.",
+      "nota": "Promovido em 19/12/2026 por decisão do utilizador («promove os casamentos Furriel como nos batismos»): apelido Furriel da família normalizado como nos batismos promovidos. N.º 10. Dispensados no terceiro grau dobrado.",
+      "nota_revisao": "19/12/2026: revisão dos casamentos Furriel (decisão do utilizador de os promover como nos batismos); leitura integral anterior, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00030-m0015-e-01",
@@ -498,6 +505,41 @@
         }
       ],
       "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 14, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0014"
+      ],
+      "metodo": "Revisão de 19/12/2026 dos casamentos pendentes pela regra do Furriel, por decisão do utilizador («promove os casamentos Furriel como nos batismos»): o apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) normaliza-se como nos batismos promovidos. Mantêm-se as outras regras: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes; complementos inseguros ficam fora do nome. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00030-m0014-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-C00030-m0014-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-C00030-m0014-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00030-m0014-e-01",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "Dia 12 de setembro de 1888, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese da Guarda, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, dispensados no terceiro grau dobrado de consanguinidade; «lavrei em duplicado este assento». O vigário uniu-os segundo o rito da Igreja Católica Apostólica Romana. José Vaz da Furriela («Joze Vas da Furriella»), de 24 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de Manuel Vaz da Furriela («Manoel Vas da Furriella») e de Ana Jorge («Anna Jorge»); com Maria Alves, de 23 anos, solteira, governanta de sua casa, natural, moradora e baptizada nesta freguesia, filha de José Alves e de Maria Luísa Carrilha («Maria Luiza Carrilha»). Todos os pais são naturais desta freguesia. Testemunhas: Bernardo Jorge e Ana Garcia («Anna Garcia»), proprietários, naturais e residentes nesta freguesia. Ninguém assina, por os cônjuges e as testemunhas não saberem escrever. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 10 / Joze Vas da Furriella, e Maria Alves». Começa no fundo de m0014 e acaba a meio de m0015 (folha 6, com a rubrica «6 Garcia»).",
+          "duvidas": [
+            "O noivo e o pai dele levam «da Furriella» (Furriela); pela regra dos apelidos, Furriel num nubente ou progenitor deixa o termo pendente até se resolver o alcance de «Furriel». Os batismos S8 de 1862 a 1884 têm o casal Manuel Vaz da Furriela e Ana Jorge. A noiva é filha dos pais do noivo do n.º 9 (irmã provável, sem fusão), e os batismos S8 de 1863 a 1881 têm o casal José Alves e Maria Luísa Carrilha."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+        }
+      ],
+      "observacoes": "Casamentos Furriel promovidos como nos batismos (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 15, pendentes 0."
     }
   ]
 }

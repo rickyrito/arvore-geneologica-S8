@@ -244,14 +244,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 3,
-      "leitura_parcial": "Dia 31 de janeiro de 1863, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário; todos os papéis do estilo correntes, sem impedimento canónico ou civil; feito em duplicado: Bernardo de Oliveira, de 38 anos, solteiro, lavrador, filho de Manuel de Oliveira e de Luísa Carrilha; com Isabel Gonçalves de Matos, de 37 anos, solteira, filha de Manuel Gonçalves de Matos e de Ana Vaz da Furriella; ambos naturais, baptizados e moradores nesta freguesia. Testemunhas: Manuel Gonçalves Martelo, casado, lavrador; Domingos Gonçalves, solteiro, jornaleiro. Ninguém assina além do vigário João António Monteiro. O noivo é irmão do noivo do n.º 6 (os mesmos pais). De m0007 a m0008.",
-      "duvidas": [
-        "A mãe da noiva chama-se «Ana Vaz da Furriella»; pela regra dos apelidos Furriel num progenitor o termo fica pendente até se resolver o alcance de «da Furriella».",
-        "Os pais do noivo do n.º 5 chamam-se Manuel Gonçalves de Matos e Ana Vaz, sem «da Furriella»; podem ser os mesmos pais, mas não se funde."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+      "leitura_anterior": "Dia 31 de janeiro de 1863, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário; todos os papéis do estilo correntes, sem impedimento canónico ou civil; feito em duplicado: Bernardo de Oliveira, de 38 anos, solteiro, lavrador, filho de Manuel de Oliveira e de Luísa Carrilha; com Isabel Gonçalves de Matos, de 37 anos, solteira, filha de Manuel Gonçalves de Matos e de Ana Vaz da Furriella; ambos naturais, baptizados e moradores nesta freguesia. Testemunhas: Manuel Gonçalves Martelo, casado, lavrador; Domingos Gonçalves, solteiro, jornaleiro. Ninguém assina além do vigário João António Monteiro. O noivo é irmão do noivo do n.º 6 (os mesmos pais). De m0007 a m0008.",
+      "duvidas": [],
+      "noivo": "Bernardo de Oliveira",
+      "noiva": "Isabel Gonçalves de Matos",
+      "data_casamento": "31/01/1863",
+      "pai_noivo": "Manuel de Oliveira",
+      "mae_noivo": "Luísa Carrilha",
+      "pai_noiva": "Manuel Gonçalves de Matos",
+      "mae_noiva": "Ana Vaz da Furriela",
+      "excerto": "Leitura normalizada: casamento 31/01/1863; noivo Bernardo de Oliveira, filho de Manuel de Oliveira e de Luísa Carrilha; noiva Isabel Gonçalves de Matos, filha de Manuel Gonçalves de Matos e de Ana Vaz da Furriela.",
+      "nota": "Promovido em 19/12/2026 por decisão do utilizador («promove os casamentos Furriel como nos batismos»): apelido Furriel da família normalizado como nos batismos promovidos. N.º 3. Os pais do noivo do n.º 5 chamam-se Manuel Gonçalves de Matos e Ana Vaz, sem «da Furriella»: sem fusão.",
+      "nota_revisao": "19/12/2026: revisão dos casamentos Furriel (decisão do utilizador de os promover como nos batismos); leitura integral anterior, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00005-m0008-e-02",
@@ -614,6 +620,42 @@
         }
       ],
       "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 18, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0007"
+      ],
+      "metodo": "Revisão de 19/12/2026 dos casamentos pendentes pela regra do Furriel, por decisão do utilizador («promove os casamentos Furriel como nos batismos»): o apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) normaliza-se como nos batismos promovidos. Mantêm-se as outras regras: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes; complementos inseguros ficam fora do nome. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00005-m0007-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-C00005-m0007-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-C00005-m0007-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00005-m0007-e-02",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Dia 31 de janeiro de 1863, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário; todos os papéis do estilo correntes, sem impedimento canónico ou civil; feito em duplicado: Bernardo de Oliveira, de 38 anos, solteiro, lavrador, filho de Manuel de Oliveira e de Luísa Carrilha; com Isabel Gonçalves de Matos, de 37 anos, solteira, filha de Manuel Gonçalves de Matos e de Ana Vaz da Furriella; ambos naturais, baptizados e moradores nesta freguesia. Testemunhas: Manuel Gonçalves Martelo, casado, lavrador; Domingos Gonçalves, solteiro, jornaleiro. Ninguém assina além do vigário João António Monteiro. O noivo é irmão do noivo do n.º 6 (os mesmos pais). De m0007 a m0008.",
+          "duvidas": [
+            "A mãe da noiva chama-se «Ana Vaz da Furriella»; pela regra dos apelidos Furriel num progenitor o termo fica pendente até se resolver o alcance de «da Furriella».",
+            "Os pais do noivo do n.º 5 chamam-se Manuel Gonçalves de Matos e Ana Vaz, sem «da Furriella»; podem ser os mesmos pais, mas não se funde."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+        }
+      ],
+      "observacoes": "Casamentos Furriel promovidos como nos batismos (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 19, pendentes 0."
     }
   ]
 }

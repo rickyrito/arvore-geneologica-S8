@@ -151,3 +151,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 Promovido o n.º 1 (02/02/1893), casamento de António José Pereira com Maria José Viriato: a noiva assina «Maria José Veriato Sarrid Pompeu», e fica Viriato no nome dela e do pai, com os outros dois apelidos fora do nome e pergunta ao Carlos. Os n.os 8, 9 e 10 ficam pendentes pela regra do Furriel.
 
 Estado depois da revisão: **7 confirmadas e 3 pendentes**.
+
+## Casamentos Furriel (19/12/2026)
+
+Por decisão do utilizador («promove os casamentos Furriel como nos batismos»), os termos que ficaram pendentes só pelo apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) foram promovidos, com o apelido normalizado como nos batismos promovidos (a forma feminina Furriela fica quando o termo a escreve). As outras regras mantêm-se: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes, e os complementos inseguros ficam fora do nome, na nota. As dúvidas vão para a lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_furriel_cas_dec.py`.
+
+Promovidos os 3 termos com Furriel: n.º 8 (25/10/1893), Manuel Robalo com Mariana Martins Furriela; n.º 9 (25/10/1893), Manuel José Martins Furriel com Maria Antónia Garcia de Carvalho; n.º 10 (25/10/1893), José Garcia de Carvalho com Maria Vaz da Furriela.
+
+Estado depois da revisão: **10 confirmadas e 0 pendentes**.

@@ -70,3 +70,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 Nenhum promovido: o n.º 3 é da família Furriel e fica pendente à espera da decisão de conjunto sobre o apelido (pergunta na folha «Apelidos» da lista do Carlos).
 
 Estado depois da revisão: **18 confirmadas e 1 pendentes**.
+
+## Casamentos Furriel (19/12/2026)
+
+Por decisão do utilizador («promove os casamentos Furriel como nos batismos»), os termos que ficaram pendentes só pelo apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) foram promovidos, com o apelido normalizado como nos batismos promovidos (a forma feminina Furriela fica quando o termo a escreve). As outras regras mantêm-se: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes, e os complementos inseguros ficam fora do nome, na nota. As dúvidas vão para a lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_furriel_cas_dec.py`.
+
+Promovido o n.º 3 (31/01/1863), casamento de Bernardo de Oliveira com Isabel Gonçalves de Matos.
+
+Estado depois da revisão: **19 confirmadas e 0 pendentes**.

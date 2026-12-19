@@ -131,3 +131,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 Promovido o n.º 12 (11/06/1879), casamento de Manuel Nunes Meirinho com Maria Nabais, viúva: o corpo dá o pai da noiva como «Manoel Nabais», mas a mãe, Rita Martins André, é mulher de José Nabais, e o S8 tem o batismo da noiva (1842), o casamento dela com José de Carvalho (1865) e o óbito do marido (1866). Fica José Nabais, por lapso do vigário, com pergunta ao Carlos. O n.º 2 fica pendente pela regra do Furriel.
 
 Estado depois da revisão: **15 confirmadas e 1 pendentes**.
+
+## Casamentos Furriel (19/12/2026)
+
+Por decisão do utilizador («promove os casamentos Furriel como nos batismos»), os termos que ficaram pendentes só pelo apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) foram promovidos, com o apelido normalizado como nos batismos promovidos (a forma feminina Furriela fica quando o termo a escreve). As outras regras mantêm-se: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes, e os complementos inseguros ficam fora do nome, na nota. As dúvidas vão para a lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_furriel_cas_dec.py`.
+
+Promovido o n.º 2 (11/01/1879), casamento de José Fernandes Sancho com Maria Lourença.
+
+Estado depois da revisão: **16 confirmadas e 0 pendentes**.

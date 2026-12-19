@@ -298,14 +298,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 5,
-      "leitura_parcial": "Dia sete de agosto de 1861, às sete horas da manhã: Lourenço Gomes da Lianor (Leonor), de 42 anos, viúvo de Maria Nunes de Marcos, baptizado no Soito, filho de Manuel Gomes, almocreve («Almalreve»), e de Maria Vaz da Furriella, moradores neste lugar; avós paternos Gabriel Vaz e Maria Martins, maternos José Gomes e Luísa Nunes. Com Rita Gonçalves Garrida, de 30 anos, solteira, baptizada no Soito, filha de Gabriel Gonçalves Garrido, pastor, e de Maria Martins; avós paternos Manuel Gonçalves Garrido e Maria Afonso, maternos Manuel Martins Mano e Bernarda Correia. Testemunhas: Manuel Garcia, casado, almocreve, e António Gonçalves Ambrósio («Ambrario»), e grande parte do povo. Assinam com cruz «Lourenço + Gomes», «Manuel + Garcia» e «António + Gonçalves»; Gregório Fr. a rogo da cônjuge; o vigário João António Monteiro. De m0010 (fim) a m0012.",
-      "duvidas": [
-        "A mãe do noivo é «Maria Vaz da Furriella»; o alcance do apelido «Furriella» (alcunha da família ou parte do nome) fica por resolver, como nos outros termos da família Furriel.",
-        "O visto de 1862 diz que no outro autógrafo os avós estão trocados (paternos José Gomes e Luísa Martins, maternos Gabriel Vaz e Maria Martins) e chama «Luísa Martins» à avó que aqui se lê «Luísa Nunes»."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+      "leitura_anterior": "Dia sete de agosto de 1861, às sete horas da manhã: Lourenço Gomes da Lianor (Leonor), de 42 anos, viúvo de Maria Nunes de Marcos, baptizado no Soito, filho de Manuel Gomes, almocreve («Almalreve»), e de Maria Vaz da Furriella, moradores neste lugar; avós paternos Gabriel Vaz e Maria Martins, maternos José Gomes e Luísa Nunes. Com Rita Gonçalves Garrida, de 30 anos, solteira, baptizada no Soito, filha de Gabriel Gonçalves Garrido, pastor, e de Maria Martins; avós paternos Manuel Gonçalves Garrido e Maria Afonso, maternos Manuel Martins Mano e Bernarda Correia. Testemunhas: Manuel Garcia, casado, almocreve, e António Gonçalves Ambrósio («Ambrario»), e grande parte do povo. Assinam com cruz «Lourenço + Gomes», «Manuel + Garcia» e «António + Gonçalves»; Gregório Fr. a rogo da cônjuge; o vigário João António Monteiro. De m0010 (fim) a m0012.",
+      "duvidas": [],
+      "noivo": "Lourenço Gomes da Leonor",
+      "noiva": "Rita Gonçalves Garrida",
+      "data_casamento": "07/08/1861",
+      "pai_noivo": "Manuel Gomes",
+      "mae_noivo": "Maria Vaz da Furriela",
+      "pai_noiva": "Gabriel Gonçalves Garrido",
+      "mae_noiva": "Maria Martins",
+      "excerto": "Leitura normalizada: casamento 07/08/1861; noivo Lourenço Gomes da Leonor, filho de Manuel Gomes e de Maria Vaz da Furriela; noiva Rita Gonçalves Garrida, filha de Gabriel Gonçalves Garrido e de Maria Martins.",
+      "nota": "Promovido em 19/12/2026 por decisão do utilizador («promove os casamentos Furriel como nos batismos»): apelido Furriel da família normalizado como nos batismos promovidos. N.º 5. O noivo, de 42 anos, é viúvo de Maria Nunes de Marcos. O visto de 1862 diz que no outro autógrafo os avós do noivo estão trocados (avós fora dos campos).",
+      "nota_revisao": "19/12/2026: revisão dos casamentos Furriel (decisão do utilizador de os promover como nos batismos); leitura integral anterior, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00003-m0012-e-01",
@@ -508,6 +514,42 @@
         }
       ],
       "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 12, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0010"
+      ],
+      "metodo": "Revisão de 19/12/2026 dos casamentos pendentes pela regra do Furriel, por decisão do utilizador («promove os casamentos Furriel como nos batismos»): o apelido da família (Furriel, Furriela, do Furriel, Vaz da Furriela; escrito Turiel, Tarriel, Farriel, Forriel, Feriel, Furiel) normaliza-se como nos batismos promovidos. Mantêm-se as outras regras: datas fora da ordem do livro e progenitores só com o nome próprio ficam pendentes; complementos inseguros ficam fora do nome. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00003-m0010-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-C00003-m0010-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-C00003-m0010-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00003-m0010-e-01",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "Dia sete de agosto de 1861, às sete horas da manhã: Lourenço Gomes da Lianor (Leonor), de 42 anos, viúvo de Maria Nunes de Marcos, baptizado no Soito, filho de Manuel Gomes, almocreve («Almalreve»), e de Maria Vaz da Furriella, moradores neste lugar; avós paternos Gabriel Vaz e Maria Martins, maternos José Gomes e Luísa Nunes. Com Rita Gonçalves Garrida, de 30 anos, solteira, baptizada no Soito, filha de Gabriel Gonçalves Garrido, pastor, e de Maria Martins; avós paternos Manuel Gonçalves Garrido e Maria Afonso, maternos Manuel Martins Mano e Bernarda Correia. Testemunhas: Manuel Garcia, casado, almocreve, e António Gonçalves Ambrósio («Ambrario»), e grande parte do povo. Assinam com cruz «Lourenço + Gomes», «Manuel + Garcia» e «António + Gonçalves»; Gregório Fr. a rogo da cônjuge; o vigário João António Monteiro. De m0010 (fim) a m0012.",
+          "duvidas": [
+            "A mãe do noivo é «Maria Vaz da Furriella»; o alcance do apelido «Furriella» (alcunha da família ou parte do nome) fica por resolver, como nos outros termos da família Furriel.",
+            "O visto de 1862 diz que no outro autógrafo os avós estão trocados (paternos José Gomes e Luísa Martins, maternos Gabriel Vaz e Maria Martins) e chama «Luísa Martins» à avó que aqui se lê «Luísa Nunes»."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
+        }
+      ],
+      "observacoes": "Casamentos Furriel promovidos como nos batismos (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 13, pendentes 0."
     }
   ]
 }
