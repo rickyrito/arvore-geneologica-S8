@@ -229,9 +229,7 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 
 | ID | Data | Motivo |
 |---|---|---|
-| `S8-C1-m0004-d-01` | 03/09/1729 | Manuel Lourenço × Maria Antunes. Os pais da noiva não se leem: pai «…stião Luís»?, mãe «Sillena»? Antunes |
 | `S8-C1-m0005-e-01` | 22/01/1730 | Diogo Nunes × Catarina Pires. O apelido do pai da noiva («Portiz»/«Pestiz»?) é ilegível |
-| `S8-C1-m0005-e-02` | 06/02/1730 | Manuel Gonçalves «Balam» × Maria Pires. Não se leem o pai do noivo nem o apelido da mãe («Seram»?) |
 | `S8-C1-m0009-e-01` | «31/11/1731» | António Gracia × Maria Gonçalves. A data é impossível, e a mãe da noiva vem escrita «Joas»? |
 | `S8-C1-m0010-d-01` | 26/06/1732 | Manuel Lopes de Amaral × Isabel Marques. O apelido da mãe do noivo («Coderola»?) é ilegível |
 | `S8-C1-m0012-d-01` | 06/08/1733 | Domingos Jorge × Guiomar Lopes. O pai da noiva é «Manoel Nunes Furriel», e a regra Furriel/Forriel deixa-o pendente |
@@ -244,15 +242,11 @@ Seguem-se as regras dos livros [00001](RETOMAR_C00001.md) a [00053](RETOMAR_C000
 | `S8-C1-m0032-e-02` | janeiro de 1739 | Jorge Gonçalves × Maria Pires. O dia («dela»?) não se lê |
 | `S8-C1-m0033-e-01` | abril de 1739 | Francisco Antunes × Ana Afonso. O dia está sob uma mancha de tinta («-is»: dois ou seis) |
 | `S8-C1-m0033-d-02` | 25/02/1740 | Manuel Jorge × Maria Rodrigues. O apelido da mãe da noiva («de Castro»?) não é seguro, e o termo diz «pai incógnito» onde um batismo do S8 dá avós maternos Manuel Fernandes e Antónia Rodrigues |
-| `S8-C1-m0034-e-01` | 15/09/1740 | José de Paiva × Isabel Marques. O nome próprio do pai da noiva está sob uma mancha |
 | `S8-C1-m0034-d-02` | 09/01/1741 | Roque Candeiro × Rosa Antunes. Há uma palavra por ler no nome da mãe do noivo («Antonia … Jacenta»), e o S8 chama ao marido de Rosa Antunes «Roque Monteiro» |
 | `S8-C1-m0036-e-02` | «22 de decembro» de 1741 | Manuel Pereira Claro × Catarina Mansa. O mês está fora de sequência (entre 21/10 e 27/10/1741), e o pai da noiva («Manso»?) diverge do S8 (André Afonso) |
-| `S8-C1-m0036-e-03` | 27/10/1741 | Sebastião Rodrigues × Catarina Alves. O termo omite o nome próprio da mãe da noiva («e de sua mulher Fernandes»; o S8 dá Ana Fernandes) |
-| `S8-C1-m0036-d-01` | 17/11/1741 | Manuel Pereira × Helena Fernandes. O nome da mãe da noiva está quase apagado («Tereza»?; o S8 dá Teresa João) |
 | `S8-C1-m0036-d-02` | 28/11, ano «quarenta» | Domingos Martins Manso × Ana Afonso. O ano está escrito «quarenta» depois de termos de 1741, e o nome próprio da mãe da noiva não é seguro (o S8 dá Isabel Esteves) |
 | `S8-C1-m0037-e-01` | 30/11/1741 | Manuel Martins × «Barela»? Fernandes. O nome próprio da noiva não é seguro (o S8 lê «Bar-/bera»? ou «Be-/vera»?) |
 | `S8-C1-m0037-e-02` | 30/11/1741 | Batista de «Souta»? × Maria Gonçalves. O apelido do noivo e os nomes dos pais dele não se leem com segurança |
-| `S8-C1-m0038-e-02` | 20/12/1742 | Manuel Lopes × Maria Martins. O pai do noivo lê-se «Joam»? Lopes, e o S8 dá José Lopes |
 | `S8-C1-m0039-d-01` | fevereiro de 1743 | Manuel Gonçalves (Balão) × Ana Nabais. O dia («vinte e c…») não é seguro |
 | `S8-C1-m0041-d-01` | 16/12/1743 | José Nunes × Maria Afonso. O pai do noivo é «Manuel Nunes Furriel» (regra Furriel/Forriel) |
 | `S8-C1-m0043-d-01` | 01/03/1745 | Tomás Antunes × Maria Antunes. O apelido do pai do noivo («Grigos»?) não é seguro |
@@ -322,3 +316,11 @@ Em 12/12/2026, a verificação deu estes resultados:
   - as famílias passam de 18 170 para 18 212;
   - os 324 confirmados e os seus 1291 pais batem com o JSON;
   - a única falha é o aviso de reciprocidade já conhecido (874).
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. Cada palavra duvidosa foi comparada com a mesma palavra noutros termos da mesma mão e, nos nomes, com os batismos e casamentos do S8 da mesma família. Promove-se quando os noivos e a data se leem no corpo e os pais duvidosos têm apoio no S8 (batismos dos filhos do casal, com os avós); quando o corpo e o S8 divergem, vale o corpo e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os termos da família Furriel ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_c1_dec.py`, aplicadas por `aplicar_rev_c1.py`.
+
+- 1729–1742 (m0004–m0039): 6 dos 25 pendentes promovidos, com os pais lidos de novo e comparados com os batismos do B2 dos filhos de cada casal. Os pais da noiva de 1729 são Gabriel Álvares e «Illena» (Helena) Antunes, não «…stião Luís» e «Sillena»; o Manuel Gonçalves Balão de 1730 é «filho de outro» (do mesmo nome) e de Maria «Joam» (Joanes); o noivo de 27/10/1741 é Fabião Rodrigues («Fabiam», no corpo e na margem), não Sebastião, e a mãe da noiva, só «Fernandes» no termo, é Ana Fernandes; o pai da noiva de 1740, tapado por uma mancha, é João Marques; a mãe da noiva de 17/11/1741 é Teresa; o pai do noivo de 1742 lê-se João Lopes. Onde o termo e os batismos divergem (Domingas ou Isabel Segura, Catarina Pires ou Lourença, Simão Esteves ou Nunes, Teresa Fernandes ou João, João ou José Lopes), vale o termo e a dúvida vai para o Carlos. Ficam pendentes as datas impossíveis, ambíguas, tapadas ou fora de sequência («31 de novembro», «Treb», «della», «outo» sem «trinta», «decembro», «quarenta», «vinte e cinco» emendado, a mancha de m0033-e-01), os pais sem apoio («portiz», «Coderola», «Mejrellas», «de Castro», «Antonia … Jacenta», «Souta») e a noiva «Barela», o duplicado de 1737, o «?allos» de Sebastião e os dois termos com Furriel.
+
+Estado depois da revisão: **330 confirmadas e 75 pendentes**.

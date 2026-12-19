@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeCasamentos/PT-TT-PRQ-PSBG34-002-C1/registo.json",
   "metodo": "Leitura visual integral do livro C1 (Torre do Tombo, PT-TT-PRQ-PSBG34-002-C1; ficheiros PT-ADLSB-PRQ-PSBG34-002-C1_mNNNN), página dupla por imagem, termo a termo, com recortes ampliados; sem OCR. Cada termo fica no lado (esquerda/direita) onde começa e a ordem conta só os termos que começam nesse lado. O livro não numera os termos. Nomes normalizados (Catherina→Catarina, Anna→Ana, Izabel→Isabel, Antonio→António, Joam→João, Manoel→Manuel, Affonso→Afonso, Theadora→Teodora, Galam→Gaião, como no S8); a grafia lida fica entre aspas na nota quando diverge. As abreviaturas «Alz» e «Ioanz» desenvolvem-se em Alves e Joanes. Pais duvidosos deixam o termo pendente com as dúvidas concretas. As frases «têm como pais um casal ...» comparam só os nomes exatos com o S8 já lido (batismos e casamentos de 60 anos antes a 25 depois); são coincidências de nomes, sem fusão. Testemunhas, avós e primeiros cônjuges ficam só na nota e não criam ligações genealógicas. O livro escreve «bispado de Lamego» para o Souto. O cura Manuel Pereira de Almeida (desde dezembro de 1732) escreve depois dos pais do noivo «e casou com» a noiva; não é parte de nenhum nome.",
-  "revisto_em": "2026-12-11",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1727,12 +1727,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "03/09/1729: Manuel Lourenço, filho de Bernardo Lourenço e de Domingas Segura, com Maria Antunes, filha de «…stião Luís»? e de «Sillena»? Antunes. Letra e assinatura do cura Francisco Nabais. ",
-      "duvidas": [
-        "Os nomes dos pais da noiva não se leem com segurança, mesmo ampliados (pai «…stião Luís»?, talvez Sebastião Luís; mãe «Sillena»? Antunes)."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "03/09/1729: Manuel Lourenço, filho de Bernardo Lourenço e de Domingas Segura, com Maria Antunes, filha de «…stião Luís»? e de «Sillena»? Antunes. Letra e assinatura do cura Francisco Nabais. ",
+      "duvidas": [],
+      "noivo": "Manuel Lourenço",
+      "noiva": "Maria Antunes",
+      "data_casamento": "03/09/1729",
+      "pai_noivo": "Bernardo Lourenço",
+      "mae_noivo": "Domingas Segura",
+      "pai_noiva": "Gabriel Álvares",
+      "mae_noiva": "Helena Antunes",
+      "excerto": "Leitura normalizada: casamento 03/09/1729; noivo Manuel Lourenço, filho de Bernardo Lourenço e de Domingas Segura; noiva Maria Antunes, filha de Gabriel Álvares e de Helena Antunes.",
+      "nota": "Letra e assinatura do cura Francisco Nabais. «Aos tres dias do mes de Setembro de mil e sete centos e vinte e nove annos». Os pais da noiva, lidos antes «…stião Luís»? e «Sillena»? Antunes, são Gabriel Álvares (o nome apertado no fim da linha e o apelido abreviado no começo da seguinte) e «Illena» Antunes, Helena Antunes. Bate com o batismo de Lúcia, filha de Manuel Lourenço e de Maria Antunes, de 24/11/1731 (S8-B2-m0027-e-02), que dá os avós maternos Gabriel Álvares e Helena Antunes. O mesmo batismo dá a avó paterna Isabel Segura, de Vila Boa, e o corpo diz Domingas Segura; vale o corpo. Primeiro matrimónio do noivo; o batismo de 1731 diz que era o segundo da noiva. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0004-d-02",
@@ -1764,7 +1771,7 @@
       "duvidas": [
         "O apelido do pai da noiva («portiz»/«pestiz»?) não se lê com segurança."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o apelido do pai da noiva lê-se «portiz» e não tem apoio; o batismo do filho Manuel, de 08/04/1731 (S8-B2-m0021-d-01), dá os avós maternos Francisco Pinheiro? e Maria Pires, de Quadrazais, e o corpo diz António."
     },
     {
       "id": "S8-C1-m0005-e-02",
@@ -1772,12 +1779,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "06/02/1730: Manuel Gonçalves «Balam», filho de «…» e de Maria «Seram»?, com Maria Pires, filha de António Martins e de Catarina Pires, deste lugar do Souto, bispado de Lamego. Testemunhas Marcos Fernandes e sua mulher, e Manuel «Luís»? e sua mulher. Assinam «Manuel Gonçalves» e Francisco + Luís. Letra e assinatura do cura Francisco Nabais. ",
-      "duvidas": [
-        "O nome do pai do noivo («desouto»?) e o apelido da mãe («Seram»?) não se leem com segurança."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "06/02/1730: Manuel Gonçalves «Balam», filho de «…» e de Maria «Seram»?, com Maria Pires, filha de António Martins e de Catarina Pires, deste lugar do Souto, bispado de Lamego. Testemunhas Marcos Fernandes e sua mulher, e Manuel «Luís»? e sua mulher. Assinam «Manuel Gonçalves» e Francisco + Luís. Letra e assinatura do cura Francisco Nabais. ",
+      "duvidas": [],
+      "noivo": "Manuel Gonçalves Balão",
+      "noiva": "Maria Pires",
+      "data_casamento": "06/02/1730",
+      "pai_noivo": "Manuel Gonçalves Balão",
+      "mae_noivo": "Maria Joanes",
+      "pai_noiva": "António Martins",
+      "mae_noiva": "Catarina Pires",
+      "excerto": "Leitura normalizada: casamento 06/02/1730; noivo Manuel Gonçalves Balão, filho de Manuel Gonçalves Balão e de Maria Joanes; noiva Maria Pires, filha de António Martins e de Catarina Pires.",
+      "nota": "Letra e assinatura do cura Francisco Nabais. «Aos seis dias do mes de Fevereiro de mil e sete centos e trinta annos». O noivo «Manoel gonçalves Balam» é filho «de outro» (de um pai com o mesmo nome, como em m0048-e-02; lido antes «desouto»?) e de Maria «Joam», que pela regra do livro se lê Maria Joanes (lido antes «Seram»?). Bate com o batismo de Maria, filha de Manuel Gonçalves e de Maria Pires, de 02/09/1730 (S8-B2-m0017-d-01), com os avós paternos Manuel Gonçalves Balão? e Maria João. O mesmo batismo dá a avó materna Catarina Lourença, e o corpo diz Catarina Pires; vale o corpo. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0005-d-01",
@@ -1998,7 +2012,7 @@
         "A data escrita (31 de novembro de 1731) não existe e o termo não dá outra; não se fixa a data.",
         "O apelido da mãe da noiva («Joas», talvez Joanes) não é seguro."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; a data escrita (31 de novembro de 1731) não existe e não se corrige pela ordem do livro."
     },
     {
       "id": "S8-C1-m0009-e-02",
@@ -2087,7 +2101,7 @@
       "duvidas": [
         "O apelido da mãe do noivo («Coderola»?) não se lê com segurança."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: a mãe do noivo lê-se «Anna Coderola»? e o S8 não tem esta família de Manteigas."
     },
     {
       "id": "S8-C1-m0010-d-02",
@@ -2214,7 +2228,7 @@
       "duvidas": [
         "O pai da noiva é «Manoel Nunes Furriel»: Furriel num pai deixa o termo pendente, pela regra dos apelidos Furriel/Forriel."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente pela regra do Furriel/Forriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C1-m0013-e-01",
@@ -2265,7 +2279,7 @@
       "duvidas": [
         "O pai do noivo é «Manoel Nunes Furriel»: Furriel num pai deixa o termo pendente, pela regra dos apelidos Furriel/Forriel."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente pela regra do Furriel/Forriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C1-m0014-d-01",
@@ -2620,7 +2634,7 @@
       "duvidas": [
         "O dia está escrito «Treb»: pode ser «trez» (3) ou «treze» (13), mas não tem a forma do «trez» da fórmula «as trez admoestações» do mesmo termo; vem depois do termo de 07/04/1736 e antes do de 16/04/1736."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; o dia «Treb» não decide entre 3 e 13, e a ordem do livro não se usa."
     },
     {
       "id": "S8-C1-m0023-d-01",
@@ -2691,7 +2705,7 @@
         "Os apelidos dos pais do noivo não são seguros («Mejrellas»?, «Mejra»?).",
         "Os batismos do B2 dos filhos do casal (1737–1750) dão-nos de outras formas: «Manuel Luís e Maria da Moreira, de Santorão», «Manuel Luís de Prielos e Maria de Moura», «… de Meireles e Maria de Meireles»."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: os apelidos dos pais do noivo, de Guimarães, não se leem com segurança e os batismos do B2 dão-nos de várias formas."
     },
     {
       "id": "S8-C1-m0025-d-01",
@@ -2875,7 +2889,7 @@
       "duvidas": [
         "Duplica o termo de 17/09/1737 (m0030, esquerda), do mesmo cura, com os mesmos pais dos dois nubentes: ali o noivo é «Baltezar Martins» (como nos batismos do B2 dos filhos do casal, a partir de 1740) e a data, o verbo e as testemunhas são outros. Fica pendente para não duplicar o casamento."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; duplica o casamento de 17/09/1737 (m0030-e-01)."
     },
     {
       "id": "S8-C1-m0029-d-02",
@@ -2888,7 +2902,7 @@
       "duvidas": [
         "A inicial do apelido do noivo e do pai («?allos») não é segura; o S8 (B2, 1750–1758) lê o mesmo casal Sebastião «Galos» ou «Palos» e Maria Jorge, filha de António Manso e Maria Jorge, com a mesma dúvida."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; a inicial de «?allos» (Galos? Palos?) não se decide e o S8 tem a mesma dúvida para Sebastião (pergunta já feita no B2)."
     },
     {
       "id": "S8-C1-m0030-e-01",
@@ -2920,7 +2934,7 @@
       "duvidas": [
         "O ano está escrito «mil e sete centos e outo», sem «trinta». Pela posição (depois de 17/09/1737 e antes do termo de 07/11/1738, do mesmo cura, na mesma página) será 18/09/1738, mas a data escrita não o diz."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; o ano escrito («mil e sete centos e outo») não diz 1738 e a data não se corrige pela ordem do livro."
     },
     {
       "id": "S8-C1-m0031-d-02",
@@ -2972,7 +2986,7 @@
         "O dia não tem leitura segura («dela»?; talvez «dez»).",
         "Os pais do noivo não são nomeados."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o dia lê-se «della» e não se decide."
     },
     {
       "id": "S8-C1-m0032-d-01",
@@ -3023,7 +3037,7 @@
       "duvidas": [
         "O dia está coberto por uma mancha de tinta; vê-se só o fim «-is» («dois» ou «seis»)."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; uma mancha de tinta tapa o dia."
     },
     {
       "id": "S8-C1-m0033-e-02",
@@ -3075,7 +3089,7 @@
         "O apelido da mãe da noiva («de Castro»?) não é seguro.",
         "O S8 (B2, S8-B2-m0073-d-01, batismo de 20/12/1740 de Manuel, filho de Manuel Jorge e Maria Rodrigues) dá avós maternos Manuel Fernandes, natural de Fornos?, e Antónia Rodrigues, o que não concorda com «filha de Maria … e pai incógnito»."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: a mãe da noiva («Maria de Castro»?, com pai incógnito) não se lê com segurança e o batismo de 1740 dá outros avós maternos."
     },
     {
       "id": "S8-C1-m0034-e-01",
@@ -3083,12 +3097,19 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "«Aos quinze dias do mes de Septembro de mil e sete centos e quarenta annos», nesta igreja do Souto, freguesia de Nossa Senhora da Conceição, anexa da vila do Sabugal, com licença do provisor e vigário geral de Lamego: José de Paiva («Joseph de Paiva»; margem «Joseph de Paiva / Com Isabel Marques»), filho de Simão Esteves e de sua mulher Maria Dias, do lugar do Seixo, bispado da Guarda, casou com Isabel Marques, viúva de Manuel Luís, filha de «…» Marques e de sua mulher Maria Martins, todos deste lugar do Souto; padrinhos Gabriel Alves e Francisco Luís Velho, deste lugar, que assinam (o segundo com cruz); «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
-      "duvidas": [
-        "O nome próprio do pai da noiva está coberto por uma mancha de tinta («de [mancha] Marques»)."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "«Aos quinze dias do mes de Septembro de mil e sete centos e quarenta annos», nesta igreja do Souto, freguesia de Nossa Senhora da Conceição, anexa da vila do Sabugal, com licença do provisor e vigário geral de Lamego: José de Paiva («Joseph de Paiva»; margem «Joseph de Paiva / Com Isabel Marques»), filho de Simão Esteves e de sua mulher Maria Dias, do lugar do Seixo, bispado da Guarda, casou com Isabel Marques, viúva de Manuel Luís, filha de «…» Marques e de sua mulher Maria Martins, todos deste lugar do Souto; padrinhos Gabriel Alves e Francisco Luís Velho, deste lugar, que assinam (o segundo com cruz); «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+      "duvidas": [],
+      "noivo": "José de Paiva",
+      "noiva": "Isabel Marques",
+      "data_casamento": "15/09/1740",
+      "pai_noivo": "Simão Esteves",
+      "mae_noivo": "Maria Dias",
+      "pai_noiva": "João Marques",
+      "mae_noiva": "Maria Martins",
+      "excerto": "Leitura normalizada: casamento 15/09/1740; noivo José de Paiva, filho de Simão Esteves e de Maria Dias; noiva Isabel Marques, filha de João Marques e de Maria Martins.",
+      "nota": "Letra e assinatura do cura Manuel da Fonseca Escobar; corpo de 15/09/1740. A noiva, viúva de Manuel Luís, é filha de um Marques cujo nome próprio está tapado por uma mancha de tinta e de Maria Martins; o nome tapado é João: o batismo de Maria, filha de José da Paiva e de Isabel Marques, de 09/07/1741 (S8-B2-m0077-e-01), dá os avós maternos João Marques e Maria Martins, deste lugar. O mesmo batismo dá o avô paterno Simão Nunes?, do Teixoso, e o corpo diz Simão Esteves, do Seixo; vale o corpo. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0034-e-02",
@@ -3157,7 +3178,7 @@
         "O nome da mãe do noivo tem uma palavra por ler entre «Antonia» e «Jacenta», e «Jacinta» não é seguro.",
         "O S8 (B2, 1751–1753) tem padrinhos «Roque Monteiro e sua mulher Rosa Antunes»; o apelido diverge do «Candeiro» que se lê aqui, na margem e no corpo."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: a mãe do noivo («Antonia … Jacenta») tem uma palavra por ler, e o S8 chama ao marido de Rosa Antunes Roque Monteiro, não Candeiro."
     },
     {
       "id": "S8-C1-m0035-e-01",
@@ -3266,7 +3287,7 @@
         "O mês lê-se «decembro» (o «d» igual ao de «de mil»), mas o termo está entre o de 21/10/1741 e o de 27/10/1741; a data no campo segue a leitura e não é segura.",
         "O S8 (B2, 1744–1751) tem este casal (Manuel Pereira Claro e Catarina Mansa, o pai natural do Souto, termo dos Arcos, arcebispado de Braga) com avós maternos André Afonso e Catarina Mansa; o apelido do pai da noiva («Manso»?) não concorda."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; o mês («decembro») não cabe entre os termos de 21 e 27 de outubro de 1741 e o pai da noiva diverge do S8."
     },
     {
       "id": "S8-C1-m0036-e-03",
@@ -3274,12 +3295,19 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "«Em os vinte e sete de outubro de mil e sete centos e quarenta e hum annos», precedidas as denunciações «in tribus diebus festivis»: Sebastião Rodrigues (margem «Sebastiam / Rodrigues / Com Catrina …»), filho legítimo de António Rodrigues Lima («Rodrigues lima») e de sua mulher Páscoa Gonçalves («Pascoa»), naturais deste lugar, casou com Catarina Alves (antes de «Alves» uma palavra riscada), filha de Francisco Alves e «de sua mulher Fernandes», deste lugar; primeiro matrimónio; padrinhos Manuel Gonçalves Quinteiro e João Fernandes, ferreiro, naturais deste lugar, que assinam (m0036, direita). Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
-      "duvidas": [
-        "O nome próprio da mãe da noiva falta no termo («e de sua mulher Fernandes»). Os batismos do S8 (B2, 1745–1750) dos filhos de «Fabião», «Baltasar» ou «Joaquim» Rodrigues e Catarina Alves dão avós paternos António Rodrigues, de Ponte de Lima, e Páscoa Gonçalves e maternos Francisco Alves e Ana Fernandes."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "«Em os vinte e sete de outubro de mil e sete centos e quarenta e hum annos», precedidas as denunciações «in tribus diebus festivis»: Sebastião Rodrigues (margem «Sebastiam / Rodrigues / Com Catrina …»), filho legítimo de António Rodrigues Lima («Rodrigues lima») e de sua mulher Páscoa Gonçalves («Pascoa»), naturais deste lugar, casou com Catarina Alves (antes de «Alves» uma palavra riscada), filha de Francisco Alves e «de sua mulher Fernandes», deste lugar; primeiro matrimónio; padrinhos Manuel Gonçalves Quinteiro e João Fernandes, ferreiro, naturais deste lugar, que assinam (m0036, direita). Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+      "duvidas": [],
+      "noivo": "Fabião Rodrigues",
+      "noiva": "Catarina Alves",
+      "data_casamento": "27/10/1741",
+      "pai_noivo": "António Rodrigues",
+      "mae_noivo": "Páscoa Gonçalves",
+      "pai_noiva": "Francisco Álvares",
+      "mae_noiva": "Ana Fernandes",
+      "excerto": "Leitura normalizada: casamento 27/10/1741; noivo Fabião Rodrigues, filho de António Rodrigues e de Páscoa Gonçalves; noiva Catarina Alves, filha de Francisco Álvares e de Ana Fernandes.",
+      "nota": "Letra e assinatura do cura Manuel da Fonseca Escobar; corpo de 27 de outubro de 1741 («quarenta e hum annos»); acaba no alto de m0036 direita. O noivo é «Fabiam Rodrigues» no corpo e na margem (lido antes Sebastião), como nos batismos dos filhos do casal Fabião Rodrigues e Catarina Alves (S8-B2-m0083-d-02, S8-B2-m0117-e-01, S8-B2-m0167-e-01). O pai do noivo está escrito «Antonio Rodrigues Lima»; os batismos dizem António Rodrigues, de Ponte de Lima, e «Lima» fica fora do campo. A noiva é filha de Francisco «Alvres» e «de sua molher Fernandes», sem nome próprio; os batismos dão a avó materna Ana Fernandes, que completa o nome sem conflito. Antes de «Alves», no nome da noiva, há uma palavra riscada. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0036-d-01",
@@ -3287,12 +3315,19 @@
       "lado": "direita",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "«Aos dezasete dias do mes de Novembro de mil e sete centos e quarenta e hum annos», na igreja do Souto, precedidas as denunciações: Manuel Pereira (margem «M.el P.ra Com / Elena F.z»), filho legítimo de Gregório de Carvalho e de sua mulher Ana Pereira, já defuntos, casou com Helena Fernandes, filha de Francisco Fernandes e de sua mulher «Tereza?» …, todos deste lugar; padrinhos João «Gracia», que assina, e José Lopes Rebelo («Joseph Lopes Rebalo»), deste lugar; «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
-      "duvidas": [
-        "O nome da mãe da noiva está quase apagado («Tereza»?, talvez seguido de «Fer-/nandes»). Os batismos do S8 (B2) dos filhos deste casal dão avós maternos Francisco Fernandes e Teresa João."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "«Aos dezasete dias do mes de Novembro de mil e sete centos e quarenta e hum annos», na igreja do Souto, precedidas as denunciações: Manuel Pereira (margem «M.el P.ra Com / Elena F.z»), filho legítimo de Gregório de Carvalho e de sua mulher Ana Pereira, já defuntos, casou com Helena Fernandes, filha de Francisco Fernandes e de sua mulher «Tereza?» …, todos deste lugar; padrinhos João «Gracia», que assina, e José Lopes Rebelo («Joseph Lopes Rebalo»), deste lugar; «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+      "duvidas": [],
+      "noivo": "Manuel Pereira",
+      "noiva": "Helena Fernandes",
+      "data_casamento": "17/11/1741",
+      "pai_noivo": "Gregório de Carvalho",
+      "mae_noivo": "Ana Pereira",
+      "pai_noiva": "Francisco Fernandes",
+      "mae_noiva": "Teresa Fernandes",
+      "excerto": "Leitura normalizada: casamento 17/11/1741; noivo Manuel Pereira, filho de Gregório de Carvalho e de Ana Pereira; noiva Helena Fernandes, filha de Francisco Fernandes e de Teresa Fernandes.",
+      "nota": "Letra e assinatura do cura Manuel da Fonseca Escobar; corpo de 17/11/1741; a noiva é «Elena Fernan-/des». A mãe da noiva tem o nome próprio quase apagado (Teresa?) e o apelido «Fer-/nandes»; os batismos dos filhos do casal dão a avó materna Teresa João (S8-B2-m0089-e-01, S8-B2-m0114-e-01, S8-B2-m0141-d-02, S8-B2-m0164-e-01), o que apoia Teresa. No apelido vale o corpo. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0036-d-02",
@@ -3306,7 +3341,7 @@
         "O ano está escrito «quarenta», sem «e hum», mas o termo vem depois dos de outubro e novembro de 1741; a data no campo segue a posição e não a escrita.",
         "O nome próprio da mãe da noiva não é seguro (talvez a abreviatura «Iz.ª»); os batismos do S8 (B2, 1751–1756) dão avós maternos Pedro Afonso e Isabel Esteves."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. 19/12/2026: mantém-se pendente; o ano escrito («quarenta») não é o dos termos vizinhos (1741) e não se corrige pela ordem."
     },
     {
       "id": "S8-C1-m0037-e-01",
@@ -3319,7 +3354,7 @@
       "duvidas": [
         "O nome próprio da noiva («Barela»?, talvez Bárbara) não se lê com segurança no corpo nem na margem. O S8 (B2, 1743) tem um batismo de filho de Manuel Martins e «Bar-/bera»? Fernandes com avós paternos Francisco Martins e Maria Gonçalves e maternos João Pais e Isabel Fernandes; outro batismo do B2 lê «Be-/vera»?."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o nome próprio da noiva («Barela»?) não se lê com segurança, nem nos batismos do B2."
     },
     {
       "id": "S8-C1-m0037-e-02",
@@ -3332,7 +3367,7 @@
       "duvidas": [
         "O apelido do noivo («Souta»?, talvez Sousa) e os nomes dos pais dele não se leem com segurança; o S8 não tem este casal."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o apelido do noivo («Souta»?) e os nomes dos pais dele não se leem; o S8 não tem o casal."
     },
     {
       "id": "S8-C1-m0037-e-03",
@@ -3397,12 +3432,19 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "casamento",
-      "estado": "pendente",
-      "leitura_parcial": "«Aos vinte dias do Mes de De-/zembro de Mil Septe Centos e Quarenta e dois», continua em m0038 direita: Manuel Lopes, filho de «Joam»? Lopes [palavra riscada] e de sua mulher Maria Lourença, casou com Maria Martins, filha de Domingos Martins «de Barbara» e de Isabel Gonçalves, deste lugar, dispensados em quarto grau de consanguinidade; testemunhas Francisco Lopes «de Clara»? e Francisco Martins, sinais «De Fran.co + Lopes da Clara» e «Fran.co M.iz». Letra e assinatura do cura Paulo Antunes Monteiro («Cura Paulo Ant.s Mont.ro»). ",
-      "duvidas": [
-        "O nome próprio do pai do noivo lê-se «Joam»? e não é seguro; o S8 (B2) dá avós paternos José Lopes e Maria Lourença e maternos Domingos Martins «de Barbara» e Isabel Gonçalves."
-      ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "«Aos vinte dias do Mes de De-/zembro de Mil Septe Centos e Quarenta e dois», continua em m0038 direita: Manuel Lopes, filho de «Joam»? Lopes [palavra riscada] e de sua mulher Maria Lourença, casou com Maria Martins, filha de Domingos Martins «de Barbara» e de Isabel Gonçalves, deste lugar, dispensados em quarto grau de consanguinidade; testemunhas Francisco Lopes «de Clara»? e Francisco Martins, sinais «De Fran.co + Lopes da Clara» e «Fran.co M.iz». Letra e assinatura do cura Paulo Antunes Monteiro («Cura Paulo Ant.s Mont.ro»). ",
+      "duvidas": [],
+      "noivo": "Manuel Lopes",
+      "noiva": "Maria Martins",
+      "data_casamento": "20/12/1742",
+      "pai_noivo": "João Lopes",
+      "mae_noivo": "Maria Lourença",
+      "pai_noiva": "Domingos Martins",
+      "mae_noiva": "Isabel Gonçalves",
+      "excerto": "Leitura normalizada: casamento 20/12/1742; noivo Manuel Lopes, filho de João Lopes e de Maria Lourença; noiva Maria Martins, filha de Domingos Martins e de Isabel Gonçalves.",
+      "nota": "Letra e assinatura do cura Paulo Antunes Monteiro; corpo de 20/12/1742; continua em m0038 direita, onde se lê que o contraente é filho «de Joam Lopes», com uma palavra riscada a seguir, e de Maria Lourença, e a contraente filha de Domingos Martins «da Bar-/bara» (fora do campo) e de Isabel Gonçalves; dispensados em quarto grau de consanguinidade. O batismo de um filho do casal, de 20/05/1744 (S8-B2-m0104-e-02), dá os avós paternos José Lopes e Maria Lourença e os maternos Domingos Martins «de Barbara» e Isabel Gonçalves; no pai do noivo vale o corpo. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com outros termos da mesma mão e com o S8. Promovido."
     },
     {
       "id": "S8-C1-m0038-d-01",
@@ -3453,7 +3495,7 @@
       "duvidas": [
         "O dia não é seguro («vinte e c…», talvez 25); a data no campo é provisória. O S8 (B2) tem Manuel Gonçalves Balão, em segundo matrimónio, e Ana Nabais, com avós paternos Manuel Gonçalves Balão e Maria João e maternos Francisco Lourenço e Maria Nabais."
       ],
-      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o dia parece «vinte e cinco», mas a palavra está emendada e há umas letras na entrelinha («10 x 12»?); não se confirma."
     },
     {
       "id": "S8-C1-m0040-e-01",
@@ -8894,6 +8936,428 @@
       "metodo": "Leitura visual integral do livro, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 324, pendentes 81."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0004",
+        "m0005",
+        "m0009",
+        "m0010",
+        "m0012",
+        "m0014",
+        "m0023",
+        "m0025",
+        "m0029",
+        "m0031",
+        "m0032",
+        "m0033",
+        "m0034",
+        "m0036",
+        "m0037",
+        "m0038",
+        "m0039"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): página inteira com régua e recortes ampliados, com contraste, sem OCR; cada palavra duvidosa comparada com a mesma palavra noutros termos da mesma mão e, nos pais, com os batismos do S8 dos filhos do casal (avós) e com os outros casamentos da família. Promovidos quando os noivos e a data se leem no corpo e os pais duvidosos têm apoio no S8; quando o corpo e o S8 divergem, vale o corpo. As datas que não se leem, os duplicados, os termos da família Furriel e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C1-m0004-d-01",
+        "S8-C1-m0005-e-01",
+        "S8-C1-m0005-e-02",
+        "S8-C1-m0009-e-01",
+        "S8-C1-m0010-d-01",
+        "S8-C1-m0012-d-01",
+        "S8-C1-m0014-e-01",
+        "S8-C1-m0023-e-01",
+        "S8-C1-m0025-e-01",
+        "S8-C1-m0029-d-01",
+        "S8-C1-m0029-d-02",
+        "S8-C1-m0031-d-01",
+        "S8-C1-m0032-e-02",
+        "S8-C1-m0033-e-01",
+        "S8-C1-m0033-d-02",
+        "S8-C1-m0034-e-01",
+        "S8-C1-m0034-d-02",
+        "S8-C1-m0036-e-02",
+        "S8-C1-m0036-e-03",
+        "S8-C1-m0036-d-01",
+        "S8-C1-m0036-d-02",
+        "S8-C1-m0037-e-01",
+        "S8-C1-m0037-e-02",
+        "S8-C1-m0038-e-02",
+        "S8-C1-m0039-d-01"
+      ],
+      "assentos_alterados": [
+        "S8-C1-m0004-d-01",
+        "S8-C1-m0005-e-01",
+        "S8-C1-m0005-e-02",
+        "S8-C1-m0009-e-01",
+        "S8-C1-m0010-d-01",
+        "S8-C1-m0012-d-01",
+        "S8-C1-m0014-e-01",
+        "S8-C1-m0023-e-01",
+        "S8-C1-m0025-e-01",
+        "S8-C1-m0029-d-01",
+        "S8-C1-m0029-d-02",
+        "S8-C1-m0031-d-01",
+        "S8-C1-m0032-e-02",
+        "S8-C1-m0033-e-01",
+        "S8-C1-m0033-d-02",
+        "S8-C1-m0034-e-01",
+        "S8-C1-m0034-d-02",
+        "S8-C1-m0036-e-02",
+        "S8-C1-m0036-e-03",
+        "S8-C1-m0036-d-01",
+        "S8-C1-m0036-d-02",
+        "S8-C1-m0037-e-01",
+        "S8-C1-m0037-e-02",
+        "S8-C1-m0038-e-02",
+        "S8-C1-m0039-d-01"
+      ],
+      "novos_confirmados": [
+        "S8-C1-m0004-d-01",
+        "S8-C1-m0005-e-02",
+        "S8-C1-m0034-e-01",
+        "S8-C1-m0036-e-03",
+        "S8-C1-m0036-d-01",
+        "S8-C1-m0038-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C1-m0004-d-01",
+          "imagem": "m0004",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "03/09/1729: Manuel Lourenço, filho de Bernardo Lourenço e de Domingas Segura, com Maria Antunes, filha de «…stião Luís»? e de «Sillena»? Antunes. Letra e assinatura do cura Francisco Nabais. ",
+          "duvidas": [
+            "Os nomes dos pais da noiva não se leem com segurança, mesmo ampliados (pai «…stião Luís»?, talvez Sebastião Luís; mãe «Sillena»? Antunes)."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0005-e-01",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "22/01/1730: Diogo Nunes, filho de pais incógnitos, com Catarina Pires, filha de António «Portiz»? e de Maria Pires, naturais do lugar de Quadrazais («Cadrazais»), deste bispado. Testemunhas Domingos Gonçalves «alferes» e Catarina Alves, Gaspar Henriques e Isabel «alfaiata»?, mulher de João «Pais»?. Letra e assinatura do cura Francisco Nabais. ",
+          "duvidas": [
+            "O apelido do pai da noiva («portiz»/«pestiz»?) não se lê com segurança."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0005-e-02",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "06/02/1730: Manuel Gonçalves «Balam», filho de «…» e de Maria «Seram»?, com Maria Pires, filha de António Martins e de Catarina Pires, deste lugar do Souto, bispado de Lamego. Testemunhas Marcos Fernandes e sua mulher, e Manuel «Luís»? e sua mulher. Assinam «Manuel Gonçalves» e Francisco + Luís. Letra e assinatura do cura Francisco Nabais. ",
+          "duvidas": [
+            "O nome do pai do noivo («desouto»?) e o apelido da mãe («Seram»?) não se leem com segurança."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos trinta e hum dias do mes de Novembro» de 1731: António Gracia, filho de Francisco Gracia e de Catarina Fernandes, naturais do Souto, com Maria Gonçalves, filha de Domingos Gonçalves Loureiro («Louleiro»), natural de Malhada Sorda, e de Maria «Joas»?, natural do Souto; primeiro matrimónio de ambos. O noivo assistiu no lugar de «Robreda», reino de Castela, e apresentou certidão ao provisor. Testemunhas João Gracia e João Esteves. Recebeu-os o padre Francisco Nabais com licença do cura Francisco Fernandes, que escreve e assina. ",
+          "duvidas": [
+            "A data escrita (31 de novembro de 1731) não existe e o termo não dá outra; não se fixa a data.",
+            "O apelido da mãe da noiva («Joas», talvez Joanes) não é seguro."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0010-d-01",
+          "imagem": "m0010",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "26/06/1732: Manuel Lopes de Amaral, filho de Manuel Lopes de Amaral e de Ana «Coderola»?, naturais e moradores na vila de Manteigas, bispado da Guarda, com Isabel Marques, filha de João Marques e de Catarina Martins, naturais e moradores no Souto. Denunciados no Souto, em Manteigas e em Gouveia, bispado de Coimbra, onde o noivo assistia; certidões ao provisor. Testemunhas Domingos Gonçalves Alferes e Bartolomeu Fernandes. Letra e assinatura do cura Francisco Fernandes. ",
+          "duvidas": [
+            "O apelido da mãe do noivo («Coderola»?) não se lê com segurança."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0012-d-01",
+          "imagem": "m0012",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "06/08/1733: Domingos Jorge, filho de Domingos Jorge e de Catarina Martins, com Guiomar Lopes, filha de Manuel Nunes Furriel («Furriel») e de Maria Martins, todos naturais e moradores no Souto; primeiro matrimónio de ambos. Acaba no alto de m0013 (esquerda). Testemunhas João Lopes «do Bolho»? e sua filha Maria, solteira, e Domingos Nunes e sua mulher Maria Martins. Letra e assinatura do cura Manuel Pereira de Almeida. ",
+          "duvidas": [
+            "O pai da noiva é «Manoel Nunes Furriel»: Furriel num pai deixa o termo pendente, pela regra dos apelidos Furriel/Forriel."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0014-e-01",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "04/02/1734: Manuel Nunes, filho de Manuel Nunes Furriel («Furriel») e de Maria Martins, com Maria Martins de Amaral, filha de João Martins Gaião («ga/Eam») e de Ana Gonçalves, todos naturais e moradores no Souto; primeiro matrimónio de ambos; dispensados do quarto grau de consanguinidade. Testemunhas Domingos «de Lorena»? e sua mulher Ana Nunes, e Francisco Luís e sua mulher Maria Nabais. A noiva Guiomar Lopes do termo pendente de 06/08/1733 (m0012, direita) tem os mesmos pais nomeados que este noivo, e o noivo João Martins de Amaral Gaião do termo de 14/02/1733 (m0012, esquerda) os mesmos pais que esta noiva. Letra e assinatura do cura Manuel Pereira de Almeida. ",
+          "duvidas": [
+            "O pai do noivo é «Manoel Nunes Furriel»: Furriel num pai deixa o termo pendente, pela regra dos apelidos Furriel/Forriel."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0023-e-01",
+          "imagem": "m0023",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos Treb» dias de abril de 1736: Lourenço Nabais (margem «Lourenço Nabais e M.ª Nabais»), filho de Francisco Nabais e de Maria Afonso, com Maria Nabais, filha de Manuel Fernandes e de Maria Nabais, todos do Souto; primeiro matrimónio de ambos; dispensados de consanguinidade («em ter… e quarto grau»?). Testemunhas Domingos Afonso e sua mulher Isabel Rodrigues, e António Nabais e sua mulher Maria Nabais. Letra e assinatura do cura Manuel Pereira de Almeida. ",
+          "duvidas": [
+            "O dia está escrito «Treb»: pode ser «trez» (3) ou «treze» (13), mas não tem a forma do «trez» da fórmula «as trez admoestações» do mesmo termo; vem depois do termo de 07/04/1736 e antes do de 16/04/1736."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0025-e-01",
+          "imagem": "m0025",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "10/07/1736: António Luís (margem «Ant.º Luís e Domingas G.lz»), filho de Manuel Luís de «Mejrellas»? e de Maria de «Mejra»?, naturais e moradores na freguesia de «Sam …»?, termo da vila de Guimarães, arcebispado de Braga, com Domingas Gonçalves, filha de Domingos Gonçalves «Loucejro» (Louceiro, como no S8) e de «Maria ſoam» (Joanes), do Souto; primeiro matrimónio; testemunhas Manuel de Oliveira e sua mulher Ana Gonçalves. Letra e assinatura do cura Manuel Pereira de Almeida. Precedidas as três denunciações canónicas, conforme o Concílio Tridentino e a Constituição do bispado. ",
+          "duvidas": [
+            "Os apelidos dos pais do noivo não são seguros («Mejrellas»?, «Mejra»?).",
+            "Os batismos do B2 dos filhos do casal (1737–1750) dão-nos de outras formas: «Manuel Luís e Maria da Moreira, de Santorão», «Manuel Luís de Prielos e Maria de Moura», «… de Meireles e Maria de Meireles»."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0029-d-01",
+          "imagem": "m0029",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "14/09/1737: «se receberam» em presença do padre Manuel Pereira de Almeida, com licença do cura, «Baltezar Nunes», filho de Afonso Martins, já defunto, e de Ana Martins, já defunta, com Maria Nunes, filha de Domingos Nunes e de Maria Gonçalves, todos naturais e moradores no Souto; precedidas as admoestações na forma do Concílio Tridentino e da Constituição do bispado; primeiro matrimónio; testemunhas Manuel Gonçalves Balão («Ballam») e Josefa Pinheira, e mais gente do povo. Letra e assinatura do cura Francisco Barbosa. ",
+          "duvidas": [
+            "Duplica o termo de 17/09/1737 (m0030, esquerda), do mesmo cura, com os mesmos pais dos dois nubentes: ali o noivo é «Baltezar Martins» (como nos batismos do B2 dos filhos do casal, a partir de 1740) e a data, o verbo e as testemunhas são outros. Fica pendente para não duplicar o casamento."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0029-d-02",
+          "imagem": "m0029",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos quinze dias do mes de mil e setecentos e trinta e sete anos», sem o mês: Sebastião «?allos» (Galos? Palos?), filho legítimo de João «?allos» e de sua mulher Isabel Nunes, com Maria Jorge, filha de António Manso e de sua mulher Maria Jorge, todos do Souto; precedidas as três admoestações canónicas na forma da Constituição, sem impedimento; primeiro matrimónio; testemunhas Bartolomeu Fernandes e Francisco Luís, desta freguesia. Letra e assinatura do cura Francisco Barbosa. O mês falta no corpo, mas o cura acrescenta depois da assinatura (m0030, esquerda): «Declaro que foi aos quinze dias do mes de septembro».",
+          "duvidas": [
+            "A inicial do apelido do noivo e do pai («?allos») não é segura; o S8 (B2, 1750–1758) lê o mesmo casal Sebastião «Galos» ou «Palos» e Maria Jorge, filha de António Manso e Maria Jorge, com a mesma dúvida."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0031-d-01",
+          "imagem": "m0031",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos dezeouto de setembro de mil e sete centos e outo annos» (sem «trinta»): Francisco Martins (margem «Fran.co M.z / Com Anna L.ca»), viúvo de Maria Lopes, filho de Domingos Dias e de Catarina Martins, deste lugar, casou com Ana Lourença, viúva que foi de António Domingues, deste lugar, filha que foi de António Lourenço e de sua mulher Maria Mendes, deste lugar; precedidas as denunciações na forma do Concílio Tridentino e da Constituição do bispado; padrinhos Luís Carrilho, que assina de cruz, e Francisco Domingues, deste lugar. Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O ano está escrito «mil e sete centos e outo», sem «trinta». Pela posição (depois de 17/09/1737 e antes do termo de 07/11/1738, do mesmo cura, na mesma página) será 18/09/1738, mas a data escrita não o diz."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0032-e-02",
+          "imagem": "m0032",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos dela? de Jan.ro de mil e sete centos e trinta e noue annos»: Jorge Gonçalves (margem «Jorge G.lz / Com M.a Pires»), viúvo («casado que foi primeira vez») de Catarina Antunes, naturais e moradores no lugar da Aldeia da Ponte, freguesia de Santa Maria Madalena, casou com Maria Pires, filha de José Pires e de sua mulher Isabel Marques, já defuntos, naturais e moradores no Souto; precedidas as denunciações na forma do Concílio Tridentino e da Constituição do bispado; padrinhos o padre «B.to P.s Alvres Monteiro»? e «Fran.co Esteves …»?, que assinam. Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). A data no campo é provisória (só o mês e o ano são seguros).",
+          "duvidas": [
+            "O dia não tem leitura segura («dela»?; talvez «dez»).",
+            "Os pais do noivo não são nomeados."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0033-e-01",
+          "imagem": "m0033",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos [mancha] dias de Abril de mil e sete centos e trinta e nove annos»: Francisco Antunes (margem «Fran.co Antunes / Com Anna Afonso»), deste lugar, casou com Ana Afonso, viúva, em face da Igreja, precedidas as solenidades do Concílio Tridentino; padrinhos Domingos Jorge e Domingos Afonso, deste lugar; «dia, mes, era ut supra». Pais não nomeados. Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). A data no campo é provisória (só o mês e o ano são seguros).",
+          "duvidas": [
+            "O dia está coberto por uma mancha de tinta; vê-se só o fim «-is» («dois» ou «seis»)."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0033-d-02",
+          "imagem": "m0033",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos vinte e cinco dias de fevereiro da era de mil e sete centos e quarenta annos»: Manuel Jorge (margem «M.el Jorge / Com M.a R.iz»), filho legítimo de Manuel Jorge e de sua mulher Isabel Mansa, casou com Maria Rodrigues («Maria Ruiz»), viúva de Manuel Pires? («M.el Pirz»), filha de Maria «de Castro»? e de pai incógnito, todos deste lugar; precedidas as denunciações na forma do Concílio Tridentino e da Constituição do bispado, na igreja de Nossa Senhora da Conceição; padrinhos Pedro Martins («P.o M.iz», assina) e Francisco Luís (assina de sinal); «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O apelido da mãe da noiva («de Castro»?) não é seguro.",
+            "O S8 (B2, S8-B2-m0073-d-01, batismo de 20/12/1740 de Manuel, filho de Manuel Jorge e Maria Rodrigues) dá avós maternos Manuel Fernandes, natural de Fornos?, e Antónia Rodrigues, o que não concorda com «filha de Maria … e pai incógnito»."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0034-e-01",
+          "imagem": "m0034",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos quinze dias do mes de Septembro de mil e sete centos e quarenta annos», nesta igreja do Souto, freguesia de Nossa Senhora da Conceição, anexa da vila do Sabugal, com licença do provisor e vigário geral de Lamego: José de Paiva («Joseph de Paiva»; margem «Joseph de Paiva / Com Isabel Marques»), filho de Simão Esteves e de sua mulher Maria Dias, do lugar do Seixo, bispado da Guarda, casou com Isabel Marques, viúva de Manuel Luís, filha de «…» Marques e de sua mulher Maria Martins, todos deste lugar do Souto; padrinhos Gabriel Alves e Francisco Luís Velho, deste lugar, que assinam (o segundo com cruz); «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O nome próprio do pai da noiva está coberto por uma mancha de tinta («de [mancha] Marques»)."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0034-d-02",
+          "imagem": "m0034",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos noue dias do mes de Janeiro de mil e sete centos e quarenta e hum annos», na igreja do Souto, precedidas todas as solenidades: Roque Candeiro (margem «Roque Candr.º / Com Rosa Antunes»), da vila de Alfaiates, filho natural de Roque Candeiro, sargento-mor da comarca de «Esgueira»?, natural da cidade de Lagos do Algarve, e de Antónia «… Jacenta»?, natural de Alfaiates, casou com Rosa Antunes, filha legítima de Francisco Fernandes e de sua mulher Ana Antunes, deste lugar do Souto; padrinhos José Nunes e Francisco Nunes «Coadro»?, deste lugar. Acaba em m0035 (esquerda) com «fiz este assento em o mesmo dia acima»; assinam Francisco Nunes e José N[unes]. Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O nome da mãe do noivo tem uma palavra por ler entre «Antonia» e «Jacenta», e «Jacinta» não é seguro.",
+            "O S8 (B2, 1751–1753) tem padrinhos «Roque Monteiro e sua mulher Rosa Antunes»; o apelido diverge do «Candeiro» que se lê aqui, na margem e no corpo."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0036-e-02",
+          "imagem": "m0036",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Em os vinte e dois de decembro de mil e sete centos e quarenta e hum», na igreja do Souto, precedidas as denunciações «in tribus diebus festivis»: Manuel Pereira Claro (margem «M.el P.ra Claro / Com Catrina / Mansa»; «Claro» na entrelinha), filho legítimo de João Pereira Claro e de sua mulher Apolónia Cerqueira, naturais de «…» freguesia de São Pedro do Souto?, arcebispado de Braga, casou com Catarina Mansa («Manſa»), filha legítima de André Manso? e de sua mulher Catarina Mansa, deste lugar do Souto, freguesia de Nossa Senhora da Conceição; primeiro matrimónio; padrinhos José Nunes, que assina, e Manuel Pires, ferrador, deste lugar; «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O mês lê-se «decembro» (o «d» igual ao de «de mil»), mas o termo está entre o de 21/10/1741 e o de 27/10/1741; a data no campo segue a leitura e não é segura.",
+            "O S8 (B2, 1744–1751) tem este casal (Manuel Pereira Claro e Catarina Mansa, o pai natural do Souto, termo dos Arcos, arcebispado de Braga) com avós maternos André Afonso e Catarina Mansa; o apelido do pai da noiva («Manso»?) não concorda."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0036-e-03",
+          "imagem": "m0036",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Em os vinte e sete de outubro de mil e sete centos e quarenta e hum annos», precedidas as denunciações «in tribus diebus festivis»: Sebastião Rodrigues (margem «Sebastiam / Rodrigues / Com Catrina …»), filho legítimo de António Rodrigues Lima («Rodrigues lima») e de sua mulher Páscoa Gonçalves («Pascoa»), naturais deste lugar, casou com Catarina Alves (antes de «Alves» uma palavra riscada), filha de Francisco Alves e «de sua mulher Fernandes», deste lugar; primeiro matrimónio; padrinhos Manuel Gonçalves Quinteiro e João Fernandes, ferreiro, naturais deste lugar, que assinam (m0036, direita). Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O nome próprio da mãe da noiva falta no termo («e de sua mulher Fernandes»). Os batismos do S8 (B2, 1745–1750) dos filhos de «Fabião», «Baltasar» ou «Joaquim» Rodrigues e Catarina Alves dão avós paternos António Rodrigues, de Ponte de Lima, e Páscoa Gonçalves e maternos Francisco Alves e Ana Fernandes."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0036-d-01",
+          "imagem": "m0036",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos dezasete dias do mes de Novembro de mil e sete centos e quarenta e hum annos», na igreja do Souto, precedidas as denunciações: Manuel Pereira (margem «M.el P.ra Com / Elena F.z»), filho legítimo de Gregório de Carvalho e de sua mulher Ana Pereira, já defuntos, casou com Helena Fernandes, filha de Francisco Fernandes e de sua mulher «Tereza?» …, todos deste lugar; padrinhos João «Gracia», que assina, e José Lopes Rebelo («Joseph Lopes Rebalo»), deste lugar; «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O nome da mãe da noiva está quase apagado («Tereza»?, talvez seguido de «Fer-/nandes»). Os batismos do S8 (B2) dos filhos deste casal dão avós maternos Francisco Fernandes e Teresa João."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0036-d-02",
+          "imagem": "m0036",
+          "lado": "direita",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos vinte e oito dias do mes de Novembro da era de mil e sete centos e quarenta annos», na igreja do Souto, precedidas as solenidades: Domingos Martins Manso (margem «Dom.os M.z Manso / Com Anna / Afonso»), filho legítimo de Manuel Martins Manso e de sua mulher Felipa Antunes, moradores neste lugar, casou com Ana Afonso, filha de Pedro Afonso e de sua mulher «… Esteves», moradores neste lugar do Souto; padrinhos João Nunes, alferes, e António Lopes Caminho, naturais deste lugar; assinam João Nunes e António Lopes, de cruz; «dia, mes, era ut supra». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O ano está escrito «quarenta», sem «e hum», mas o termo vem depois dos de outubro e novembro de 1741; a data no campo segue a posição e não a escrita.",
+            "O nome próprio da mãe da noiva não é seguro (talvez a abreviatura «Iz.ª»); os batismos do S8 (B2, 1751–1756) dão avós maternos Pedro Afonso e Isabel Esteves."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0037-e-01",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos vrinta [trinta] dias do mes de novembro de mil e sette centos e quarenta e hum» (nesta mão o «tr» tem forma de «v»): Manuel Martins (margem «M.el M.z / Com …arela Fr.z»), filho de Francisco Martins e de Maria Gonçalves, deste lugar, casou com «Barela»? Fernandes, filha de João Pais («Joam pales») e de Isabel Fernandes; padrinhos José Nunes e Manuel Martins Bexiga, que assinam «Joseph Nunes» e «M.el M.z + bexiga». Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O nome próprio da noiva («Barela»?, talvez Bárbara) não se lê com segurança no corpo nem na margem. O S8 (B2, 1743) tem um batismo de filho de Manuel Martins e «Bar-/bera»? Fernandes com avós paternos Francisco Martins e Maria Gonçalves e maternos João Pais e Isabel Fernandes; outro batismo do B2 lê «Be-/vera»?."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0037-e-02",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Em o mesmo dia acima» (30/11/1741): Batista de «Souta»? (margem «Batista de Souta com M.a Gonçalves»), filho de Manuel «P…erita»? e de Maria «Quitéria»?, o pai natural de «… dos Palácios», bispado de Viseu, e a mãe de «…», bispado da Guarda, casou com Maria Gonçalves, filha de Manuel Gonçalves e de Maria Gonçalves, deste lugar; padrinhos Gabriel Alves, deste lugar, que assina, e António Fernandes, do lugar da Nave. Letra e assinatura do cura Manuel da Fonseca Escobar («P.e Cura M.el da Fon.ca EsCobar»). ",
+          "duvidas": [
+            "O apelido do noivo («Souta»?, talvez Sousa) e os nomes dos pais dele não se leem com segurança; o S8 não tem este casal."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0038-e-02",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos vinte dias do Mes de De-/zembro de Mil Septe Centos e Quarenta e dois», continua em m0038 direita: Manuel Lopes, filho de «Joam»? Lopes [palavra riscada] e de sua mulher Maria Lourença, casou com Maria Martins, filha de Domingos Martins «de Barbara» e de Isabel Gonçalves, deste lugar, dispensados em quarto grau de consanguinidade; testemunhas Francisco Lopes «de Clara»? e Francisco Martins, sinais «De Fran.co + Lopes da Clara» e «Fran.co M.iz». Letra e assinatura do cura Paulo Antunes Monteiro («Cura Paulo Ant.s Mont.ro»). ",
+          "duvidas": [
+            "O nome próprio do pai do noivo lê-se «Joam»? e não é seguro; o S8 (B2) dá avós paternos José Lopes e Maria Lourença e maternos Domingos Martins «de Barbara» e Isabel Gonçalves."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C1-m0039-d-01",
+          "imagem": "m0039",
+          "lado": "direita",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "leitura_parcial": "«Aos vinte e c…[inco?] dias do mes de Fevereiro de mil septe centos e coarenta e tres annos», com uma entrelinha «10 x 12»?: Manuel Gonçalves (margem «Man.el Glz e Anna Nabais»), filho de Manuel Gonçalves «Balam» e de Maria João, casou com Ana Nabais, filha de Francisco Lourenço e de Maria Nabais, deste lugar; «e o contraente foi casado premei-/ramente com Maria Lourença» (entre as duas metades da palavra, uma linha riscada «Contraentes Manoel Gomes», copiada por engano); testemunhas Manuel Fernandes e Pedro Martins; o termo acaba em m0040 esquerda. Letra e assinatura do cura Paulo Antunes Monteiro («Cura Paulo Ant.s Mont.ro»). ",
+          "duvidas": [
+            "O dia não é seguro («vinte e c…», talvez 25); a data no campo é provisória. O S8 (B2) tem Manuel Gonçalves Balão, em segundo matrimónio, e Ana Nabais, com avós paternos Manuel Gonçalves Balão e Maria João e maternos Francisco Lourenço e Maria Nabais."
+          ],
+          "nota_revisao": "11/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes do C1 de 1729–1742 (m0004–m0039). Promovidos 6, corrigidos 0, mantidos 19. Confirmados 330, pendentes 75."
     }
   ]
 }
