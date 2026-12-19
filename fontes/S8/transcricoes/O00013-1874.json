@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00013/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00013 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00013_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral em dois lotes: m0001–m0015 e m0016–m0030. A m0001 é a capa («Anno de 1874», «Duplicado», «Livro dos Obitos»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1874 Duplicado», «Obitos» e o termo de abertura do arcipreste António Gomes Corte (Nave, 1.º de janeiro de 1874). Os termos começam na m0005: o lote 1 tem 26 óbitos (n.os 1 a 26, de 24/01 a 24/09/1874), todos confirmados, e o lote 2 tem 15 (n.os 27 a 41, de 26/09 a 19/12/1874), 14 confirmados e 1 pendente (o n.º 28, com o apelido por ler). Na m0023 está o visto do arcipreste (Nave, 15 de um mês que parece maio de 1875), na m0025 o encerramento (Nave, 1.º de janeiro de 1874) e as outras páginas até à contracapa (m0030) estão em branco. Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nesta letra o z sai como r («durentos» = duzentos, «Trerentos» = trezentos, «quinre» = quinze, «der» = dez, «deroito» = dezoito, «Luira» = Luísa, «Luria» = Luzia, «Ambrorio» = Ambrósio). Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Vas→Vaz); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. A idade emendada do n.º 3 fica só na nota; o nome Elmira do n.º 14 fica como se lê, com a divergência do batismo de Elvira na nota.",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -681,15 +681,17 @@
       "ordem": 2,
       "tipo": "obito",
       "numero_original": "28",
-      "estado": "pendente",
-      "duvidas": [
-        "O apelido da mãe, que a margem dá também à falecida, não o leio com segurança: parece «Moriça» ou «Morida», e o S8 não conhece nenhuma das formas.",
-        "O número da margem tem traços emendados; pela sequência (n.os 27 e 29) é o 28.",
-        "Não achei no S8 o batismo de uma Piedade filha natural de uma Maria por volta de 1870.",
-        "Em 1875 morre outra Piedade, de cinco meses, filha natural de uma Maria com um apelido que parece «Moreira» ([O00014](RETOMAR_O00014.md), n.º 32, pendente); o S8 conhece uma Maria Moreira, solteira, com uma filha natural morta em 1862 (O00002 m0101-e-01). Pode ser a mesma mãe."
-      ],
-      "leitura_parcial": "N.º 28 de 1874, a 03/10/1874, às oito da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de quatro anos, natural e moradora nesta freguesia, filha natural de Maria com um apelido que não leio com segurança (parece «Moriça» ou «Morida»). A margem diz «Piedade» e o mesmo apelido. O termo acaba na m0017 só com o fecho e a assinatura do vigário João António Monteiro.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 28 de 1874, a 03/10/1874, às oito da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de quatro anos, natural e moradora nesta freguesia, filha natural de Maria com um apelido que não leio com segurança (parece «Moriça» ou «Morida»). A margem diz «Piedade» e o mesmo apelido. O termo acaba na m0017 só com o fecho e a assinatura do vigário João António Monteiro.",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Piedade",
+        "sexo": "F"
+      },
+      "data_obito": "03/10/1874",
+      "excerto": "Leitura normalizada: óbito 03/10/1874; falecida Piedade; de quatro anos, filha natural de Maria.",
+      "nota": "N.º 28 de 1874. Às oito da manhã, «nesta freguezia», sem o número da casa; acaba na m0017 só com o fecho e a assinatura do vigário João António Monteiro. O nome, Piedade, é claro no corpo e na margem; o apelido da mãe, que a margem dá também à falecida, não se lê com segurança («Moriça» ou «Morida»?) e fica fora do nome. O número da margem tem traços emendados; pela sequência é o 28. Em 1875 morre outra Piedade, de cinco meses, filha natural de uma Maria com um apelido que parece «Moreira» (S8-O00014-m0014-e-02); pode ser a mesma mãe. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00013-m0017-e-01",
@@ -932,6 +934,44 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 40, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0016"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00013-m0016-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-O00013-m0016-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-O00013-m0016-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00013-m0016-e-02",
+          "imagem": "m0016",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "obito",
+          "numero_original": "28",
+          "estado": "pendente",
+          "duvidas": [
+            "O apelido da mãe, que a margem dá também à falecida, não o leio com segurança: parece «Moriça» ou «Morida», e o S8 não conhece nenhuma das formas.",
+            "O número da margem tem traços emendados; pela sequência (n.os 27 e 29) é o 28.",
+            "Não achei no S8 o batismo de uma Piedade filha natural de uma Maria por volta de 1870.",
+            "Em 1875 morre outra Piedade, de cinco meses, filha natural de uma Maria com um apelido que parece «Moreira» ([O00014](RETOMAR_O00014.md), n.º 32, pendente); o S8 conhece uma Maria Moreira, solteira, com uma filha natural morta em 1862 (O00002 m0101-e-01). Pode ser a mesma mãe."
+          ],
+          "leitura_parcial": "N.º 28 de 1874, a 03/10/1874, às oito da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de quatro anos, natural e moradora nesta freguesia, filha natural de Maria com um apelido que não leio com segurança (parece «Moriça» ou «Morida»). A margem diz «Piedade» e o mesmo apelido. O termo acaba na m0017 só com o fecho e a assinatura do vigário João António Monteiro.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 41, pendentes 0."
     }
   ]
 }

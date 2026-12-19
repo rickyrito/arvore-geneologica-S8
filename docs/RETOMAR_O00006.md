@@ -69,3 +69,11 @@ A mão é a do vigário Monteiro, como no [O00005](RETOMAR_O00005.md):
 - as outras pessoas não mudam.
 
 Entraram 38 pessoas novas, todas do O00006, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_opq_dec.py`.
+
+Promovido o n.º 17: José Rodrigues, almocreve, a 26/05/1867; o dia emendado por cima lê-se «vinte e seis» e cabe na ordem do livro. O n.º 29 fica pendente como provável duplicado do n.º 28.
+
+Estado depois da revisão: **39 confirmadas e 1 pendentes**.

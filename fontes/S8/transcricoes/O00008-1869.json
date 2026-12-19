@@ -7,7 +7,7 @@
     "motivo": "O catálogo dá 28/01/1869 como data inicial, mas o n.º 1 do livro (m0005) é de 05/01/1869 («Aos cinco dias do mes de Janeiro»)."
   },
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00008 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00008_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral, em três lotes. A m0001 é a capa («Duplicado / Soito / Obitos / Anno de 1869»), a m0002 e a m0004 estão em branco e a m0003 (folha 1) traz «Soito / 1869 / Obitos» e o termo de abertura do arcipreste Galliano (Villa Bôa, 1.º de janeiro de 1869). Os termos vão da m0005 à m0084: o lote 1 (m0001 a m0044) tem os n.os 1 a 51 (05/01 a 15/08/1869), o lote 2 (m0045 a m0064) os n.os 52 a 77 (15/08 a 02/09/1869) e o lote 3 (m0065 a m0096) os n.os 78 a 101 (06/09 a 18/12/1869). A m0085 (folha 42) tem o visto do arcipreste (Villa Bôa, 22 de maio de 1870), a m0087 (folha 43) o termo de encerramento; a m0086 e a m0088 a m0095 estão em branco e a m0096 é a contracapa. Os termos são do vigário João António Monteiro, que assina «O Vigario João Antonio Monteiro», na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l, o z como r («dore» = doze, «trere» = treze, «Luira» = Luísa) e o F como T («Toigiro» = Foigeiro) e o R como «Rh» («Rhobalo» = Robalo). Nomes normalizados como no S8 (Luiza→Luísa, Manoel→Manuel, Izabel→Isabel); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas (n.os 26, 27 e 93, com o dia emendado).",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1046,14 +1046,17 @@
       "ordem": 1,
       "tipo": "obito",
       "numero_original": "26",
-      "estado": "pendente",
-      "duvidas": [
-        "O dia está emendado: lê-se «vinte e oito» com o «oito» a tinta escura por cima de outra palavra, que não se lê.",
-        "Os termos vizinhos são de 27/07 (n.º 25) e de 29/07 (n.º 28), o que não decide o dia.",
-        "A mãe chama-se no termo Maria das Neves e no batismo Maria Lourença."
-      ],
-      "leitura_parcial": "N.º 26 de 1869, julho de 1869, às onze horas do dia, na casa 154: José Vaz (margem «José Vas»), de sete anos, filho legítimo de Bernardo Vaz, jornaleiro, e de Maria das Neves, fiadeira. Acaba na m0026. O José de Bernardo Vaz e de Maria Lourença do N00002 (m0168-e-02) nasceu a 06/07/1862; o C00001 (m0118-e-02, 13/08/1853) casa Bernardo Vaz com Maria Lourença do Logrado. A irmã Rita morre na mesma casa (N.º 46).",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 26 de 1869, julho de 1869, às onze horas do dia, na casa 154: José Vaz (margem «José Vas»), de sete anos, filho legítimo de Bernardo Vaz, jornaleiro, e de Maria das Neves, fiadeira. Acaba na m0026. O José de Bernardo Vaz e de Maria Lourença do N00002 (m0168-e-02) nasceu a 06/07/1862; o C00001 (m0118-e-02, 13/08/1853) casa Bernardo Vaz com Maria Lourença do Logrado. A irmã Rita morre na mesma casa (N.º 46).",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José Vaz",
+        "sexo": "M"
+      },
+      "data_obito": "28/07/1869",
+      "excerto": "Leitura normalizada: óbito 28/07/1869; falecido José Vaz; de sete anos, filho legítimo de Bernardo Vaz, jornaleiro, e de Maria das Neves, fiadeira.",
+      "nota": "N.º 26 de 1869. Na casa 154, às onze horas do dia; acaba na m0026. Margem «José Vas». O dia lê-se «vinte e oito», com o «oito» a tinta escura por cima de outra palavra; fica a emenda, que cabe na ordem do livro (n.º 25 de 27/07 e n.º 28 de 29/07). O José de Bernardo Vaz e de Maria Lourença do N00002 (m0168-e-02), nascido a 06/07/1862, teria sete anos; a mãe tem aqui outro nome (Maria das Neves), e fica a do termo. A irmã Rita morre na mesma casa (n.º 46). A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00008-m0026-e-01",
@@ -1062,13 +1065,17 @@
       "ordem": 1,
       "tipo": "obito",
       "numero_original": "27",
-      "estado": "pendente",
-      "duvidas": [
-        "O dia está emendado: lê-se «vinte e oito» com o «oito» a tinta escura por cima de outra palavra, que não se lê.",
-        "Os termos vizinhos são de 27/07 (n.º 25) e de 29/07 (n.º 28), o que não decide o dia."
-      ],
-      "leitura_parcial": "N.º 27 de 1869, julho de 1869, às seis da tarde, na casa 222: José (margem «José Robalo»), de quatro anos, filho legítimo de José Robalo, jornaleiro, e de Isabel Martinho, fiadeira. Acaba na m0027. O José de José Robalo e de Isabel do Martinho do N00002 (m0388-e-01) nasceu a 28/03/1866 e teria três anos e quatro meses.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 27 de 1869, julho de 1869, às seis da tarde, na casa 222: José (margem «José Robalo»), de quatro anos, filho legítimo de José Robalo, jornaleiro, e de Isabel Martinho, fiadeira. Acaba na m0027. O José de José Robalo e de Isabel do Martinho do N00002 (m0388-e-01) nasceu a 28/03/1866 e teria três anos e quatro meses.",
+      "duvidas": [],
+      "falecido": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "data_obito": "28/07/1869",
+      "excerto": "Leitura normalizada: óbito 28/07/1869; falecido José; de quatro anos, filho legítimo de José Robalo, jornaleiro, e de Isabel Martinho, fiadeira.",
+      "nota": "N.º 27 de 1869. Na casa 222, às seis da tarde; acaba na m0027. Margem «José Robalo». O dia lê-se «vinte e oito», com o «oito» a tinta escura por cima de outra palavra, como no n.º 26; fica a emenda, que cabe na ordem do livro. O José de José Robalo e de Isabel do Martinho do N00002 (m0388-e-01), nascido a 28/03/1866, teria três anos e quatro meses. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00008-m0027-e-01",
@@ -2247,13 +2254,17 @@
       "ordem": 1,
       "tipo": "obito",
       "numero_original": "93",
-      "estado": "pendente",
-      "duvidas": [
-        "O dia está emendado: lê-se «oito», a tinta escura e com um borrão, por cima de outra palavra que não se lê.",
-        "Os termos vizinhos são de 29/10 (n.º 92) e de 18/11 (n.º 94), o que não decide o dia."
-      ],
-      "leitura_parcial": "N.º 93 de 1869, novembro de 1869, às duas da tarde, na casa 248: Sebastião de Oliveira, lavrador, de 83 anos, viúvo de Joaquina Gonçalves, pais ignorados, com os sacramentos; não fez testamento e deixou filhos. A margem dá o mesmo nome. Acaba na m0077. Filhos de Sebastião de Oliveira e de Joaquina Gonçalves casam no C00001 (m0095-e-02, Emília, 1848) e no C00007 (m0005-e-01, Manuel, 1865).",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 93 de 1869, novembro de 1869, às duas da tarde, na casa 248: Sebastião de Oliveira, lavrador, de 83 anos, viúvo de Joaquina Gonçalves, pais ignorados, com os sacramentos; não fez testamento e deixou filhos. A margem dá o mesmo nome. Acaba na m0077. Filhos de Sebastião de Oliveira e de Joaquina Gonçalves casam no C00001 (m0095-e-02, Emília, 1848) e no C00007 (m0005-e-01, Manuel, 1865).",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Sebastião de Oliveira",
+        "sexo": "M"
+      },
+      "data_obito": "08/11/1869",
+      "excerto": "Leitura normalizada: óbito 08/11/1869; falecido Sebastião de Oliveira; lavrador, de 83 anos, viúvo de Joaquina Gonçalves, de pais ignorados.",
+      "nota": "N.º 93 de 1869. Na casa 248, às duas da tarde, com os sacramentos; não fez testamento e deixou filhos; acaba na m0077. A margem dá o mesmo nome. O dia lê-se «oito», a tinta escura e com um borrão, por cima de outra palavra; fica a emenda, que cabe na ordem do livro (n.º 92 de 29/10 e n.º 94 de 18/11). Filhos de Sebastião de Oliveira e de Joaquina Gonçalves casam no C00001 (m0095-e-02, Emília, 1848) e no C00007 (m0005-e-01, Manuel, 1865). A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00008-m0077-e-01",
@@ -2406,6 +2417,81 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 98, pendentes 3."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0025",
+        "m0026",
+        "m0076"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00008-m0025-e-01",
+        "S8-O00008-m0026-e-01",
+        "S8-O00008-m0076-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00008-m0025-e-01",
+        "S8-O00008-m0026-e-01",
+        "S8-O00008-m0076-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-O00008-m0025-e-01",
+        "S8-O00008-m0026-e-01",
+        "S8-O00008-m0076-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00008-m0025-e-01",
+          "imagem": "m0025",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "26",
+          "estado": "pendente",
+          "duvidas": [
+            "O dia está emendado: lê-se «vinte e oito» com o «oito» a tinta escura por cima de outra palavra, que não se lê.",
+            "Os termos vizinhos são de 27/07 (n.º 25) e de 29/07 (n.º 28), o que não decide o dia.",
+            "A mãe chama-se no termo Maria das Neves e no batismo Maria Lourença."
+          ],
+          "leitura_parcial": "N.º 26 de 1869, julho de 1869, às onze horas do dia, na casa 154: José Vaz (margem «José Vas»), de sete anos, filho legítimo de Bernardo Vaz, jornaleiro, e de Maria das Neves, fiadeira. Acaba na m0026. O José de Bernardo Vaz e de Maria Lourença do N00002 (m0168-e-02) nasceu a 06/07/1862; o C00001 (m0118-e-02, 13/08/1853) casa Bernardo Vaz com Maria Lourença do Logrado. A irmã Rita morre na mesma casa (N.º 46).",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00008-m0026-e-01",
+          "imagem": "m0026",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "27",
+          "estado": "pendente",
+          "duvidas": [
+            "O dia está emendado: lê-se «vinte e oito» com o «oito» a tinta escura por cima de outra palavra, que não se lê.",
+            "Os termos vizinhos são de 27/07 (n.º 25) e de 29/07 (n.º 28), o que não decide o dia."
+          ],
+          "leitura_parcial": "N.º 27 de 1869, julho de 1869, às seis da tarde, na casa 222: José (margem «José Robalo»), de quatro anos, filho legítimo de José Robalo, jornaleiro, e de Isabel Martinho, fiadeira. Acaba na m0027. O José de José Robalo e de Isabel do Martinho do N00002 (m0388-e-01) nasceu a 28/03/1866 e teria três anos e quatro meses.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00008-m0076-e-01",
+          "imagem": "m0076",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "93",
+          "estado": "pendente",
+          "duvidas": [
+            "O dia está emendado: lê-se «oito», a tinta escura e com um borrão, por cima de outra palavra que não se lê.",
+            "Os termos vizinhos são de 29/10 (n.º 92) e de 18/11 (n.º 94), o que não decide o dia."
+          ],
+          "leitura_parcial": "N.º 93 de 1869, novembro de 1869, às duas da tarde, na casa 248: Sebastião de Oliveira, lavrador, de 83 anos, viúvo de Joaquina Gonçalves, pais ignorados, com os sacramentos; não fez testamento e deixou filhos. A margem dá o mesmo nome. Acaba na m0077. Filhos de Sebastião de Oliveira e de Joaquina Gonçalves casam no C00001 (m0095-e-02, Emília, 1848) e no C00007 (m0005-e-01, Manuel, 1865).",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 3, corrigidos 0, mantidos 0. Confirmados 101, pendentes 0."
     }
   ]
 }

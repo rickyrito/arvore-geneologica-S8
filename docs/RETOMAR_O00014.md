@@ -118,3 +118,11 @@ Casos do lote 5:
 - as outras pessoas não mudam.
 
 Entraram 138 pessoas novas, todas do O00014, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_opq_dec.py`.
+
+Promovido o n.º 32 (15/09/1875): Piedade, de cinco meses, filha natural de uma Maria (apelido «Moreira»?, fora do nome). Ficam os dois prováveis duplicados de 30/09 (n.os 54 e 55), a menina Emília ou Amélia (n.º 130) e o termo «Sem efeito» (n.º 135).
+
+Estado depois da revisão: **139 confirmadas e 4 pendentes**.

@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00014/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00014 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00014_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral em cinco lotes, da m0001 à m0048. A m0001 é a capa («Anno de 1875», «Livro dos obitos»), a m0002 e a m0004 estão em branco e a m0003 traz «Obitos 1875», «Duplicado» e o termo de abertura do arcipreste António Gomes Corte (Nave, 1.º de janeiro de 1875), por comissão do vigário-geral da diocese de Pinhel. Os termos começam na m0005: o lote 1 tem 40 óbitos (n.os 1 a 40, de 17/01 a 19/09/1875), 39 confirmados e 1 pendente (n.º 32); o lote 2 tem 29 (n.os 41 a 69, de 19/09 a 04/10/1875), 27 confirmados e 2 pendentes (n.os 54 e 55); o lote 3 tem 28 (n.os 70 a 97, de 04/10 a 09/10/1875), todos confirmados; o lote 4 tem 28 (n.os 98 a 125, de 10/10 a 22/10/1875), todos confirmados; o lote 5 tem 18 (n.os 126 a 143, de 23/10 a 05/12/1875), 16 confirmados e 2 pendentes (n.os 130 e 135). Depois do n.º 143 vêm o visto (m0045–m0046) e o encerramento do arcipreste (m0047); a m0048 é a contracapa. Os termos são do coadjutor Joaquim Fernandes Monteiro, numa fórmula nova: na margem o número e o nome do falecido; no corpo o dia, a hora, a casa (só o número) da freguesia do Soito, concelho do Sabugal, diocese de Pinhel, o sexo do falecido, o nome, o ofício, a idade, a naturalidade, a filiação, o estado, os sacramentos, o testamento, os filhos e a sepultura no cemitério público, e o fecho «E para constar mandei lavrar em duplicado este assento que asigno. Era ut supra». Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Var→Vaz, Lianor→Leonor); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O n.º 10 tem a data escrita (13/07/1875), fora da ordem, e a nota di-lo. Os n.os 54 e 55 ficam pendentes: repetem o nome e os pais dos n.os 42 e 43, dez dias depois, com idades que não cabem no tempo. O n.º 130 fica pendente porque o corpo e a margem dão nomes diferentes (Emília e Amélia); o n.º 135 foi dado «Sem efeito» pelo coadjutor e parece o começo do n.º 138.",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -861,14 +861,17 @@
       "ordem": 2,
       "tipo": "obito",
       "numero_original": "32",
-      "estado": "pendente",
-      "duvidas": [
-        "O apelido da mãe, que a margem dá também à falecida, parece «Moreira», mas as letras do meio não são claras.",
-        "O S8 conhece uma Maria Moreira, solteira, mãe de uma filha natural que morreu em 1862 (O00002 m0101-e-01). Em 1874 morreu outra Piedade, de quatro anos, filha natural de uma Maria com um apelido parecido ([O00013](RETOMAR_O00013.md), n.º 28, pendente). Pode ser a mesma mãe, mas falta ler o apelido com segurança.",
-        "Não achei no S8 o batismo desta Piedade."
-      ],
-      "leitura_parcial": "N.º 32 de 1875, a 15/09/1875, às cinco da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de cinco meses, natural e moradora nesta freguesia, filha natural de Maria com um apelido que parece «Moreira». A margem diz «Piedade» e o mesmo apelido.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 32 de 1875, a 15/09/1875, às cinco da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de cinco meses, natural e moradora nesta freguesia, filha natural de Maria com um apelido que parece «Moreira». A margem diz «Piedade» e o mesmo apelido.",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Piedade",
+        "sexo": "F"
+      },
+      "data_obito": "15/09/1875",
+      "excerto": "Leitura normalizada: óbito 15/09/1875; falecida Piedade; de cinco meses, filha natural de Maria.",
+      "nota": "N.º 32 de 1875. Às cinco da manhã, «nesta freguezia», sem o número da casa. O nome, Piedade, é claro no corpo e na margem; o apelido da mãe, que a margem dá também à falecida, parece «Moreira», mas as letras do meio não são claras, e fica fora do nome. O S8 conhece uma Maria Moreira, solteira, mãe de uma filha natural que morreu em 1862 (O00002 m0101-e-01), e em 1874 morreu outra Piedade, de quatro anos, filha natural de uma Maria com um apelido parecido (S8-O00013-m0016-e-02). Não achei o batismo. Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00014-m0014-e-03",
@@ -1261,7 +1264,7 @@
         "O S8 não tem nenhum batismo destes pais entre 1873 e 1879 além da Maria de 07/12/1873 (N00003 m0260-e-01)."
       ],
       "leitura_parcial": "N.º 54 de 1875, a 30/09/1875, às cinco da manhã, nesta freguesia, sem o número da casa: faleceu Maria, de seis meses, natural e moradora nesta freguesia, filha legítima de Gregório Fernandes Ruço e de Isabel Nunes. A margem diz «Maria Fernandes Ruça».",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente como possível duplicado do n.º 42 (S8-O00014-m0017-e-02, Maria Fernandes Ruça, de quinze meses, dos mesmos pais, a 20/09/1875)."
     },
     {
       "id": "S8-O00014-m0020-e-04",
@@ -1277,7 +1280,7 @@
         "O S8 tem destes pais a Maria (1871), a Belisanda (1873) e a Isabel Maria (1874) (N00003 m0090-e-01, m0231-e-01 e m0303-e-02); nenhuma com esta idade."
       ],
       "leitura_parcial": "N.º 55 de 1875, a 30/09/1875, às sete da manhã, na casa 51: faleceu Isabel, de «deoito mezes» (oito ou dezoito meses), natural e moradora nesta freguesia, filha legítima de Manuel Antunes e de Maria Gonçalves. A margem diz «Izabel Antunez». O termo acaba na m0021.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente como possível duplicado do n.º 43 (S8-O00014-m0017-e-03, Isabel Maria Antunes, de um ano, dos mesmos pais, a 20/09/1875)."
     },
     {
       "id": "S8-O00014-m0021-e-01",
@@ -2624,7 +2627,7 @@
         "Não achei o batismo; o S8 só tem destes pais uma Maria do Rosário, de 1856 (N00001 m0016-e-03)."
       ],
       "leitura_parcial": "N.º 130 de 1875, a 25/10/1875, às três da tarde, na casa 272: faleceu uma menina de sete anos, natural e moradora nesta freguesia, filha legítima de José Nunes e de Isabel Mansa. O corpo dá o nome Emília; a margem diz Amélia Nunes.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente; o corpo dá Emília e a margem Amélia, e o S8 não tem o batismo que decida."
     },
     {
       "id": "S8-O00014-m0042-e-02",
@@ -2711,7 +2714,7 @@
         "A data, a hora e a fórmula são as do n.º 138 (Maria Rosa, 29/10/1875, às duas da manhã, com os sacramentos): deve ser o mesmo óbito, começado aqui e escrito depois por inteiro."
       ],
       "leitura_parcial": "N.º 135 de 1875, sem nome na margem. O termo começa a 29/10/1875, nesta freguesia, às duas da manhã: faleceu, com os sacramentos, uma pessoa do sexo feminino; pára antes do nome, e a seguir lê-se «Sem efeito».",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente; o termo foi dado «Sem efeito», sem o nome da falecida, e repete o começo do n.º 138 (Maria Rosa, 29/10/1875)."
     },
     {
       "id": "S8-O00014-m0043-e-04",
@@ -2864,6 +2867,115 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 138, pendentes 5."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0014",
+        "m0020",
+        "m0042",
+        "m0043"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00014-m0014-e-02",
+        "S8-O00014-m0020-e-03",
+        "S8-O00014-m0020-e-04",
+        "S8-O00014-m0042-e-01",
+        "S8-O00014-m0043-e-03"
+      ],
+      "assentos_alterados": [
+        "S8-O00014-m0014-e-02",
+        "S8-O00014-m0020-e-03",
+        "S8-O00014-m0020-e-04",
+        "S8-O00014-m0042-e-01",
+        "S8-O00014-m0043-e-03"
+      ],
+      "novos_confirmados": [
+        "S8-O00014-m0014-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00014-m0014-e-02",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "obito",
+          "numero_original": "32",
+          "estado": "pendente",
+          "duvidas": [
+            "O apelido da mãe, que a margem dá também à falecida, parece «Moreira», mas as letras do meio não são claras.",
+            "O S8 conhece uma Maria Moreira, solteira, mãe de uma filha natural que morreu em 1862 (O00002 m0101-e-01). Em 1874 morreu outra Piedade, de quatro anos, filha natural de uma Maria com um apelido parecido ([O00013](RETOMAR_O00013.md), n.º 28, pendente). Pode ser a mesma mãe, mas falta ler o apelido com segurança.",
+            "Não achei no S8 o batismo desta Piedade."
+          ],
+          "leitura_parcial": "N.º 32 de 1875, a 15/09/1875, às cinco da manhã, «nesta freguezia», sem o número da casa: faleceu Piedade, de cinco meses, natural e moradora nesta freguesia, filha natural de Maria com um apelido que parece «Moreira». A margem diz «Piedade» e o mesmo apelido.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00014-m0020-e-03",
+          "imagem": "m0020",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "obito",
+          "numero_original": "54",
+          "estado": "pendente",
+          "duvidas": [
+            "Dez dias antes morreu uma Maria dos mesmos pais, de quinze meses (n.º 42). Duas filhas destes pais com quinze e seis meses não cabem no tempo: pode ser o mesmo óbito escrito duas vezes, ou um engano no nome, na idade ou nos pais.",
+            "O S8 não tem nenhum batismo destes pais entre 1873 e 1879 além da Maria de 07/12/1873 (N00003 m0260-e-01)."
+          ],
+          "leitura_parcial": "N.º 54 de 1875, a 30/09/1875, às cinco da manhã, nesta freguesia, sem o número da casa: faleceu Maria, de seis meses, natural e moradora nesta freguesia, filha legítima de Gregório Fernandes Ruço e de Isabel Nunes. A margem diz «Maria Fernandes Ruça».",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00014-m0020-e-04",
+          "imagem": "m0020",
+          "lado": "esquerda",
+          "ordem": 4,
+          "tipo": "obito",
+          "numero_original": "55",
+          "estado": "pendente",
+          "duvidas": [
+            "Dez dias antes, na mesma casa 51, morreu a Isabel Maria, de um ano, dos mesmos pais (n.º 43). Duas filhas destes pais com um ano e com oito ou dezoito meses não cabem no tempo: pode ser o mesmo óbito escrito duas vezes, ou um engano no nome, na idade ou nos pais.",
+            "A idade lê-se «deoito mezes»: oito ou dezoito meses.",
+            "O S8 tem destes pais a Maria (1871), a Belisanda (1873) e a Isabel Maria (1874) (N00003 m0090-e-01, m0231-e-01 e m0303-e-02); nenhuma com esta idade."
+          ],
+          "leitura_parcial": "N.º 55 de 1875, a 30/09/1875, às sete da manhã, na casa 51: faleceu Isabel, de «deoito mezes» (oito ou dezoito meses), natural e moradora nesta freguesia, filha legítima de Manuel Antunes e de Maria Gonçalves. A margem diz «Izabel Antunez». O termo acaba na m0021.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00014-m0042-e-01",
+          "imagem": "m0042",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "130",
+          "estado": "pendente",
+          "duvidas": [
+            "O corpo e a margem não dão o mesmo nome: no corpo lê-se Emília (a segunda letra pode ser e), na margem Amélia, com A maiúsculo claro.",
+            "Não achei o batismo; o S8 só tem destes pais uma Maria do Rosário, de 1856 (N00001 m0016-e-03)."
+          ],
+          "leitura_parcial": "N.º 130 de 1875, a 25/10/1875, às três da tarde, na casa 272: faleceu uma menina de sete anos, natural e moradora nesta freguesia, filha legítima de José Nunes e de Isabel Mansa. O corpo dá o nome Emília; a margem diz Amélia Nunes.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00014-m0043-e-03",
+          "imagem": "m0043",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "obito",
+          "numero_original": "135",
+          "estado": "pendente",
+          "duvidas": [
+            "O próprio coadjutor deu o termo sem efeito, e o termo não tem o nome da falecida.",
+            "A data, a hora e a fórmula são as do n.º 138 (Maria Rosa, 29/10/1875, às duas da manhã, com os sacramentos): deve ser o mesmo óbito, começado aqui e escrito depois por inteiro."
+          ],
+          "leitura_parcial": "N.º 135 de 1875, sem nome na margem. O termo começa a 29/10/1875, nesta freguesia, às duas da manhã: faleceu, com os sacramentos, uma pessoa do sexo feminino; pára antes do nome, e a seguir lê-se «Sem efeito».",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 4. Confirmados 139, pendentes 4."
     }
   ]
 }

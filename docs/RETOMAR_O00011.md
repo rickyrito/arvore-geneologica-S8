@@ -67,3 +67,11 @@ A mão é a do vigário Monteiro, como no [O00010](RETOMAR_O00010.md):
 - as outras pessoas não mudam.
 
 Entraram 18 pessoas novas, todas do O00011, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_opq_dec.py`.
+
+Nenhum promovido: no n.º 1 o mês retocado lê-se fevereiro, mas 25/02/1872 fica fora da ordem do livro (os n.os 2 e 3 são de 7 e 18 de fevereiro); a data não se corrige pela ordem e a dúvida vai para o Carlos.
+
+Estado depois da revisão: **18 confirmadas e 1 pendentes**.

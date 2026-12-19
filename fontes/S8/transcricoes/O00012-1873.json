@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00012/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00012 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00012_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral em três lotes: m0001–m0014, m0015–m0026 e m0027–m0038. A m0001 é a capa («Livro dos obitos / da freguezia do Soito / Anno de 1873»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1873», «Obitos» e o termo de abertura do arcipreste António Gomes (Nave, janeiro de 1873). Os termos começam na m0005: o lote 1 tem 25 óbitos (n.os 1 a 25, de 21/01 a 18/07/1873), o lote 2 tem 33 (n.os 26 a 58, de 21/07 a 17/09/1873; o n.º 58 acaba na m0027) e o lote 3 tem 21 (n.os 59 a 79, de 17/09 a 23/12/1873). Na m0034, abaixo do n.º 79, está o visto do arcipreste (Nave, 1874); a m0035 é a folha 16, em branco, a m0036 tem o encerramento do arcipreste António Gomes e a m0037 e a m0038 estão em branco. Do n.º 59 em diante o algarismo das unidades do número da margem foi retocado a tinta escura; nos n.os 63 e 64 não se lê com segurança e fica a sequência. Ficam pendentes o n.º 8 (dia escrito por cima), o n.º 27 (o corpo diz José e a margem Augusto) e o n.º 48 (segundo nome emendado). Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo; o n.º 43 não traz a idade no corpo e a margem declara-a. Nesta letra o z (e às vezes o s) sai como r («Trerentos» = trezentos, «durentos» = duzentos, «trere» = treze, «Rorária» = Rosária, «Beliranda» = Belisanda, «Luira» = Luísa). Nomes normalizados como no S8 (Manoel→Manuel, Izabel→Isabel, Ignes→Inês, Vas→Vaz); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. Os nomes e apelidos de pais que não leio com segurança ficam fora do resumo e vão para a nota (n.os 14, 21, 24, 35, 58, 73 e 77).",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -376,7 +376,7 @@
         "O corpo dá «Manoel Lourenço» e a margem «Manoel Logrado»: o nome a usar fica por decidir com o dia."
       ],
       "leitura_parcial": "N.º 8 de 1873, «Aos [dia escrito por cima, a tinta escura] dias do mes de Abril», às onze da manhã, na casa 280 («durentos e oitenta»): Manuel (corpo «Manoel Lourenço», margem «Manoel Logrado»), de um mês, natural e morador no Soito, filho legítimo de Lourenço Logrado e de Leonor Soares (o nome da mãe, «Lia-» no fim da linha, acaba a tinta mais escura no princípio da seguinte); acaba na m0008. O N00003 (m0229-e-01) tem um Manuel destes pais, nascido a 20/03/1873, a quem se puseram os santos óleos a 24/03/1873: um mês bate com abril. Os pais casam no C00005 (m0021-e-02, 31/10/1863). A irmã Isabel é o n.º 24.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente; o dia de abril, escrito por cima a tinta escura, continua sem se ler (fica entre 1 e 14 de abril)."
     },
     {
       "id": "S8-O00012-m0008-e-01",
@@ -709,13 +709,17 @@
       "ordem": 2,
       "tipo": "obito",
       "numero_original": "27",
-      "estado": "pendente",
-      "duvidas": [
-        "O corpo dá o nome «José Pereira» e a margem «Augusto Pereira»: não se sabe qual é o nome do falecido.",
-        "O batismo de 1873 (N00003 m0240-e-01) dá Augusto, com o pai «José Augusto», o que pode explicar a troca, mas não a resolve."
-      ],
-      "leitura_parcial": "N.º 27 de 1873, a 26/07/1873, às duas da tarde, na casa 128 («cento vinte e oito»): o corpo diz «José Pereira» e a margem «Augusto Pereira»; de um mês, filho legítimo de José Pereira e de Isabel Pereira. O N00003 (m0240-e-01) tem um Augusto nascido a 29/06/1873, filho de José Augusto e de Isabel Pereira: teria vinte e sete dias, o que bate com o mês e com o nome da margem.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 27 de 1873, a 26/07/1873, às duas da tarde, na casa 128 («cento vinte e oito»): o corpo diz «José Pereira» e a margem «Augusto Pereira»; de um mês, filho legítimo de José Pereira e de Isabel Pereira. O N00003 (m0240-e-01) tem um Augusto nascido a 29/06/1873, filho de José Augusto e de Isabel Pereira: teria vinte e sete dias, o que bate com o mês e com o nome da margem.",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Augusto Pereira",
+        "sexo": "M"
+      },
+      "data_obito": "26/07/1873",
+      "excerto": "Leitura normalizada: óbito 26/07/1873; falecido Augusto Pereira; de um mês, filho legítimo de José Pereira e de Isabel Pereira.",
+      "nota": "N.º 27 de 1873. Na casa 128, às duas da tarde. O corpo dá ao falecido o nome do pai, «José Pereira», e a margem «Augusto Pereira». O batismo de Augusto, filho de José Augusto e de Isabel Pereira, nascido a 29/06/1873 (S8-N00003-m0240-e-01), dá vinte e sete dias, o que bate com «um mês»: o nome do corpo parece lapso, repetido do pai, e fica o da margem. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00012-m0015-e-03",
@@ -1084,13 +1088,17 @@
       "ordem": 1,
       "tipo": "obito",
       "numero_original": "48",
-      "estado": "pendente",
-      "duvidas": [
-        "O segundo nome está emendado a tinta escura no corpo e na margem; parece «Augusta», como no batismo, mas não o leio com segurança.",
-        "O termo dá trinta dias e o batismo de Maria Augusta daria catorze."
-      ],
-      "leitura_parcial": "N.º 48 de 1873, a 25/08/1873, às quatro da manhã, na casa 140: Maria [segundo nome emendado] Gonçalves, de trinta dias, filha legítima de Manuel Gonçalves e de Ana Martins. O segundo nome está emendado a tinta escura no corpo e na margem, e a margem tem a ressalva «Emmendado por mim Monteiro». O N00003 (m0246-e-01) tem uma Maria Augusta de Manuel Gonçalves Amaro e de Ana Martins André, nascida a 11/08/1873: teria catorze dias. A Maria dos Anjos do n.º 54 é dos mesmos pais e morre na mesma casa.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "estado": "confirmado",
+      "leitura_anterior": "N.º 48 de 1873, a 25/08/1873, às quatro da manhã, na casa 140: Maria [segundo nome emendado] Gonçalves, de trinta dias, filha legítima de Manuel Gonçalves e de Ana Martins. O segundo nome está emendado a tinta escura no corpo e na margem, e a margem tem a ressalva «Emmendado por mim Monteiro». O N00003 (m0246-e-01) tem uma Maria Augusta de Manuel Gonçalves Amaro e de Ana Martins André, nascida a 11/08/1873: teria catorze dias. A Maria dos Anjos do n.º 54 é dos mesmos pais e morre na mesma casa.",
+      "duvidas": [],
+      "falecido": {
+        "nome": "Maria Gonçalves",
+        "sexo": "F"
+      },
+      "data_obito": "25/08/1873",
+      "excerto": "Leitura normalizada: óbito 25/08/1873; falecida Maria Gonçalves; de trinta dias, filha legítima de Manuel Gonçalves e de Ana Martins.",
+      "nota": "N.º 48 de 1873. Na casa 140, às quatro da manhã. O segundo nome está emendado a tinta escura no corpo e na margem, com a ressalva «Emmendado por mim Monteiro»; parece «Augusta», como no batismo de Maria Augusta, filha de Manuel Gonçalves e de Ana Martins André, nascida a 11/08/1873 (S8-N00003-m0246-e-01), mas não se lê com segurança e fica fora do nome. O batismo daria catorze dias e o termo diz trinta. A Maria dos Anjos do n.º 54 é dos mesmos pais e morre na mesma casa. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Parentes citados não criam ligações genealógicas.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR. Promovido."
     },
     {
       "id": "S8-O00012-m0023-e-02",
@@ -1657,6 +1665,80 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 76, pendentes 3."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0007",
+        "m0015",
+        "m0023"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00012-m0015-e-02",
+        "S8-O00012-m0023-e-01",
+        "S8-O00012-m0007-e-03"
+      ],
+      "assentos_alterados": [
+        "S8-O00012-m0015-e-02",
+        "S8-O00012-m0023-e-01",
+        "S8-O00012-m0007-e-03"
+      ],
+      "novos_confirmados": [
+        "S8-O00012-m0015-e-02",
+        "S8-O00012-m0023-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00012-m0015-e-02",
+          "imagem": "m0015",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "obito",
+          "numero_original": "27",
+          "estado": "pendente",
+          "duvidas": [
+            "O corpo dá o nome «José Pereira» e a margem «Augusto Pereira»: não se sabe qual é o nome do falecido.",
+            "O batismo de 1873 (N00003 m0240-e-01) dá Augusto, com o pai «José Augusto», o que pode explicar a troca, mas não a resolve."
+          ],
+          "leitura_parcial": "N.º 27 de 1873, a 26/07/1873, às duas da tarde, na casa 128 («cento vinte e oito»): o corpo diz «José Pereira» e a margem «Augusto Pereira»; de um mês, filho legítimo de José Pereira e de Isabel Pereira. O N00003 (m0240-e-01) tem um Augusto nascido a 29/06/1873, filho de José Augusto e de Isabel Pereira: teria vinte e sete dias, o que bate com o mês e com o nome da margem.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00012-m0023-e-01",
+          "imagem": "m0023",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "48",
+          "estado": "pendente",
+          "duvidas": [
+            "O segundo nome está emendado a tinta escura no corpo e na margem; parece «Augusta», como no batismo, mas não o leio com segurança.",
+            "O termo dá trinta dias e o batismo de Maria Augusta daria catorze."
+          ],
+          "leitura_parcial": "N.º 48 de 1873, a 25/08/1873, às quatro da manhã, na casa 140: Maria [segundo nome emendado] Gonçalves, de trinta dias, filha legítima de Manuel Gonçalves e de Ana Martins. O segundo nome está emendado a tinta escura no corpo e na margem, e a margem tem a ressalva «Emmendado por mim Monteiro». O N00003 (m0246-e-01) tem uma Maria Augusta de Manuel Gonçalves Amaro e de Ana Martins André, nascida a 11/08/1873: teria catorze dias. A Maria dos Anjos do n.º 54 é dos mesmos pais e morre na mesma casa.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00012-m0007-e-03",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "obito",
+          "numero_original": "8",
+          "estado": "pendente",
+          "duvidas": [
+            "O dia está escrito por cima, a tinta escura, e não o leio; talvez «dez», sem segurança.",
+            "O termo anterior é de 28/03 (n.º 7) e o seguinte de 14/04 (n.º 9): o dia fica entre 1 e 14 de abril, mas não se fixa.",
+            "O corpo dá «Manoel Lourenço» e a margem «Manoel Logrado»: o nome a usar fica por decidir com o dia."
+          ],
+          "leitura_parcial": "N.º 8 de 1873, «Aos [dia escrito por cima, a tinta escura] dias do mes de Abril», às onze da manhã, na casa 280 («durentos e oitenta»): Manuel (corpo «Manoel Lourenço», margem «Manoel Logrado»), de um mês, natural e morador no Soito, filho legítimo de Lourenço Logrado e de Leonor Soares (o nome da mãe, «Lia-» no fim da linha, acaba a tinta mais escura no princípio da seguinte); acaba na m0008. O N00003 (m0229-e-01) tem um Manuel destes pais, nascido a 20/03/1873, a quem se puseram os santos óleos a 24/03/1873: um mês bate com abril. Os pais casam no C00005 (m0021-e-02, 31/10/1863). A irmã Isabel é o n.º 24.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 1. Confirmados 78, pendentes 1."
     }
   ]
 }

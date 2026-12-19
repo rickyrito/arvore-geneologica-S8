@@ -7,7 +7,7 @@
     "motivo": "O catálogo dá 25/02/1872 como data inicial, que é a do n.º 1 (m0005, mês retocado), mas o n.º 2 é de 07/02/1872 («Aos sete dias do mes de Fevereiro»)."
   },
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00011 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00011_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral, num só lote. A m0001 é a capa («Soito / Livro dos Obitos / Anno de 1872»), a m0002 e a m0004 estão em branco e a m0003 traz «Soito 1872» e o termo de abertura do arcipreste António Gomes (Nave, 1.º de janeiro). Os termos vão da m0005 à m0013: n.os 1 a 19 de 1872; o n.º 1 fica pendente (mês retocado e fora da ordem), os outros vão de 07/02 a 30/12/1872. A m0013 tem ainda um visto de 1873 e o termo de encerramento; da m0014 à m0017 estão em branco e a m0018 é a contracapa. Os termos são do vigário João António Monteiro, na fórmula do O00005: na margem o número e o nome do falecido; no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem e a nota di-lo. Nesta letra o z sai como r («Trerentos» = trezentos, «quinre» = quinze, «trere» = treze, «Rorária» = Rosária, «Rora» = Rosa). Nomes normalizados como no S8 (Manoel→Manuel, Luiza→Luísa, Mathias→Matias, Martelha→Martela); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. Os apelidos de cônjuges que não leio com segurança ficam fora do resumo e vão para a nota (n.os 4 e 7).",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -135,7 +135,7 @@
         "O catálogo dá 25/02/1872 como data inicial, que é a leitura do mês retocado."
       ],
       "leitura_parcial": "N.º 1 de 1872, dia vinte e cinco, mês lido «Fevereiro» (retocado), às sete da manhã, na casa 380 («Trerentos e oitenta»), com os sacramentos: Luísa Gonçalves Pereira (corpo e margem), fiadeira, de 60 anos, viúva de João Esteves, natural e moradora no Soito, filha legítima de Paulo Gonçalves Pereira e de Maria Nunes. Fez testamento e não deixou filhos. O C00001 (m0097-e-01, 15/07/1848) casa João Esteves com Luísa Gonçalves, filha de Paulo Gonçalves e de Maria Nunes; o João Esteves morreu a 12/04/1868 (O00007 m0014-e-01).",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente; o mês retocado lê-se fevereiro, mas 25/02/1872 fica fora da ordem do livro (n.º 2 de 07/02 e n.º 3 de 18/02), e a data não se corrige pela ordem."
     },
     {
       "id": "S8-O00011-m0005-e-02",
@@ -468,6 +468,41 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 18, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0005"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00011-m0005-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00011-m0005-e-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00011-m0005-e-01",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "1",
+          "estado": "pendente",
+          "duvidas": [
+            "O mês está retocado: lê-se «Fevereiro», mas a maiúscula e a terceira letra estão a tinta mais escura, por cima do que estava escrito, que não se lê.",
+            "Os termos seguintes são de 07/02 (n.º 2) e de 18/02 (n.º 3): 25 de fevereiro tira o n.º 1 da ordem do livro; 25 de janeiro poria-o na ordem, mas não é o que se lê.",
+            "O catálogo dá 25/02/1872 como data inicial, que é a leitura do mês retocado."
+          ],
+          "leitura_parcial": "N.º 1 de 1872, dia vinte e cinco, mês lido «Fevereiro» (retocado), às sete da manhã, na casa 380 («Trerentos e oitenta»), com os sacramentos: Luísa Gonçalves Pereira (corpo e margem), fiadeira, de 60 anos, viúva de João Esteves, natural e moradora no Soito, filha legítima de Paulo Gonçalves Pereira e de Maria Nunes. Fez testamento e não deixou filhos. O C00001 (m0097-e-01, 15/07/1848) casa João Esteves com Luísa Gonçalves, filha de Paulo Gonçalves e de Maria Nunes; o João Esteves morreu a 12/04/1868 (O00007 m0014-e-01).",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 18, pendentes 1."
     }
   ]
 }

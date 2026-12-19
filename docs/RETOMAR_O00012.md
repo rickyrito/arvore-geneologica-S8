@@ -100,3 +100,11 @@ Casos do lote 3:
 - as outras pessoas não mudam.
 
 Entraram 76 pessoas novas, todas do O00012, e o número de núcleos do suplemento não mudou. Dá só o erro de reciprocidade 874, que já existia na base `dados.js` («FALHOU 1»).
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_opq_dec.py`.
+
+Promovidos 2: o n.º 27 (26/07/1873) é Augusto Pereira, como na margem e no batismo de 1873 (o corpo repete o nome do pai), e o n.º 48 (25/08/1873) é Maria Gonçalves, com o segundo nome emendado fora do nome. O n.º 8 fica pendente: o dia de abril, escrito por cima, não se lê.
+
+Estado depois da revisão: **78 confirmadas e 1 pendentes**.

@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00004/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00004 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00004_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral: a m0001 é a capa («1865 / Soito / Obitos»), a m0002 e a m0004 estão em branco e a m0003 (folha 1) traz o título «Soito 1865 / Fallecidos» e o termo de abertura do arcipreste Manuel Marques da Cunha Galliano (Villa Bôa, 25 de janeiro de 1865). Os termos vão da m0005 à m0025: 37 óbitos (n.os 1 a 37, de 07/01 a 01/12/1865). Na m0025 vem o visto do arcipreste, na m0028 o termo de encerramento («treze meias folhas»), e a m0026, a m0027 (folha 13), a m0029 e a m0030 estão em branco. Os termos são do pároco João António Monteiro, que assina «O Vigario» até ao n.º 14 e «O Parocho» a partir do n.º 15, na fórmula fixa do O00003: na margem o número e o nome do falecido («Inn.te» nas crianças); no corpo a hora, a casa (só o número), a freguesia do Soito, concelho do Sabugal, diocese de Pinhel, os sacramentos, o nome, o ofício, o estado, a idade, a filiação, o testamento, os filhos e a sepultura no cemitério público. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. Quando o corpo dá só o nome próprio, fica o nome completo da margem, se bate com o apelido dos pais, e a nota di-lo. Nesta letra o C inicial sai como l («lara» = casa, «lorceiro» = Corceiro), o z como r («trere» = treze, «durentos» = duzentos) e o F como T («Toigeira» = Foiqueira). Nomes normalizados como no S8 (Luiza→Luísa, Manoel→Manuel, Lianor→Leonor); a grafia lida fica na nota quando diverge. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. O ofício e os apelidos incertos ficam fora do nome e vão para a nota; nome, sexo ou data duvidosos deixam o termo pendente com as dúvidas concretas.",
-  "revisto_em": "2026-12-17",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -327,7 +327,7 @@
         "O nome e a idade não batem com o único batismo destes pais no S8 (Isabel, nascida a 02/05/1864)."
       ],
       "leitura_parcial": "N.º 8 de 1865, 10/03/1865, na casa 202: «uma individua do sexo» (com «masculino» escrito por cima), «por nome Manoel», de seis meses, «moradora», «filha legitima» de José Garcia «Fozeiro», almocreve, e de Maria Martins. Acaba na m0009. O C00002 (m0006, 28/04/1860) casa José Garcia Foigeiro com Maria Martins; o N00002 (m0287) batiza a 15/05/1864 uma Isabel destes pais, nascida a 02/05/1864, que teria dez meses.",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente. O nome Manoel e o «masculino» escrito por cima contrariam as formas femininas do termo («individua», «moradora», «filha»), e o único batismo destes pais no S8 é o de uma Isabel nascida a 02/05/1864, que teria dez meses e não seis; um Manuel de seis meses não cabe quatro meses depois dela."
     },
     {
       "id": "S8-O00004-m0009-e-01",
@@ -755,7 +755,7 @@
         "O dia não é seguro: a palavra depois de «vinte» pode ser «dous» (22, antes do n.º 31) ou «seis» (26)."
       ],
       "leitura_parcial": "N.º 32 de 1865, outubro de 1865 («Aos vinte d…s dias do mes de outubro»), às três da tarde, na casa 263: Luísa Lourença, solteira, de 20 anos, filha de pai incógnito e de Maria Lourença; recebeu os sacramentos. Fica entre o n.º 31 (23/10) e o n.º 33 (27/10).",
-      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente; o dia, «vinte d…s» de outubro, pode ser 22 ou 26, e a data não se corrige pela ordem do livro."
     },
     {
       "id": "S8-O00004-m0022-e-01",
@@ -854,6 +854,57 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 35, pendentes 2."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0008",
+        "m0021"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR. Um óbito confirma-se com o nome do falecido e a data legíveis; as datas que não se leem, que o termo dá fora da ordem do livro ou que não existem ficam pendentes, sem correção pela sequência; uma emenda legível do próprio punho vale quando cabe na ordem do livro. Ficam também os nomes sem leitura segura e os prováveis duplicados. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-O00004-m0008-e-02",
+        "S8-O00004-m0021-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00004-m0008-e-02",
+        "S8-O00004-m0021-e-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00004-m0008-e-02",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "obito",
+          "numero_original": "8",
+          "estado": "pendente",
+          "duvidas": [
+            "O sexo não é seguro: as formas são femininas («individua», «moradora», «filha»), mas «masculino» está escrito por cima e o nome é Manoel.",
+            "O nome e a idade não batem com o único batismo destes pais no S8 (Isabel, nascida a 02/05/1864)."
+          ],
+          "leitura_parcial": "N.º 8 de 1865, 10/03/1865, na casa 202: «uma individua do sexo» (com «masculino» escrito por cima), «por nome Manoel», de seis meses, «moradora», «filha legitima» de José Garcia «Fozeiro», almocreve, e de Maria Martins. Acaba na m0009. O C00002 (m0006, 28/04/1860) casa José Garcia Foigeiro com Maria Martins; o N00002 (m0287) batiza a 15/05/1864 uma Isabel destes pais, nascida a 02/05/1864, que teria dez meses.",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-O00004-m0021-e-01",
+          "imagem": "m0021",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "32",
+          "estado": "pendente",
+          "duvidas": [
+            "O dia não é seguro: a palavra depois de «vinte» pode ser «dous» (22, antes do n.º 31) ou «seis» (26)."
+          ],
+          "leitura_parcial": "N.º 32 de 1865, outubro de 1865 («Aos vinte d…s dias do mes de outubro»), às três da tarde, na casa 263: Luísa Lourença, solteira, de 20 anos, filha de pai incógnito e de Maria Lourença; recebeu os sacramentos. Fica entre o n.º 31 (23/10) e o n.º 33 (27/10).",
+          "nota_revisao": "17/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos óbitos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 2. Confirmados 35, pendentes 2."
     }
   ]
 }
