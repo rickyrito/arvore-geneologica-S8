@@ -4,7 +4,7 @@ Atualizado em 16/12/2026. Comunicar em português. Livro `PT/TT/PRQ/PSBG34/001/B
 
 ## Estado
 
-O B1 tem 967 entradas: **288 confirmadas e 679 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
+O B1 tem 967 entradas: **312 confirmadas e 655 pendentes**. Divide-se em batismos (m0003 direita a m0064 esquerda), óbitos (m0064 direita a m0113 esquerda) e casamentos (m0114 direita a m0131 esquerda). As entradas 966.ª e 967.ª são casamentos antes não inventariados, acrescentados em 16/12/2026 (S8-B1-m0122-d-03 e S8-B1-m0123-e-03).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Nos batismos do B1 confirmaram-se 4 termos: m0008-d-03 e m0010-d-03, por remissão «no mesmo dia» a termos confirmados, e m0054-e-01 e m0054-d-01, com data própria. Continuam pendentes, com a dúvida reescrita: m0005-e-04, m0013-d-05, m0025-d-02 e m0028-e-04 (os óleos remetem para termos pendentes), m0007-d-03 e m0037-e-02 (nome do pai incerto e remissão a termo pendente) e m0049-d-02, m0050-e-02 e m0059-e-01 (dia dos óleos por fixar). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -1126,3 +1126,11 @@ O cruzamento mostrou fusões erradas na própria base, que ficam por reconferir 
 - os núcleos 1506 e 1508 repetem o casamento de 1689, com o marido reduzido a «Carrilho» e «Alfaiates».
 
 Aplicar um candidato à árvore exige um mecanismo explícito que ainda não existe: uma lista de identidades aceites, lida pelo gerador. Fica para decisão do utilizador.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. O nome ou apelido duvidoso foi comparado com a mesma palavra noutros pontos do termo (margem, padrinhos, matrimónio, naturalidade) e com os batismos e casamentos do S8 do mesmo casal. O vigário António Baeça de Azevedo escreve «Diz» por Dias e «Vas»/«Vaas» por Vaz; «M[ari]a M[artin]z» é Maria Martins; o apelido que se lê «Ioaõ» ou «Vaas» fica pendente. Os termos «no mesmo dia mes era ut supra» e os santos óleos sem data própria entram quando o termo de referência tem a data clara, mesmo que esteja pendente por outro motivo. Complementos incertos («do Forte»?, «Pizarro»?) ficam fora do nome, no excerto e na nota. Os óbitos de crianças sem nome próprio não entram nesta revisão (decisão de 05/12/2026). As leituras que dependem da comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_b1_dec.py`, aplicadas por `aplicar_rev_b1.py`.
+
+- Batismos de 1692–1700 (m0003–m0040): 24 promovidos e 8 mantidos com nota e pergunta ao Carlos. Entram os santos óleos e os termos «no mesmo dia» que remetiam para termos pendentes, quando o termo de referência tem a data clara, e os pais com o apelido sob borrão quando o mesmo casal batiza noutros anos com os mesmos dados (Francisco Nabais, do terceiro matrimónio, e Isabel Afonso, de Rendo; Domingos Lopes e Guiomar Nunes, do segundo matrimónio dela). O pai de Domingos, em 1697, é Domingos Vaz e não Domingos Serrão: a madrinha é irmã do dito Domingos Vaz. Ficam pendentes Catarina (09/10/1700) e Ana (santos óleos a 09/11/1700), ambas filhas de Francisco Lopes e Maria Martins e ambas batizadas em casa (gémeas, ou dois casais homónimos?), e os apelidos «Vaas»/«Ioaõ», «…s» (o barbeiro: Dias ou Vaz?) e «Affº».
+
+Estado depois da revisão: **312 confirmadas e 655 pendentes**.
