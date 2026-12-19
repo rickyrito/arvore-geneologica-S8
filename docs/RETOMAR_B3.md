@@ -1172,3 +1172,11 @@ Verificar instruções locais e Git; pull antes de editar. Preservar stash antig
 Maria de Rosa (m0071-d-01), Vicenta (m0080-e-01), Brízida (m0104-e-02), Alexandra (m0105-e-01) e Bonifácio (m0113-e-01) reconferidos em ampliação. Em m0108-e-01 o pai é Manuel Martins Jorge. Em m0096-d-02 a mãe é Páscoa Gonçalves Garrida. Em m0106-d-02 conservar batismo de 04/12/1798 e fecho de redação de 14/11/1799, sem harmonizar.
 
 m0067-e-02 e m0102-d-02 continuam pendentes por composição/sintaxe parentais inseguras. m0090-e-02: António Gonçalves Lucas, sem converter óleos em batismo. m0098-d-03 conserva divergência entre 1797 no corpo e 1798 na margem. m0101-d-01 não permite formar casal por inferência. Tinta transpassada limita as últimas páginas. m0122 é página única; o segundo assento tem fecho e assinatura, não é necessariamente truncado. Histórico integral das 57 leituras em `revisoes`.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. O nome ou apelido duvidoso foi comparado com a mesma palavra noutros pontos do termo (avós, margem, padrinhos) e com os casamentos e batismos do S8 dos mesmos pais e avós. As leituras que dependem dessa comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_b3_dec.py`, aplicadas por `aplicar_rev_b3.py`.
+
+- 1786–1788 (m0002–m0023): 27 dos 39 pendentes promovidos. Os apelidos abreviados na forma corrente dos curas («M.iz» = Martins, «Gon.ces» = Gonçalves, «F.z» = Fernandes, «P.ra» = Pereira, «L.co»/«Lour.co» = Lourenço, «de Oliv.ra» = de Oliveira, «Montr.o» = Monteiro, «de Carv.o» = de Carvalho) desenvolvem-se, e a regra que exigia a forma por extenso no mesmo termo deixa de bloquear; os complementos inseguros ficam fora do nome; «No mesmo dia» e «da era supra» valem quando a data do termo de referência é clara. Ficam pendentes os anos que não cabem na folha, o «P.ro» sem expansão segura, os nomes Luzia/Lúcia por decidir, o pai Furriel e a redação anulada.
+
+Estado depois da revisão: **327 confirmadas e 127 pendentes**.
