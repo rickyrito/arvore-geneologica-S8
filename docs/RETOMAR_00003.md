@@ -4,7 +4,7 @@ Atualizado em 30/11/2026. Comunicar em português. Livro `PT-ADGRD-PRQ-PSBG33-00
 
 ## Estado e continuação
 
-Inventário m0001–m0454 completo: **477 entradas, 463 confirmadas e 14 pendentes** (305 e 172 antes das regras dos santos óleos e do pai incógnito). Leitura inicial e revisão dirigida chegaram ao fim do livro, incluindo o n.º 81 de 1876 e continuação em m0448. Isto não resolve as 151 dúvidas restantes (172 antes das regras dos santos óleos e do pai incógnito). Não repetir confirmados nem casos pendentes já revistos sem nova evidência. Não abrir outro livro sem orientação.
+Inventário m0001–m0454 completo: **477 entradas, 464 confirmadas e 13 pendentes** (305 e 172 antes das regras dos santos óleos e do pai incógnito). Leitura inicial e revisão dirigida chegaram ao fim do livro, incluindo o n.º 81 de 1876 e continuação em m0448. Isto não resolve as 151 dúvidas restantes (172 antes das regras dos santos óleos e do pai incógnito). Não repetir confirmados nem casos pendentes já revistos sem nova evidência. Não abrir outro livro sem orientação.
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirmaram-se 15 termos, todos com nascimento expresso: m0011-e-01, m0026-e-02, m0038-e-01, m0097-e-01, m0107-e-01, m0136-e-01, m0142-e-01, m0171-e-01, m0171-e-02, m0229-e-01, m0229-e-02, m0240-e-02, m0245-e-01, m0250-e-01 e m0256-e-01. Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -61,3 +61,9 @@ Pedido do utilizador: «sim, começa pelo N00003 e continua a revir tudo» e, so
 - 1876 (n.os 1 a 13 na mão do vigário João António Monteiro, depois na do pároco Manuel Nunes Garcia, que escreve o z como s ou r: «des», «dose», «deraceis»): 18 dos 19 pendentes promovidos. Apelidos lidos na comparação com os avós, a margem e o S8: Lourenço da Inês (n.os 9 e 34, antes «da Igreja»), Himídio (n.os 32, 50 e 75), Logrado e Sancha (n.º 35), Corceira (n.º 53), Fogeiro e da Clara (n.º 72), Garrido Mano (n.º 64, filho natural; o termo emenda o sexo para masculino). N.os 5, 11 e 39 com santos óleos; n.º 79 com batismo em casa a 16/12 e óleos a 25/12; n.º 21 por suprimento (Isabel Parada, nascida em 1855). Fica pendente o n.º 62 (apelidos do pai, José Viriato, por ler). Confirmados corrigidos (32): n.os 4, 6, 20, 24, 26, 28, 33, 68 (Domingos Jorge, antes Ribeiro), 70 (Manso, antes Marcos) e 81, pai; n.os 1, 7, 29, 30, 42, 46 (Maria Gomes, antes Gonçalves Anilha), 51, 60 (Corracha, antes Carrada), 61, 66 e 77 (Nunes Alfaiata), mãe; n.os 1 (Maria de Jesus) e 74 (Isabel da Piedade), nome; n.os 2, 15, 26, 37, 57, 66 e 73, nascimento; n.º 1, nascimento retirado; n.os 27 e 63, hora ou dia da evidência; n.º 47, santos óleos; n.os 48 e 52, só notas com os avós.
 
 Estado depois da revisão: **463 confirmadas e 14 pendentes**.
+
+## Revisão complementar (19/12/2026)
+
+Promovido o n.º 62 de 1876 (S8-N00003-m0429-e-01): Maria José, batizada a 14/10/1876, filha natural de José Viriato e Maria José Leitão. Os dois apelidos do pai que se seguem a Viriato continuam por ler e ficam fora do nome, como na irmã Lucinda do 00005 (n.º 38), promovida na revisão dos batismos anuais. É a Maria José Viriato que casa em 02/02/1893 com António José Pereira (S8-C00035-m0007-e-01); a pergunta sobre o nome completo do pai fica na lista do Carlos.
+
+Estado depois da revisão: **464 confirmadas e 13 pendentes**.

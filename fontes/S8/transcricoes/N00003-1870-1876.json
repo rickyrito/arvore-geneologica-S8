@@ -13183,14 +13183,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 62,
-      "leitura_parcial": "Maria José. Batismo 14/10/1876; nascimento 03/10/1876 às onze horas da manhã. Filha natural de José Viriato Garrido, último complemento por reconferir no corpo e assinatura (Torpeo/Torres?), e Maria José Leitão, solteira, natural de Vila do Touro. Pai natural desta freguesia. m0429–m0430.",
       "leitura_anterior": "Maria José: batismo em 14/10/1876; nascimento em 03/10/1876; filha natural de José Viriato Torres Tou... (apelido por ampliar), proprietário, natural de Mato, freguesia de ..., e Maria José Leitão, solteira, natural de Vila do Touro. Pai assina; não transformar a filiação natural em casamento. Continua em m0430; nomes e naturalidades a ampliar.",
-      "duvidas": [
-        "Último complemento do nome paterno por reconferir; filiação natural, sem inferir casamento."
-      ],
-      "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico. 19/12/2026: revisão dos pendentes; abertura «Aos quatorze dias do mes d'Outubro» de 1876, batismo solene de Maria José, nascida «ás onze horas da manhã do dia tres do dicto mes e anno». Filha natural de José Viriato, com dois apelidos de leitura insegura no corpo e na assinatura do pai (algo como Sorriel ou Sorrid, e Pompeo), proprietário, natural desta freguesia, e de Maria José Leitão, costureira, natural da Vila do Touro; avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha, natural do Sabugal, e Maria Augusta Leitão, da Vila do Touro; padrinhos Bernardo Pereira, lavrador, que assina, e Isabel Garcia. O pai assina o termo. Margem com o nome da criança, «José Viriato» e a mãe. O mesmo casal tem a Lucinda de 1878 (N00005 m0025-e-02), também pendente pelos apelidos do pai. Filiação natural, sem inferir casamento. Mantém-se pendente até ler os apelidos do pai."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; página e recortes ampliados, sem OCR, comparados com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria José",
+        "sexo": "F"
+      },
+      "pai": "José Viriato",
+      "mae": "Maria José Leitão",
+      "data_batismo": "14/10/1876",
+      "data_nascimento": "03/10/1876",
+      "evidencia_nascimento": "nascida «ás onze horas da manhã do dia tres do dicto mes e anno» (outubro de 1876)",
+      "excerto": "Leitura normalizada: em 14/10/1876, na igreja paroquial do Soito, foi batizada Maria José, filha natural de José Viriato e Maria José Leitão. Nascimento expresso em 03/10/1876. Não é declarado casamento dos progenitores.",
+      "nota": "Reconferido em 19/12/2026: n.º 62, de m0429 a m0430; abertura «Aos quatorze dias do mes d'Outubro» de 1876, batismo solene. Filha natural de José Viriato, proprietário, natural desta freguesia, que assina o termo, e de Maria José Leitão, costureira, natural da Vila do Touro. Os dois apelidos do pai que se seguem a Viriato (algo como Sorriel ou Sorrid, e Pompeo) não se leem com segurança e ficam fora do nome, como na irmã Lucinda (N00005 m0025-e-02, promovida em 19/12/2026). Avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha e Maria Augusta Leitão; padrinhos Bernardo Pereira, que assina, e Isabel Garcia. É a Maria José Viriato, filha de José Viriato e Maria José Leitão, que casa a 02/02/1893 com António José Pereira (S8-C00035-m0007-e-01), filho de Bernardo Pereira e Isabel Garcia (avós paternos do Henrique, N00020 n.º 74). A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: Maria José. Batismo 14/10/1876; nascimento 03/10/1876 às onze horas da manhã. Filha natural de José Viriato Garrido, último complemento por reconferir no corpo e assinatura (Torpeo/Torres?), e Maria José Leitão, solteira, natural de Vila do Touro. Pai natural desta freguesia. m0429–m0430."
     },
     {
       "id": "S8-N00003-m0430-e-01",
@@ -27373,6 +27381,42 @@
         }
       ],
       "observacoes": "Revisão dos pendentes de 1876 do N00003 (m0373–m0447). Promovidos 18, corrigidos 32, mantidos 1. Confirmados 463, pendentes 14."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0429"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): página inteira com régua e recortes ampliados, com contraste, sem OCR; cada apelido ou nome duvidoso comparado com a mesma palavra noutros pontos do termo (avós, margem, padrinhos) e com os casamentos e batismos do S8 dos mesmos pais e avós. Promovidos quando o corpo e o S8 apontam para a mesma pessoa; as leituras que dependem dessa comparação ficam na lista de perguntas ao Carlos, autor do blogue. Corrigidos os confirmados da mesma família com a leitura errada.",
+      "assentos_revistos": [
+        "S8-N00003-m0429-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00003-m0429-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00003-m0429-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00003-m0429-e-01",
+          "imagem": "m0429",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 62,
+          "leitura_parcial": "Maria José. Batismo 14/10/1876; nascimento 03/10/1876 às onze horas da manhã. Filha natural de José Viriato Garrido, último complemento por reconferir no corpo e assinatura (Torpeo/Torres?), e Maria José Leitão, solteira, natural de Vila do Touro. Pai natural desta freguesia. m0429–m0430.",
+          "leitura_anterior": "Maria José: batismo em 14/10/1876; nascimento em 03/10/1876; filha natural de José Viriato Torres Tou... (apelido por ampliar), proprietário, natural de Mato, freguesia de ..., e Maria José Leitão, solteira, natural de Vila do Touro. Pai assina; não transformar a filiação natural em casamento. Continua em m0430; nomes e naturalidades a ampliar.",
+          "duvidas": [
+            "Último complemento do nome paterno por reconferir; filiação natural, sem inferir casamento."
+          ],
+          "nota_revisao": "30/11/2026: página e continuação, quando existente, reconferidas em recortes ampliados, sem OCR; leitura inicial e estado anterior preservados no histórico. 19/12/2026: revisão dos pendentes; abertura «Aos quatorze dias do mes d'Outubro» de 1876, batismo solene de Maria José, nascida «ás onze horas da manhã do dia tres do dicto mes e anno». Filha natural de José Viriato, com dois apelidos de leitura insegura no corpo e na assinatura do pai (algo como Sorriel ou Sorrid, e Pompeo), proprietário, natural desta freguesia, e de Maria José Leitão, costureira, natural da Vila do Touro; avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha, natural do Sabugal, e Maria Augusta Leitão, da Vila do Touro; padrinhos Bernardo Pereira, lavrador, que assina, e Isabel Garcia. O pai assina o termo. Margem com o nome da criança, «José Viriato» e a mãe. O mesmo casal tem a Lucinda de 1878 (N00005 m0025-e-02), também pendente pelos apelidos do pai. Filiação natural, sem inferir casamento. Mantém-se pendente até ler os apelidos do pai."
+        }
+      ],
+      "observacoes": "Revisão complementar de 19/12/2026: Maria José, irmã da Lucinda promovida no N00005. Promovidos 1, corrigidos 0, mantidos 0. Confirmados 464, pendentes 13."
     }
   ]
 }
