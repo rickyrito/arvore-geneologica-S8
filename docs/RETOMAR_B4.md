@@ -3769,3 +3769,11 @@ Continuar a revisão dirigida dos pendentes e consultar as continuações necess
 ## Validação e entrega
 
 Verificar instruções locais e Git; pull antes de editar. Preservar stash antigo, excluir `.DS_Store`. Gerar com `python3 scripts/gerar_assentos_s8.py`; atualizar totais do README e cache de dados no HTML. Conferir integridade dos alvos, outros livros, base e confirmados anteriores. Executar gerador `--check`, testes `python3 -m unittest discover -s scripts -p 'test_*.py'`, `python3 scripts/validar_design.py` e `git diff --check`. Fazer commit e push, acompanhar GitHub Pages (checkout grande pode demorar quinze minutos) e verificar uma ficha nova publicada. Atualizar o ponto de retoma.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi visto na página inteira, com régua, e em recortes ampliados, sem OCR. O nome ou apelido duvidoso foi comparado com a mesma palavra noutros pontos do termo (avós, margem, padrinhos) e com os casamentos e batismos do S8 dos mesmos pais e avós. As leituras que dependem dessa comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_b4_dec.py`, aplicadas por `aplicar_rev_b4.py`.
+
+- Lote 1 (leitura duvidosa, conflito com o S8, corpo e margem diferentes, remissões; m0002–m0370): 22 dos 65 pendentes promovidos. Nomes manchados ou abreviados dados pelo casamento ou pelos batismos do mesmo casal com os mesmos avós (José Gonçalves Balão, José Martins Ferrador, Antónia Maria Gonçalves, Marcos «Piz» Pires, Agostinho «Monfo» Manso, Maria Ramos); complementos inseguros fora do nome (Robalo «Moço»?, Gomes «Gusicho»?, Lopes «Fojato»?); o corpo prevalece sobre o casamento nas mães Maria João (1826, 1829) e Maria Nunes Ambrósia (1842); o lapso «Maria Lourença» (avó paterna) corrigido para Maria Dias pela margem e pelo S8; Rita da Ressurreição pela margem no rasgão; quatro termos «no mesmo dia» com a data do termo de referência clara. Ficam pendentes as datas inseguras ou de memória, os gémeos, duplicados, fragmentos e termos inacabados, os nomes emendados e os nomes sem apoio no S8.
+
+Estado depois da revisão: **1646 confirmadas e 209 pendentes**.
