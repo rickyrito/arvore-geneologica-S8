@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeCasamentos/PT-ADGRD-PRQ-PSBG33-002-00001/registo.json",
   "metodo": "Leitura visual das 166 imagens (páginas únicas), com recortes ampliados e contraste reforçado, sem OCR. Cada termo confirma-se com os nubentes, o dia do casamento e os pais nomeados; um nome essencial inseguro deixa o termo pendente. «Filho de outro» lê-se como pai com o mesmo nome do nubente, como escreve o termo. Avós, naturalidades, testemunhas e celebrantes ficam na nota.",
-  "revisto_em": "2026-12-09",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1175,7 +1175,7 @@
         "O mês do casamento está sob um borrão («J...ro», provavelmente janeiro, mas lançado depois de termos de fevereiro).",
         "O apelido da mãe do noivo lê-se «Vabaz»; pelo n.º 34 (Maria Nabais, claro) será Nabais, mas o mês continua ilegível."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o recorte mostra «No dia doze do mes de J…» com um borrão sobre o meio do mês (Janeiro? Junho?); o termo vem depois dos de fevereiro de 1822. Fica pendente pelo mês."
     },
     {
       "id": "S8-C00001-m0010-e-01",
@@ -1221,13 +1221,20 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 12,
-      "leitura_parcial": "Dia catorze de julho de 1822: Gabriel Gonçalves, filho de Sebastião [...] Gonçalves, já defunto, e de Maria Martins, com Maria Martins, filha de Manuel Martins, já defunto, e de sua mulher Maria Garcia (os mesmos nomes dos pais do noivo do n.º 1; coincidência anotada, sem fusão), todos desta freguesia. Testemunhas: Bernardo Garcia e sua mulher Bárbara Marques, e José de Ambrósio e sua mulher Maria Martins.",
-      "duvidas": [
-        "O nome do pai do noivo tem um elemento intermédio sob a rubrica «Beirão» da margem («Sebastião p[...] Gonçalves»), que não se lê com segurança."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia catorze de julho de 1822: Gabriel Gonçalves, filho de Sebastião [...] Gonçalves, já defunto, e de Maria Martins, com Maria Martins, filha de Manuel Martins, já defunto, e de sua mulher Maria Garcia (os mesmos nomes dos pais do noivo do n.º 1; coincidência anotada, sem fusão), todos desta freguesia. Testemunhas: Bernardo Garcia e sua mulher Bárbara Marques, e José de Ambrósio e sua mulher Maria Martins.",
+      "duvidas": [],
+      "noivo": "Gabriel Gonçalves",
+      "noiva": "Maria Martins",
+      "data_casamento": "14/07/1822",
+      "pai_noivo": "Sebastião Gonçalves",
+      "mae_noivo": "Maria Martins",
+      "pai_noiva": "Manuel Martins",
+      "mae_noiva": "Maria Garcia",
+      "excerto": "Leitura normalizada: casamento 14/07/1822; noivo Gabriel Gonçalves, filho de Sebastião Gonçalves e de Maria Martins; noiva Maria Martins, filha de Manuel Martins e de Maria Garcia.",
+      "nota": "N.º 12. Dia catorze de julho de 1822. O pai do noivo tem um elemento intermédio sob a rubrica «Beirão» da margem («Sebastião p[...] Gonçalves»), que fica fora do nome. O batismo do noivo, Gabriel, filho de Sebastião Gonçalves e de Maria Martins (S8-B3-m0085-e-02), dá o pai sem esse elemento. O pai do noivo já era defunto; os pais da noiva têm os nomes dos do noivo do n.º 1 (coincidência anotada, sem fusão). Testemunhas: Bernardo Garcia e sua mulher Bárbara Marques, e José de Ambrósio e sua mulher Maria Martins. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0011-e-01",
@@ -1279,7 +1286,7 @@
       "duvidas": [
         "O apelido do noivo, estrangeiro («de Nalas»?), não se lê com segurança."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o apelido do noivo, napolitano, não se lê com segurança («de Nalas?») e não se cria um noivo só com os nomes próprios."
     },
     {
       "id": "S8-C00001-m0012-e-02",
@@ -1383,13 +1390,18 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 21,
-      "leitura_parcial": "Dia vinte e um de agosto de 1823: Manuel Pires Robalo, filho de José Pires Robalo e de [Ana?] Lopes, já defuntos, com Maria Nunes, viúva de Manuel Manso; dispensados em terceiro com quarto grau de afinidade. Testemunhas: Manuel Jorge e sua mulher Maria Antónia.",
-      "duvidas": [
-        "O nome próprio da mãe do noivo está borrado («Ana» ou «Maria» Lopes; no n.º 6 a mulher de José Pires Robalo é Maria Lopes)."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia vinte e um de agosto de 1823: Manuel Pires Robalo, filho de José Pires Robalo e de [Ana?] Lopes, já defuntos, com Maria Nunes, viúva de Manuel Manso; dispensados em terceiro com quarto grau de afinidade. Testemunhas: Manuel Jorge e sua mulher Maria Antónia.",
+      "duvidas": [],
+      "noivo": "Manuel Pires Robalo",
+      "noiva": "Maria Nunes",
+      "data_casamento": "21/08/1823",
+      "pai_noivo": "José Pires Robalo",
+      "mae_noivo": "Maria Lopes",
+      "excerto": "Leitura normalizada: casamento 21/08/1823; noivo Manuel Pires Robalo, filho de José Pires Robalo e de Maria Lopes; noiva Maria Nunes, pais não nomeados no termo.",
+      "nota": "N.º 21. Dia vinte e um de agosto de 1823. O nome próprio da mãe do noivo está borrado («Ana» ou «Maria» Lopes); José Pires Robalo e Maria Lopes batizam Alexandre em 1807 (S8-B4-m0029-e-01) e o n.º 6 deste livro dá a mesma mulher: fica Maria Lopes. Os pais do noivo já eram defuntos; a noiva, Maria Nunes, é viúva de Manuel Manso, sem pais nomeados. Dispensados em terceiro com quarto grau de afinidade. Testemunhas: Manuel Jorge e sua mulher Maria Antónia. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0014-e-02",
@@ -1415,13 +1427,18 @@
       "lado": "esquerda",
       "ordem": 3,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 23,
-      "leitura_parcial": "Dia vinte e nove de «agosto, digo» setembro de 1823: João Barbosa, viúvo de Isabel Martins, natural da Nave, com Maria Pires, filha de Henrique («Arrigue») de Andrade, já defunto, e de sua mulher [...] Pires, desta freguesia. Testemunhas: o minorista Manuel Gonçalves Lucas, Josefa Caetana, solteira, Gabriel Nunes, solteiro, e Delfina, solteira, irmã da noiva.",
-      "duvidas": [
-        "O nome próprio da mãe da noiva não se lê com segurança («Vergínia»?)."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia vinte e nove de «agosto, digo» setembro de 1823: João Barbosa, viúvo de Isabel Martins, natural da Nave, com Maria Pires, filha de Henrique («Arrigue») de Andrade, já defunto, e de sua mulher [...] Pires, desta freguesia. Testemunhas: o minorista Manuel Gonçalves Lucas, Josefa Caetana, solteira, Gabriel Nunes, solteiro, e Delfina, solteira, irmã da noiva.",
+      "duvidas": [],
+      "noivo": "João Barbosa",
+      "noiva": "Maria Pires",
+      "data_casamento": "29/09/1823",
+      "pai_noiva": "Henrique de Andrade",
+      "mae_noiva": "Maria Pires",
+      "excerto": "Leitura normalizada: casamento 29/09/1823; noivo João Barbosa, pais não nomeados no termo; noiva Maria Pires, filha de Henrique de Andrade e de Maria Pires.",
+      "nota": "N.º 23. Dia vinte e nove de «agosto, digo» setembro de 1823. O noivo, João Barbosa, natural da Nave, é viúvo de Isabel Martins, sem pais nomeados. O nome próprio da mãe da noiva não se lê com segurança («Vergínia?» Pires); o batismo de António, filho de João da Quitéria Barbosa, da Nave, e de Maria Pires, em 1829 (S8-B4-m0237-d-01), dá os avós maternos «Henriques de Andrade» e «Maria Piris»: fica Maria Pires. O pai da noiva («Arrigue») já era defunto. Testemunhas: o minorista Manuel Gonçalves Lucas, Josefa Caetana, Gabriel Nunes e Delfina, irmã da noiva. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0015-e-01",
@@ -1535,7 +1552,7 @@
       "duvidas": [
         "O mês corrigido («digo aos vinte e dois de ...bro») está sob uma mancha; lê-se só o fim «-embro» (setembro, novembro ou dezembro)."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o mês corrigido está sob uma mancha e só se lê o fim «-embro»; fica pendente."
     },
     {
       "id": "S8-C00001-m0018-e-01",
@@ -1687,7 +1704,7 @@
       "duvidas": [
         "A mãe do noivo é dada como «Luísa Martins do Furriel»; o alcance do apelido «Furriel» (alcunha da família ou parte do nome) fica por resolver, como nos batismos da família Furriel."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0021-e-01",
@@ -2213,7 +2230,7 @@
       "duvidas": [
         "O apelido da mãe da noiva lê-se «Çaganita» no corpo e na margem; a primeira letra (Ç, C ou G) é insegura. A base tem «Caganito», mas a forma não fica confirmada."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o apelido da mãe da noiva, «Çaganita» no corpo e na margem, não tem outro registo no S8; fica pendente."
     },
     {
       "id": "S8-C00001-m0035-e-01",
@@ -2601,7 +2618,7 @@
       "duvidas": [
         "Termo inacabado: falta a noiva e a filiação; não há casamento identificável a integrar."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: termo inacabado, sem noiva nem pais; não há casamento a integrar."
     },
     {
       "id": "S8-C00001-m0044-e-01",
@@ -2655,7 +2672,7 @@
       "duvidas": [
         "O pai da noiva é Manuel Martins Furriel; a família Furriel (Tarriel, Farriel, Furriel) continua pendente nos batismos até haver uma decisão de conjunto, e o termo fica pendente pela mesma razão."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0045-e-02",
@@ -3007,7 +3024,7 @@
       "duvidas": [
         "Termo suplementar: o casamento é de 15/01/1809, fora do intervalo do catálogo (1822–1859); fica pendente, como os suprimentos dos livros de batismos, até haver regra para datas anteriores ao livro."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o termo suplementar de 1839 diz que o casamento de 15/01/1809 não ficou lançado, mas o C2 tem o termo de Bernardo Garcia e Bárbara Martins, filha de Manuel Marques e Rosária Martins, de 13/01/1810 (S8-C2-m0074-d-02, confirmado), com os mesmos pais: é o mesmo casamento, com data diferente. Fica pendente como duplicado."
     },
     {
       "id": "S8-C00001-m0054-e-02",
@@ -3261,7 +3278,7 @@
       "duvidas": [
         "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37 e 87."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0062-e-01",
@@ -3335,7 +3352,7 @@
       "duvidas": [
         "O noivo e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87 e 118."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0064-e-02",
@@ -3402,13 +3419,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 126,
-      "leitura_parcial": "Dia vinte e um de novembro de 1842: Bernardo Vaz e Francisca Antunes, deste lugar e freguesia do Souto; ele filho legítimo de Sebastião Vaz e Luísa Lourença («já defunt[a/os]»); ela filha legítima de José Antunes e de Maria Robala («Roballa») [Fortuna? / Turbina?], já defuntos; todos naturais desta freguesia do Souto, exceto a mãe do noivo, que era natural do Ozendo («d'Osindo»), de Quadrazais. Testemunhas: Manuel Vaz Fazenda, velho, e Ana Robala, sua mulher; José Gonçalves Garrido e Luísa Gonçalves, sua irmã, solteiros. Margem «Bernardo Vaz e Fran.ca Antunes». Assina o pároco António Gomes da Costa. A mãe do noivo, natural do Ozendo e casada com Sebastião Vaz, lembra a Luísa Rodrigues Fortuna do n.º 125; aqui vem escrito «Lourença»; sem fusão.",
-      "duvidas": [
-        "O último elemento do nome da mãe da noiva («Roballa Turbina»?, talvez «Fortuna» com F/T ambíguo desta mão) não se lê com segurança."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia vinte e um de novembro de 1842: Bernardo Vaz e Francisca Antunes, deste lugar e freguesia do Souto; ele filho legítimo de Sebastião Vaz e Luísa Lourença («já defunt[a/os]»); ela filha legítima de José Antunes e de Maria Robala («Roballa») [Fortuna? / Turbina?], já defuntos; todos naturais desta freguesia do Souto, exceto a mãe do noivo, que era natural do Ozendo («d'Osindo»), de Quadrazais. Testemunhas: Manuel Vaz Fazenda, velho, e Ana Robala, sua mulher; José Gonçalves Garrido e Luísa Gonçalves, sua irmã, solteiros. Margem «Bernardo Vaz e Fran.ca Antunes». Assina o pároco António Gomes da Costa. A mãe do noivo, natural do Ozendo e casada com Sebastião Vaz, lembra a Luísa Rodrigues Fortuna do n.º 125; aqui vem escrito «Lourença»; sem fusão.",
+      "duvidas": [],
+      "noivo": "Bernardo Vaz",
+      "noiva": "Francisca Antunes",
+      "data_casamento": "21/11/1842",
+      "pai_noivo": "Sebastião Vaz",
+      "mae_noivo": "Luísa Lourença",
+      "pai_noiva": "José Antunes",
+      "mae_noiva": "Maria Robala",
+      "excerto": "Leitura normalizada: casamento 21/11/1842; noivo Bernardo Vaz, filho de Sebastião Vaz e de Luísa Lourença; noiva Francisca Antunes, filha de José Antunes e de Maria Robala.",
+      "nota": "N.º 126. Dia vinte e um de novembro de 1842. A mãe da noiva é «Maria Robala» («Roballa»), seguida de um elemento que não se lê com segurança («Turbina?», talvez «Fortuna», com o F/T ambíguo desta mão) e que fica fora do nome. A mãe do noivo era natural do Ozendo, de Quadrazais, e lembra a Luísa Rodrigues Fortuna do n.º 125 (aqui «Lourença»; sem fusão). Testemunhas: Manuel Vaz Fazenda, velho, e Ana Robala, sua mulher; José Gonçalves Garrido e Luísa Gonçalves, sua irmã. Assina o pároco António Gomes da Costa. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0066-e-02",
@@ -3596,7 +3620,7 @@
       "duvidas": [
         "A mãe do noivo é dada como «Maria Vaz da Furriella»; o alcance do elemento «da Furriela» (alcunha da família Furriel ou parte do nome) fica por resolver, como nos batismos da família Furriel e no n.º 37."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0072-e-02",
@@ -3688,7 +3712,7 @@
       "duvidas": [
         "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87, 118 e 122."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0075-e-01",
@@ -3702,7 +3726,7 @@
       "duvidas": [
         "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87, 118, 122 e 141."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0076-e-01",
@@ -3790,13 +3814,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 147,
-      "leitura_parcial": "Dia vinte e um de abril de 1845: Manuel Carvalho, viúvo que ficou de Margarida Nabais, e Luísa Martins André; ele filho legítimo de Manuel Carvalho e Luísa de Carvalho; ela filha legítima de Manuel André e Maria «do Roim»?. Testemunhas: António Fernandes Monteiro, Maria Fernandes Monteira, José Gonçalves Ambrósio e grande parte deste povo. Margem «M.el Car.o e Luiza M.ns André». Assina o vigário João António Monteiro. O casal Manuel Carvalho e Luísa Martins André aparece em batismos posteriores da base; sem fusão.",
-      "duvidas": [
-        "O apelido da mãe da noiva («Maria do Roim»?, talvez «do Rosário» ou outro) não se lê com segurança."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia vinte e um de abril de 1845: Manuel Carvalho, viúvo que ficou de Margarida Nabais, e Luísa Martins André; ele filho legítimo de Manuel Carvalho e Luísa de Carvalho; ela filha legítima de Manuel André e Maria «do Roim»?. Testemunhas: António Fernandes Monteiro, Maria Fernandes Monteira, José Gonçalves Ambrósio e grande parte deste povo. Margem «M.el Car.o e Luiza M.ns André». Assina o vigário João António Monteiro. O casal Manuel Carvalho e Luísa Martins André aparece em batismos posteriores da base; sem fusão.",
+      "duvidas": [],
+      "noivo": "Manuel Carvalho",
+      "noiva": "Luísa Martins André",
+      "data_casamento": "21/04/1845",
+      "pai_noivo": "Manuel Carvalho",
+      "mae_noivo": "Luísa de Carvalho",
+      "pai_noiva": "Manuel André",
+      "mae_noiva": "Maria do Ruim",
+      "excerto": "Leitura normalizada: casamento 21/04/1845; noivo Manuel Carvalho, filho de Manuel Carvalho e de Luísa de Carvalho; noiva Luísa Martins André, filha de Manuel André e de Maria do Ruim.",
+      "nota": "N.º 147. Dia vinte e um de abril de 1845. O noivo é viúvo de Margarida Nabais. A mãe da noiva lê-se «Maria do Roim?»: os batismos das filhas de José Nabais e Rita Martins André, de 1842 e 1844 (S8-B4-m0320-e-02, m0342-d-02), dão os avós maternos Manuel Martins André e «Maria M[artin]z Ruim» ou «Maria do Ruim»: fica Maria do Ruim. A mãe do noivo é Luísa de Carvalho no corpo, e os batismos das filhas de Manuel Carvalho e Margarida Nabais (1841, 1842) dão a avó paterna Luísa Martins; vale o corpo. Testemunhas: António Fernandes Monteiro, Maria Fernandes Monteira e José Gonçalves Ambrósio. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0078-e-02",
@@ -3810,7 +3841,7 @@
       "duvidas": [
         "A mãe da noiva é dada como «Maria Vaz da Furriella»; o alcance do elemento «da Furriela» fica por resolver, como no n.º 136 e nos batismos da família Furriel."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0079-e-01",
@@ -3905,7 +3936,7 @@
         "O pai do noivo é «Manuel Vaz da Furriella» e o pai da noiva «Manuel Martins Furriel»: apelido da família Furriel/Tarriel/Farriel, que fica pendente.",
         "Complemento da testemunha Margarida Martins («do Ruim»?) sem leitura segura (marca de água sobre o texto)."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0082-e-02",
@@ -4432,7 +4463,7 @@
       "duvidas": [
         "A noiva e o pai dela têm o apelido Furriel (família Furriel/Tarriel/Farriel), que fica pendente."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0098-e-02",
@@ -4586,7 +4617,7 @@
         "Apelido da mãe da noiva desbotado e coberto pela tinta do verso: lê-se «do Rosario»?; na base, Gabriel Vaz aparece casado com Ana da Fonseca.",
         "Dia do casamento («cinco») de leitura difícil."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: o dia («cinco») está desbotado e a mãe da noiva lê-se «do Rosario?», quando o S8 tem Gabriel Vaz casado com Ana da Fonseca; fica pendente."
     },
     {
       "id": "S8-C00001-m0103-e-01",
@@ -4640,7 +4671,7 @@
       "duvidas": [
         "O pai da noiva é «Manuel Vaz da Furriella»: apelido da família Furriel/Tarriel/Farriel, que fica pendente."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0105-e-01",
@@ -4674,7 +4705,7 @@
       "duvidas": [
         "A mãe da noiva é «Anna Vaz da Furriella»: apelido da família Furriel/Tarriel/Farriel, que fica pendente."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0106-e-01",
@@ -5193,13 +5224,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 220,
-      "leitura_parcial": "14/06/1854 (margem, noutra mão, «Dia 14 de Julho de 1854»; o corpo diz «Junho»): José Robalo («Roballo») e Maria Garcia; ele filho legítimo de Vicente Robalo e Teresa Carvalha («Thereza Carvalha»); ela de António Garcia e «Izabel Carvalha» (o apelido fica no alto da folha 60). Testemunhas: João Nunes Dias e Maria Dias, todos desta freguesia. Na base, José Robalo e Maria Garcia batizam filhos desde 1856 (N00001), com avós paternos Vicente Robalo e Teresa Carvalha e maternos António Garcia e Isabel Martins. Assina o vigário João António Monteiro.",
-      "duvidas": [
-        "A mãe da noiva está escrita «Izabel Carvalha», mas os n.os 189 e 202 deste livro e a base dão António Garcia casado com Isabel Martins: o «Carvalha» parece repetido da mãe do noivo; fica pendente em vez de criar um casal António Garcia × Isabel Carvalha."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "14/06/1854 (margem, noutra mão, «Dia 14 de Julho de 1854»; o corpo diz «Junho»): José Robalo («Roballo») e Maria Garcia; ele filho legítimo de Vicente Robalo e Teresa Carvalha («Thereza Carvalha»); ela de António Garcia e «Izabel Carvalha» (o apelido fica no alto da folha 60). Testemunhas: João Nunes Dias e Maria Dias, todos desta freguesia. Na base, José Robalo e Maria Garcia batizam filhos desde 1856 (N00001), com avós paternos Vicente Robalo e Teresa Carvalha e maternos António Garcia e Isabel Martins. Assina o vigário João António Monteiro.",
+      "duvidas": [],
+      "noivo": "José Robalo",
+      "noiva": "Maria Garcia",
+      "data_casamento": "14/06/1854",
+      "pai_noivo": "Vicente Robalo",
+      "mae_noivo": "Teresa Carvalha",
+      "pai_noiva": "António Garcia",
+      "mae_noiva": "Isabel Martins",
+      "excerto": "Leitura normalizada: casamento 14/06/1854; noivo José Robalo, filho de Vicente Robalo e de Teresa Carvalha; noiva Maria Garcia, filha de António Garcia e de Isabel Martins.",
+      "nota": "N.º 220. O corpo diz «Junho» e a margem, noutra mão, «Dia 14 de Julho de 1854»; vale o corpo. A mãe da noiva está escrita «Izabel Carvalha», com o apelido no alto da folha 60, mas os n.os 189 e 202 deste livro e os batismos dos filhos dos noivos desde 1856 (N00001, avós maternos António Garcia e Isabel Martins) dão António Garcia casado com Isabel Martins: o «Carvalha» parece repetido da mãe do noivo, Teresa Carvalha, e fica Isabel Martins, para não criar um casal António Garcia × Isabel Carvalha. Testemunhas: João Nunes Dias e Maria Dias. Assina o vigário João António Monteiro. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0123-e-01",
@@ -5273,7 +5311,7 @@
       "duvidas": [
         "A noiva e o pai dela têm o apelido «da Furriella»: família Furriel/Tarriel/Farriel, que fica pendente."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0126-e-01",
@@ -5757,7 +5795,7 @@
       "duvidas": [
         "O apelido da mãe do noivo lê-se «Nabiera» (Nabeira? Ribeira?) e não se confirma na base, que dá a Manuel Garcia uma mulher chamada Maria Pires; fica pendente até reler o termo ou achar outro registo da família."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: a mãe do noivo lê-se «Maria Nabiera?» e o S8 dá a Manuel Garcia uma mulher Maria Pires (batismo de Joaquim, 1822); sem apoio para a leitura, fica pendente."
     },
     {
       "id": "S8-C00001-m0142-e-02",
@@ -5925,13 +5963,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 258,
-      "leitura_parcial": "22/01/1859 (margem, noutra mão, «Dia 22 de Jan.o de 1859 / Bernardo Ant.s e M.a Luis»): Bernardo Antunes, «viúvo que ficou de Barbara Nunes», e Maria Luís, solteira; ele filho legítimo de «[nome emendado] Antunes» e de Quitéria Garcia («Quite-/ria Garcia»); ela de Bernardo Luís e Isabel Fernandes. Testemunhas: João Martins de Paulo, José Carrilho e Domingos Antunes, «e grande parte da freguesia»; «declaro que todos são naturais desta freguesia». O noivo parece ser o Bernardo Antunes que, com Bárbara Nunes, batiza filhos de 1819 a 1836 (B4) e é pai do noivo do n.º 248. Na base, José Antunes e Quitéria Garcia batizam filhos em 1793 e 1796 (B3), e Carlos Antunes e Quitéria Garcia um Julião em 1821 (B4); Bernardo Luís e Isabel Fernandes batizam Marias em 1831 e 1833 (B4); Bernardo Antunes, moleiro, e Maria Luís batizam filhos de 1862 a 1871 (N00002, N00003). Assina o vigário João António Monteiro.",
-      "duvidas": [
-        "O nome próprio do pai do noivo foi escrito por cima de outro e não se lê com segurança (Bern.do? Bento? José?). A base dá dois casais com Quitéria Garcia (José Antunes, 1793–1796; Carlos Antunes, 1821); fica pendente até reler o termo ou achar o batismo do noivo."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "22/01/1859 (margem, noutra mão, «Dia 22 de Jan.o de 1859 / Bernardo Ant.s e M.a Luis»): Bernardo Antunes, «viúvo que ficou de Barbara Nunes», e Maria Luís, solteira; ele filho legítimo de «[nome emendado] Antunes» e de Quitéria Garcia («Quite-/ria Garcia»); ela de Bernardo Luís e Isabel Fernandes. Testemunhas: João Martins de Paulo, José Carrilho e Domingos Antunes, «e grande parte da freguesia»; «declaro que todos são naturais desta freguesia». O noivo parece ser o Bernardo Antunes que, com Bárbara Nunes, batiza filhos de 1819 a 1836 (B4) e é pai do noivo do n.º 248. Na base, José Antunes e Quitéria Garcia batizam filhos em 1793 e 1796 (B3), e Carlos Antunes e Quitéria Garcia um Julião em 1821 (B4); Bernardo Luís e Isabel Fernandes batizam Marias em 1831 e 1833 (B4); Bernardo Antunes, moleiro, e Maria Luís batizam filhos de 1862 a 1871 (N00002, N00003). Assina o vigário João António Monteiro.",
+      "duvidas": [],
+      "noivo": "Bernardo Antunes",
+      "noiva": "Maria Luís",
+      "data_casamento": "22/01/1859",
+      "pai_noivo": "José Antunes",
+      "mae_noivo": "Quitéria Garcia",
+      "pai_noiva": "Bernardo Luís",
+      "mae_noiva": "Isabel Fernandes",
+      "excerto": "Leitura normalizada: casamento 22/01/1859; noivo Bernardo Antunes, filho de José Antunes e de Quitéria Garcia; noiva Maria Luís, filha de Bernardo Luís e de Isabel Fernandes.",
+      "nota": "N.º 258. Dia 22/01/1859. O noivo é «viúvo que ficou de Barbara Nunes». O nome próprio do pai do noivo foi escrito por cima de outro (Bern.do? Bento? José?); os batismos dos filhos de Bernardo Antunes e Bárbara Nunes, de 1819 a 1836 (S8-B4-m0179-d-02, m0265-d-02, m0273-e-01), dão os avós paternos José Antunes e Quitéria Garcia, que batizam filhos em 1793 e 1796 (B3): fica José Antunes. Testemunhas: João Martins de Paulo, José Carrilho e Domingos Antunes. Assina o vigário João António Monteiro. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0150-e-02",
@@ -5945,7 +5990,7 @@
       "duvidas": [
         "O próprio termo dá ao noivo e ao pai o complemento «da Furriella»; pela regra do Furriel fica pendente até se decidir a ligação desta família."
       ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00001-m0151-e-01",
@@ -6033,13 +6078,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 264,
-      "leitura_parcial": "17/09/1859 (margem, noutra mão, «Dia 17 de 7bro de 1859 / M.el N.es Foiqueiro e Josefa de Carv.o»; «derasete» no corpo): Manuel Nunes Foiqueiro e Josefa de Carvalho; ele filho de José Nunes Foiqueiro e de «Maria An-/de,»; ela de Manuel de Carvalho e Luísa Dias («Luira Dias»). Testemunhas (folha 76): Manuel de Carvalho e Ana de Carvalho, solteiros, e Manuel Pires e Maria de Jesus («Jerus»), todos desta freguesia. Na base, Manuel de Carvalho e Luísa Dias batizam uma Luísa a 31/05/1846 (B4); um Manuel Nunes Foiqueiro batiza filhos de 1862 a 1869 com Luísa Fernandes Clara e com Ana Martins (N00002), não com Josefa de Carvalho. Assina o vigário João António Monteiro.",
-      "duvidas": [
-        "O nome da mãe do noivo está partido na viragem de linha («Maria An-» / «de,») e não forma um nome seguro; a base não tem José Nunes Foiqueiro. Fica pendente até reler o termo ou achar o batismo do noivo."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "17/09/1859 (margem, noutra mão, «Dia 17 de 7bro de 1859 / M.el N.es Foiqueiro e Josefa de Carv.o»; «derasete» no corpo): Manuel Nunes Foiqueiro e Josefa de Carvalho; ele filho de José Nunes Foiqueiro e de «Maria An-/de,»; ela de Manuel de Carvalho e Luísa Dias («Luira Dias»). Testemunhas (folha 76): Manuel de Carvalho e Ana de Carvalho, solteiros, e Manuel Pires e Maria de Jesus («Jerus»), todos desta freguesia. Na base, Manuel de Carvalho e Luísa Dias batizam uma Luísa a 31/05/1846 (B4); um Manuel Nunes Foiqueiro batiza filhos de 1862 a 1869 com Luísa Fernandes Clara e com Ana Martins (N00002), não com Josefa de Carvalho. Assina o vigário João António Monteiro.",
+      "duvidas": [],
+      "noivo": "Manuel Nunes Foiqueiro",
+      "noiva": "Josefa de Carvalho",
+      "data_casamento": "17/09/1859",
+      "pai_noivo": "José Nunes Foiqueiro",
+      "mae_noivo": "Maria André",
+      "pai_noiva": "Manuel de Carvalho",
+      "mae_noiva": "Luísa Dias",
+      "excerto": "Leitura normalizada: casamento 17/09/1859; noivo Manuel Nunes Foiqueiro, filho de José Nunes Foiqueiro e de Maria André; noiva Josefa de Carvalho, filha de Manuel de Carvalho e de Luísa Dias.",
+      "nota": "N.º 264. Dia «derasete» de setembro de 1859 (margem, noutra mão, «Dia 17 de 7bro»). A mãe do noivo está partida na viragem de linha («Maria An-» / «de,»): é Maria André, como no casamento de Maria Nunes Foiqueira, filha de José Nunes Foiqueiro e de Maria André, de 21/06/1846 (S8-C00001-m0085-e-02). Manuel de Carvalho e Luísa Dias batizam uma Luísa em 1846 (B4). Testemunhas: Manuel de Carvalho e Ana de Carvalho, solteiros, e Manuel Pires e Maria de Jesus («Jerus»). Assina o vigário João António Monteiro.",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura de 09/12/2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00001-m0155-e-01",
@@ -6128,6 +6180,541 @@
       "metodo": "Leitura visual integral do livro, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 238, pendentes 30."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0009",
+        "m0010",
+        "m0012",
+        "m0014",
+        "m0017",
+        "m0020",
+        "m0034",
+        "m0043",
+        "m0045",
+        "m0054",
+        "m0061",
+        "m0064",
+        "m0066",
+        "m0072",
+        "m0074",
+        "m0075",
+        "m0078",
+        "m0082",
+        "m0098",
+        "m0102",
+        "m0104",
+        "m0105",
+        "m0122",
+        "m0125",
+        "m0142",
+        "m0150",
+        "m0154"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de 09/12/2026, com página e recortes ampliados onde foi preciso, sem OCR; os pais duvidosos comparados com os batismos do S8 dos próprios noivos e dos filhos do casal (avós) e com os outros casamentos da família. Promovidos quando os noivos e a data se leem e o progenitor duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente. Ficam pendentes as datas que não se leem, os duplicados, o termo inacabado, os termos da família Furriel e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00001-m0010-e-03",
+        "S8-C00001-m0014-e-01",
+        "S8-C00001-m0014-e-03",
+        "S8-C00001-m0066-e-01",
+        "S8-C00001-m0078-e-01",
+        "S8-C00001-m0122-e-02",
+        "S8-C00001-m0150-e-01",
+        "S8-C00001-m0154-e-01",
+        "S8-C00001-m0009-e-03",
+        "S8-C00001-m0012-e-01",
+        "S8-C00001-m0017-e-03",
+        "S8-C00001-m0034-e-02",
+        "S8-C00001-m0043-e-02",
+        "S8-C00001-m0054-e-01",
+        "S8-C00001-m0102-e-02",
+        "S8-C00001-m0142-e-01",
+        "S8-C00001-m0020-e-02",
+        "S8-C00001-m0045-e-01",
+        "S8-C00001-m0061-e-02",
+        "S8-C00001-m0064-e-01",
+        "S8-C00001-m0072-e-01",
+        "S8-C00001-m0074-e-02",
+        "S8-C00001-m0075-e-01",
+        "S8-C00001-m0078-e-02",
+        "S8-C00001-m0082-e-01",
+        "S8-C00001-m0098-e-01",
+        "S8-C00001-m0104-e-02",
+        "S8-C00001-m0105-e-02",
+        "S8-C00001-m0125-e-01",
+        "S8-C00001-m0150-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-C00001-m0010-e-03",
+        "S8-C00001-m0014-e-01",
+        "S8-C00001-m0014-e-03",
+        "S8-C00001-m0066-e-01",
+        "S8-C00001-m0078-e-01",
+        "S8-C00001-m0122-e-02",
+        "S8-C00001-m0150-e-01",
+        "S8-C00001-m0154-e-01",
+        "S8-C00001-m0009-e-03",
+        "S8-C00001-m0012-e-01",
+        "S8-C00001-m0017-e-03",
+        "S8-C00001-m0034-e-02",
+        "S8-C00001-m0043-e-02",
+        "S8-C00001-m0054-e-01",
+        "S8-C00001-m0102-e-02",
+        "S8-C00001-m0142-e-01",
+        "S8-C00001-m0020-e-02",
+        "S8-C00001-m0045-e-01",
+        "S8-C00001-m0061-e-02",
+        "S8-C00001-m0064-e-01",
+        "S8-C00001-m0072-e-01",
+        "S8-C00001-m0074-e-02",
+        "S8-C00001-m0075-e-01",
+        "S8-C00001-m0078-e-02",
+        "S8-C00001-m0082-e-01",
+        "S8-C00001-m0098-e-01",
+        "S8-C00001-m0104-e-02",
+        "S8-C00001-m0105-e-02",
+        "S8-C00001-m0125-e-01",
+        "S8-C00001-m0150-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-C00001-m0010-e-03",
+        "S8-C00001-m0014-e-01",
+        "S8-C00001-m0014-e-03",
+        "S8-C00001-m0066-e-01",
+        "S8-C00001-m0078-e-01",
+        "S8-C00001-m0122-e-02",
+        "S8-C00001-m0150-e-01",
+        "S8-C00001-m0154-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00001-m0010-e-03",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Dia catorze de julho de 1822: Gabriel Gonçalves, filho de Sebastião [...] Gonçalves, já defunto, e de Maria Martins, com Maria Martins, filha de Manuel Martins, já defunto, e de sua mulher Maria Garcia (os mesmos nomes dos pais do noivo do n.º 1; coincidência anotada, sem fusão), todos desta freguesia. Testemunhas: Bernardo Garcia e sua mulher Bárbara Marques, e José de Ambrósio e sua mulher Maria Martins.",
+          "duvidas": [
+            "O nome do pai do noivo tem um elemento intermédio sob a rubrica «Beirão» da margem («Sebastião p[...] Gonçalves»), que não se lê com segurança."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0014-e-01",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 21,
+          "leitura_parcial": "Dia vinte e um de agosto de 1823: Manuel Pires Robalo, filho de José Pires Robalo e de [Ana?] Lopes, já defuntos, com Maria Nunes, viúva de Manuel Manso; dispensados em terceiro com quarto grau de afinidade. Testemunhas: Manuel Jorge e sua mulher Maria Antónia.",
+          "duvidas": [
+            "O nome próprio da mãe do noivo está borrado («Ana» ou «Maria» Lopes; no n.º 6 a mulher de José Pires Robalo é Maria Lopes)."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0014-e-03",
+          "imagem": "m0014",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 23,
+          "leitura_parcial": "Dia vinte e nove de «agosto, digo» setembro de 1823: João Barbosa, viúvo de Isabel Martins, natural da Nave, com Maria Pires, filha de Henrique («Arrigue») de Andrade, já defunto, e de sua mulher [...] Pires, desta freguesia. Testemunhas: o minorista Manuel Gonçalves Lucas, Josefa Caetana, solteira, Gabriel Nunes, solteiro, e Delfina, solteira, irmã da noiva.",
+          "duvidas": [
+            "O nome próprio da mãe da noiva não se lê com segurança («Vergínia»?)."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0066-e-01",
+          "imagem": "m0066",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 126,
+          "leitura_parcial": "Dia vinte e um de novembro de 1842: Bernardo Vaz e Francisca Antunes, deste lugar e freguesia do Souto; ele filho legítimo de Sebastião Vaz e Luísa Lourença («já defunt[a/os]»); ela filha legítima de José Antunes e de Maria Robala («Roballa») [Fortuna? / Turbina?], já defuntos; todos naturais desta freguesia do Souto, exceto a mãe do noivo, que era natural do Ozendo («d'Osindo»), de Quadrazais. Testemunhas: Manuel Vaz Fazenda, velho, e Ana Robala, sua mulher; José Gonçalves Garrido e Luísa Gonçalves, sua irmã, solteiros. Margem «Bernardo Vaz e Fran.ca Antunes». Assina o pároco António Gomes da Costa. A mãe do noivo, natural do Ozendo e casada com Sebastião Vaz, lembra a Luísa Rodrigues Fortuna do n.º 125; aqui vem escrito «Lourença»; sem fusão.",
+          "duvidas": [
+            "O último elemento do nome da mãe da noiva («Roballa Turbina»?, talvez «Fortuna» com F/T ambíguo desta mão) não se lê com segurança."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0078-e-01",
+          "imagem": "m0078",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 147,
+          "leitura_parcial": "Dia vinte e um de abril de 1845: Manuel Carvalho, viúvo que ficou de Margarida Nabais, e Luísa Martins André; ele filho legítimo de Manuel Carvalho e Luísa de Carvalho; ela filha legítima de Manuel André e Maria «do Roim»?. Testemunhas: António Fernandes Monteiro, Maria Fernandes Monteira, José Gonçalves Ambrósio e grande parte deste povo. Margem «M.el Car.o e Luiza M.ns André». Assina o vigário João António Monteiro. O casal Manuel Carvalho e Luísa Martins André aparece em batismos posteriores da base; sem fusão.",
+          "duvidas": [
+            "O apelido da mãe da noiva («Maria do Roim»?, talvez «do Rosário» ou outro) não se lê com segurança."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0122-e-02",
+          "imagem": "m0122",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 220,
+          "leitura_parcial": "14/06/1854 (margem, noutra mão, «Dia 14 de Julho de 1854»; o corpo diz «Junho»): José Robalo («Roballo») e Maria Garcia; ele filho legítimo de Vicente Robalo e Teresa Carvalha («Thereza Carvalha»); ela de António Garcia e «Izabel Carvalha» (o apelido fica no alto da folha 60). Testemunhas: João Nunes Dias e Maria Dias, todos desta freguesia. Na base, José Robalo e Maria Garcia batizam filhos desde 1856 (N00001), com avós paternos Vicente Robalo e Teresa Carvalha e maternos António Garcia e Isabel Martins. Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "A mãe da noiva está escrita «Izabel Carvalha», mas os n.os 189 e 202 deste livro e a base dão António Garcia casado com Isabel Martins: o «Carvalha» parece repetido da mãe do noivo; fica pendente em vez de criar um casal António Garcia × Isabel Carvalha."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0150-e-01",
+          "imagem": "m0150",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 258,
+          "leitura_parcial": "22/01/1859 (margem, noutra mão, «Dia 22 de Jan.o de 1859 / Bernardo Ant.s e M.a Luis»): Bernardo Antunes, «viúvo que ficou de Barbara Nunes», e Maria Luís, solteira; ele filho legítimo de «[nome emendado] Antunes» e de Quitéria Garcia («Quite-/ria Garcia»); ela de Bernardo Luís e Isabel Fernandes. Testemunhas: João Martins de Paulo, José Carrilho e Domingos Antunes, «e grande parte da freguesia»; «declaro que todos são naturais desta freguesia». O noivo parece ser o Bernardo Antunes que, com Bárbara Nunes, batiza filhos de 1819 a 1836 (B4) e é pai do noivo do n.º 248. Na base, José Antunes e Quitéria Garcia batizam filhos em 1793 e 1796 (B3), e Carlos Antunes e Quitéria Garcia um Julião em 1821 (B4); Bernardo Luís e Isabel Fernandes batizam Marias em 1831 e 1833 (B4); Bernardo Antunes, moleiro, e Maria Luís batizam filhos de 1862 a 1871 (N00002, N00003). Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O nome próprio do pai do noivo foi escrito por cima de outro e não se lê com segurança (Bern.do? Bento? José?). A base dá dois casais com Quitéria Garcia (José Antunes, 1793–1796; Carlos Antunes, 1821); fica pendente até reler o termo ou achar o batismo do noivo."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0154-e-01",
+          "imagem": "m0154",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 264,
+          "leitura_parcial": "17/09/1859 (margem, noutra mão, «Dia 17 de 7bro de 1859 / M.el N.es Foiqueiro e Josefa de Carv.o»; «derasete» no corpo): Manuel Nunes Foiqueiro e Josefa de Carvalho; ele filho de José Nunes Foiqueiro e de «Maria An-/de,»; ela de Manuel de Carvalho e Luísa Dias («Luira Dias»). Testemunhas (folha 76): Manuel de Carvalho e Ana de Carvalho, solteiros, e Manuel Pires e Maria de Jesus («Jerus»), todos desta freguesia. Na base, Manuel de Carvalho e Luísa Dias batizam uma Luísa a 31/05/1846 (B4); um Manuel Nunes Foiqueiro batiza filhos de 1862 a 1869 com Luísa Fernandes Clara e com Ana Martins (N00002), não com Josefa de Carvalho. Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O nome da mãe do noivo está partido na viragem de linha («Maria An-» / «de,») e não forma um nome seguro; a base não tem José Nunes Foiqueiro. Fica pendente até reler o termo ou achar o batismo do noivo."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0009-e-03",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "José Martins, filho de Manuel Martins, já defunto, e de sua mulher Catarina Nabais («Vabaz»; cf. o n.º 34), do lugar de Vale de Espinho, com Isabel Carvalha, filha de Francisco Carvalho e de sua mulher Maria Martins, já defuntos, naturais desta freguesia do Souto; dia doze de «J[...]ro» de 1822 (janeiro?). Testemunhas: João Garcia, Bernardo Nunes Gabriel e sua filha Ana, solteira, e João Gonçalves Lucas.",
+          "duvidas": [
+            "O mês do casamento está sob um borrão («J...ro», provavelmente janeiro, mas lançado depois de termos de fevereiro).",
+            "O apelido da mãe do noivo lê-se «Vabaz»; pelo n.º 34 (Maria Nabais, claro) será Nabais, mas o mês continua ilegível."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0012-e-01",
+          "imagem": "m0012",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 15,
+          "leitura_parcial": "Dia oito de maio de 1823: José Domenico de N[...] («Nalas»?), napolitano, viúvo de Maria Joaquina de Almeida, com Bárbara (na margem «Bárbara Nunes»), solteira, filha de Manuel Nunes de Ambrósio e de Luísa Martins, naturais desta freguesia. Testemunhas: José Nunes de Marcos e sua mulher Maria Nunes, também daqui naturais.",
+          "duvidas": [
+            "O apelido do noivo, estrangeiro («de Nalas»?), não se lê com segurança."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0017-e-03",
+          "imagem": "m0017",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 29,
+          "leitura_parcial": "Dia vinte e dois de «agosto [...] digo» de [...]bro de 1825: Manuel Gonçalves Martelo, filho de Manuel Gonçalves e de Paula Jorge, com Luísa de Amaral, filha de Sebastião de Amaral e de Luísa Pereira (os pais da noiva do n.º 22). Assina o pároco José António Fernandes.",
+          "duvidas": [
+            "O mês corrigido («digo aos vinte e dois de ...bro») está sob uma mancha; lê-se só o fim «-embro» (setembro, novembro ou dezembro)."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0034-e-02",
+          "imagem": "m0034",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 64,
+          "leitura_parcial": "Dia vinte e dois de junho de 1830: Miguel Antunes Vinagre, viúvo de Antónia Garcia (pais não nomeados), com Isabel Pires, filha legítima de José Pires e de sua mulher Ana «Çaganita» (na margem «Isabel Çaganita»). Testemunhas: Manuel Garcia, solteiro, filho de Martinho Garcia e de Maria Moreira (leitura provável), e Alexandre Robalo e sua mulher Maria Lourença, todos naturais desta freguesia.",
+          "duvidas": [
+            "O apelido da mãe da noiva lê-se «Çaganita» no corpo e na margem; a primeira letra (Ç, C ou G) é insegura. A base tem «Caganito», mas a forma não fica confirmada."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0043-e-02",
+          "imagem": "m0043",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 84,
+          "leitura_parcial": "Dia vinte e sete de novembro de 1834: «José Bernardo, filho legítimo de» — o termo interrompe-se aqui, sem pais, sem noiva, sem testemunhas e sem assinatura.",
+          "duvidas": [
+            "Termo inacabado: falta a noiva e a filiação; não há casamento identificável a integrar."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0054-e-01",
+          "imagem": "m0054",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 105,
+          "leitura_parcial": "15/01/1809, termo suplementar lavrado em novembro de 1839: Bernardo Garcia e Bárbara Marques; ele filho de Manuel Garcia e Maria Lourença; ela de Manuel Marques e Rosária Martins, já defuntos à data do termo. O casamento foi celebrado perante o reverendo [...] Rodrigues, então pároco, e não ficou lançado no livro; o pároco António Gomes Costa lavrou o termo com base no depoimento de testemunhas dignas de crédito e ao abrigo da Pastoral de 1814. Testemunhas do casamento: Domingos Garcia e Maria Garcia.",
+          "duvidas": [
+            "Termo suplementar: o casamento é de 15/01/1809, fora do intervalo do catálogo (1822–1859); fica pendente, como os suprimentos dos livros de batismos, até haver regra para datas anteriores ao livro."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0102-e-02",
+          "imagem": "m0102",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 188,
+          "leitura_parcial": "05/05/1849 (dia «cinco», desbotado): com licença do vigário, o reverendo José Fernandes Sanches, pároco dos Fóios?, casou Bernardo Fernandes Farinha e Maria Vaz; ele filho de Paulo Fernandes Farinha (sem mãe nomeada); ela filha de Gabriel Vaz e Ana do Rosário?. Testemunhas: José Vaz da Furriela e [...] (palavras riscadas), e José Fernandes Farinha. Margem «Bernardo Fr.es Farinha e Maria Vaz». Termo começado na folha 49v e acabado na 50; assina o vigário João António Monteiro.",
+          "duvidas": [
+            "Apelido da mãe da noiva desbotado e coberto pela tinta do verso: lê-se «do Rosario»?; na base, Gabriel Vaz aparece casado com Ana da Fonseca.",
+            "Dia do casamento («cinco») de leitura difícil."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0142-e-01",
+          "imagem": "m0142",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 249,
+          "leitura_parcial": "28/11/1857 (margem, noutra mão, «Dia 28 de 9bro de 1857 / Joaq.m Garcia e Catharina Luís»): Joaquim Garcia e Catarina Luís; ele filho legítimo de Manuel Garcia e de «Maria Nabiera?»; ela de António Luís e Bárbara Mansa («Barbara Mansa», o que confirma a leitura do n.º 239: a noiva é irmã do noivo desse termo). Testemunhas: Manuel Gonçalves e Ana Gonçalves, solteira, «e grande parte do povo». Na base, Manuel Garcia e Maria Pires batizam um Joaquim a 20/02/1822, com o pai natural de Alfaiates (B4), e Joaquim Garcia (Foiqueiro?) e Catarina Luís batizam um filho em 1861 (N00002). Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O apelido da mãe do noivo lê-se «Nabiera» (Nabeira? Ribeira?) e não se confirma na base, que dá a Manuel Garcia uma mulher chamada Maria Pires; fica pendente até reler o termo ou achar outro registo da família."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0020-e-02",
+          "imagem": "m0020",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 37,
+          "leitura_parcial": "Dia dezoito de outubro de 1827 (termo feito a 22): António Nunes, filho legítimo de Manuel Nunes e de Luísa Martins «do Furriel», com Ana Lourença, filha legítima de Luís Lourenço e de Luísa Martins (os pais do noivo do n.º 36); dispensados pelo núncio apostólico em quarto grau de consanguinidade. Testemunhas: Manuel Nunes e sua mulher Francisca Lograda, Joaquim Fernandes e João Gonçalves.",
+          "duvidas": [
+            "A mãe do noivo é dada como «Luísa Martins do Furriel»; o alcance do apelido «Furriel» (alcunha da família ou parte do nome) fica por resolver, como nos batismos da família Furriel."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0045-e-01",
+          "imagem": "m0045",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 87,
+          "leitura_parcial": "Dia oito de janeiro de 1838, perante o reverendo Gregório Martins Chorão, pároco de Aldeia da Ponte, por comissão: Joaquim Gonçalves Antão, filho legítimo de Manuel Gonçalves Antão e de Isabel Lopes, com Luísa Martins, filha legítima de Manuel Martins Furriel, já defunto, e de Maria Gonçalves, todos desta freguesia; dispensados no quarto grau de consanguinidade. Testemunhas: Manuel Fogeiro e sua mulher Maria Fogeira, o sacristão Joaquim Fernandes e mais gente da freguesia.",
+          "duvidas": [
+            "O pai da noiva é Manuel Martins Furriel; a família Furriel (Tarriel, Farriel, Furriel) continua pendente nos batismos até haver uma decisão de conjunto, e o termo fica pendente pela mesma razão."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0061-e-02",
+          "imagem": "m0061",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 118,
+          "leitura_parcial": "Dia vinte de fevereiro de 1841: Baltasar Nunes («Balthezar»), filho legítimo de José Nunes Baltasar e de sua mulher Maria Paula, com Ana Martins Furriel, filha legítima de Manuel Martins Furriel, já defunto, e de sua mulher Maria Nunes, todos naturais desta freguesia do Souto; examinados em doutrina cristã; dispensados em tempo competente no Juízo da Provisoria de Pinhel em terceiro grau igual de consanguinidade, de que apresentaram sentença. Testemunhas: António Garcia e sua mulher Isabel Martins, Domingos Martins Furriel e sua filha Isabel Martins Furriel, e mais gente deste povo. Margem «Balthezar Nunes e Anna M.z Furiel». Termo começado na folha 29 e acabado na 29v; assina o pároco António Gomes Costa.",
+          "duvidas": [
+            "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37 e 87."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0064-e-01",
+          "imagem": "m0064",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 122,
+          "leitura_parcial": "Dia vinte e dois de julho de 1841: Domingos Martins Furriel («Turiel»/«Furiel») e Maria Gonçalves Louceira, ambos naturais desta freguesia; ele filho legítimo de Domingos Martins Furriel e de sua defunta mulher Maria Carvalha; ela filha legítima de Luís Gonçalves Louceiro e de sua mulher Luísa Nunes, todos desta freguesia do Souto. Examinados em doutrina cristã. Testemunhas: José Gonçalves Ambrósio e sua mulher Maria Martins Robala, o professor Manuel Fernandes Ruço e alguma gente desta freguesia. Margem «Domingos Furriel e M.a Glz Louceira». Assina o pároco António Gomes Costa. O casal parece ser o dos avós paternos «Domingos Martins Furriel/Farriel/Torriel e Maria Gonçalves (Loureira?)» de vários batismos de 1860 a 1882 (N00002, N00007, N00009); sem fusão.",
+          "duvidas": [
+            "O noivo e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87 e 118."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0072-e-01",
+          "imagem": "m0072",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 136,
+          "leitura_parcial": "Dia vinte e sete de novembro de 1843: José Gomes da Leonor («da Lianor») e Maria Gonçalves Gaiona; ele filho legítimo de Manuel Gomes da Leonor («da Lianor») e de sua mulher Maria Vaz da Furriela («da Furriella»); ela filha de Manuel Gonçalves da Gaiona e de Maria Lourença; todos naturais desta freguesia. Testemunhas: José Vaz e sua mulher Maria Gonçalves Martela; José Dias e Ana Gonçalves da Teresa; e mais grande parte do povo. Examinados em doutrina cristã. Assina o pároco João António Monteiro. O noivo tem o nome da testemunha do n.º 130 (José Gomes da Leonor); sem fusão.",
+          "duvidas": [
+            "A mãe do noivo é dada como «Maria Vaz da Furriella»; o alcance do elemento «da Furriela» (alcunha da família Furriel ou parte do nome) fica por resolver, como nos batismos da família Furriel e no n.º 37."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0074-e-02",
+          "imagem": "m0074",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 141,
+          "leitura_parcial": "Dia vinte e cinco de julho de 1844: Manuel Martins Ferrador e Maria Martins Furriel; ele filho legítimo de José Ferrador e Isabel Nabais; ela filha de Domingos Martins Furriel e Maria Carvalha; todos naturais e moradores desta freguesia. Testemunhas: Alexandre Robalo e sua mulher, e Manuel José e Ana Gomes. Margem «Manoel Martins Ferrador e Maria Martins». Termo começado na folha 35v e acabado na 36; assina o vigário João António Monteiro. Os pais da noiva são os do noivo do n.º 122 (Domingos Martins Furriel e Maria Carvalha); sem fusão.",
+          "duvidas": [
+            "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87, 118 e 122."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0075-e-01",
+          "imagem": "m0075",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 142,
+          "leitura_parcial": "Dia vinte e oito de agosto de 1844: Manuel Nunes da Rita («Manoel Martins, digo, Nunes da Ritta») e Luísa Martins Furriel; ele filho legítimo de Manuel Nunes da Rita e Maria Ramos; ela filha de Domingos Martins Furriel e Maria Martins de Carvalho. Testemunhas: Baltasar Nunes e Ana Martins (os noivos do n.º 118), João Nunes e Maria Nunes da Rita, e mais grande parte do povo. Margem «M.el Nunes da Ritta e Luiza M.ns Furriel». Assina o vigário João António Monteiro. Os pais da noiva lembram os dos n.os 122 e 141 (Domingos Martins Furriel e Maria Carvalha); sem fusão.",
+          "duvidas": [
+            "A noiva e o pai são da família Furriel (Tarriel, Farriel, Furriel), que continua pendente nos batismos até haver uma decisão de conjunto; o termo fica pendente pela mesma razão, como os n.os 37, 87, 118, 122 e 141."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0078-e-02",
+          "imagem": "m0078",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 148,
+          "leitura_parcial": "Dia seis de abril de 1845 (lançado depois do n.º 147, de 21 de abril): Manuel Garcia e Luísa Gomes; ele filho legítimo de Manuel Garcia e Maria de Matos, natural da Nave; ela filha legítima de Manuel Gomes da Leonor («da Leanor») e Maria Vaz da Furriela («da Furriella»). Examinados em doutrina cristã. Testemunhas: Manuel Gonçalves Antão e Isabel da [...]; Manuel de Matos e Ana Martins; todos desta freguesia. Margem «M.el G.a e Luiza Gomes». Termo começado na folha 37v e acabado na 38; assina o vigário João António Monteiro. Os pais da noiva são os do noivo do n.º 136; sem fusão.",
+          "duvidas": [
+            "A mãe da noiva é dada como «Maria Vaz da Furriella»; o alcance do elemento «da Furriela» fica por resolver, como no n.º 136 e nos batismos da família Furriel."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0082-e-01",
+          "imagem": "m0082",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 153,
+          "leitura_parcial": "No mesmo dia do n.º 152 (09/07/1845): Manuel Vaz e Maria Vaz da Conceição; ele filho legítimo de Manuel Vaz da Furriela («da Furriella») e Ana Dias; ela filha legítima de Manuel Martins Furriel e Maria Gonçalves de Antão. Dispensados do parentesco pelo internúncio delegado neste reino; examinados em doutrina cristã. Testemunhas: José Vaz da Furriela («da Furriella») e Luísa Gonçalves; José Martins Nicolau e Margarida Martins «do Ruim»? (o casal que testemunha o n.º 177; na base, José Martins Nicolau e Margarida Martins «Ruim»/Ruiva?); todos desta freguesia. Margem «No dia 9 de Julho de 1845 M.el Vaz e M.a da Conceição». Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O pai do noivo é «Manuel Vaz da Furriella» e o pai da noiva «Manuel Martins Furriel»: apelido da família Furriel/Tarriel/Farriel, que fica pendente.",
+            "Complemento da testemunha Margarida Martins («do Ruim»?) sem leitura segura (marca de água sobre o texto)."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0098-e-01",
+          "imagem": "m0098",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 180,
+          "leitura_parcial": "31/07/1848: João Lourenço Logrado e Isabel Martins Furriel; ele filho legítimo de Manuel Lourenço Logrado e Bárbara Martins; ela filha legítima de Domingos Martins Furriel e Maria Carvalha. Testemunhas: Manuel Martins Furriel e Leonor Garcia («Leanor»); todos desta freguesia. Margem «João L.co e Izabel M.ins». Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "A noiva e o pai dela têm o apelido Furriel (família Furriel/Tarriel/Farriel), que fica pendente."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0104-e-02",
+          "imagem": "m0104",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 191,
+          "leitura_parcial": "18/07/1849: na presença do vigário, Domingos Carrilho («Carrilho», margem «Domingos Carrilho e Maria Vaz») casou «in facie Ecclesiae» com Maria Vaz; ele filho legítimo de José Carrilho e Maria Gonçalves Lourença; ela filha de Manuel Vaz da Furriela («Vaz da Furriella») e Ana Dias (os pais do noivo do n.º 153). Testemunhas: José Vaz e Luísa Gonçalves («Luira») «e parte da gente da freguesia». Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O pai da noiva é «Manuel Vaz da Furriella»: apelido da família Furriel/Tarriel/Farriel, que fica pendente."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0105-e-02",
+          "imagem": "m0105",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 193,
+          "leitura_parcial": "No mesmo dia 12/09/1849: João Gaião casou com Maria Gonçalves de Matos («de Matos»; margem «João Gaião e M.a G.s de Matos»); ele filho legítimo de Manuel Gaião e Luísa Robala («Raballa»); ela filha de Manuel Gonçalves de Matos («de Mattos») e Ana Vaz da Furriela («Vaz da Furriella»), todos naturais desta freguesia. Testemunhas: Luís Carrilho e Maria Nunes, João Nunes e Luísa Martins Gaiona (a noiva do n.º 154, filha de Manuel Martins Gaião e Luísa Robala). Na base, João Gaião e Maria Gonçalves de Matos são padrinhos, casados, em 1860+ (N00002). Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "A mãe da noiva é «Anna Vaz da Furriella»: apelido da família Furriel/Tarriel/Farriel, que fica pendente."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0125-e-01",
+          "imagem": "m0125",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 224,
+          "leitura_parcial": "30/11/1854 (margem, noutra mão, «Dia 30 de 9bro de 1854 / J.e Carv.o e Luira Vaz»): José Carvalho e Luísa Vaz da Furriela («Luira Vaz da Furriella»); ele filho legítimo de Manuel Carvalho e Luísa Martins («Luira»); ela de Manuel Vaz da Furriela e Ana Dias (os pais dos noivos dos n.os 153 e 191). Testemunhas (folha 61v): Domingos Gonçalves e sua mulher «e várias pessoas desta freguesia», todos naturais desta freguesia. Na base, José Carvalho e Luísa Vaz batizam filhos em 1859 (N00001) e 1861 (N00002), e aparecem como avós no N00028 com «Luísa Vaz da Furriela». Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "A noiva e o pai dela têm o apelido «da Furriella»: família Furriel/Tarriel/Farriel, que fica pendente."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00001-m0150-e-02",
+          "imagem": "m0150",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 259,
+          "leitura_parcial": "05/03/1859 (margem, noutra mão, «Dia 9? de Março de 1859 / João Vas e M.a Nunes»; o corpo diz «cinco» e prevalece): João Vaz «da Turrella/Furriella» e Maria Nunes; ele filho legítimo de Gabriel Vaz «da Furriella» e Ana da Fonseca; ela de Bernardo Nunes e Maria Nunes. Testemunhas (folha 74): Bernardo Fernandes Farinha e Maria Vaz, e Manuel Martins André e Maria Martins André, solteira, todos desta freguesia. O noivo é irmão do noivo do n.º 245 (mesmos pais). Na base, Gabriel Vaz e Ana da Fonseca batizam um João a 29/08/1834 e outros filhos de 1829 a 1843 (B4); Bernardo Nunes (Alfaiate) e Maria Nunes batizam uma Maria a 31/01/1838 (B4); João Vaz da Furriela e Maria Nunes Alfaiata batizam filhos em 1862 e 1864 (N00002). Assina o vigário João António Monteiro.",
+          "duvidas": [
+            "O próprio termo dá ao noivo e ao pai o complemento «da Furriella»; pela regra do Furriel fica pendente até se decidir a ligação desta família."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes do C00001 (casamentos de 1822 a 1859). Promovidos 8, corrigidos 0, mantidos 22. Confirmados 246, pendentes 22."
     }
   ]
 }

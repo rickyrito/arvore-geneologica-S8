@@ -116,3 +116,11 @@ Para os retomar: reler o termo com recortes maiores ou achar outro registo da fa
 - **Relatório:** os casamentos confirmados do S8 passam de 42 (só do B1) a 280. Entram 564 coincidências de nomes sem fusão, em 219 termos: 191 de nubentes, 174 de pais do noivo e 199 de pais da noiva.
 
 Totais dos trinta e três livros: **7397 entradas, 5227 confirmadas e 2170 pendentes**. Suplemento: **16 066 pessoas e 5591 núcleos**. Aplicação: **38 273 pessoas, 14 844 famílias e 5227 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_c00001_dec.py`.
+
+8 dos 30 pendentes promovidos, com o progenitor duvidoso apoiado no S8: o pai de Gabriel Gonçalves (1822) é Sebastião Gonçalves, como no batismo do noivo; a mãe de Manuel Pires Robalo (1823) é Maria Lopes; a mãe da noiva de João Barbosa (1823) é Maria Pires, como no batismo de um neto; a mãe da noiva de Bernardo Vaz (1842) é Maria Robala, sem o «Turbina?»; a de Luísa Martins André (1845) é Maria do Ruim, como nos batismos dos sobrinhos; a «Izabel Carvalha» de 1854 fica Isabel Martins, lapso do termo; o pai emendado de Bernardo Antunes (1859) é José Antunes, e a «Maria An-/de» de 1859 é Maria André. O termo suplementar de 1839 (n.º 105) duplica o casamento de Bernardo Garcia de 13/01/1810 do C2 e fica pendente. Ficam também os 14 da família Furriel, o termo inacabado, os meses sob borrão, o apelido do noivo napolitano, a «Çaganita», a mãe «Nabiera?» e o dia desbotado de 1849.
+
+Estado depois da revisão: **246 confirmadas e 22 pendentes**.
