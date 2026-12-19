@@ -4,7 +4,7 @@ Atualizado em 05/12/2026. Comunicar em português. `PT-ADGRD-PRQ-PSBG33-001-0000
 
 ## Estado
 
-Inventário m0001–m0652 completo: **502 entradas, 463 confirmadas e 39 pendentes** (392 e 110 antes das regras dos santos óleos e do pai incógnito).
+Inventário m0001–m0652 completo: **502 entradas, 476 confirmadas e 26 pendentes** (392 e 110 antes das regras dos santos óleos e do pai incógnito).
 
 **Regra dos santos óleos (06/12/2026).** Um termo que só regista os santos óleos a uma criança batizada antes em casa, sem o dia desse batismo, confirma-se com a data dos óleos (`data_santos_oleos`), se ela e os campos essenciais forem legíveis; o batismo fica «antes de» essa data, também no GEDCOM (`BEF`), e a data dos óleos não se copia para o batismo. A promoção usou a leitura revista anterior, sem nova leitura do original. Confirmaram-se 39 termos: m0027-e-01, m0071-e-01, m0072-e-01, m0083-e-01, m0086-e-01, m0089-e-01, m0101-e-01, m0207-e-01, m0211-e-02, m0273-e-01, m0280-e-01, m0284-e-01, m0285-e-01, m0303-e-02, m0307-e-01, m0313-e-01, m0321-e-02, m0334-e-01, m0349-e-01, m0366-e-01, m0372-e-01, m0413-e-01, m0415-e-01, m0418-e-01, m0420-e-01, m0470-e-01, m0475-e-01, m0525-e-01, m0529-e-01, m0536-e-01, m0541-e-01, m0560-e-01, m0607-e-01, m0621-e-01, m0622-e-01, m0623-e-01, m0634-e-01, m0638-e-01 e m0644-e-01. Em m0349-e-01, m0475-e-01 e m0607-e-01 o dia do nascimento é de leitura provável e não se registou. Continua pendente m0087-e-01 (complemento paterno «Balão?»). Os outros termos de santos óleos continuam pendentes pelas outras dúvidas que têm.
 
@@ -544,5 +544,6 @@ Pedido do utilizador: «sim, começa pelo N00003 e continua a revir tudo» e, so
 
 - 1860–1861 (m0007–m0104): 13 promovidos e 5 mantidos. Entre os promovidos estão quatro suprimentos com dia e despacho escrito, lançados com a data histórica do batismo: Maria (30/11/1837), Manuel Nabais (15/02/1837), Maria José (15/02/1835) e Manuel Pires (01/03/1833). O suprimento de Belisanda (1832) fica pendente: diz «Por todo o mes de» fevereiro, sem dia.
 - 1862–1864 (m0138–m0315): 16 promovidos e 16 mantidos. As leituras curtas de 1862 foram refeitas em recorte (por exemplo Salvador Sagas, não Sebastião, e santos óleos a 22/07/1862, não 26). O suprimento de 1864 de Manuel Gonçalves Ambrósio entra com a data histórica (17/02/1837); o de Maria Garcia (1835) fica pendente, porque não dá a data do batismo e o pai é João, não Simão. Ficam pendentes os suprimentos «por todo o mês», os dias emendados, os nomes em entrelinha e os assentos anulados.
+- 1865–1869 (m0332–m0646): 13 promovidos e 5 mantidos; fim da revisão do 00002. As mães escritas «Horaria» (Rosária), «Luria» (Maria Luís), «do Jeres» (Maria de Jesus) e os nomes reescritos ficam fixados pelos batismos e casamentos do S8 do mesmo casal, com pergunta ao Carlos. O suprimento de José Fernandes Ruço entra com a data histórica (10/01/1834). Ficam pendentes o termo com sexo contraditório, os suprimentos sem dia e o de José Antunes (1837), cuja mãe tem o apelido incerto.
 
-Estado depois da revisão: **463 confirmadas e 39 pendentes**.
+Estado depois da revisão: **476 confirmadas e 26 pendentes**.
