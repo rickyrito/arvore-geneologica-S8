@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeCasamentos/PT-ADGRD-PRQ-PSBG33-002-00004/registo.json",
   "metodo": "Leitura visual das 26 imagens (páginas únicas), com recortes ampliados, sem OCR. É o duplicado de 1862 do registo de casamentos do Soito, todo na mão do vigário João António Monteiro. Cada termo confirma-se com os nubentes, o dia do casamento e os pais nomeados; um nome essencial inseguro, ou o apelido Furriel num nubente ou progenitor, deixa o termo pendente. Avós, idades, moradas, testemunhas e celebrante ficam na nota. Do n.º 5 em diante o vigário usa uma fórmula curta, sem hora nem avós. Nesta mão o C maiúsculo parece um l, o c parece um e, o z parece um r («Luira» = Luísa) e «nc» parece «ss» («Grenssaha» = Grencha).",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -178,7 +178,7 @@
         "O nome da avó materna do noivo lê-se «Parilla»? da Furriella; fica por confirmar.",
         "A testemunha solteira chama-se Bernardo Jorge no corpo e «Domingos + Jorge» na assinatura."
       ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00004-m0004-e-02",
@@ -367,6 +367,41 @@
       "metodo": "Leitura visual integral do livro, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 9, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0003"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR; os pais duvidosos comparados com os batismos do S8 dos próprios noivos e dos filhos do casal (avós), com os outros casamentos e com os óbitos da família. Promovidos quando os noivos e a data se leem e o progenitor duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente. Ficam pendentes os termos da família Furriel e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00004-m0003-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-C00004-m0003-e-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00004-m0003-e-01",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 1,
+          "leitura_parcial": "Dia 22 de fevereiro de 1862, às oito horas da manhã, na igreja paroquial do Soito, concelho e distrito eclesiástico do Sabugal, diocese de Pinhel, perante o vigário João António Monteiro; certidões de proclamas por três dias festivos nesta freguesia e os mais papéis correntes, sem impedimento canónico ou civil: Manuel Vaz, de 22 anos («vinte e / dois»), solteiro, baptizado no Soito, filho de José Vaz da Furriella, lavrador, e de Luísa Gonçalves, moradores na rua segunda; avós paternos Gabriel Vaz da Furriella e Maria Martins, maternos Manuel Gonçalves Martelo e «Parilla»? da Furriella. Com Ana Jorge, de 24 anos, solteira, baptizada no Soito, filha de Manuel Jorge e de Ana Garcia, lavrador, moradores neste mesmo lugar; avós paternos Manuel Jorge e Maria Gonçalves, maternos Pedro Garcia e Luísa de Oliveira. Testemunhas: Bernardo Jorge, solteiro; Isabel Mansa, solteira; Manuel Nunes «Mourinho» (ou Meirinho; leitura insegura) e Emília de Oliveira, casados, moradores. Assinam «Manuel + Vaz» com cruz e Manuel Nunes pela sua mão; Gregório Fr. a rogo da cônjuge, de Isabel Mansa e de Emília de Oliveira; na linha das cruzes lê-se «Domingos + Jorge solteiro», quando o corpo chama Bernardo Jorge à testemunha; o vigário João António Monteiro. De m0003 a m0004.",
+          "duvidas": [
+            "O pai do noivo é «José Vaz da Furriella»; o alcance do apelido «Furriella» (alcunha da família ou parte do nome) fica por resolver, como nos outros termos da família Furriel.",
+            "O nome da avó materna do noivo lê-se «Parilla»? da Furriella; fica por confirmar.",
+            "A testemunha solteira chama-se Bernardo Jorge no corpo e «Domingos + Jorge» na assinatura."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 9, pendentes 1."
     }
   ]
 }

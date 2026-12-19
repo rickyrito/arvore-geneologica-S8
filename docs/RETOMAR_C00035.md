@@ -143,3 +143,11 @@ Totais dos setenta e sete livros:
 - **8470 entradas:** 6244 confirmadas e 2226 pendentes;
 - **suplemento:** 20 254 pessoas e 7378 núcleos;
 - **aplicação:** 42 461 pessoas, 16 631 famílias e 6244 assentos S8.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_cpq_dec.py`.
+
+Promovido o n.º 1 (02/02/1893), casamento de António José Pereira com Maria José Viriato: a noiva assina «Maria José Veriato Sarrid Pompeu», e fica Viriato no nome dela e do pai, com os outros dois apelidos fora do nome e pergunta ao Carlos. Os n.os 8, 9 e 10 ficam pendentes pela regra do Furriel.
+
+Estado depois da revisão: **7 confirmadas e 3 pendentes**.

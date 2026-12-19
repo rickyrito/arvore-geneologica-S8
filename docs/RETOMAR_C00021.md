@@ -123,3 +123,11 @@ Totais dos sessenta e três livros:
 - **8303 entradas:** 6084 confirmadas e 2219 pendentes;
 - **suplemento:** 19 313 pessoas e 6907 núcleos;
 - **aplicação:** 41 520 pessoas, 16 160 famílias e 6084 assentos S8.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_cpq_dec.py`.
+
+Promovido o n.º 12 (11/06/1879), casamento de Manuel Nunes Meirinho com Maria Nabais, viúva: o corpo dá o pai da noiva como «Manoel Nabais», mas a mãe, Rita Martins André, é mulher de José Nabais, e o S8 tem o batismo da noiva (1842), o casamento dela com José de Carvalho (1865) e o óbito do marido (1866). Fica José Nabais, por lapso do vigário, com pergunta ao Carlos. O n.º 2 fica pendente pela regra do Furriel.
+
+Estado depois da revisão: **15 confirmadas e 1 pendentes**.

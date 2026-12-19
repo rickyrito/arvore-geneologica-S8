@@ -163,3 +163,11 @@ Totais dos noventa e dois livros:
 - **8659 entradas:** 6424 confirmadas e 2235 pendentes;
 - **suplemento:** 21 327 pessoas e 7917 núcleos;
 - **aplicação:** 43 534 pessoas, 17 170 famílias e 6424 assentos S8.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_cpq_dec.py`.
+
+Nenhum promovido: o n.º 1 é da família Furriel e fica pendente à espera da decisão de conjunto sobre o apelido (pergunta na folha «Apelidos» da lista do Carlos).
+
+Estado depois da revisão: **16 confirmadas e 1 pendentes**.

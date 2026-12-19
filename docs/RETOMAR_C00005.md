@@ -62,3 +62,11 @@ O blog (`dados/casamentos.csv`) tem as 19 linhas de 1863, com os mesmos nubentes
 - **Relatório:** os casamentos confirmados do S8 passam de 307 a 325, e os pendentes de 83 a 84. Entram 46 coincidências de nomes com a base, sem fusão: 13 de nubentes, 15 de pais do noivo e 18 de pais da noiva.
 
 Totais dos quarenta e sete livros: **8111 entradas, 5897 confirmadas e 2214 pendentes**. Suplemento: **18 200 pessoas e 6350 núcleos**. Aplicação: **40 407 pessoas, 15 603 famílias e 5897 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_cpq_dec.py`.
+
+Nenhum promovido: o n.º 3 é da família Furriel e fica pendente à espera da decisão de conjunto sobre o apelido (pergunta na folha «Apelidos» da lista do Carlos).
+
+Estado depois da revisão: **18 confirmadas e 1 pendentes**.

@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeCasamentos/PT-ADGRD-PRQ-PSBG33-002-00005/registo.json",
   "metodo": "Leitura visual das 32 imagens (páginas únicas), com recortes ampliados, sem OCR. É o duplicado de 1863 do registo de casamentos do Soito (cada termo diz «fiz em duplicado»), todo na mão do vigário João António Monteiro, com a fórmula curta, sem hora nem avós. Cada termo confirma-se com os nubentes, o dia do casamento e os pais que o termo nomeia (no n.º 1 o vigário declara ignorar os pais do noivo, de Alfaiates); um nome essencial inseguro, ou o apelido Furriel num nubente ou progenitor, deixa o termo pendente. Idades, estados, ofícios, dispensas, testemunhas e assinaturas ficam na nota. Nesta mão o C maiúsculo parece um l, o c parece um e («Maleata» = Malcata), o s/z parece um r («Luira» = Luísa, «Ambrorio» = Ambrósio), «nc» parece «ss» e o S maiúsculo parece um L. Mantêm-se as formas femininas escritas (Lourença, Carrilha, Sancha, Garrida, Alfaiata, Ruça, Monteira); «Alffaiata» num homem fica Alfaiate e «Foigeiro/Foiguiro» fica Foigueiro, com nota.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -251,7 +251,7 @@
         "A mãe da noiva chama-se «Ana Vaz da Furriella»; pela regra dos apelidos Furriel num progenitor o termo fica pendente até se resolver o alcance de «da Furriella».",
         "Os pais do noivo do n.º 5 chamam-se Manuel Gonçalves de Matos e Ana Vaz, sem «da Furriella»; podem ser os mesmos pais, mas não se funde."
       ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00005-m0008-e-02",
@@ -580,6 +580,40 @@
       "metodo": "Leitura visual integral do livro, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 18, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0007"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR; os pais duvidosos comparados com os batismos do S8 dos próprios noivos e dos filhos do casal (avós), com os outros casamentos e com os óbitos da família. Promovidos quando os noivos e a data se leem e o progenitor duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente. Ficam pendentes os termos da família Furriel e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00005-m0007-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-C00005-m0007-e-02"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00005-m0007-e-02",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "Dia 31 de janeiro de 1863, sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário; todos os papéis do estilo correntes, sem impedimento canónico ou civil; feito em duplicado: Bernardo de Oliveira, de 38 anos, solteiro, lavrador, filho de Manuel de Oliveira e de Luísa Carrilha; com Isabel Gonçalves de Matos, de 37 anos, solteira, filha de Manuel Gonçalves de Matos e de Ana Vaz da Furriella; ambos naturais, baptizados e moradores nesta freguesia. Testemunhas: Manuel Gonçalves Martelo, casado, lavrador; Domingos Gonçalves, solteiro, jornaleiro. Ninguém assina além do vigário João António Monteiro. O noivo é irmão do noivo do n.º 6 (os mesmos pais). De m0007 a m0008.",
+          "duvidas": [
+            "A mãe da noiva chama-se «Ana Vaz da Furriella»; pela regra dos apelidos Furriel num progenitor o termo fica pendente até se resolver o alcance de «da Furriella».",
+            "Os pais do noivo do n.º 5 chamam-se Manuel Gonçalves de Matos e Ana Vaz, sem «da Furriella»; podem ser os mesmos pais, mas não se funde."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 0, corrigidos 0, mantidos 1. Confirmados 18, pendentes 1."
     }
   ]
 }

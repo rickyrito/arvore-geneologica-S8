@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeCasamentos/PT-ADGRD-PRQ-PSBG33-002-00021/registo.json",
   "metodo": "Leitura visual das 20 imagens (páginas únicas), com metades e recortes ampliados, sem OCR. É o exemplar «Dupplicado» (assim no alto da capa) do registo de casamentos do Soito de 1879, e cada termo diz «lavrei em duplicado este assento». A abertura (na capa) e o encerramento são do arcipreste António Gomes Costa, da Nave, 31 de dezembro de 1878; as rubricas vão de «F.1», na capa, a «F. 9», as nove meias folhas do encerramento, e o visto (Nave, 26 de janeiro de 1880, sem assinatura) fica no fim do n.º 16. Os dezasseis termos são seguidos (n.º 1 a 16, de 8 de janeiro a 30 de outubro de 1879), sem hora nem avós, todos «na minha prezença» e todos escritos e fechados pelo vigário Manuel Nunes Garcia («Era ut supra. O Vigario Manoel Nunes Garcia»). Cada termo confirma-se com os nubentes, o dia do casamento e os pais que o termo nomeia; idades, estados, ofícios, dispensas, testemunhas e assinaturas ficam na nota. Os viúvos (n.os 4, 7, 8, 12 e 13) só têm o primeiro cônjuge nomeado no n.º 4; os casamentos anteriores prováveis encontrados nos livros já lidos ficam como coincidência, sem fusão. Nesta mão o N maiúsculo tem uma laçada e parece «etN» («etunes» = Nunes, «etabais» = Nabais, «etarcizo» = Narciso), o F parece um T («Telismina» = Felismina, «Forriella» = Furriela) e o R parece «Br» («Brozaria» = Rosária); nos casos duvidosos decidiram os batismos S8 dos mesmos casais. Ficam pendentes o n.º 2 (a mãe da noiva leva «Forriella») e o n.º 12 (o pai da noiva escreve-se Manuel Nabais, contra o José Nabais dos casamentos de 1861 e 1865). Lianor escreve-se Leonor. Mantêm-se as formas escritas Garrida, Mansa, Carrilha e Alfaiata (em mulheres).",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -160,7 +160,7 @@
       "duvidas": [
         "A mãe da noiva leva «Forriella» (Furriela); pela regra dos apelidos, Furriel num nubente ou progenitor deixa o termo pendente até se resolver o alcance de «Furriel». Os batismos S8 têm o casal João Lourenço Logrado e Isabel Martins Furriel/Farriel."
       ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Revisto em 19/12/2026: mantém-se pendente pela regra do Furriel, que espera a decisão de conjunto sobre a família (a pergunta sobre o apelido está na folha «Apelidos» da lista do Carlos)."
     },
     {
       "id": "S8-C00021-m0004-e-01",
@@ -348,13 +348,20 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "casamento",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 12,
-      "leitura_parcial": "Dia 11 de junho de 1879 («onze dias do mes de Junho»), sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, «tendo sido despensados em terceiro e quarto grau de affinidade»; «lavrei em duplicado este assento». Manuel Nunes Meirinho («Manoel etunes Meirinho»), de 28 anos, solteiro, pastor, natural, morador e baptizado nesta freguesia, filho de Manuel Nunes Meirinho e de Emília de Oliveira («Emilia d’Oliveira»; os pais do José Nunes Meirinho do livro de 1874, irmão provável); com Maria Nabais («Maria etabais»), de 39 anos, viúva (o termo não nomeia o marido), tecedeira, natural, moradora e baptizada nesta freguesia, filha de «Manoel etabais» e de Rita Martins André («Rita Martins André»), naturais desta freguesia. Testemunhas: Manuel Nabais («Manoel etabais»), lavrador; Bárbara Gonçalves, fiadeira, naturais e moradores nesta freguesia. Ninguém assina. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 12 / Manoel etunes Meirinho e Maria etabais». Ocupa a metade superior de m0009, depois do fim do n.º 11.",
-      "duvidas": [
-        "O pai da noiva escreve-se claramente «Manoel etabais» (Manuel Nabais), mas nos livros já lidos a Maria Nabais que casou em 1865 com José de Carvalho (23 anos, livro de 1865) e o Manuel Nabais que casou em 1861 são filhos de José Nabais e Rita Martins André, e não há nenhum casal Manuel Nabais e Rita Martins André. A testemunha Manuel Nabais, lavrador, é provavelmente o irmão da noiva; o nome do pai pode ser lapso do vigário. Fica pendente até outra fonte decidir o pai, sem fundir com a Maria Nabais de 1865."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "Dia 11 de junho de 1879 («onze dias do mes de Junho»), sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, «tendo sido despensados em terceiro e quarto grau de affinidade»; «lavrei em duplicado este assento». Manuel Nunes Meirinho («Manoel etunes Meirinho»), de 28 anos, solteiro, pastor, natural, morador e baptizado nesta freguesia, filho de Manuel Nunes Meirinho e de Emília de Oliveira («Emilia d’Oliveira»; os pais do José Nunes Meirinho do livro de 1874, irmão provável); com Maria Nabais («Maria etabais»), de 39 anos, viúva (o termo não nomeia o marido), tecedeira, natural, moradora e baptizada nesta freguesia, filha de «Manoel etabais» e de Rita Martins André («Rita Martins André»), naturais desta freguesia. Testemunhas: Manuel Nabais («Manoel etabais»), lavrador; Bárbara Gonçalves, fiadeira, naturais e moradores nesta freguesia. Ninguém assina. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 12 / Manoel etunes Meirinho e Maria etabais». Ocupa a metade superior de m0009, depois do fim do n.º 11.",
+      "duvidas": [],
+      "noivo": "Manuel Nunes Meirinho",
+      "noiva": "Maria Nabais",
+      "data_casamento": "11/06/1879",
+      "pai_noivo": "Manuel Nunes Meirinho",
+      "mae_noivo": "Emília de Oliveira",
+      "pai_noiva": "José Nabais",
+      "mae_noiva": "Rita Martins André",
+      "excerto": "Leitura normalizada: casamento 11/06/1879; noivo Manuel Nunes Meirinho, filho de Manuel Nunes Meirinho e de Emília de Oliveira; noiva Maria Nabais, filha de José Nabais e de Rita Martins André.",
+      "nota": "N.º 12. Dia onze de junho de 1879. A noiva, de 39 anos, tecedeira, é viúva (o termo não nomeia o marido); os noivos foram dispensados em terceiro e quarto grau de afinidade. O corpo dá o pai da noiva como «Manoel etabais» (Manuel Nabais), com leitura segura no recorte, mas o S8 não tem nenhum casal Manuel Nabais e Rita Martins André, e tem José Nabais casado com Rita Martins André: batismo da filha Maria em 19/02/1842 (S8-B4-m0320-e-02), casamento dela com José de Carvalho em 21/01/1865 (S8-C00007-m0007-e-02) e óbito do marido, casado com Maria Nabais, em 22/10/1866 (S8-O00005-m0024-e-01). A testemunha Manuel Nabais, lavrador, tem o nome do irmão da noiva, casado em 1861 (S8-C00003-m0003-e-01). O «Manoel» parece lapso do vigário e fica José Nabais, para não criar um casal Manuel Nabais × Rita Martins André. A idade de 39 anos dá cerca de 1840, dois anos antes do batismo. Testemunhas: Manuel Nabais, lavrador, e Bárbara Gonçalves, fiadeira. Ninguém assina; vigário Manuel Nunes Garcia. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026).",
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura integral de dezembro de 2026, com recortes onde foi preciso, sem OCR, comparada com o S8. Promovido."
     },
     {
       "id": "S8-C00021-m0009-e-02",
@@ -443,6 +450,58 @@
       "metodo": "Leitura visual integral do livro, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 14, pendentes 2."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0003",
+        "m0009"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura integral de dezembro de 2026, com página e recortes ampliados onde foi preciso, sem OCR; os pais duvidosos comparados com os batismos do S8 dos próprios noivos e dos filhos do casal (avós), com os outros casamentos e com os óbitos da família. Promovidos quando os noivos e a data se leem e o progenitor duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente. Ficam pendentes os termos da família Furriel e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-C00021-m0009-e-01",
+        "S8-C00021-m0003-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-C00021-m0009-e-01",
+        "S8-C00021-m0003-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-C00021-m0009-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-C00021-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 12,
+          "leitura_parcial": "Dia 11 de junho de 1879 («onze dias do mes de Junho»), sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento, «tendo sido despensados em terceiro e quarto grau de affinidade»; «lavrei em duplicado este assento». Manuel Nunes Meirinho («Manoel etunes Meirinho»), de 28 anos, solteiro, pastor, natural, morador e baptizado nesta freguesia, filho de Manuel Nunes Meirinho e de Emília de Oliveira («Emilia d’Oliveira»; os pais do José Nunes Meirinho do livro de 1874, irmão provável); com Maria Nabais («Maria etabais»), de 39 anos, viúva (o termo não nomeia o marido), tecedeira, natural, moradora e baptizada nesta freguesia, filha de «Manoel etabais» e de Rita Martins André («Rita Martins André»), naturais desta freguesia. Testemunhas: Manuel Nabais («Manoel etabais»), lavrador; Bárbara Gonçalves, fiadeira, naturais e moradores nesta freguesia. Ninguém assina. «Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 12 / Manoel etunes Meirinho e Maria etabais». Ocupa a metade superior de m0009, depois do fim do n.º 11.",
+          "duvidas": [
+            "O pai da noiva escreve-se claramente «Manoel etabais» (Manuel Nabais), mas nos livros já lidos a Maria Nabais que casou em 1865 com José de Carvalho (23 anos, livro de 1865) e o Manuel Nabais que casou em 1861 são filhos de José Nabais e Rita Martins André, e não há nenhum casal Manuel Nabais e Rita Martins André. A testemunha Manuel Nabais, lavrador, é provavelmente o irmão da noiva; o nome do pai pode ser lapso do vigário. Fica pendente até outra fonte decidir o pai, sem fundir com a Maria Nabais de 1865."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-C00021-m0003-e-02",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "casamento",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "Dia 11 de janeiro de 1879 («onze dias do mes de Janeiro»), sem hora, na igreja paroquial do Soito, concelho do Sabugal, diocese de Pinhel, na presença do vigário que escreve («na minha prezença»), com todos os papéis do estilo correntes e sem impedimento algum canónico ou civil para o casamento; «lavrei em duplicado este assento». José Fernandes Sancho, de 25 anos, solteiro, lavrador, natural, morador e baptizado nesta freguesia, filho de José Fernandes Sancho e de Luísa Nunes de Marcos («Luiza etunes de Marcos»), naturais; com Maria Lourença, de 29 anos, solteira, fiadeira, natural, moradora e baptizada nesta freguesia, filha de João Lourenço Logrado e de Isabel Martins Furriela («Izabel Martins Forriella», com o F parecido a um T nesta mão). Testemunhas: Modesto Fernandes, pastor; Isabel Fernandes Sancha, fiadeira (homónima de uma irmã provável do noivo, do livro de 1873), naturais e moradores nesta freguesia. Ninguém assina. «Forão examinados em doutrina christã. Era ut supra. O Vigario Manoel Nunes Garcia». Margem «N.º 2.º / José Fernandes Sancho Sancho, e Maria Lourença» (o apelido repete-se na margem). Ocupa a metade inferior de m0003.",
+          "duvidas": [
+            "A mãe da noiva leva «Forriella» (Furriela); pela regra dos apelidos, Furriel num nubente ou progenitor deixa o termo pendente até se resolver o alcance de «Furriel». Os batismos S8 têm o casal João Lourenço Logrado e Isabel Martins Furriel/Farriel."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos casamentos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 1. Confirmados 15, pendentes 1."
     }
   ]
 }

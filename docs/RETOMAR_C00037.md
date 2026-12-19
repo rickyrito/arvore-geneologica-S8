@@ -139,3 +139,11 @@ Totais dos setenta e nove livros:
 - **8494 entradas:** 6265 confirmadas e 2229 pendentes;
 - **suplemento:** 20 380 pessoas e 7441 núcleos;
 - **aplicação:** 42 587 pessoas, 16 694 famílias e 6265 assentos S8.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_cpq_dec.py`.
+
+Nenhum promovido: no n.º 7 o pai do noivo, de Alfaiates, lê-se «Anto», uma palavra que não se lê e «Policano»; não se expande a abreviatura, e o S8 não tem o casal. A pergunta vai para o Carlos (o blogue dá António Pelicano).
+
+Estado depois da revisão: **7 confirmadas e 1 pendentes**.
