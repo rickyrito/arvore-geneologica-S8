@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00028/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00027: escreve z como r («dore» é doze, «Cerario» é Cesário, «Loura» é Louza, Lousa, «Rorali-/na» é Rozalina), o F maiúsculo semelhante a T («Tojeiro» é Fogeiro, «Telicidade» é Felicidade), o M maiúsculo semelhante a «Ch» («Cheirinha» é Meirinha), o A e o N maiúsculos com a mesma forma, semelhante a «et» («etntaõ» é Antão, «etrmenia» é Arménia), e o V maiúsculo semelhante a «Vl» («Vlas» é Vaz); «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. Os n.os 46 a 50 foram batizados pelo Reverendo João Carvalho, com licença do vigário, que lavrou e assinou os termos. As imagens deste livro têm resolução baixa (cerca de 980 × 1500); os averbamentos marginais posteriores não se usam. Depois da leitura, as divergências com a transcrição do blog (dados/batismos.csv) foram reexaminadas no original; o blog não serve de fonte.",
-  "revisto_em": "2026-12-09",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1055,13 +1055,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 24,
-      "leitura_parcial": "N.º 24, de m0034 a m0035; rubrica de folha «16 Nunes» em m0035. Termo de santos óleos de 28/04/1901, «por já ter sido baptizado por Maria Gonçalves no dia derasseis do já referido mez e anno»: batismo privado a 16/04/1901 por Maria Gonçalves; nome «José». Nasceu nesta freguesia «às sete horas da manhã do dia derasseis do já referido mez e anno». Pai José Garcia de Carvalho; mãe Isabel Martins «Furriela» («Izabel Martins Furriella»; na margem «Isabel Martins Furriella»); proprietários. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes, maternos Manuel Martins «Furriel» e Maria Gomes (o casal do N00023 n.º 1); padrinhos Manuel José Garcia de Carvalho, proprietário, e Benedita Antunes («Benedicta»), solteiros, que não assinam; selo. Os avós paternos lembram os do José Garcia de Carvalho casado com Maria Vaz da Furriela (N00022 n.º 36, N00024 n.º 36: Manuel Garcia de Carvalho e Francisca Gomes): coincidência anotada, sem fusão. Averbamentos marginais posteriores (casamento 1926; óbito 2000) não usados. Assento do vigário Manuel Nunes Garcia.",
-      "duvidas": [
-        "Apelido da mãe e do avô materno: «Furriela»/«Furriel» da família Martins, que fica pendente desde o N00006 para resolução conjunta (ver RETOMAR_00027); não se confunde com o «Vaz da Furriela» já confirmado."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 24, de m0034 a m0035; rubrica de folha «16 Nunes» em m0035. Termo de santos óleos de 28/04/1901, «por já ter sido baptizado por Maria Gonçalves no dia derasseis do já referido mez e anno»: batismo privado a 16/04/1901 por Maria Gonçalves; nome «José». Nasceu nesta freguesia «às sete horas da manhã do dia derasseis do já referido mez e anno». Pai José Garcia de Carvalho; mãe Isabel Martins «Furriela» («Izabel Martins Furriella»; na margem «Isabel Martins Furriella»); proprietários. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes, maternos Manuel Martins «Furriel» e Maria Gomes (o casal do N00023 n.º 1); padrinhos Manuel José Garcia de Carvalho, proprietário, e Benedita Antunes («Benedicta»), solteiros, que não assinam; selo. Os avós paternos lembram os do José Garcia de Carvalho casado com Maria Vaz da Furriela (N00022 n.º 36, N00024 n.º 36: Manuel Garcia de Carvalho e Francisca Gomes): coincidência anotada, sem fusão. Averbamentos marginais posteriores (casamento 1926; óbito 2000) não usados. Assento do vigário Manuel Nunes Garcia.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Martins Furriela",
+      "data_batismo": "16/04/1901",
+      "data_santos_oleos": "28/04/1901",
+      "data_nascimento": "16/04/1901",
+      "evidencia_nascimento": "nasceu às sete horas da manhã do dia 16 de abril de 1901",
+      "excerto": "Leitura normalizada: José, filho legítimo de José Garcia de Carvalho e Isabel Martins Furriela, foi batizado em 16/04/1901 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 28/04/1901. Nascimento expresso em 16/04/1901.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 24, de m0034 a m0035. Batizado em casa por Maria Gonçalves a 16/04/1901 e levado aos santos óleos a 28/04/1901. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes, maternos Manuel Martins Furriel e Maria Gomes. Não se confunde com o José Garcia de Carvalho casado com Maria Vaz da Furriela. Leitura pendente anterior: N.º 24, de m0034 a m0035; rubrica de folha «16 Nunes» em m0035. Termo de santos óleos de 28/04/1901, «por já ter sido baptizado por Maria Gonçalves no dia derasseis do já referido mez e anno»: batismo privado a 16/04/1901 por Maria Gonçalves; nome «José». Nasceu nesta freguesia «às sete horas da manhã do dia derasseis do já referido mez e anno». Pai José Garcia de Carvalho; mãe Isabel Martins «Furriela» («Izabel Martins Furriella»; na margem «Isabel Martins Furriella»); proprietários. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes, maternos Manuel Martins «Furriel» e Maria Gomes (o casal do N00023 n.º 1); padrinhos Manuel José Garcia de Carvalho, proprietário, e Benedita Antunes («Benedicta»), solteiros, que não assinam; selo. Os avós paternos lembram os do José Garcia de Carvalho casado com Maria Vaz da Furriela (N00022 n.º 36, N00024 n.º 36: Manuel Garcia de Carvalho e Francisca Gomes): coincidência anotada, sem fusão. Averbamentos marginais posteriores (casamento 1926; óbito 2000) não usados. Assento do vigário Manuel Nunes Garcia."
     },
     {
       "id": "S8-N00028-m0035-e-01",
@@ -1933,13 +1943,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 64,
-      "leitura_parcial": "N.º 64, de m0079 a m0080. Batismo solene pelo vigário a 23/11/1901 («aos vinte e tres dias do mez de Novembro»); nome «João Augusto» (na margem «João Augusto, filho de João Garcia Pereira e Maria Ne…/…es Pereira»). Nasceu nesta freguesia «às dore horas da noite do dia dore do já referido mez e anno» (12/11/1901). Pai João Garcia Pereira; mãe Maria N…s Pereira («Maria et…es Pereira»); jornaleiros. Avós paternos Bernardo Garcia Pereira e Luísa Dias, maternos Manuel Pereira e Maria Roballa; padrinhos Augusto Borges, proprietário, que assina «O Padrinho Augusto Borges», e sua mulher … de Sanches? (pouco legível); selo. O mesmo casal é padrinho do n.º 1. Assento do vigário Manuel Nunes Garcia.",
-      "duvidas": [
-        "Segundo apelido da mãe: «etunes» (Nunes) ou «etves» (Neves). Com a resolução desta imagem (cerca de 980 × 1500) as duas formas não se distinguem, nem no corpo, nem na margem, nem na madrinha do n.º 1, que é a mesma mulher. Nos livros anteriores a mulher de João Garcia Pereira aparece como Maria Nunes Pereira (N00010, N00020, N00021) e como Maria (das) Neves Pereira (N00014, N00015, N00023, N00026, N00027); a transcrição do blog dá «Neves». Resolver em conjunto."
-      ],
-      "nota_revisao": "09/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 64, de m0079 a m0080. Batismo solene pelo vigário a 23/11/1901 («aos vinte e tres dias do mez de Novembro»); nome «João Augusto» (na margem «João Augusto, filho de João Garcia Pereira e Maria Ne…/…es Pereira»). Nasceu nesta freguesia «às dore horas da noite do dia dore do já referido mez e anno» (12/11/1901). Pai João Garcia Pereira; mãe Maria N…s Pereira («Maria et…es Pereira»); jornaleiros. Avós paternos Bernardo Garcia Pereira e Luísa Dias, maternos Manuel Pereira e Maria Roballa; padrinhos Augusto Borges, proprietário, que assina «O Padrinho Augusto Borges», e sua mulher … de Sanches? (pouco legível); selo. O mesmo casal é padrinho do n.º 1. Assento do vigário Manuel Nunes Garcia.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "João Augusto",
+        "sexo": "M"
+      },
+      "pai": "João Garcia Pereira",
+      "mae": "Maria Pereira",
+      "data_batismo": "23/11/1901",
+      "data_nascimento": "12/11/1901",
+      "evidencia_nascimento": "nasceu às doze horas da noite do dia 12 de novembro de 1901",
+      "excerto": "Leitura normalizada: em 23/11/1901, na igreja paroquial do Soito, foi batizado João Augusto, filho legítimo de João Garcia Pereira e Maria Pereira. Nascimento expresso em 12/11/1901.",
+      "nota": "Reconferido em 19/12/2026: n.º 64, de m0079 a m0080. O segundo apelido da mãe, «Nunes» ou «Neves», não se distingue nesta imagem e fica fora do nome: nos livros anteriores a mulher de João Garcia Pereira é Maria Nunes Pereira (N00010, N00020, N00021) e Maria (das) Neves Pereira (N00014, N00015, N00023, N00026, N00027). Avós paternos Bernardo Garcia Pereira e Luísa Dias, maternos Manuel Pereira e Maria Robala. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 64, de m0079 a m0080. Batismo solene pelo vigário a 23/11/1901 («aos vinte e tres dias do mez de Novembro»); nome «João Augusto» (na margem «João Augusto, filho de João Garcia Pereira e Maria Ne…/…es Pereira»). Nasceu nesta freguesia «às dore horas da noite do dia dore do já referido mez e anno» (12/11/1901). Pai João Garcia Pereira; mãe Maria N…s Pereira («Maria et…es Pereira»); jornaleiros. Avós paternos Bernardo Garcia Pereira e Luísa Dias, maternos Manuel Pereira e Maria Roballa; padrinhos Augusto Borges, proprietário, que assina «O Padrinho Augusto Borges», e sua mulher … de Sanches? (pouco legível); selo. O mesmo casal é padrinho do n.º 1. Assento do vigário Manuel Nunes Garcia."
     },
     {
       "id": "S8-N00028-m0080-e-01",
@@ -2058,6 +2077,59 @@
       "metodo": "Leitura integral do livro 00028 (batismos de 1901), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00027. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Joze → José, Manoel → Manuel, Luiza → Luísa, Roballo → Robalo nos homens, Lugrado → Logrado, Vlas → Vaz, Fojeiro/Tojeiro → Fogeiro, Ygnes → Inês, Nabaes → Nabais, Thereza → Teresa, Loura/Louza → Lousa, Lionor → Leonor), com a forma escrita na nota. Depois da leitura, cruzamento com as 69 linhas de 1901 da transcrição do blog: 16 divergências nos campos essenciais reexaminadas no original. Onze leituras corrigidas (n.os 16, 29, 30, 36, 41, 45, 51, 52, 57, 67 e 68), quatro mantidas contra o blog (n.os 14, 21, 38 e 60) e uma que passa a pendente por não se distinguir no original (n.º 64). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 67, pendentes 2."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0034",
+        "m0079"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00028-m0034-e-01",
+        "S8-N00028-m0079-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00028-m0034-e-01",
+        "S8-N00028-m0079-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00028-m0034-e-01",
+        "S8-N00028-m0079-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00028-m0034-e-01",
+          "imagem": "m0034",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 24,
+          "leitura_parcial": "N.º 24, de m0034 a m0035; rubrica de folha «16 Nunes» em m0035. Termo de santos óleos de 28/04/1901, «por já ter sido baptizado por Maria Gonçalves no dia derasseis do já referido mez e anno»: batismo privado a 16/04/1901 por Maria Gonçalves; nome «José». Nasceu nesta freguesia «às sete horas da manhã do dia derasseis do já referido mez e anno». Pai José Garcia de Carvalho; mãe Isabel Martins «Furriela» («Izabel Martins Furriella»; na margem «Isabel Martins Furriella»); proprietários. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes, maternos Manuel Martins «Furriel» e Maria Gomes (o casal do N00023 n.º 1); padrinhos Manuel José Garcia de Carvalho, proprietário, e Benedita Antunes («Benedicta»), solteiros, que não assinam; selo. Os avós paternos lembram os do José Garcia de Carvalho casado com Maria Vaz da Furriela (N00022 n.º 36, N00024 n.º 36: Manuel Garcia de Carvalho e Francisca Gomes): coincidência anotada, sem fusão. Averbamentos marginais posteriores (casamento 1926; óbito 2000) não usados. Assento do vigário Manuel Nunes Garcia.",
+          "duvidas": [
+            "Apelido da mãe e do avô materno: «Furriela»/«Furriel» da família Martins, que fica pendente desde o N00006 para resolução conjunta (ver RETOMAR_00027); não se confunde com o «Vaz da Furriela» já confirmado."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00028-m0079-e-01",
+          "imagem": "m0079",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 64,
+          "leitura_parcial": "N.º 64, de m0079 a m0080. Batismo solene pelo vigário a 23/11/1901 («aos vinte e tres dias do mez de Novembro»); nome «João Augusto» (na margem «João Augusto, filho de João Garcia Pereira e Maria Ne…/…es Pereira»). Nasceu nesta freguesia «às dore horas da noite do dia dore do já referido mez e anno» (12/11/1901). Pai João Garcia Pereira; mãe Maria N…s Pereira («Maria et…es Pereira»); jornaleiros. Avós paternos Bernardo Garcia Pereira e Luísa Dias, maternos Manuel Pereira e Maria Roballa; padrinhos Augusto Borges, proprietário, que assina «O Padrinho Augusto Borges», e sua mulher … de Sanches? (pouco legível); selo. O mesmo casal é padrinho do n.º 1. Assento do vigário Manuel Nunes Garcia.",
+          "duvidas": [
+            "Segundo apelido da mãe: «etunes» (Nunes) ou «etves» (Neves). Com a resolução desta imagem (cerca de 980 × 1500) as duas formas não se distinguem, nem no corpo, nem na margem, nem na madrinha do n.º 1, que é a mesma mulher. Nos livros anteriores a mulher de João Garcia Pereira aparece como Maria Nunes Pereira (N00010, N00020, N00021) e como Maria (das) Neves Pereira (N00014, N00015, N00023, N00026, N00027); a transcrição do blog dá «Neves». Resolver em conjunto."
+          ],
+          "nota_revisao": "09/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 0. Confirmados 69, pendentes 0."
     }
   ]
 }

@@ -7,7 +7,7 @@
     "motivo": "O catálogo dá 1910-01-15 a 1910-11-17, mas o livro vai até ao fim de 1910: os últimos batismos solenes são de 25/12/1910 («Aos vinte e cinco dias do mez de Dezembro», n.os 73 e 74, m0060 a m0062) e o último termo, n.º 75 (m0062), é o dos santos óleos de 27/12/1910 («no dia vinte e sete do mez de Dezembro»), de uma criança batizada em perigo de vida a 17/11/1910, a data final do catálogo; visto do arcipreste de 18/02/1911 (m0062). O registo do catálogo não se altera."
   },
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Todos os termos são da mão do pároco António Francisco Gonçalves. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a das cerimónias: batismos em perigo de vida pelo próprio pároco (n.os 21, 30, 37, 50, 54, 55, 72 e 75), pelo pároco de Vale de Espinho, José Maria Martins, na freguesia onde a criança nasceu (n.º 27), e por leigos (Maria Leonarda no n.º 26; Maria Lourença Lograda no n.º 36; Isabel Nunes de Marcos nos n.os 49 e 61; Maria Barata no n.º 52). Nos n.os 50 e 54 o pároco escreve que batizou a criança em perigo de vida, mas não diz quando: a data de batismo fica por fixar e os assentos confirmam-se pelos santos óleos; o visto do arcipreste repara nisso («Deve sempre dizer o dia em que baptizou»). No n.º 34 o corpo dá o nascimento a 29 de julho, cinco dias depois do batismo de 24 de julho: lapso evidente, que não se corrige por conjetura, e o nascimento fica por fixar. Os n.os 1, 2, 4 e 6 nasceram em dezembro de 1909. Ficam pendentes os n.os 29, 56 e 69 (apelido «Forriel» ou «Forriela» no nome da mãe, decisão conjunta por tomar). O livro tem rubricas nas imagens ímpares, «k Nunes», com k = (m - 3)/2, de «1 Nunes» em m0005 a «30 Nunes» em m0063 e «31 Nunes» em m0065; a imagem seguinte rubricada, m0067, tem «40 Nunes», e o termo de encerramento (m0068, Nave, 20 de dezembro de 1909) declara quarenta folhas: as folhas 32 a 39 não aparecem nesta digitalização, mas ficam depois do visto que fecha o último assento e não afetam a sequência n.os 1 a 75. O visto do arcipreste, a seguir ao último assento (m0062), é de 18 de fevereiro de 1911. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) tem 74 linhas com o ano de 1910, que correspondem a 74 dos 75 assentos deste livro (o n.º 17 não tem linha). Serviu só, depois da leitura, para achar divergências a reexaminar no original; não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1070,14 +1070,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 29,
-      "leitura_parcial": "N.º 29, de m0026. Nome «Manuel Joaquim» («= Manuel Joaquim =, segundo do nome»); batismo solene a 19/06/1910 («Aos dezanove dias do mez de Junho do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 03/06/1910 («ás sete horas da tarde do dia tres do mez de Junho do anno de mil novecentos e dez»); pai José Garcia Fogeiro («Jose Garcia Fogeiro»); mãe Maria Vaz da Forriela, lavradores; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia Fogeiro (homónimo do pai, sem fusão) e Maria Antónia Martins Ferradora («Maria Antonia Martins Ferradora»), maternos Manuel Vaz da Forriela e Ana Jorge Perloiro («Anna Jorge Perloiro»); padrinhos Manuel Vaz do Forte e madrinha sua mulher Mariana Garcia Fogeira, jornaleiros, «os quaes todos sei serem os proprios»; só assina o pároco, «porque os padrinhos não sabem escrever»; selo da taxa de cem réis no duplicado. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Maria Vaz da Forriela, tem o apelido «Forriela» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 29, de m0026. Nome «Manuel Joaquim» («= Manuel Joaquim =, segundo do nome»); batismo solene a 19/06/1910 («Aos dezanove dias do mez de Junho do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 03/06/1910 («ás sete horas da tarde do dia tres do mez de Junho do anno de mil novecentos e dez»); pai José Garcia Fogeiro («Jose Garcia Fogeiro»); mãe Maria Vaz da Forriela, lavradores; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia Fogeiro (homónimo do pai, sem fusão) e Maria Antónia Martins Ferradora («Maria Antonia Martins Ferradora»), maternos Manuel Vaz da Forriela e Ana Jorge Perloiro («Anna Jorge Perloiro»); padrinhos Manuel Vaz do Forte e madrinha sua mulher Mariana Garcia Fogeira, jornaleiros, «os quaes todos sei serem os proprios»; só assina o pároco, «porque os padrinhos não sabem escrever»; selo da taxa de cem réis no duplicado. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Manuel Joaquim",
+        "sexo": "M"
+      },
+      "pai": "José Garcia Fogeiro",
+      "mae": "Maria Vaz da Furriela",
+      "data_batismo": "19/06/1910",
+      "data_nascimento": "03/06/1910",
+      "evidencia_nascimento": "nasceu às sete horas da tarde do dia três do mês de Junho de 1910",
+      "excerto": "Leitura normalizada: em 19/06/1910, na igreja paroquial do Soito, foi batizado Manuel Joaquim, filho legítimo de José Garcia Fogeiro e Maria Vaz da Furriela. Nascimento expresso em 03/06/1910.",
+      "nota": "Reconferido em 19/12/2026: n.º 29; «segundo do nome». Mãe «Maria Vaz da Forriela» (Vaz da Furriela, apelido já confirmado); avós maternos Manuel Vaz da Forriela e Ana Jorge Perloiro. O casal do N00034 n.º 63. Leitura pendente anterior: N.º 29, de m0026. Nome «Manuel Joaquim» («= Manuel Joaquim =, segundo do nome»); batismo solene a 19/06/1910 («Aos dezanove dias do mez de Junho do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 03/06/1910 («ás sete horas da tarde do dia tres do mez de Junho do anno de mil novecentos e dez»); pai José Garcia Fogeiro («Jose Garcia Fogeiro»); mãe Maria Vaz da Forriela, lavradores; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia Fogeiro (homónimo do pai, sem fusão) e Maria Antónia Martins Ferradora («Maria Antonia Martins Ferradora»), maternos Manuel Vaz da Forriela e Ana Jorge Perloiro («Anna Jorge Perloiro»); padrinhos Manuel Vaz do Forte e madrinha sua mulher Mariana Garcia Fogeira, jornaleiros, «os quaes todos sei serem os proprios»; só assina o pároco, «porque os padrinhos não sabem escrever»; selo da taxa de cem réis no duplicado. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00037-m0026-e-02",
@@ -1671,7 +1679,7 @@
         "O nome da criança lê-se «João Euriques» no corpo e na margem (n e u pouco distintos nesta mão; forma provável «Enriques»): não normalizado.",
         "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
       ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: o nome do menino batizado a 16/10/1910, filho de Manuel António Carrilho e Isabel Martins Furriel, lê-se «João Euriques» no corpo e na margem, com o n e o u pouco distintos (Enriques? Henriques?): não se normaliza. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026)."
     },
     {
       "id": "S8-N00037-m0048-e-01",
@@ -1944,14 +1952,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 69,
-      "leitura_parcial": "N.º 69, de m0057 a m0058; rubrica de folha «27 Nunes» em m0057. Nome «Isaltina» («= Izaltina =»); batismo solene a 07/12/1910 («Aos sete dias do mez de Dezembro do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 10/11/1910 («ás nove horas da noite do dia dez do mez de Novembro do anno de mil novecentos e dez»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel; proprietários, naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Maria dos Santos Carrilho, solteiros, «os quaes todos sei serem os proprios»; assinam os padrinhos («Os Padrinhos = João Baptista Carrilho = Maria dos Santos Carrilho»); selo da taxa de cem réis no duplicado; averbamento posterior de óbito (1992) não usado. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Mariana Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 69, de m0057 a m0058; rubrica de folha «27 Nunes» em m0057. Nome «Isaltina» («= Izaltina =»); batismo solene a 07/12/1910 («Aos sete dias do mez de Dezembro do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 10/11/1910 («ás nove horas da noite do dia dez do mez de Novembro do anno de mil novecentos e dez»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel; proprietários, naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Maria dos Santos Carrilho, solteiros, «os quaes todos sei serem os proprios»; assinam os padrinhos («Os Padrinhos = João Baptista Carrilho = Maria dos Santos Carrilho»); selo da taxa de cem réis no duplicado; averbamento posterior de óbito (1992) não usado. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isaltina",
+        "sexo": "F"
+      },
+      "pai": "José Carrilho",
+      "mae": "Mariana Martins Furriel",
+      "data_batismo": "07/12/1910",
+      "data_nascimento": "10/11/1910",
+      "evidencia_nascimento": "nasceu às nove horas da noite do dia dez do mês de Novembro de 1910",
+      "excerto": "Leitura normalizada: em 07/12/1910, na igreja paroquial do Soito, foi batizada Isaltina, filha legítima de José Carrilho e Mariana Martins Furriel. Nascimento expresso em 10/11/1910.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 69, de m0057 a m0058. «Forriel». O casal do N00036 n.º 29. Leitura pendente anterior: N.º 69, de m0057 a m0058; rubrica de folha «27 Nunes» em m0057. Nome «Isaltina» («= Izaltina =»); batismo solene a 07/12/1910 («Aos sete dias do mez de Dezembro do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 10/11/1910 («ás nove horas da noite do dia dez do mez de Novembro do anno de mil novecentos e dez»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel; proprietários, naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Maria dos Santos Carrilho, solteiros, «os quaes todos sei serem os proprios»; assinam os padrinhos («Os Padrinhos = João Baptista Carrilho = Maria dos Santos Carrilho»); selo da taxa de cem réis no duplicado; averbamento posterior de óbito (1992) não usado. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00037-m0058-e-01",
@@ -2094,6 +2110,80 @@
       "metodo": "Leitura integral do livro 00037 (batismos de 1910), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com a letra e o formulário do pároco António Francisco Gonçalves, já fixados nos livros 00033 a 00036. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Izaltina → Isaltina, Luiza/Luiz → Luísa/Luís, Anna → Ana, Benedicta → Benedita, Rozaria/Rozalina → Rosária/Rosalina, Philomena → Filomena, Thereza → Teresa, Roballo/Robálo → Robalo, Callado → Calado, Barboza → Barbosa, Balthazar → Baltasar, Affonso/Affonsa → Afonso/Afonsa, Castello → Castelo, Mathias → Matias, Nabaes → Nabais, Ambrozia/Ambrozio → Ambrósia/Ambrósio, Louza → Lousa, Russo/Russa → Ruço/Ruça, Emygdio → Himídio, Felipe → Filipe, Claricia → Clarícia), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos quando o assento as escreve (Lograda, Fogeira, Garrida, Ambrósia), e o «Ipolito» do n.º 53 fica como está escrito. O n.º 27 nasceu em Vale de Espinho e foi batizado lá em perigo de vida pelo pároco dessa freguesia; nos n.os 50 e 54 o batismo particular pelo próprio pároco não tem data no assento; no n.º 34 o nascimento expresso é posterior ao batismo e não se fixa. Depois da leitura, cruzamento com o blog, que tem 74 linhas de 1910 para os 75 assentos (o n.º 17 não tem linha): 63 ligam-se pela data e pelos nomes, e as outras 11 (as 3 dos pendentes, as 3 sem data de batismo, as 4 com a data de batismo divergente e a do n.º 27, com o nome divergente) foram ligadas pelos nomes e reexaminadas. 17 divergências nos campos essenciais reexaminadas no original, todas mantidas contra o blog (n.os 1, 9, 11, 14, 19, 27, 30, 34, 37, 40, 45, 49, 50, 52, 54, 63 e 72); nos n.os 11, 30, 45 e 52 o blog tomou por pai ou mãe o nome de um avô ou do padrinho, ou juntou-lhe o apelido de um avô, e nos n.os 50 e 54 deu como data de batismo a do nascimento. Em muitas linhas o blog repete a data do batismo no campo do nascimento (n.os 3, 5, 8, 10, 11, 18, 22, 23, 24, 31, 35, 42, 43, 44, 59, 60, 65, 66 e 67, e com o ano de 1909 nos n.os 70, 73 e 74) e nos n.os 21 e 61 não dá o nascimento; os nascimentos expressos no corpo prevalecem. Nos termos de santos óleos a data de batismo é a do batismo particular, que o blog nem sempre dá. As diferenças só de forma (Logrado/Lograda, Fojeiro/Fogeira, Ambrósio/Ambrósia, Russo/Ruço, Emídio/Himídio, Hipólito/Ipólito, «do Pedro»/«de Pedro», «da Nabais»/«de Nabais», «d'Ascenção»/«da Ascensão», «2º de nome»/«segundo do nome», «4º de nome»/«quarto do nome») e as gralhas do blog («Feradora») seguem o que o assento escreve, e em vários pais o blog só junta a naturalidade ou a profissão ao nome (n.os 3, 8, 12, 15, 16, 19, 20, 24, 28, 30, 31, 42 e 70); no n.º 15 o blog dá os pais recebidos em Vila Boa e o corpo diz «recebidos na freguezia da Nave», campo que não é essencial. No n.º 56 o blog lê «João Henriques Carrilho», o que apoia a leitura «Enriques» do nome, que fica como dúvida do pendente. Ficam pendentes os n.os 29, 56 e 69 (apelido «Forriel» ou «Forriela» no nome da mãe, decisão conjunta por tomar). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 72, pendentes 3."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0026",
+        "m0047",
+        "m0057"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00037-m0026-e-01",
+        "S8-N00037-m0047-e-01",
+        "S8-N00037-m0057-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00037-m0026-e-01",
+        "S8-N00037-m0047-e-01",
+        "S8-N00037-m0057-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00037-m0026-e-01",
+        "S8-N00037-m0057-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00037-m0026-e-01",
+          "imagem": "m0026",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 29,
+          "leitura_parcial": "N.º 29, de m0026. Nome «Manuel Joaquim» («= Manuel Joaquim =, segundo do nome»); batismo solene a 19/06/1910 («Aos dezanove dias do mez de Junho do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 03/06/1910 («ás sete horas da tarde do dia tres do mez de Junho do anno de mil novecentos e dez»); pai José Garcia Fogeiro («Jose Garcia Fogeiro»); mãe Maria Vaz da Forriela, lavradores; naturais, recebidos e paroquianos, moradores nesta freguesia. Avós paternos José Garcia Fogeiro (homónimo do pai, sem fusão) e Maria Antónia Martins Ferradora («Maria Antonia Martins Ferradora»), maternos Manuel Vaz da Forriela e Ana Jorge Perloiro («Anna Jorge Perloiro»); padrinhos Manuel Vaz do Forte e madrinha sua mulher Mariana Garcia Fogeira, jornaleiros, «os quaes todos sei serem os proprios»; só assina o pároco, «porque os padrinhos não sabem escrever»; selo da taxa de cem réis no duplicado. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Maria Vaz da Forriela, tem o apelido «Forriela» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00037-m0047-e-01",
+          "imagem": "m0047",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 56,
+          "leitura_parcial": "N.º 56, de m0047 a m0048; rubrica de folha «22 Nunes» em m0047. Nome «João Euriques» («= João Euriques =» no corpo e na margem; leitura literal; n/u pouco distintos nesta mão, forma provável Enriques/Henriques — não normalizado); batismo solene a 16/10/1910 («Aos dezaseis dias do mez de Outubro do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 04/10/1910 («ás tres horas da manhã do dia quatro do mez de Outubro do anno de mil novecentos e dez»); pai Manuel António Carrilho («Manuel Antonio Carrilho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»); lavradores, naturais, recebidos, paroquianos e moradores nesta freguesia. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Ambrozia»); padrinhos Manuel Fernandes Monteiro, barbeiro, e madrinha sua mulher Luísa Martins Forriel («Luiza Martins Forriel»), «os quaes todos sei serem os proprios»; assina o padrinho («O Padrinho = Manuel Fernandes Monteiro»), a madrinha não sabe escrever; selo da taxa de cem réis no duplicado; averbamentos posteriores na margem (casamento 1933; óbito) não usados. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "O nome da criança lê-se «João Euriques» no corpo e na margem (n e u pouco distintos nesta mão; forma provável «Enriques»): não normalizado.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00037-m0057-e-01",
+          "imagem": "m0057",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 69,
+          "leitura_parcial": "N.º 69, de m0057 a m0058; rubrica de folha «27 Nunes» em m0057. Nome «Isaltina» («= Izaltina =»); batismo solene a 07/12/1910 («Aos sete dias do mez de Dezembro do anno de mil novecentos e dez, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 10/11/1910 («ás nove horas da noite do dia dez do mez de Novembro do anno de mil novecentos e dez»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel; proprietários, naturais, recebidos e paroquianos, moradores d'esta freguesia. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Maria dos Santos Carrilho, solteiros, «os quaes todos sei serem os proprios»; assinam os padrinhos («Os Padrinhos = João Baptista Carrilho = Maria dos Santos Carrilho»); selo da taxa de cem réis no duplicado; averbamento posterior de óbito (1992) não usado. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Mariana Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 1. Confirmados 74, pendentes 1."
     }
   ]
 }

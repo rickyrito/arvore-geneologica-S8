@@ -113,3 +113,11 @@ A primeira leitura visual percorreu as 38 imagens e está guardada em `leitura_a
 | 60 | Luísa | 07/12/1877 | 25/12/1877 | m0033 |  |
 | 61 | Manuel António | 17/12/1877 | 26/12/1877 | m0033 | |
 | 62 | Isabel Maria | 19/12/1877 | 29/12/1877 | m0033–m0034 | Último assento do livro. |
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 5: n.º 6 (Maria do Carmo, 20/01/1877), n.º 9 (Eufémia, 02/05/1850; suprimento), n.º 35 (Manuel, 05/08/1877), n.º 45 (Isabel, 30/09/1877), n.º 56 (Maria, 09/12/1877). Fica pendente: termo sem número (exposta sem pais).
+
+Estado depois da revisão: **61 confirmadas e 1 pendentes**.

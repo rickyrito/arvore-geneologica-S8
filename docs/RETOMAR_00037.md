@@ -109,3 +109,11 @@ Só depois da leitura se procurou a transcrição do blog (`dados/batismos.csv`)
   - no S8 não há falhas de reciprocidade. As 874 assimetrias que a verificação conta vêm da base `dados.js`, como nos livros anteriores.
 
 Totais dos quarenta e dois livros: **8043 entradas, 5835 confirmadas e 2208 pendentes**. Suplemento: **17 883 pessoas e 6199 núcleos**. Aplicação: **40 090 pessoas, 15 452 famílias e 5835 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 29 (Manuel Joaquim, 19/06/1910), n.º 69 (Isaltina, 07/12/1910; Furriel). Fica pendente: n.º 56 (nome «João Euriques» por normalizar). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **74 confirmadas e 1 pendentes**.

@@ -75,3 +75,11 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00007.
   - A reciprocidade e o carregamento duplo estão OK.
 
 Totais dos doze livros: **5739 entradas, 3646 confirmadas e 2093 pendentes**. Suplemento: **10 703 pessoas e 3560 núcleos**. Aplicação: **32 910 pessoas e 12 813 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 4 (José, 24/10/1855; suprimento), n.º 62 (Mariana, 26/11/1860; suprimento). Ficam pendentes: n.º 2 (suprimento com o dia pouco legível), n.º 3 (suprimento com o dia e o mês pouco legíveis).
+
+Estado depois da revisão: **75 confirmadas e 2 pendentes**.

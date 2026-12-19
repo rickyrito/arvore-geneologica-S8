@@ -110,3 +110,11 @@ Não se alteraram os assentos anteriores; ficam para reconferir:
 - **Verificação Node da leitura** contra o `dados_s8.js` anterior: base e S8 anterior intactos (14 332 pessoas S8 iguais por fonte); +58 assentos, +172 pessoas e +58 núcleos; os 58 confirmados conferidos (nome, sexo, nascimento, batismo e pais); pendentes fora da árvore; reciprocidade e carregamento duplo OK.
 
 Totais dos trinta e um livros: **7060 entradas, 4922 confirmadas e 2138 pendentes**. Suplemento: **14 504 pessoas e 4836 núcleos**. Aplicação: **36 711 pessoas, 14 089 famílias e 4922 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 7: n.º 1 (João Augusto do Nascimento, 06/01/1900; Corracha), n.º 13 (João Baptista, 04/03/1900; Furriel), n.º 17 (José, 08/11/1875; suprimento), n.º 20 (Felicidade, 20/04/1876; suprimento), n.º 26 (Joaquim Augusto, 04/05/1900; Furriel), n.º 47 (Laura, 23/09/1900; Corracha), n.º 58 (Isabel Maria, 25/11/1900; Furriel). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **65 confirmadas e 0 pendentes**.

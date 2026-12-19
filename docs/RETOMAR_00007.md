@@ -56,3 +56,11 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00006,
   - A reciprocidade e o carregamento duplo estão OK.
 
 Totais dos onze livros: **5662 entradas, 3573 confirmadas e 2089 pendentes**. Suplemento: **10 485 pessoas e 3487 núcleos**. Aplicação: **32 692 pessoas e 12 740 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 20 (José, 15/11/1852; suprimento), n.º 33 (Isabel, 25/07/1880; Furriel). Fica pendente: n.º 43 (nome próprio da mãe ilegível). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **65 confirmadas e 1 pendentes**.

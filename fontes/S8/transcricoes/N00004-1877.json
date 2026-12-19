@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00004/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, que escreve z como r («Ambrorio», «onre», «dore», «quinre», «dezacete», «dezaceis») e faz o N maiúsculo semelhante a «et» ou «Ca» (Nunes, Nabeiro, Nicolau) e o F semelhante a T.",
-  "revisto_em": "2026-12-06",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -343,7 +343,7 @@
         "Batismo no Sabugal em 03/09/1876, anterior ao catálogo; 20/01/1877 é a data dos santos óleos.",
         "Sem número de ordem visível na margem; apelido do ministro do batismo (Brigotte?) por fixar."
       ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: exposta (Maria dos Anjos), sem pais declarados; santos óleos a 20/01/1877 depois de batismo no Sabugal: fica pendente pela regra dos expostos."
     },
     {
       "id": "S8-N00004-m0009-e-01",
@@ -351,14 +351,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 6,
-      "leitura_parcial": "N.º 6. Maria do Carmo. Batismo solene em 20/01/1877; nascimento às cinco horas da tarde de 04/01/1877. Filha legítima de Manuel Pires dos Santos, carniceiro, natural desta freguesia, e de Maria «de Jarus» (escrito assim na margem e no corpo), natural de Barbacena, concelho e diocese de Elvas. Avós paternos Manuel Pires dos Santos e Joaquina Rodrigues, maternos José Francisco e Maria do Paço, naturais de Barbacena; padrinhos Manuel dos Santos, negociante, e Maria Rosa dos Santos.",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 6. Maria do Carmo; nascimento 04/01/1877; batismo 20/01/1877; m0009.",
-      "duvidas": [
-        "Apelido da mãe escrito «Jarus» na margem e no corpo, com a inicial do corpo escrita sobre outra letra; não se normaliza para «Jesus» sem outra ocorrência deste escrivão que o confirme."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria do Carmo",
+        "sexo": "F"
+      },
+      "pai": "Manuel Pires dos Santos",
+      "mae": "Maria de Jesus",
+      "data_batismo": "20/01/1877",
+      "data_nascimento": "04/01/1877",
+      "evidencia_nascimento": "nasceu às cinco horas da tarde do dia 4 de janeiro de 1877",
+      "excerto": "Leitura normalizada: em 20/01/1877, na igreja paroquial do Soito, foi batizada Maria do Carmo, filha legítima de Manuel Pires dos Santos e Maria de Jesus. Nascimento expresso em 04/01/1877.",
+      "nota": "Reconferido em 19/12/2026: n.º 6. A mãe escreve-se «de Jarus» no corpo e na margem: este vigário escreve o s como r (no N00022 n.º 7 e no N00023 n.º 1 «Maria de Jarus» é o nome de batismo Maria de Jesus). Manuel Pires dos Santos, filho de Manuel Pires dos Santos e de Maria de Jesus, casa em 11/08/1894 (S8-C00036-m0020-e-01). Pai carniceiro; mãe natural de Barbacena (Elvas); avós paternos Manuel Pires dos Santos e Joaquina Rodrigues, maternos José Francisco e Maria do Paço. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 6. Maria do Carmo. Batismo solene em 20/01/1877; nascimento às cinco horas da tarde de 04/01/1877. Filha legítima de Manuel Pires dos Santos, carniceiro, natural desta freguesia, e de Maria «de Jarus» (escrito assim na margem e no corpo), natural de Barbacena, concelho e diocese de Elvas. Avós paternos Manuel Pires dos Santos e Joaquina Rodrigues, maternos José Francisco e Maria do Paço, naturais de Barbacena; padrinhos Manuel dos Santos, negociante, e Maria Rosa dos Santos."
     },
     {
       "id": "S8-N00004-m0009-e-02",
@@ -412,14 +420,23 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 9,
-      "leitura_parcial": "N.º 9. Eufémia Gomes. Assento lançado em 05/02/1877 por autorização do vigário-geral: em 02/05/1850, na igreja do Soito, o presbítero João António Monteiro, pároco de então, batizou solenemente Eufémia Gomes, nascida em 24/04/1850, filha legítima de José Gomes, jornaleiro, e de Felícia Luís, fiadeira. Avós paternos José Gomes e Isabel Carvalha, maternos Manuel Luís Toito? e Maria Mansa; padrinhos Joaquim Fernandes Ruço, carniceiro, e Eufémia Fernandes Monteira, fiadeira. Começa em m0010 e acaba em m0011.",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 9. Eufémia Gomes; nascimento 24/04/1850; batismo 02/05/1850; m0010–m0011. Assento lançado em 05/02/1877 por autorização do vigário-geral.",
-      "duvidas": [
-        "Batismo de 1850, muito anterior ao catálogo (1877); 05/02/1877 é a data do lançamento do assento e não a do batismo."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Eufémia",
+        "sexo": "F"
+      },
+      "pai": "José Gomes",
+      "mae": "Felícia Luís",
+      "data_batismo": "02/05/1850",
+      "data_nascimento": "24/04/1850",
+      "evidencia_nascimento": "nasceu a 24 de abril de 1850, segundo o assento lançado por suprimento em 1877",
+      "suprimento": "Em 05/02/1877, por autorização do vigário-geral, o vigário lançou o assento de Eufémia Gomes, batizada solenemente a 02/05/1850 na igreja do Soito pelo pároco de então, João António Monteiro.",
+      "excerto": "Leitura normalizada: em 02/05/1850, na igreja paroquial do Soito, foi batizada Eufémia, filha legítima de José Gomes e Felícia Luís. Nascimento expresso em 24/04/1850. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 9, de m0010 a m0011. Eufémia Gomes, filha de José Gomes, jornaleiro, e de Felícia Luís, fiadeira; avós paternos José Gomes e Isabel Carvalha, maternos Manuel Luís Toito? e Maria Mansa; padrinhos Joaquim Fernandes Ruço e Eufémia Fernandes Monteira. No mesmo dia 05/02/1877 casa Eufémia Gomes, filha de José Gomes e Felícia Luís (S8-C00019-m0005-e-01). Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 9. Eufémia Gomes. Assento lançado em 05/02/1877 por autorização do vigário-geral: em 02/05/1850, na igreja do Soito, o presbítero João António Monteiro, pároco de então, batizou solenemente Eufémia Gomes, nascida em 24/04/1850, filha legítima de José Gomes, jornaleiro, e de Felícia Luís, fiadeira. Avós paternos José Gomes e Isabel Carvalha, maternos Manuel Luís Toito? e Maria Mansa; padrinhos Joaquim Fernandes Ruço, carniceiro, e Eufémia Fernandes Monteira, fiadeira. Começa em m0010 e acaba em m0011."
     },
     {
       "id": "S8-N00004-m0011-e-01",
@@ -1002,14 +1019,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 35,
-      "leitura_parcial": "N.º 35. Manuel. Batismo solene em 05/08/1877; nascimento às nove horas da manhã de 28/07/1877. Margem «Manuel, filho de José Nunes Meirinho, e de Ana Martins Gaião». No corpo o pai é «José Nunes de Meirinho», jornaleiro, com o apelido escrito a tinta carregada sobre outras letras; mãe Ana Martins Gaião, fiadeira. Avós paternos Manuel Nunes Meirinho e Emília de Oliveira, maternos Manuel Martins Gaião e Ana Lourença Lograda; padrinhos Manuel Nunes Meirinho, lavrador, e Maria Nunes Meirinha, costureira.",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 35. Manuel; nascimento 28/07/1877; batismo 05/08/1877; m0022.",
-      "duvidas": [
-        "Apelido do pai («de Meirinho») escrito sobre outras letras no corpo, sem ressalva; a margem e os avós sugerem Meirinho, mas a emenda não está declarada."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Nunes Meirinho",
+      "mae": "Ana Martins Gaião",
+      "data_batismo": "05/08/1877",
+      "data_nascimento": "28/07/1877",
+      "evidencia_nascimento": "nasceu às nove horas da manhã do dia 28 de julho de 1877",
+      "excerto": "Leitura normalizada: em 05/08/1877, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de José Nunes Meirinho e Ana Martins Gaião. Nascimento expresso em 28/07/1877.",
+      "nota": "Reconferido em 19/12/2026: n.º 35. No corpo «José Nunes de Meirinho», com o apelido a tinta carregada sobre outras letras; a margem dá «José Nunes Meirinho» e o avô paterno é Manuel Nunes Meirinho (avó Emília de Oliveira). Maternos Manuel Martins Gaião e Ana Lourença Lograda. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 35. Manuel. Batismo solene em 05/08/1877; nascimento às nove horas da manhã de 28/07/1877. Margem «Manuel, filho de José Nunes Meirinho, e de Ana Martins Gaião». No corpo o pai é «José Nunes de Meirinho», jornaleiro, com o apelido escrito a tinta carregada sobre outras letras; mãe Ana Martins Gaião, fiadeira. Avós paternos Manuel Nunes Meirinho e Emília de Oliveira, maternos Manuel Martins Gaião e Ana Lourença Lograda; padrinhos Manuel Nunes Meirinho, lavrador, e Maria Nunes Meirinha, costureira."
     },
     {
       "id": "S8-N00004-m0022-e-02",
@@ -1224,14 +1249,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 45,
-      "leitura_parcial": "N.º 45. Isabel. Batismo solene em 30/09/1877; nascimento às dez horas da noite de 21/09/1877. Margem «Isabel, filha de José Garcia, e de Maria Garcia». Corpo: filha legítima de José Garcia Pereira, cardador, e de Maria Garcia da Nabais, tecedeira. Avós paternos Bernardo Garcia Pereira e Luísa Luís, maternos José Garcia da Nabais e Luísa Pereira; padrinhos Manuel Pereira, jornaleiro, e Maria Pereira.",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 45. Isabel; nascimento 21/09/1877; batismo 30/09/1877; m0026.",
-      "duvidas": [
-        "Um traço horizontal, que começa numa marca tracejada da margem, atravessa «Garcia da Nabais» no nome da mãe; não se sabe se é risco de anulação, e a margem só diz «Maria Garcia». Apelido da mãe por confirmar."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "José Garcia Pereira",
+      "mae": "Maria Garcia da Nabais",
+      "data_batismo": "30/09/1877",
+      "data_nascimento": "21/09/1877",
+      "evidencia_nascimento": "nasceu às dez horas da noite do dia 21 de setembro de 1877",
+      "excerto": "Leitura normalizada: em 30/09/1877, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de José Garcia Pereira e Maria Garcia da Nabais. Nascimento expresso em 21/09/1877.",
+      "nota": "Reconferido em 19/12/2026: n.º 45. Um traço horizontal, vindo de uma marca da margem, atravessa «Garcia da Nabais» no nome da mãe; não se lê como anulação declarada, e o avô materno é José Garcia da Nabais (avó Luísa Pereira). A margem só diz «Maria Garcia». Avós paternos Bernardo Garcia Pereira e Luísa Luís. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 45. Isabel. Batismo solene em 30/09/1877; nascimento às dez horas da noite de 21/09/1877. Margem «Isabel, filha de José Garcia, e de Maria Garcia». Corpo: filha legítima de José Garcia Pereira, cardador, e de Maria Garcia da Nabais, tecedeira. Avós paternos Bernardo Garcia Pereira e Luísa Luís, maternos José Garcia da Nabais e Luísa Pereira; padrinhos Manuel Pereira, jornaleiro, e Maria Pereira."
     },
     {
       "id": "S8-N00004-m0026-e-03",
@@ -1467,14 +1500,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 56,
-      "leitura_parcial": "N.º 56. Maria. Batismo solene «aos nove dias» de Dezembro de 1877, com «nove» escrito a tinta carregada sobre outra palavra; nascimento às quatro horas da manhã de 06/12/1877. Filha legítima de Bernardo Correia, jornaleiro, natural desta freguesia, e de Luísa Rodrigues, natural do Espinhal?, freguesia de Quadrazais, recebidos em Quadrazais. Avós paternos António Correia e Ana Afonso, maternos Manuel Rodrigues e … Esteves?; padrinhos José Correia, militar, e Maria Nunes. Averbamentos marginais posteriores (casamento e óbito).",
       "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 56. Maria; nascimento 06/12/1877; batismo 09/12/1877; m0031.",
-      "duvidas": [
-        "Dia do batismo («nove») escrito sobre outra palavra, sem ressalva; a data de batismo não se fixa só pela forma final."
-      ],
-      "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Correia",
+      "mae": "Luísa Rodrigues",
+      "data_batismo": "09/12/1877",
+      "data_nascimento": "06/12/1877",
+      "evidencia_nascimento": "nasceu às quatro horas da manhã do dia 6 de dezembro de 1877",
+      "excerto": "Leitura normalizada: em 09/12/1877, na igreja paroquial do Soito, foi batizada Maria, filha legítima de Bernardo Correia e Luísa Rodrigues. Nascimento expresso em 06/12/1877.",
+      "nota": "Reconferido em 19/12/2026: n.º 56. O dia do batismo, «nove», está a tinta carregada sobre outra palavra, da mão do vigário; cabe na ordem do livro (n.º 55 a 02/12, n.º 57 a 09/12/1877). Mãe natural de Quadrazais; avós paternos António Correia e Ana Afonso. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 56. Maria. Batismo solene «aos nove dias» de Dezembro de 1877, com «nove» escrito a tinta carregada sobre outra palavra; nascimento às quatro horas da manhã de 06/12/1877. Filha legítima de Bernardo Correia, jornaleiro, natural desta freguesia, e de Luísa Rodrigues, natural do Espinhal?, freguesia de Quadrazais, recebidos em Quadrazais. Avós paternos António Correia e Ana Afonso, maternos Manuel Rodrigues e … Esteves?; padrinhos José Correia, militar, e Maria Nunes. Averbamentos marginais posteriores (casamento e óbito)."
     },
     {
       "id": "S8-N00004-m0031-e-02",
@@ -1640,6 +1681,137 @@
       "corrigidos": [],
       "despromovidos": [],
       "assentos_anteriores": "[{\"id\": \"S8-N00004-m0008-e-02\", \"imagem\": \"m0008\", \"lado\": \"esquerda\", \"ordem\": 2, \"tipo\": \"batismo\", \"estado\": \"pendente\", \"numero_original\": 4, \"leitura_parcial\": \"N.º 4. Isabel da Piedade. Em 13/01/1877, na igreja do Soito, o vigário pôs os santos óleos a um indivíduo do sexo feminino a quem deu o nome de Isabel da Piedade, por já ter sido batizada pelo reverendo João Antunes no dia 29/12/1876; nascimento às quatro horas da tarde de 19/12/1876. Filha legítima de Manuel Garcia de Carvalho, lavrador, e de Maria Antónia Gomes («Gomes Luicha»?, a margem só «Maria Antónia Gomes»), fiadeira. Avós paternos José Garcia de Carvalho e Maria Rosa Nunes, maternos Manuel Gomes Luicho? e Maria Gonçalves. Levada aos santos óleos por Isabel Garcia de Carvalho, fiadeira.\", \"leitura_anterior\": \"Inventário preliminar de 01/12/2026: N.º 4. Isabel da Piedade; nascimento 19/12/1876; batismo 29/12/1876; m0008. Santos óleos em 13/01/1877.\", \"duvidas\": [\"O batismo, pelo reverendo João Antunes em 29/12/1876, é anterior ao início do catálogo (04/01/1877); 13/01/1877 é a data dos santos óleos e não pode preencher a data de batismo.\"], \"nota_revisao\": \"05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas.\"}]"
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0008",
+        "m0009",
+        "m0010",
+        "m0022",
+        "m0026",
+        "m0031"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00004-m0008-e-03",
+        "S8-N00004-m0009-e-01",
+        "S8-N00004-m0010-e-02",
+        "S8-N00004-m0022-e-01",
+        "S8-N00004-m0026-e-02",
+        "S8-N00004-m0031-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00004-m0008-e-03",
+        "S8-N00004-m0009-e-01",
+        "S8-N00004-m0010-e-02",
+        "S8-N00004-m0022-e-01",
+        "S8-N00004-m0026-e-02",
+        "S8-N00004-m0031-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00004-m0009-e-01",
+        "S8-N00004-m0010-e-02",
+        "S8-N00004-m0022-e-01",
+        "S8-N00004-m0026-e-02",
+        "S8-N00004-m0031-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00004-m0008-e-03",
+          "imagem": "m0008",
+          "lado": "esquerda",
+          "ordem": 3,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "leitura_parcial": "Sem número visível (lugar do n.º 5). Maria dos Anjos, exposta. Começa no fim de m0008 e acaba em m0009. Em 20/01/1877, na igreja do Soito, o vigário pôs os santos óleos a um indivíduo do sexo feminino a quem deu o nome de Maria dos Anjos, por já ter sido batizada pelo reverendo António José Brigotte?, no Sabugal, em 03/09/1876, tendo aparecido exposta na roda do hospício do Sabugal em 02/09/1876. Levada aos santos óleos por Maria dos Santos, fiadeira.",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: Sem número visível (entre os n.os 4 e 6). Maria dos Anjos; sem nascimento indicado; batismo 03/09/1876; m0008–m0009. Exposta na roda do Sabugal. Santos óleos em 20/01/1877. Sem número visível.",
+          "duvidas": [
+            "Exposta, sem pais declarados: não há filiação a integrar.",
+            "Batismo no Sabugal em 03/09/1876, anterior ao catálogo; 20/01/1877 é a data dos santos óleos.",
+            "Sem número de ordem visível na margem; apelido do ministro do batismo (Brigotte?) por fixar."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00004-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "N.º 6. Maria do Carmo. Batismo solene em 20/01/1877; nascimento às cinco horas da tarde de 04/01/1877. Filha legítima de Manuel Pires dos Santos, carniceiro, natural desta freguesia, e de Maria «de Jarus» (escrito assim na margem e no corpo), natural de Barbacena, concelho e diocese de Elvas. Avós paternos Manuel Pires dos Santos e Joaquina Rodrigues, maternos José Francisco e Maria do Paço, naturais de Barbacena; padrinhos Manuel dos Santos, negociante, e Maria Rosa dos Santos.",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 6. Maria do Carmo; nascimento 04/01/1877; batismo 20/01/1877; m0009.",
+          "duvidas": [
+            "Apelido da mãe escrito «Jarus» na margem e no corpo, com a inicial do corpo escrita sobre outra letra; não se normaliza para «Jesus» sem outra ocorrência deste escrivão que o confirme."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00004-m0010-e-02",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 9,
+          "leitura_parcial": "N.º 9. Eufémia Gomes. Assento lançado em 05/02/1877 por autorização do vigário-geral: em 02/05/1850, na igreja do Soito, o presbítero João António Monteiro, pároco de então, batizou solenemente Eufémia Gomes, nascida em 24/04/1850, filha legítima de José Gomes, jornaleiro, e de Felícia Luís, fiadeira. Avós paternos José Gomes e Isabel Carvalha, maternos Manuel Luís Toito? e Maria Mansa; padrinhos Joaquim Fernandes Ruço, carniceiro, e Eufémia Fernandes Monteira, fiadeira. Começa em m0010 e acaba em m0011.",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 9. Eufémia Gomes; nascimento 24/04/1850; batismo 02/05/1850; m0010–m0011. Assento lançado em 05/02/1877 por autorização do vigário-geral.",
+          "duvidas": [
+            "Batismo de 1850, muito anterior ao catálogo (1877); 05/02/1877 é a data do lançamento do assento e não a do batismo."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00004-m0022-e-01",
+          "imagem": "m0022",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 35,
+          "leitura_parcial": "N.º 35. Manuel. Batismo solene em 05/08/1877; nascimento às nove horas da manhã de 28/07/1877. Margem «Manuel, filho de José Nunes Meirinho, e de Ana Martins Gaião». No corpo o pai é «José Nunes de Meirinho», jornaleiro, com o apelido escrito a tinta carregada sobre outras letras; mãe Ana Martins Gaião, fiadeira. Avós paternos Manuel Nunes Meirinho e Emília de Oliveira, maternos Manuel Martins Gaião e Ana Lourença Lograda; padrinhos Manuel Nunes Meirinho, lavrador, e Maria Nunes Meirinha, costureira.",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 35. Manuel; nascimento 28/07/1877; batismo 05/08/1877; m0022.",
+          "duvidas": [
+            "Apelido do pai («de Meirinho») escrito sobre outras letras no corpo, sem ressalva; a margem e os avós sugerem Meirinho, mas a emenda não está declarada."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00004-m0026-e-02",
+          "imagem": "m0026",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 45,
+          "leitura_parcial": "N.º 45. Isabel. Batismo solene em 30/09/1877; nascimento às dez horas da noite de 21/09/1877. Margem «Isabel, filha de José Garcia, e de Maria Garcia». Corpo: filha legítima de José Garcia Pereira, cardador, e de Maria Garcia da Nabais, tecedeira. Avós paternos Bernardo Garcia Pereira e Luísa Luís, maternos José Garcia da Nabais e Luísa Pereira; padrinhos Manuel Pereira, jornaleiro, e Maria Pereira.",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 45. Isabel; nascimento 21/09/1877; batismo 30/09/1877; m0026.",
+          "duvidas": [
+            "Um traço horizontal, que começa numa marca tracejada da margem, atravessa «Garcia da Nabais» no nome da mãe; não se sabe se é risco de anulação, e a margem só diz «Maria Garcia». Apelido da mãe por confirmar."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00004-m0031-e-01",
+          "imagem": "m0031",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 56,
+          "leitura_parcial": "N.º 56. Maria. Batismo solene «aos nove dias» de Dezembro de 1877, com «nove» escrito a tinta carregada sobre outra palavra; nascimento às quatro horas da manhã de 06/12/1877. Filha legítima de Bernardo Correia, jornaleiro, natural desta freguesia, e de Luísa Rodrigues, natural do Espinhal?, freguesia de Quadrazais, recebidos em Quadrazais. Avós paternos António Correia e Ana Afonso, maternos Manuel Rodrigues e … Esteves?; padrinhos José Correia, militar, e Maria Nunes. Averbamentos marginais posteriores (casamento e óbito).",
+          "leitura_anterior": "Inventário preliminar de 01/12/2026: N.º 56. Maria; nascimento 06/12/1877; batismo 09/12/1877; m0031.",
+          "duvidas": [
+            "Dia do batismo («nove») escrito sobre outra palavra, sem ressalva; a data de batismo não se fixa só pela forma final."
+          ],
+          "nota_revisao": "05/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 5, corrigidos 0, mantidos 1. Confirmados 61, pendentes 1."
     }
   ]
 }

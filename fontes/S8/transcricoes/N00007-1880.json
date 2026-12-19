@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00007/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00006: escreve z como r, o F e o P maiúsculos semelhantes a T, o R maiúsculo semelhante a I ou T e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes; como no 00006, «Antunes» aparece também com A distinto. As imagens deste livro têm resolução baixa (cerca de 960 × 1500); na margem, uma mão posterior acrescentou datas de nascimento, que não se usam.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -807,13 +807,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 20,
-      "leitura_parcial": "N.º 20. Suprimento aberto por autorização do vigário-geral do bispado e fechado no Soito a 23/04/1880: José (José Martins da Teresa), batizado em 15/11/1852 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 07/11/1852. Filho de Luís Martins da Teresa, lavrador, e de Maria Dias, governante de sua casa; avós paternos Manuel Martins da Teresa e Maria Lourença, maternos Matias Dias e Isabel da Rita?; padrinhos José Nunes Dias, lavrador, e Ana Martins da Teresa, fiadeira.",
-      "duvidas": [
-        "Suprimento de um batismo de 1852, anterior ao catálogo do livro (1880): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 20. Suprimento aberto por autorização do vigário-geral do bispado e fechado no Soito a 23/04/1880: José (José Martins da Teresa), batizado em 15/11/1852 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 07/11/1852. Filho de Luís Martins da Teresa, lavrador, e de Maria Dias, governante de sua casa; avós paternos Manuel Martins da Teresa e Maria Lourença, maternos Matias Dias e Isabel da Rita?; padrinhos José Nunes Dias, lavrador, e Ana Martins da Teresa, fiadeira.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Luís Martins da Teresa",
+      "mae": "Maria Dias",
+      "data_batismo": "15/11/1852",
+      "data_nascimento": "07/11/1852",
+      "evidencia_nascimento": "nasceu às três horas da tarde do dia 7 de novembro de 1852, segundo o suprimento de 1880",
+      "suprimento": "Por autorização do vigário-geral do bispado, o vigário abriu o assento de José (José Martins da Teresa), batizado a 15/11/1852 pelo pároco de então, João António Monteiro; o termo fecha no Soito a 23/04/1880.",
+      "excerto": "Leitura normalizada: em 15/11/1852, na igreja paroquial do Soito, foi batizado José, filho legítimo de Luís Martins da Teresa e Maria Dias. Nascimento expresso em 07/11/1852. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 20. Pai lavrador; avós paternos Manuel Martins da Teresa e Maria Lourença, maternos Matias Dias e Isabel da Rita?; padrinhos José Nunes Dias e Ana Martins da Teresa. Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 20. Suprimento aberto por autorização do vigário-geral do bispado e fechado no Soito a 23/04/1880: José (José Martins da Teresa), batizado em 15/11/1852 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 07/11/1852. Filho de Luís Martins da Teresa, lavrador, e de Maria Dias, governante de sua casa; avós paternos Manuel Martins da Teresa e Maria Lourença, maternos Matias Dias e Isabel da Rita?; padrinhos José Nunes Dias, lavrador, e Ana Martins da Teresa, fiadeira."
     },
     {
       "id": "S8-N00007-m0021-e-02",
@@ -1087,13 +1097,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 33,
-      "leitura_parcial": "N.º 33, de m0030 a m0031. Isabel, batizada em 25/07/1880, nascida às seis horas da manhã de 16/07/1880. Filha legítima de Manuel Martins «Tarriel» no corpo (T do vigário = F) e «Farriel» na margem, lavrador, e de Maria Gonçalves Ambrósio («Ambrozia»), fiadeira; avós paternos Domingos Martins Farriel e Maria Gonçalves Loureira?, maternos Bernardo Gonçalves Ambrósio e Maria Esteves; padrinhos José Martins Antão, lavrador, e Mariana Gonçalves Ambrósio, fiadeira. À margem, averbamentos de casamento (1899) e de óbito.",
-      "duvidas": [
-        "Apelido paterno incerto: «Tarriel» no corpo e «Farriel» na margem, quando o mesmo casal aparece como «Manuel Martins Furriel» no N00002 (m0602) e no N00004 (m0012). Como no n.º 43 do N00006, resolver o apelido desta família nos vários livros em conjunto; não harmonizar por analogia."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 33, de m0030 a m0031. Isabel, batizada em 25/07/1880, nascida às seis horas da manhã de 16/07/1880. Filha legítima de Manuel Martins «Tarriel» no corpo (T do vigário = F) e «Farriel» na margem, lavrador, e de Maria Gonçalves Ambrósio («Ambrozia»), fiadeira; avós paternos Domingos Martins Farriel e Maria Gonçalves Loureira?, maternos Bernardo Gonçalves Ambrósio e Maria Esteves; padrinhos José Martins Antão, lavrador, e Mariana Gonçalves Ambrósio, fiadeira. À margem, averbamentos de casamento (1899) e de óbito.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Martins Furriel",
+      "mae": "Maria Gonçalves Ambrósia",
+      "data_batismo": "25/07/1880",
+      "data_nascimento": "16/07/1880",
+      "evidencia_nascimento": "nasceu às seis horas da manhã do dia 16 de julho de 1880",
+      "excerto": "Leitura normalizada: em 25/07/1880, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de Manuel Martins Furriel e Maria Gonçalves Ambrósia. Nascimento expresso em 16/07/1880.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 33, de m0030 a m0031. Pai «Tarriel» no corpo e «Farriel» na margem; avós paternos Domingos Martins Farriel e Maria Gonçalves Loureira?, maternos Bernardo Gonçalves Ambrósio e Maria Esteves. É o casal da Maria Ana do N00003 (m0060-e-01), com os mesmos avós. Leitura pendente anterior: N.º 33, de m0030 a m0031. Isabel, batizada em 25/07/1880, nascida às seis horas da manhã de 16/07/1880. Filha legítima de Manuel Martins «Tarriel» no corpo (T do vigário = F) e «Farriel» na margem, lavrador, e de Maria Gonçalves Ambrósio («Ambrozia»), fiadeira; avós paternos Domingos Martins Farriel e Maria Gonçalves Loureira?, maternos Bernardo Gonçalves Ambrósio e Maria Esteves; padrinhos José Martins Antão, lavrador, e Mariana Gonçalves Ambrósio, fiadeira. À margem, averbamentos de casamento (1899) e de óbito."
     },
     {
       "id": "S8-N00007-m0031-e-01",
@@ -1306,7 +1325,7 @@
       "duvidas": [
         "Nome próprio da mãe ilegível nesta resolução, no corpo e na margem: «Maria»? ou «Rosária»?. O N00005 (m0037, n.º 59) tem Manuel Lopes e «Rozaria Martins da Tereza» com os mesmos avós e padrinhos, e no n.º 56 deste livro são padrinhos Manuel Lopes Pereira e Rosária Martins; não se fixa o nome por analogia."
       ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: o nome próprio da mãe de Isabel (1880) não se lê no corpo nem na margem («Maria?» ou «Rosária?»; conferido em ampliação): não se fixa por analogia com a Rosária Martins da Teresa do N00005 n.º 59. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026)."
     },
     {
       "id": "S8-N00007-m0039-e-02",
@@ -1824,6 +1843,76 @@
       "metodo": "Leitura integral do livro 00007 (batismos de 1880), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 e 00006. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Ambrozio → Ambrósio, Ignes → Inês, Felipe → Filipe), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 63, pendentes 3."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0021",
+        "m0030",
+        "m0039"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00007-m0021-e-01",
+        "S8-N00007-m0030-e-02",
+        "S8-N00007-m0039-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00007-m0021-e-01",
+        "S8-N00007-m0030-e-02",
+        "S8-N00007-m0039-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00007-m0021-e-01",
+        "S8-N00007-m0030-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00007-m0021-e-01",
+          "imagem": "m0021",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 20,
+          "leitura_parcial": "N.º 20. Suprimento aberto por autorização do vigário-geral do bispado e fechado no Soito a 23/04/1880: José (José Martins da Teresa), batizado em 15/11/1852 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 07/11/1852. Filho de Luís Martins da Teresa, lavrador, e de Maria Dias, governante de sua casa; avós paternos Manuel Martins da Teresa e Maria Lourença, maternos Matias Dias e Isabel da Rita?; padrinhos José Nunes Dias, lavrador, e Ana Martins da Teresa, fiadeira.",
+          "duvidas": [
+            "Suprimento de um batismo de 1852, anterior ao catálogo do livro (1880): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00007-m0030-e-02",
+          "imagem": "m0030",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 33,
+          "leitura_parcial": "N.º 33, de m0030 a m0031. Isabel, batizada em 25/07/1880, nascida às seis horas da manhã de 16/07/1880. Filha legítima de Manuel Martins «Tarriel» no corpo (T do vigário = F) e «Farriel» na margem, lavrador, e de Maria Gonçalves Ambrósio («Ambrozia»), fiadeira; avós paternos Domingos Martins Farriel e Maria Gonçalves Loureira?, maternos Bernardo Gonçalves Ambrósio e Maria Esteves; padrinhos José Martins Antão, lavrador, e Mariana Gonçalves Ambrósio, fiadeira. À margem, averbamentos de casamento (1899) e de óbito.",
+          "duvidas": [
+            "Apelido paterno incerto: «Tarriel» no corpo e «Farriel» na margem, quando o mesmo casal aparece como «Manuel Martins Furriel» no N00002 (m0602) e no N00004 (m0012). Como no n.º 43 do N00006, resolver o apelido desta família nos vários livros em conjunto; não harmonizar por analogia."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00007-m0039-e-01",
+          "imagem": "m0039",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 43,
+          "leitura_parcial": "N.º 43. Isabel, batizada em 05/09/1880, nascida às três horas da tarde de 28/08/1880. Filha legítima de Manuel Lopes, lavrador, e de ...aria Martins da Teresa («Thereza»), fiadeira; avós paternos José Lopes e Francisca Rodrigues, maternos Luís Martins da Teresa e Maria Dias; padrinhos Manuel (apelidos pouco legíveis), lavrador, e Ana Martins da Teresa, fiadeira. À margem, averbamentos de casamento e de óbito (1976).",
+          "duvidas": [
+            "Nome próprio da mãe ilegível nesta resolução, no corpo e na margem: «Maria»? ou «Rosária»?. O N00005 (m0037, n.º 59) tem Manuel Lopes e «Rozaria Martins da Tereza» com os mesmos avós e padrinhos, e no n.º 56 deste livro são padrinhos Manuel Lopes Pereira e Rosária Martins; não se fixa o nome por analogia."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 1. Confirmados 65, pendentes 1."
     }
   ]
 }

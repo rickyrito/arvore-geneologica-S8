@@ -62,3 +62,11 @@ Neste livro a distinção entre Antunes e Nunes confirma-se. Quando quer escreve
   - A reciprocidade e o carregamento duplo estão OK.
 
 Totais dos dez livros: **5596 entradas, 3510 confirmadas e 2086 pendentes**. Suplemento: **10 297 pessoas e 3424 núcleos**. Aplicação: **32 504 pessoas e 12 677 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 6: n.º 4 (Rosária, 08/11/1855; suprimento), n.º 17 (Mariana, 30/01/1856; suprimento), n.º 34 (Manuel, 24/03/1861; suprimento), n.º 42 (Rosa, 28/09/1855; suprimento), n.º 43 (Isabel, 20/07/1879; Furriel), n.º 65 (Maria, 12/10/1855; suprimento). Fica pendente: n.º 26 (suprimento sem o dia do batismo). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **76 confirmadas e 1 pendentes**.

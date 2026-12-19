@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00019/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00018: escreve z como r, o F e o P maiúsculos semelhantes a T («Fojeiro» é Fogeiro), o C maiúsculo semelhante a G, o S maiúsculo semelhante a L e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 1000 × 1500); os averbamentos marginais posteriores não se usam.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -537,13 +537,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "N.º 4, de m0011. Batismo solene pelo vigário a 01/01/1892, no mesmo dia dos n.os 1 a 3, de Leonor («Lianor»), nascida às oito horas da noite de 20/12/1891. Pai Manuel Gonçalves Garrido («Manoel»); mãe Isabel Martins «Furriel» («Izabel»); proprietários. Avós paternos José Gonçalves Garrido («Joze») e Maria Garcia, maternos Manuel Martins «Furriel» e Leonor Garcia («Lianor»); padrinhos Manuel Martins «Furriel», casado, e Mariana Martins, solteira, proprietários, que não assinam. O mesmo casal do N00017 n.º 38, com os mesmos avós e o mesmo padrinho.",
-      "duvidas": [
-        "Último apelido da mãe, do avô materno e do padrinho: «Furriel» no corpo, como no N00017 n.º 38. É a família pendente do N00006 n.º 43 ao N00017 n.º 38 (Furriel, Farriel ou Torriel, com o F/T deste vigário); resolver o apelido em conjunto."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 4, de m0011. Batismo solene pelo vigário a 01/01/1892, no mesmo dia dos n.os 1 a 3, de Leonor («Lianor»), nascida às oito horas da noite de 20/12/1891. Pai Manuel Gonçalves Garrido («Manoel»); mãe Isabel Martins «Furriel» («Izabel»); proprietários. Avós paternos José Gonçalves Garrido («Joze») e Maria Garcia, maternos Manuel Martins «Furriel» e Leonor Garcia («Lianor»); padrinhos Manuel Martins «Furriel», casado, e Mariana Martins, solteira, proprietários, que não assinam. O mesmo casal do N00017 n.º 38, com os mesmos avós e o mesmo padrinho.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Leonor",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Garrido",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "01/01/1892",
+      "data_nascimento": "20/12/1891",
+      "evidencia_nascimento": "nasceu às oito horas da noite do dia 20 de dezembro de 1891",
+      "excerto": "Leitura normalizada: em 01/01/1892, na igreja paroquial do Soito, foi batizada Leonor, filha legítima de Manuel Gonçalves Garrido e Isabel Martins Furriel. Nascimento expresso em 20/12/1891.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 4. O casal do N00017 n.º 38, com os mesmos avós e o mesmo padrinho. Leitura pendente anterior: N.º 4, de m0011. Batismo solene pelo vigário a 01/01/1892, no mesmo dia dos n.os 1 a 3, de Leonor («Lianor»), nascida às oito horas da noite de 20/12/1891. Pai Manuel Gonçalves Garrido («Manoel»); mãe Isabel Martins «Furriel» («Izabel»); proprietários. Avós paternos José Gonçalves Garrido («Joze») e Maria Garcia, maternos Manuel Martins «Furriel» e Leonor Garcia («Lianor»); padrinhos Manuel Martins «Furriel», casado, e Mariana Martins, solteira, proprietários, que não assinam. O mesmo casal do N00017 n.º 38, com os mesmos avós e o mesmo padrinho."
     },
     {
       "id": "S8-N00019-m0011-e-02",
@@ -2061,6 +2070,41 @@
       "metodo": "Leitura integral do livro 00019 (batismos de 1892), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00018. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Joze → José, Manoel → Manuel, Russo → Ruço, Roballo → Robalo nos homens, Lugrado → Logrado), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 71, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0011"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00019-m0011-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00019-m0011-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00019-m0011-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00019-m0011-e-01",
+          "imagem": "m0011",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "N.º 4, de m0011. Batismo solene pelo vigário a 01/01/1892, no mesmo dia dos n.os 1 a 3, de Leonor («Lianor»), nascida às oito horas da noite de 20/12/1891. Pai Manuel Gonçalves Garrido («Manoel»); mãe Isabel Martins «Furriel» («Izabel»); proprietários. Avós paternos José Gonçalves Garrido («Joze») e Maria Garcia, maternos Manuel Martins «Furriel» e Leonor Garcia («Lianor»); padrinhos Manuel Martins «Furriel», casado, e Mariana Martins, solteira, proprietários, que não assinam. O mesmo casal do N00017 n.º 38, com os mesmos avós e o mesmo padrinho.",
+          "duvidas": [
+            "Último apelido da mãe, do avô materno e do padrinho: «Furriel» no corpo, como no N00017 n.º 38. É a família pendente do N00006 n.º 43 ao N00017 n.º 38 (Furriel, Farriel ou Torriel, com o F/T deste vigário); resolver o apelido em conjunto."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 72, pendentes 0."
     }
   ]
 }

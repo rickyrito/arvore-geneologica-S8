@@ -92,3 +92,11 @@ Depois da primeira integração, o utilizador sugeriu Tolda para o n.º 26 e lem
 - **Verificação Node da decisão Tolda/Fogeiro:** as 10 928 pessoas S8 anteriores ficam iguais, salvo os dois nomes corrigidos (pai do N00008 n.º 39 e mãe do N00004 n.º 60); os 4 assentos promovidos (n.os 26, 33 e 75 e o segundo n.º 42 do N00005) acrescentam 12 pessoas e 4 núcleos, com nome, sexo, datas e pais conferidos.
 
 Totais dos treze livros: **5818 entradas, 3725 confirmadas e 2093 pendentes**. Suplemento: **10 940 pessoas e 3639 núcleos**. Aplicação: **33 147 pessoas e 12 892 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovido 1: n.º 78 (Luísa, 24/12/1882; Furriel). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **79 confirmadas e 0 pendentes**.

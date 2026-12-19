@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00034/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Todos os termos são da mão do pároco António Francisco Gonçalves. Na sua ausência, o Reverendo Domingos Rodrigues, encarregado da freguesia, batizou solenemente o n.º 5 e supriu as cerimónias do n.º 6. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a das cerimónias: batismos em perigo de vida pelo capelão João de Carvalho (n.os 1, 2, 6 e 16), pelo próprio pároco, por leigos (Isabel Nunes Marques, Quitéria Antunes, Maria Lograda, Maria Gonçalves Antão, Maria Barata) e, no n.º 42, pelo pároco de Nelas, diocese de Viseu, onde a criança nasceu; as cerimónias deste foram supridas no Soito com autorização do prelado. O n.º 2 é filha natural, com pai e avós paternos incógnitos. Ficam pendentes os n.os 36, 43, 48, 50 e 63 (apelidos «Furriel»/«Forriela» no nome de um dos pais, decisão conjunta por tomar). As rubricas de folha «k Nunes» estão nas imagens ímpares, com k = (m - 1)/2, até «44 Nunes» em m0089; segue-se «60 Nunes» em m0091 e o termo de encerramento em m0092: as folhas 45 a 59 não aparecem na digitalização, mas são posteriores ao último assento e ao visto do arcipreste de 16 de maio de 1908. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) tem 77 linhas de 1907 e serviu só, depois da leitura, para achar divergências a reexaminar no original; não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1374,14 +1374,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 36,
-      "leitura_parcial": "N.º 36, de m0040. Nome «Isabel Augusta» («= Izabel Augusta =»); batismo solene a 23/06/1907 («Aos vinte e tres dias do mez de Junho do anno de mil novecentos e sete, n'esta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 30/05/1907 («ás quatro horas da manhã do dia trinta do mez de Maio do anno de mil novecentos e sete»); pai José Martins Forriel («Jose Martins Forriel», confirmado em ampliação), proprietário; mãe Maria Martins Viegas, dona de casa; naturais, recebidos, paroquianos e moradores (palavra riscada depois de «n'esta»). Avós paternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»), maternos Manuel Martins Viegas e Isabel Vaz da Forriela («Izabel Vaz da Forriela»); padrinhos Manuel António Carrilho («Manuel Antonio Carrilho») e madrinha sua mulher Isabel Martins Forriela («Izabel Martins Forriela»), proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque elles não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Izabel Augusta». O pai tem o apelido «Forriel», variante de «Furriel»: pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, fica pendente até decisão conjunta. Averbamentos posteriores na margem (casamento de 1925, óbito de 1980) não usados. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "O pai, José Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 36, de m0040. Nome «Isabel Augusta» («= Izabel Augusta =»); batismo solene a 23/06/1907 («Aos vinte e tres dias do mez de Junho do anno de mil novecentos e sete, n'esta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 30/05/1907 («ás quatro horas da manhã do dia trinta do mez de Maio do anno de mil novecentos e sete»); pai José Martins Forriel («Jose Martins Forriel», confirmado em ampliação), proprietário; mãe Maria Martins Viegas, dona de casa; naturais, recebidos, paroquianos e moradores (palavra riscada depois de «n'esta»). Avós paternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»), maternos Manuel Martins Viegas e Isabel Vaz da Forriela («Izabel Vaz da Forriela»); padrinhos Manuel António Carrilho («Manuel Antonio Carrilho») e madrinha sua mulher Isabel Martins Forriela («Izabel Martins Forriela»), proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque elles não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Izabel Augusta». O pai tem o apelido «Forriel», variante de «Furriel»: pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, fica pendente até decisão conjunta. Averbamentos posteriores na margem (casamento de 1925, óbito de 1980) não usados. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel Augusta",
+        "sexo": "F"
+      },
+      "pai": "José Martins Furriel",
+      "mae": "Maria Martins Viegas",
+      "data_batismo": "23/06/1907",
+      "data_nascimento": "30/05/1907",
+      "evidencia_nascimento": "nasceu às quatro horas da manhã do dia trinta do mês de Maio de 1907",
+      "excerto": "Leitura normalizada: em 23/06/1907, na igreja paroquial do Soito, foi batizada Isabel Augusta, filha legítima de José Martins Furriel e Maria Martins Viegas. Nascimento expresso em 30/05/1907.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 36. Pai «Jose Martins Forriel»; mãe «Maria Martins Viegas» (nos outros termos Maria da Conceição Martins Viegas, com os mesmos avós). Assento do pároco António Francisco Gonçalves. Leitura pendente anterior: N.º 36, de m0040. Nome «Isabel Augusta» («= Izabel Augusta =»); batismo solene a 23/06/1907 («Aos vinte e tres dias do mez de Junho do anno de mil novecentos e sete, n'esta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 30/05/1907 («ás quatro horas da manhã do dia trinta do mez de Maio do anno de mil novecentos e sete»); pai José Martins Forriel («Jose Martins Forriel», confirmado em ampliação), proprietário; mãe Maria Martins Viegas, dona de casa; naturais, recebidos, paroquianos e moradores (palavra riscada depois de «n'esta»). Avós paternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»), maternos Manuel Martins Viegas e Isabel Vaz da Forriela («Izabel Vaz da Forriela»); padrinhos Manuel António Carrilho («Manuel Antonio Carrilho») e madrinha sua mulher Isabel Martins Forriela («Izabel Martins Forriela»), proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque elles não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Izabel Augusta». O pai tem o apelido «Forriel», variante de «Furriel»: pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, fica pendente até decisão conjunta. Averbamentos posteriores na margem (casamento de 1925, óbito de 1980) não usados. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00034-m0041-e-01",
@@ -1522,14 +1530,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 43,
-      "leitura_parcial": "N.º 43, de m0047; rubrica de folha «23 Nunes» em m0047. Nome «Maria» («= Maria =», «segunda do nome»); batismo solene a 21/07/1907 («Aos vinte e um dias do mez de Julho do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 12/07/1907 («ás sete horas da manhã do dia doze do mez de Julho do anno de mil novecentos e sete»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz Gonçalves Garrido») e madrinha sua irmã Leonor Gonçalves Garrida, solteiros, filhos-famílias, «os quaes todos sei serem os proprios»; assinam os padrinhos; selo da taxa de cem réis no duplicado; na margem «Maria». O pai é homónimo do pai do N21 (mulher Isabel Lopes Pereira) — sem fusão. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 43, de m0047; rubrica de folha «23 Nunes» em m0047. Nome «Maria» («= Maria =», «segunda do nome»); batismo solene a 21/07/1907 («Aos vinte e um dias do mez de Julho do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 12/07/1907 («ás sete horas da manhã do dia doze do mez de Julho do anno de mil novecentos e sete»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz Gonçalves Garrido») e madrinha sua irmã Leonor Gonçalves Garrida, solteiros, filhos-famílias, «os quaes todos sei serem os proprios»; assinam os padrinhos; selo da taxa de cem réis no duplicado; na margem «Maria». O pai é homónimo do pai do N21 (mulher Isabel Lopes Pereira) — sem fusão. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria",
+        "sexo": "F"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "21/07/1907",
+      "data_nascimento": "12/07/1907",
+      "evidencia_nascimento": "nasceu às sete horas da manhã do dia doze do mês de Julho de 1907",
+      "excerto": "Leitura normalizada: em 21/07/1907, na igreja paroquial do Soito, foi batizada Maria, filha legítima de José Garcia de Carvalho e Isabel Martins Furriel. Nascimento expresso em 12/07/1907.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 43. «Izabel Martins Forriel»; «segunda do nome». O casal do N00033 n.º 4. Leitura pendente anterior: N.º 43, de m0047; rubrica de folha «23 Nunes» em m0047. Nome «Maria» («= Maria =», «segunda do nome»); batismo solene a 21/07/1907 («Aos vinte e um dias do mez de Julho do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 12/07/1907 («ás sete horas da manhã do dia doze do mez de Julho do anno de mil novecentos e sete»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz Gonçalves Garrido») e madrinha sua irmã Leonor Gonçalves Garrida, solteiros, filhos-famílias, «os quaes todos sei serem os proprios»; assinam os padrinhos; selo da taxa de cem réis no duplicado; na margem «Maria». O pai é homónimo do pai do N21 (mulher Isabel Lopes Pereira) — sem fusão. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00034-m0048-e-01",
@@ -1626,14 +1642,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 48,
-      "leitura_parcial": "N.º 48, de m0052. Nome «José» («= José =»); batismo solene a 18/08/1907 («Aos dezoito dias do mez de Agosto do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 04/08/1907 («ás oito horas da manhã do dia quatro do mez de Agosto do anno de mil novecentos e sete»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel», confirmado no recorte), de ocupação doméstica; naturais, paroquianos e moradores, «recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Fernandes Monteiro («Jose Fernandes Monteiro»), solteiro, barbeiro, e madrinha Maria Fernandes Monteiro, solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; não assinam os padrinhos, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «José». Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Luísa Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 48, de m0052. Nome «José» («= José =»); batismo solene a 18/08/1907 («Aos dezoito dias do mez de Agosto do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 04/08/1907 («ás oito horas da manhã do dia quatro do mez de Agosto do anno de mil novecentos e sete»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel», confirmado no recorte), de ocupação doméstica; naturais, paroquianos e moradores, «recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Fernandes Monteiro («Jose Fernandes Monteiro»), solteiro, barbeiro, e madrinha Maria Fernandes Monteiro, solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; não assinam os padrinhos, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «José». Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "Manuel Fernandes Monteiro",
+      "mae": "Luísa Martins Furriel",
+      "data_batismo": "18/08/1907",
+      "data_nascimento": "04/08/1907",
+      "evidencia_nascimento": "nasceu às oito horas da manhã do dia quatro do mês de Agosto de 1907",
+      "excerto": "Leitura normalizada: em 18/08/1907, na igreja paroquial do Soito, foi batizado José, filho legítimo de Manuel Fernandes Monteiro e Luísa Martins Furriel. Nascimento expresso em 04/08/1907.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 48. «Luiza Martins Forriel»; recebidos na freguesia de Vila Boa. Avós paternos José Fernandes Monteiro e Ana Nunes Dias, maternos Manuel Martins Furriel e Maria Gonçalves Ambrósia. Leitura pendente anterior: N.º 48, de m0052. Nome «José» («= José =»); batismo solene a 18/08/1907 («Aos dezoito dias do mez de Agosto do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 04/08/1907 («ás oito horas da manhã do dia quatro do mez de Agosto do anno de mil novecentos e sete»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel», confirmado no recorte), de ocupação doméstica; naturais, paroquianos e moradores, «recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Fernandes Monteiro («Jose Fernandes Monteiro»), solteiro, barbeiro, e madrinha Maria Fernandes Monteiro, solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; não assinam os padrinhos, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «José». Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00034-m0053-e-01",
@@ -1664,14 +1688,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 50,
-      "leitura_parcial": "N.º 50, de m0054. Nome «Arnaldo» («= Arnaldo»); batismo solene a 15/09/1907 («Aos quinze dias do mez de Setembro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 22/08/1907 («ás duas horas da manhã do dia vinte e dois do mez de Agosto do anno de mil novecentos e sete»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel (confirmado no recorte), proprietários; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes Quicho («de Maria / Gomes Quicho»; o primeiro traço do apelido é incerto, entre «Q» e «G»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Manuel António Carrilho («Manuel Antonio Carrilho»), casado, proprietário, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; assina só a madrinha, «porque o padrinho não sabe escrever»; selo da taxa de cem réis no duplicado; na margem «Arnaldo»; averbamentos posteriores (casamento, óbito 1970) ignorados. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Mariana Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 50, de m0054. Nome «Arnaldo» («= Arnaldo»); batismo solene a 15/09/1907 («Aos quinze dias do mez de Setembro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 22/08/1907 («ás duas horas da manhã do dia vinte e dois do mez de Agosto do anno de mil novecentos e sete»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel (confirmado no recorte), proprietários; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes Quicho («de Maria / Gomes Quicho»; o primeiro traço do apelido é incerto, entre «Q» e «G»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Manuel António Carrilho («Manuel Antonio Carrilho»), casado, proprietário, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; assina só a madrinha, «porque o padrinho não sabe escrever»; selo da taxa de cem réis no duplicado; na margem «Arnaldo»; averbamentos posteriores (casamento, óbito 1970) ignorados. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Arnaldo",
+        "sexo": "M"
+      },
+      "pai": "José Carrilho",
+      "mae": "Mariana Martins Furriel",
+      "data_batismo": "15/09/1907",
+      "data_nascimento": "22/08/1907",
+      "evidencia_nascimento": "nasceu às duas horas da manhã do dia vinte e dois do mês de Agosto de 1907",
+      "excerto": "Leitura normalizada: em 15/09/1907, na igreja paroquial do Soito, foi batizado Arnaldo, filho legítimo de José Carrilho e Mariana Martins Furriel. Nascimento expresso em 22/08/1907.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 50. «Forriel». O casal do N00031 n.º 55. Leitura pendente anterior: N.º 50, de m0054. Nome «Arnaldo» («= Arnaldo»); batismo solene a 15/09/1907 («Aos quinze dias do mez de Setembro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 22/08/1907 («ás duas horas da manhã do dia vinte e dois do mez de Agosto do anno de mil novecentos e sete»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel (confirmado no recorte), proprietários; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes Quicho («de Maria / Gomes Quicho»; o primeiro traço do apelido é incerto, entre «Q» e «G»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Manuel António Carrilho («Manuel Antonio Carrilho»), casado, proprietário, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; assina só a madrinha, «porque o padrinho não sabe escrever»; selo da taxa de cem réis no duplicado; na margem «Arnaldo»; averbamentos posteriores (casamento, óbito 1970) ignorados. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00034-m0055-e-01",
@@ -1945,14 +1977,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 63,
-      "leitura_parcial": "N.º 63, de m0067; rubrica de folha «33 Nunes» em m0067. Nome «Manuel» («= Manuel =»); batismo solene a 20/10/1907 («Aos vinte dias do mez de Outubro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 06/10/1907 («ás cinco horas da tarde do dia seis do mez de Outubro do anno de mil novecentos e sete»); pai José Garcia Fogeiro («José Garcia Fogeiro»); mãe Maria Vaz da Forriela («Maria Vaz da Forriela», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos José Garcia Fogeiro («Jose Garcia Fogeiro») e Maria Antónia Martins («Maria Antonia Martins»), maternos Manuel Vaz da Forriela e Ana Jorge, de apelido final incerto («Anna Jorge Perl…ino», talvez «Perloiro»); padrinhos Artur Augusto dos Santos («Arthur Augusto dos Santos») e madrinha Luísa Vaz da Forriela («Luiza Vaz da Forriela»), solteiros, proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Manuel». O pai tem o nome do avô paterno (homónimos, sem fusão). Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Maria Vaz da Forriela, tem o apelido «Forriela» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 63, de m0067; rubrica de folha «33 Nunes» em m0067. Nome «Manuel» («= Manuel =»); batismo solene a 20/10/1907 («Aos vinte dias do mez de Outubro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 06/10/1907 («ás cinco horas da tarde do dia seis do mez de Outubro do anno de mil novecentos e sete»); pai José Garcia Fogeiro («José Garcia Fogeiro»); mãe Maria Vaz da Forriela («Maria Vaz da Forriela», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos José Garcia Fogeiro («Jose Garcia Fogeiro») e Maria Antónia Martins («Maria Antonia Martins»), maternos Manuel Vaz da Forriela e Ana Jorge, de apelido final incerto («Anna Jorge Perl…ino», talvez «Perloiro»); padrinhos Artur Augusto dos Santos («Arthur Augusto dos Santos») e madrinha Luísa Vaz da Forriela («Luiza Vaz da Forriela»), solteiros, proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Manuel». O pai tem o nome do avô paterno (homónimos, sem fusão). Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Garcia Fogeiro",
+      "mae": "Maria Vaz da Furriela",
+      "data_batismo": "20/10/1907",
+      "data_nascimento": "06/10/1907",
+      "evidencia_nascimento": "nasceu às cinco horas da tarde do dia seis do mês de Outubro de 1907",
+      "excerto": "Leitura normalizada: em 20/10/1907, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de José Garcia Fogeiro e Maria Vaz da Furriela. Nascimento expresso em 06/10/1907.",
+      "nota": "Reconferido em 19/12/2026: n.º 63. Mãe «Maria Vaz da Forriela» (Vaz da Furriela, apelido já confirmado). O casal do N00032 n.º 33. Leitura pendente anterior: N.º 63, de m0067; rubrica de folha «33 Nunes» em m0067. Nome «Manuel» («= Manuel =»); batismo solene a 20/10/1907 («Aos vinte dias do mez de Outubro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 06/10/1907 («ás cinco horas da tarde do dia seis do mez de Outubro do anno de mil novecentos e sete»); pai José Garcia Fogeiro («José Garcia Fogeiro»); mãe Maria Vaz da Forriela («Maria Vaz da Forriela», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos José Garcia Fogeiro («Jose Garcia Fogeiro») e Maria Antónia Martins («Maria Antonia Martins»), maternos Manuel Vaz da Forriela e Ana Jorge, de apelido final incerto («Anna Jorge Perl…ino», talvez «Perloiro»); padrinhos Artur Augusto dos Santos («Arthur Augusto dos Santos») e madrinha Luísa Vaz da Forriela («Luiza Vaz da Forriela»), solteiros, proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Manuel». O pai tem o nome do avô paterno (homónimos, sem fusão). Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00034-m0068-e-01",
@@ -2293,6 +2333,118 @@
       "metodo": "Leitura integral do livro 00034 (batismos de 1907), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com a letra e o formulário do pároco António Francisco Gonçalves, já fixados no livro 00033 («a quem foram por mim suppridas as ceremonias do baptismo»). Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Luiza/Luiz → Luísa/Luís, Anna → Ana, Benedicta → Benedita, Roballo → Robalo, Nabaes → Nabais, Ambrozia/Ambrozio → Ambrósia/Ambrósio, Louza → Lousa, Thereza → Teresa, Ignez → Inês, Mattos → Matos, Callado → Calado, Russo/Russa → Ruço/Ruça, Ritto → Rito, Armenio → Arménio, d'Oliveira → de Oliveira), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos quando o assento as escreve (Roballa, Lograda, Ruça, Fogeira, Carrilha, Garrida, Mansa Rita, Ambrósia). O n.º 2 é filha natural, «de pae e avós paternos incognitos»; o n.º 42 nasceu e foi batizado em perigo de vida em Nelas, diocese de Viseu, e recebeu as cerimónias no Soito com autorização do prelado. Depois da leitura, cruzamento com as 77 linhas de 1907 da transcrição do blog (falta lá o n.º 61): 27 divergências nos campos essenciais reexaminadas no original, todas mantidas contra o blog (n.os 1, 2, 6, 7, 8, 9, 12, 15, 16, 20, 23, 26, 29, 32, 33, 42, 44, 45, 46, 47, 51, 58, 59, 60, 62, 73 e 75). Em muitas linhas o blog repete a data do batismo no campo do nascimento (n.os 4, 5, 11, 21, 22, 31, 34, 37, 38, 39, 45, 47, 54, 55, 56, 57, 64, 65, 66 e 72) e no n.º 77 troca o ano; os nascimentos expressos no corpo prevalecem. Nos termos de santos óleos a data de batismo é a do batismo particular, que o blog nem sempre dá. As diferenças só de forma (Ambrósio/Ambrósia, Manso Rito/Mansa Rita, Robalo/Roballa, Logrado/Lograda, Russo/Ruça, Garrido/Garrida) seguem o que o assento escreve, e no n.º 13 o blog só junta ao nome do pai a naturalidade («de Aldeia Velha»). Ficam pendentes os n.os 36, 43, 48, 50 e 63 (apelidos «Furriel»/«Forriela» no nome de um dos pais, decisão conjunta por tomar). As folhas 45 a 59 não aparecem na digitalização, mas são posteriores ao último assento e ao visto do arcipreste de 16 de maio de 1908. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 73, pendentes 5."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0040",
+        "m0047",
+        "m0052",
+        "m0054",
+        "m0067"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00034-m0040-e-01",
+        "S8-N00034-m0047-e-01",
+        "S8-N00034-m0052-e-01",
+        "S8-N00034-m0054-e-01",
+        "S8-N00034-m0067-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00034-m0040-e-01",
+        "S8-N00034-m0047-e-01",
+        "S8-N00034-m0052-e-01",
+        "S8-N00034-m0054-e-01",
+        "S8-N00034-m0067-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00034-m0040-e-01",
+        "S8-N00034-m0047-e-01",
+        "S8-N00034-m0052-e-01",
+        "S8-N00034-m0054-e-01",
+        "S8-N00034-m0067-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00034-m0040-e-01",
+          "imagem": "m0040",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 36,
+          "leitura_parcial": "N.º 36, de m0040. Nome «Isabel Augusta» («= Izabel Augusta =»); batismo solene a 23/06/1907 («Aos vinte e tres dias do mez de Junho do anno de mil novecentos e sete, n'esta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 30/05/1907 («ás quatro horas da manhã do dia trinta do mez de Maio do anno de mil novecentos e sete»); pai José Martins Forriel («Jose Martins Forriel», confirmado em ampliação), proprietário; mãe Maria Martins Viegas, dona de casa; naturais, recebidos, paroquianos e moradores (palavra riscada depois de «n'esta»). Avós paternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»), maternos Manuel Martins Viegas e Isabel Vaz da Forriela («Izabel Vaz da Forriela»); padrinhos Manuel António Carrilho («Manuel Antonio Carrilho») e madrinha sua mulher Isabel Martins Forriela («Izabel Martins Forriela»), proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque elles não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Izabel Augusta». O pai tem o apelido «Forriel», variante de «Furriel»: pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, fica pendente até decisão conjunta. Averbamentos posteriores na margem (casamento de 1925, óbito de 1980) não usados. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "O pai, José Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00034-m0047-e-01",
+          "imagem": "m0047",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 43,
+          "leitura_parcial": "N.º 43, de m0047; rubrica de folha «23 Nunes» em m0047. Nome «Maria» («= Maria =», «segunda do nome»); batismo solene a 21/07/1907 («Aos vinte e um dias do mez de Julho do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 12/07/1907 («ás sete horas da manhã do dia doze do mez de Julho do anno de mil novecentos e sete»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz Gonçalves Garrido») e madrinha sua irmã Leonor Gonçalves Garrida, solteiros, filhos-famílias, «os quaes todos sei serem os proprios»; assinam os padrinhos; selo da taxa de cem réis no duplicado; na margem «Maria». O pai é homónimo do pai do N21 (mulher Isabel Lopes Pereira) — sem fusão. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00034-m0052-e-01",
+          "imagem": "m0052",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 48,
+          "leitura_parcial": "N.º 48, de m0052. Nome «José» («= José =»); batismo solene a 18/08/1907 («Aos dezoito dias do mez de Agosto do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 04/08/1907 («ás oito horas da manhã do dia quatro do mez de Agosto do anno de mil novecentos e sete»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel», confirmado no recorte), de ocupação doméstica; naturais, paroquianos e moradores, «recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Fernandes Monteiro («Jose Fernandes Monteiro»), solteiro, barbeiro, e madrinha Maria Fernandes Monteiro, solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; não assinam os padrinhos, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «José». Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Luísa Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00034-m0054-e-01",
+          "imagem": "m0054",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 50,
+          "leitura_parcial": "N.º 50, de m0054. Nome «Arnaldo» («= Arnaldo»); batismo solene a 15/09/1907 («Aos quinze dias do mez de Setembro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 22/08/1907 («ás duas horas da manhã do dia vinte e dois do mez de Agosto do anno de mil novecentos e sete»); pai José Carrilho («Jose Carrilho»); mãe Mariana Martins Forriel (confirmado no recorte), proprietários; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes Quicho («de Maria / Gomes Quicho»; o primeiro traço do apelido é incerto, entre «Q» e «G»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos Manuel António Carrilho («Manuel Antonio Carrilho»), casado, proprietário, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteira, de ocupação doméstica, «os quaes todos sei serem os proprios»; assina só a madrinha, «porque o padrinho não sabe escrever»; selo da taxa de cem réis no duplicado; na margem «Arnaldo»; averbamentos posteriores (casamento, óbito 1970) ignorados. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Mariana Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00034-m0067-e-01",
+          "imagem": "m0067",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 63,
+          "leitura_parcial": "N.º 63, de m0067; rubrica de folha «33 Nunes» em m0067. Nome «Manuel» («= Manuel =»); batismo solene a 20/10/1907 («Aos vinte dias do mez de Outubro do anno de mil novecentos e sete … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 06/10/1907 («ás cinco horas da tarde do dia seis do mez de Outubro do anno de mil novecentos e sete»); pai José Garcia Fogeiro («José Garcia Fogeiro»); mãe Maria Vaz da Forriela («Maria Vaz da Forriela», confirmado no recorte), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos José Garcia Fogeiro («Jose Garcia Fogeiro») e Maria Antónia Martins («Maria Antonia Martins»), maternos Manuel Vaz da Forriela e Ana Jorge, de apelido final incerto («Anna Jorge Perl…ino», talvez «Perloiro»); padrinhos Artur Augusto dos Santos («Arthur Augusto dos Santos») e madrinha Luísa Vaz da Forriela («Luiza Vaz da Forriela»), solteiros, proprietários, «os quaes todos sei serem os proprios»; não assinam, «porque não sabem escrever»; selo da taxa de cem réis no duplicado; na margem «Manuel». O pai tem o nome do avô paterno (homónimos, sem fusão). Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Maria Vaz da Forriela, tem o apelido «Forriela» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 5, corrigidos 0, mantidos 0. Confirmados 78, pendentes 0."
     }
   ]
 }

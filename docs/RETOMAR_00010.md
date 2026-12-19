@@ -79,3 +79,11 @@ Na revisão dos pendentes dos óbitos ADGRD, ao procurar o batismo da Ana do ób
 - **Verificação Node da leitura** contra o `dados_s8.js` anterior: base e S8 anterior intactos (10 940 pessoas S8 iguais por fonte); os 67 assentos novos conferidos (nome, sexo, nascimento, batismo e pais); pendentes fora da árvore; reciprocidade e carregamento duplo OK.
 
 Totais dos catorze livros: **5889 entradas, 3792 confirmadas e 2097 pendentes**. Suplemento: **11 141 pessoas e 3706 núcleos**. Aplicação: **33 348 pessoas e 12 959 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 4: n.º 37 (Mariana, 05/07/1863; suprimento), n.º 40 (João, 20/01/1856; suprimento), n.º 70 (José, 07/10/1860; suprimento), n.º 71 (José, 17/12/1883; Furriel). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **71 confirmadas e 0 pendentes**.

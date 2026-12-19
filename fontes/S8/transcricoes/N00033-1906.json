@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00033/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Os n.os 1 a 37 (cerimónias de 7 de janeiro a 6 de maio de 1906) são da mão do pároco José da Silva Elvas, em primeira pessoa, na igreja paroquial do Soito; os n.os 38 a 68 (cerimónias de 2 a 31 de dezembro de 1906) são do novo pároco António Francisco Gonçalves, noutra letra. Nenhum termo tem cerimónia entre 6 de maio e 2 de dezembro: as crianças batizadas em perigo de vida nesse intervalo, por leigos ou pelo capelão João de Carvalho, receberam as cerimónias em dezembro. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a do termo; no n.º 66, batismo doméstico seguido de batismo condicional e solene, a data dos santos óleos é a do batismo condicional (precedente B4 m0218-d-02). O n.º 14 nasceu no lugar do Cró, freguesia do Seixo do Côa, e o n.º 23 não declara o nascimento, que fica por fixar. Ficam pendentes os n.os 4 e 17 (mãe com o apelido «Furriel»), 19 (pai com o apelido «Corracha»), decisão conjunta por tomar, e 36 e 37, cujo corpo omite o nome da criança, que só a margem dá. As rubricas de folha «k Nunes» estão nas imagens ímpares, com k = (m - 3)/2, até «48 Nunes» em m0099; segue-se «60 Nunes» em m0101 e o termo de encerramento em m0102: as folhas 49 a 59 não aparecem na digitalização, mas são posteriores ao último assento e ao visto. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) não tem linhas de 1906; não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -717,14 +717,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "N.º 4, de m0009 a m0011; rubricas de folha «3 Nunes» em m0009 e «4 Nunes» em m0011. Nome «António José» («Antonio José»); termo de santos óleos de 14/01/1906 («Aos quatorze dias do mez de Janeiro do anno de mil novecentos e seis, n'esta egreja parochial … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 26/11/1905 («baptisado por mim em caso de necessidade no dia vinte e seis de Novembro do anno de mil novecentos e cinco»); nasceu nesta freguesia a 26/11/1905 («ás sete horas da tarde do dia vinte e seis de Novembro do anno de mil novecentos e cinco»); pai José Garcia de Carvalho; mãe Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Furriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz»), solteiro, lavrador, e Leonor Gonçalves Garrido (sic), «solteira governante de casa digo solteira sem profissão»; entrelinha ressalvada «os quaes sei serem os proprios»; só o pároco assina, «por elles não saberem escrever»; selo; na margem «Antonio José filho de José Garcia de Carvalho e de Izabel Martins Furriel». O pai e os avós paternos são os do João do N00032 n.º 54 (mãe Isabel Lopes Pereira, nascido a 14/06/1905): homónimo ou engano, sem fusão. Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 4, de m0009 a m0011; rubricas de folha «3 Nunes» em m0009 e «4 Nunes» em m0011. Nome «António José» («Antonio José»); termo de santos óleos de 14/01/1906 («Aos quatorze dias do mez de Janeiro do anno de mil novecentos e seis, n'esta egreja parochial … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 26/11/1905 («baptisado por mim em caso de necessidade no dia vinte e seis de Novembro do anno de mil novecentos e cinco»); nasceu nesta freguesia a 26/11/1905 («ás sete horas da tarde do dia vinte e seis de Novembro do anno de mil novecentos e cinco»); pai José Garcia de Carvalho; mãe Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Furriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz»), solteiro, lavrador, e Leonor Gonçalves Garrido (sic), «solteira governante de casa digo solteira sem profissão»; entrelinha ressalvada «os quaes sei serem os proprios»; só o pároco assina, «por elles não saberem escrever»; selo; na margem «Antonio José filho de José Garcia de Carvalho e de Izabel Martins Furriel». O pai e os avós paternos são os do João do N00032 n.º 54 (mãe Isabel Lopes Pereira, nascido a 14/06/1905): homónimo ou engano, sem fusão. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "António José",
+        "sexo": "M"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "26/11/1905",
+      "data_santos_oleos": "14/01/1906",
+      "data_nascimento": "26/11/1905",
+      "evidencia_nascimento": "nasceu às sete horas da tarde do dia vinte e seis de Novembro de 1905",
+      "excerto": "Leitura normalizada: António José, filho legítimo de José Garcia de Carvalho e Isabel Martins Furriel, foi batizado em 26/11/1905 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 14/01/1906. Nascimento expresso em 26/11/1905.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 4, de m0009 a m0011. Batizado pelo pároco em caso de necessidade a 26/11/1905 e levado aos santos óleos a 14/01/1906. O casal do N00031 n.º 30 (avós maternos Manuel Martins Furriel e Maria Gomes da Leonor). O João do N00032 n.º 54 tem um pai com o mesmo nome e os mesmos avós paternos, mas outra mãe (Isabel Lopes Pereira): homónimo ou engano, sem fusão. Leitura pendente anterior: N.º 4, de m0009 a m0011; rubricas de folha «3 Nunes» em m0009 e «4 Nunes» em m0011. Nome «António José» («Antonio José»); termo de santos óleos de 14/01/1906 («Aos quatorze dias do mez de Janeiro do anno de mil novecentos e seis, n'esta egreja parochial … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 26/11/1905 («baptisado por mim em caso de necessidade no dia vinte e seis de Novembro do anno de mil novecentos e cinco»); nasceu nesta freguesia a 26/11/1905 («ás sete horas da tarde do dia vinte e seis de Novembro do anno de mil novecentos e cinco»); pai José Garcia de Carvalho; mãe Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Furriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz»), solteiro, lavrador, e Leonor Gonçalves Garrido (sic), «solteira governante de casa digo solteira sem profissão»; entrelinha ressalvada «os quaes sei serem os proprios»; só o pároco assina, «por elles não saberem escrever»; selo; na margem «Antonio José filho de José Garcia de Carvalho e de Izabel Martins Furriel». O pai e os avós paternos são os do João do N00032 n.º 54 (mãe Isabel Lopes Pereira, nascido a 14/06/1905): homónimo ou engano, sem fusão. Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00033-m0011-e-01",
@@ -1001,14 +1010,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 17,
-      "leitura_parcial": "N.º 17, de m0027 a m0028; rubrica de folha «12 Nunes» em m0027. Nome «Isabel Augusta» («Izabel Augusta»); batismo solene a 04/03/1906 («Aos quatro dias do mez de Março do anno de mil novecentos e seis»), solenemente, na igreja paroquial; nasceu nesta freguesia a 24/02/1906 («aos vinte e quatro dias do mez de Fevereiro do anno supra ás doze horas do dia»); «filho legitimo» (sic) de Manuel António Carrilho («Manuel Antonio Carrilho») e de Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Furriel e Maria Gonçalves Ambrósia («Ambrozia»); padrinhos José Carrilho, casado, comerciante, e Luísa Martins Furriel («Luiza»), casada, costureira; assinam o padrinho («José Carrilho») e o pároco, «porque a madrinha não sabe escrever»; selo; na margem «Izabel Augusta filha de Manuel Antonio Carrilho e de Izabel Martins Furriel». Averbamentos posteriores (casamento de 1925 e óbito de 2003) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 17, de m0027 a m0028; rubrica de folha «12 Nunes» em m0027. Nome «Isabel Augusta» («Izabel Augusta»); batismo solene a 04/03/1906 («Aos quatro dias do mez de Março do anno de mil novecentos e seis»), solenemente, na igreja paroquial; nasceu nesta freguesia a 24/02/1906 («aos vinte e quatro dias do mez de Fevereiro do anno supra ás doze horas do dia»); «filho legitimo» (sic) de Manuel António Carrilho («Manuel Antonio Carrilho») e de Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Furriel e Maria Gonçalves Ambrósia («Ambrozia»); padrinhos José Carrilho, casado, comerciante, e Luísa Martins Furriel («Luiza»), casada, costureira; assinam o padrinho («José Carrilho») e o pároco, «porque a madrinha não sabe escrever»; selo; na margem «Izabel Augusta filha de Manuel Antonio Carrilho e de Izabel Martins Furriel». Averbamentos posteriores (casamento de 1925 e óbito de 2003) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel Augusta",
+        "sexo": "F"
+      },
+      "pai": "Manuel António Carrilho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "04/03/1906",
+      "data_nascimento": "24/02/1906",
+      "evidencia_nascimento": "nasceu aos vinte e quatro dias do mês de Fevereiro de 1906, às doze horas",
+      "excerto": "Leitura normalizada: em 04/03/1906, na igreja paroquial do Soito, foi batizada Isabel Augusta, filha legítima de Manuel António Carrilho e Isabel Martins Furriel. Nascimento expresso em 24/02/1906.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 17, de m0027 a m0028. O casal do N00031 n.º 10. Leitura pendente anterior: N.º 17, de m0027 a m0028; rubrica de folha «12 Nunes» em m0027. Nome «Isabel Augusta» («Izabel Augusta»); batismo solene a 04/03/1906 («Aos quatro dias do mez de Março do anno de mil novecentos e seis»), solenemente, na igreja paroquial; nasceu nesta freguesia a 24/02/1906 («aos vinte e quatro dias do mez de Fevereiro do anno supra ás doze horas do dia»); «filho legitimo» (sic) de Manuel António Carrilho («Manuel Antonio Carrilho») e de Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Furriel e Maria Gonçalves Ambrósia («Ambrozia»); padrinhos José Carrilho, casado, comerciante, e Luísa Martins Furriel («Luiza»), casada, costureira; assinam o padrinho («José Carrilho») e o pároco, «porque a madrinha não sabe escrever»; selo; na margem «Izabel Augusta filha de Manuel Antonio Carrilho e de Izabel Martins Furriel». Averbamentos posteriores (casamento de 1925 e óbito de 2003) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00033-m0028-e-01",
@@ -1038,14 +1055,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 19,
-      "leitura_parcial": "N.º 19, de m0029 a m0030; rubrica de folha «13 Nunes» em m0029. Nome «Alfredo»; termo de santos óleos de 11/03/1906 («Aos onze dias do mez de Março do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 29/01/1906 («baptisado por mim em caso de necessidade no dia vinte e nove de Janeiro do anno supra»); nasceu nesta freguesia a 29/01/1906 («ás duas horas da manhã do dia vinte e nove de Janeiro do anno supra»); pai José Nunes Corracha, comerciante («commerciante»); mãe Luísa Alves («Luiza Alves»), governante de casa; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Nunes Corracha e Maria Martins Nicolau, maternos Joaquim Alves e Maria Martins; padrinhos Joaquim Manuel Nunes Corracha («caiçeiro» no corpo, talvez caixeiro) e Maria Cândida Nunes Corracha («Maria Candida»), «governante de casa digo costureira», solteiros; assinam a madrinha («Maria Candida Nunes Corracha»), o padrinho («Joaquim Manuel Nunes Corracha») e o pároco; selo; na margem «Alfredo filho de José Nunes Corracha e de Luiza Alves». Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "O pai, José Nunes, tem o apelido «Corracha» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 19, de m0029 a m0030; rubrica de folha «13 Nunes» em m0029. Nome «Alfredo»; termo de santos óleos de 11/03/1906 («Aos onze dias do mez de Março do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 29/01/1906 («baptisado por mim em caso de necessidade no dia vinte e nove de Janeiro do anno supra»); nasceu nesta freguesia a 29/01/1906 («ás duas horas da manhã do dia vinte e nove de Janeiro do anno supra»); pai José Nunes Corracha, comerciante («commerciante»); mãe Luísa Alves («Luiza Alves»), governante de casa; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Nunes Corracha e Maria Martins Nicolau, maternos Joaquim Alves e Maria Martins; padrinhos Joaquim Manuel Nunes Corracha («caiçeiro» no corpo, talvez caixeiro) e Maria Cândida Nunes Corracha («Maria Candida»), «governante de casa digo costureira», solteiros; assinam a madrinha («Maria Candida Nunes Corracha»), o padrinho («Joaquim Manuel Nunes Corracha») e o pároco; selo; na margem «Alfredo filho de José Nunes Corracha e de Luiza Alves». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Alfredo",
+        "sexo": "M"
+      },
+      "pai": "José Nunes Corracha",
+      "mae": "Luísa Alves",
+      "data_batismo": "29/01/1906",
+      "data_santos_oleos": "11/03/1906",
+      "data_nascimento": "29/01/1906",
+      "evidencia_nascimento": "nasceu às duas horas da manhã do dia vinte e nove de Janeiro de 1906",
+      "excerto": "Leitura normalizada: Alfredo, filho legítimo de José Nunes Corracha e Luísa Alves, foi batizado em 29/01/1906 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 11/03/1906. Nascimento expresso em 29/01/1906.",
+      "nota": "Reconferido em 19/12/2026: apelido «Corracha» no corpo; os filhos de José Nunes e Luísa Alves assinam «Nunes Corracha Alves» com letra clara (N00027 n.º 47) e Narciso Nunes assina «Narciso Nunes Corracha» como padrinho (N00023 n.º 36). Nos batismos já confirmados do mesmo casal o pai é só «José Nunes» ou «Narciso Nunes»: sem fusão automática. n.º 19, de m0029 a m0030. Batizado pelo pároco em caso de necessidade a 29/01/1906 e levado aos santos óleos a 11/03/1906; os padrinhos assinam «Joaquim Manuel Nunes Corracha» e «Maria Candida Nunes Corracha». O casal do N00027 n.º 47. Leitura pendente anterior: N.º 19, de m0029 a m0030; rubrica de folha «13 Nunes» em m0029. Nome «Alfredo»; termo de santos óleos de 11/03/1906 («Aos onze dias do mez de Março do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 29/01/1906 («baptisado por mim em caso de necessidade no dia vinte e nove de Janeiro do anno supra»); nasceu nesta freguesia a 29/01/1906 («ás duas horas da manhã do dia vinte e nove de Janeiro do anno supra»); pai José Nunes Corracha, comerciante («commerciante»); mãe Luísa Alves («Luiza Alves»), governante de casa; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Nunes Corracha e Maria Martins Nicolau, maternos Joaquim Alves e Maria Martins; padrinhos Joaquim Manuel Nunes Corracha («caiçeiro» no corpo, talvez caixeiro) e Maria Cândida Nunes Corracha («Maria Candida»), «governante de casa digo costureira», solteiros; assinam a madrinha («Maria Candida Nunes Corracha»), o padrinho («Joaquim Manuel Nunes Corracha») e o pároco; selo; na margem «Alfredo filho de José Nunes Corracha e de Luiza Alves». Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00033-m0030-e-01",
@@ -1407,13 +1433,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 36,
-      "leitura_parcial": "N.º 36, de m0049 a m0050; rubrica de folha «23 Nunes» em m0049. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular a 08/04/1906 («baptisado em caso de necessidade por Maria Gonçalves no dia oito de Abril do anno supra»); nasceu nesta freguesia a 01/04/1906 («e que nasceu n'esta freguezia no dia primeiro de Abril do anno supra»); «filha legitima» de Manuel Gomes e de Ana Alves («Anna Alves»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos José Gomes e Maria Nunes, maternos Joaquim Alves e Maria Martins; padrinhos «Manuel Nunes digo Joaquim Manuel Nunes Corracha», de profissão pouco legível, e Maria Gomes, sem profissão, solteiros; assinam o padrinho («O padrinho Joaquim Manuel Nunes Corracha») e o pároco, «porque a madrinha não sabe escrever» (emenda com «digo» sobre «por elles não saberem es[crever]»); selo; margem só «Laura», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (precedente B4). Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "O corpo omite o nome da criança; o nome («Laura») só consta da margem. Não completar o nome pela margem."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 36, de m0049 a m0050; rubrica de folha «23 Nunes» em m0049. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular a 08/04/1906 («baptisado em caso de necessidade por Maria Gonçalves no dia oito de Abril do anno supra»); nasceu nesta freguesia a 01/04/1906 («e que nasceu n'esta freguezia no dia primeiro de Abril do anno supra»); «filha legitima» de Manuel Gomes e de Ana Alves («Anna Alves»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos José Gomes e Maria Nunes, maternos Joaquim Alves e Maria Martins; padrinhos «Manuel Nunes digo Joaquim Manuel Nunes Corracha», de profissão pouco legível, e Maria Gomes, sem profissão, solteiros; assinam o padrinho («O padrinho Joaquim Manuel Nunes Corracha») e o pároco, «porque a madrinha não sabe escrever» (emenda com «digo» sobre «por elles não saberem es[crever]»); selo; margem só «Laura», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (precedente B4). Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Laura",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gomes",
+      "mae": "Ana Alves",
+      "data_batismo": "08/04/1906",
+      "data_santos_oleos": "06/05/1906",
+      "data_nascimento": "01/04/1906",
+      "evidencia_nascimento": "nasceu nesta freguesia no dia primeiro de Abril de 1906",
+      "excerto": "Leitura normalizada: Laura, filha legítima de Manuel Gomes e Ana Alves, foi batizada em 08/04/1906 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 06/05/1906. Nascimento expresso em 01/04/1906.",
+      "nota": "Reconferido em 19/12/2026: n.º 36, de m0049 a m0050. O corpo não dá o nome da criança; a margem diz só «Laura», escrita ao alto: pela autorização de 19/12/2026 (a margem pode dar um nome em branco no corpo quando nada o contradiz) fica Laura. Batizada em caso de necessidade por Maria Gonçalves a 08/04/1906 e levada aos santos óleos a 06/05/1906. Avós paternos José Gomes e Maria Nunes, maternos Joaquim Alves e Maria Martins. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 36, de m0049 a m0050; rubrica de folha «23 Nunes» em m0049. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular a 08/04/1906 («baptisado em caso de necessidade por Maria Gonçalves no dia oito de Abril do anno supra»); nasceu nesta freguesia a 01/04/1906 («e que nasceu n'esta freguezia no dia primeiro de Abril do anno supra»); «filha legitima» de Manuel Gomes e de Ana Alves («Anna Alves»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos José Gomes e Maria Nunes, maternos Joaquim Alves e Maria Martins; padrinhos «Manuel Nunes digo Joaquim Manuel Nunes Corracha», de profissão pouco legível, e Maria Gomes, sem profissão, solteiros; assinam o padrinho («O padrinho Joaquim Manuel Nunes Corracha») e o pároco, «porque a madrinha não sabe escrever» (emenda com «digo» sobre «por elles não saberem es[crever]»); selo; margem só «Laura», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (precedente B4). Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00033-m0050-e-01",
@@ -1421,13 +1457,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 37,
-      "leitura_parcial": "N.º 37, de m0050 a m0051; rubrica de folha «24 Nunes» em m0051. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular pelo próprio pároco a 22/04/1906 («baptisado particularmente por mim no dia vinte e dois de Abril do anno supra»); nasceu nesta freguesia a 20/04/1906 (o corpo escreve «e que nasceu n'esta freguezia ás dez horas da noute do anno supra», sem o dia, e acrescenta antes da assinatura «O individuo baptisado nasceu a vinte de Abril. Era ut supra»); «filho legitimo» (sic) de Manuel Gonçalves Ambrósio («Manuel Gonçalves Ambrozio») e de Clara Vaz Lavradora, jornaleiros; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Gonçalves Ambrósio («Ambrozio») e Maria Antunes, maternos Manuel Vaz Lavrador e Isabel Martins Nicolau («Izabel Martins Nicolau»); padrinhos João Garcia Pereira («João Garcia Pereira»), casado, tecelão, e Maria Augusta Garcia, solteira, sem profissão; só o pároco assina, «por elles não saberem escrever»; selo; margem só «Maria dos Prazeres», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (como no n.º 36). Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "O corpo omite o nome da criança; o nome («Maria dos Prazeres») só consta da margem. Não completar o nome pela margem."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 37, de m0050 a m0051; rubrica de folha «24 Nunes» em m0051. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular pelo próprio pároco a 22/04/1906 («baptisado particularmente por mim no dia vinte e dois de Abril do anno supra»); nasceu nesta freguesia a 20/04/1906 (o corpo escreve «e que nasceu n'esta freguezia ás dez horas da noute do anno supra», sem o dia, e acrescenta antes da assinatura «O individuo baptisado nasceu a vinte de Abril. Era ut supra»); «filho legitimo» (sic) de Manuel Gonçalves Ambrósio («Manuel Gonçalves Ambrozio») e de Clara Vaz Lavradora, jornaleiros; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Gonçalves Ambrósio («Ambrozio») e Maria Antunes, maternos Manuel Vaz Lavrador e Isabel Martins Nicolau («Izabel Martins Nicolau»); padrinhos João Garcia Pereira («João Garcia Pereira»), casado, tecelão, e Maria Augusta Garcia, solteira, sem profissão; só o pároco assina, «por elles não saberem escrever»; selo; margem só «Maria dos Prazeres», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (como no n.º 36). Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria dos Prazeres",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Ambrósio",
+      "mae": "Clara Vaz Lavradora",
+      "data_batismo": "22/04/1906",
+      "data_santos_oleos": "06/05/1906",
+      "data_nascimento": "20/04/1906",
+      "evidencia_nascimento": "«O individuo baptisado nasceu a vinte de Abril»",
+      "excerto": "Leitura normalizada: Maria dos Prazeres, filha legítima de Manuel Gonçalves Ambrósio e Clara Vaz Lavradora, foi batizada em 22/04/1906 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 06/05/1906. Nascimento expresso em 20/04/1906.",
+      "nota": "Reconferido em 19/12/2026: n.º 37, de m0050 a m0051. O corpo não dá o nome da criança; a margem diz só «Maria dos Prazeres», escrita ao alto: pela autorização de 19/12/2026 fica Maria dos Prazeres. Batizada particularmente pelo pároco a 22/04/1906 e levada aos santos óleos a 06/05/1906. Avós paternos Manuel Gonçalves Ambrósio e Maria Antunes, maternos Manuel Vaz Lavrador e Isabel Martins Nicolau. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 37, de m0050 a m0051; rubrica de folha «24 Nunes» em m0051. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular pelo próprio pároco a 22/04/1906 («baptisado particularmente por mim no dia vinte e dois de Abril do anno supra»); nasceu nesta freguesia a 20/04/1906 (o corpo escreve «e que nasceu n'esta freguezia ás dez horas da noute do anno supra», sem o dia, e acrescenta antes da assinatura «O individuo baptisado nasceu a vinte de Abril. Era ut supra»); «filho legitimo» (sic) de Manuel Gonçalves Ambrósio («Manuel Gonçalves Ambrozio») e de Clara Vaz Lavradora, jornaleiros; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Gonçalves Ambrósio («Ambrozio») e Maria Antunes, maternos Manuel Vaz Lavrador e Isabel Martins Nicolau («Izabel Martins Nicolau»); padrinhos João Garcia Pereira («João Garcia Pereira»), casado, tecelão, e Maria Augusta Garcia, solteira, sem profissão; só o pároco assina, «por elles não saberem escrever»; selo; margem só «Maria dos Prazeres», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (como no n.º 36). Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00033-m0052-e-01",
@@ -2143,6 +2189,116 @@
       "metodo": "Leitura integral do livro 00033 (batismos de 1906), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR. Os n.os 1 a 37 são da letra do pároco José da Silva Elvas, já fixada nos livros 00031 e 00032; os n.os 38 a 68 são do novo pároco António Francisco Gonçalves, com formulário próprio («a quem foram por mim suppridas as ceremonias do baptismo»), quase todos termos de santos óleos lavrados em dezembro para crianças batizadas em perigo de vida entre maio e dezembro por leigos (Maria Gonçalves, Maria Gonçalves Antão, Isabel Neta, Maria Barata, Quitéria Antunes) ou pelo capelão João de Carvalho. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Luiza/Luiz → Luísa/Luís, Anna → Ana, Marianna → Mariana, Benedicta → Benedita, Roballo → Robalo, Nabaes → Nabais, Ambrozia → Ambrósia, Emygdio → Himídio, Thereza → Teresa, Ignez → Inês, Russo/Russa → Ruço/Ruça, Felipe/Filippe → Filipe, Balthazar → Baltasar, Hyppolito → Hipólito, Nazareth → Nazaré, Damaso → Dâmaso, Gloria → Glória, Abilio → Abílio, Victoria → Vitória, Marcellino → Marcelino, d'Oliveira → de Oliveira), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos quando o assento as escreve (Lograda, Ruça, Fogeira, Carrilha, Garrida, Martinha, Gregória, Ferradora, Morgada, Perloira, Gandaia). O n.º 66 é um batismo doméstico seguido de batismo condicional e solene: como no precedente B4 (m0218-d-02), a data de batismo é a do batismo doméstico e a dos santos óleos a da cerimónia condicional. O n.º 14 nasceu fora da freguesia (Cró, Seixo do Côa) e o n.º 23 não declara o nascimento, que fica por fixar. Ficam pendentes os n.os 4 e 17 (mãe Isabel Martins Furriel) e 19 (pai José Nunes Corracha), decisão conjunta por tomar, e os n.os 36 e 37, cujo corpo omite o nome da criança («Laura» e «Maria dos Prazeres» só na margem). Depois da leitura, cruzamento com a transcrição do blog: não há linhas de 1906 em dados/batismos.csv, pelo que não houve divergências a reexaminar. As folhas 49 a 59 não aparecem na digitalização, mas são posteriores ao último assento e ao visto do arcipreste de 2 de junho de 1907. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 63, pendentes 5."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0009",
+        "m0027",
+        "m0029",
+        "m0049",
+        "m0050"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00033-m0009-e-01",
+        "S8-N00033-m0027-e-01",
+        "S8-N00033-m0029-e-01",
+        "S8-N00033-m0049-e-01",
+        "S8-N00033-m0050-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00033-m0009-e-01",
+        "S8-N00033-m0027-e-01",
+        "S8-N00033-m0029-e-01",
+        "S8-N00033-m0049-e-01",
+        "S8-N00033-m0050-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00033-m0009-e-01",
+        "S8-N00033-m0027-e-01",
+        "S8-N00033-m0029-e-01",
+        "S8-N00033-m0049-e-01",
+        "S8-N00033-m0050-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00033-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "N.º 4, de m0009 a m0011; rubricas de folha «3 Nunes» em m0009 e «4 Nunes» em m0011. Nome «António José» («Antonio José»); termo de santos óleos de 14/01/1906 («Aos quatorze dias do mez de Janeiro do anno de mil novecentos e seis, n'esta egreja parochial … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 26/11/1905 («baptisado por mim em caso de necessidade no dia vinte e seis de Novembro do anno de mil novecentos e cinco»); nasceu nesta freguesia a 26/11/1905 («ás sete horas da tarde do dia vinte e seis de Novembro do anno de mil novecentos e cinco»); pai José Garcia de Carvalho; mãe Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Furriel e Maria Gomes da Leonor; padrinhos Luís Gonçalves Garrido («Luiz»), solteiro, lavrador, e Leonor Gonçalves Garrido (sic), «solteira governante de casa digo solteira sem profissão»; entrelinha ressalvada «os quaes sei serem os proprios»; só o pároco assina, «por elles não saberem escrever»; selo; na margem «Antonio José filho de José Garcia de Carvalho e de Izabel Martins Furriel». O pai e os avós paternos são os do João do N00032 n.º 54 (mãe Isabel Lopes Pereira, nascido a 14/06/1905): homónimo ou engano, sem fusão. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00033-m0027-e-01",
+          "imagem": "m0027",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 17,
+          "leitura_parcial": "N.º 17, de m0027 a m0028; rubrica de folha «12 Nunes» em m0027. Nome «Isabel Augusta» («Izabel Augusta»); batismo solene a 04/03/1906 («Aos quatro dias do mez de Março do anno de mil novecentos e seis»), solenemente, na igreja paroquial; nasceu nesta freguesia a 24/02/1906 («aos vinte e quatro dias do mez de Fevereiro do anno supra ás doze horas do dia»); «filho legitimo» (sic) de Manuel António Carrilho («Manuel Antonio Carrilho») e de Isabel Martins Furriel («Izabel Martins Furriel»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Furriel e Maria Gonçalves Ambrósia («Ambrozia»); padrinhos José Carrilho, casado, comerciante, e Luísa Martins Furriel («Luiza»), casada, costureira; assinam o padrinho («José Carrilho») e o pároco, «porque a madrinha não sabe escrever»; selo; na margem «Izabel Augusta filha de Manuel Antonio Carrilho e de Izabel Martins Furriel». Averbamentos posteriores (casamento de 1925 e óbito de 2003) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00033-m0029-e-01",
+          "imagem": "m0029",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "N.º 19, de m0029 a m0030; rubrica de folha «13 Nunes» em m0029. Nome «Alfredo»; termo de santos óleos de 11/03/1906 («Aos onze dias do mez de Março do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo masculino»); batismo particular pelo próprio pároco a 29/01/1906 («baptisado por mim em caso de necessidade no dia vinte e nove de Janeiro do anno supra»); nasceu nesta freguesia a 29/01/1906 («ás duas horas da manhã do dia vinte e nove de Janeiro do anno supra»); pai José Nunes Corracha, comerciante («commerciante»); mãe Luísa Alves («Luiza Alves»), governante de casa; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Nunes Corracha e Maria Martins Nicolau, maternos Joaquim Alves e Maria Martins; padrinhos Joaquim Manuel Nunes Corracha («caiçeiro» no corpo, talvez caixeiro) e Maria Cândida Nunes Corracha («Maria Candida»), «governante de casa digo costureira», solteiros; assinam a madrinha («Maria Candida Nunes Corracha»), o padrinho («Joaquim Manuel Nunes Corracha») e o pároco; selo; na margem «Alfredo filho de José Nunes Corracha e de Luiza Alves». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "O pai, José Nunes, tem o apelido «Corracha» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00033-m0049-e-01",
+          "imagem": "m0049",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 36,
+          "leitura_parcial": "N.º 36, de m0049 a m0050; rubrica de folha «23 Nunes» em m0049. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular a 08/04/1906 («baptisado em caso de necessidade por Maria Gonçalves no dia oito de Abril do anno supra»); nasceu nesta freguesia a 01/04/1906 («e que nasceu n'esta freguezia no dia primeiro de Abril do anno supra»); «filha legitima» de Manuel Gomes e de Ana Alves («Anna Alves»), proprietários; naturais, recebidos e paroquianos moradores. Avós paternos José Gomes e Maria Nunes, maternos Joaquim Alves e Maria Martins; padrinhos «Manuel Nunes digo Joaquim Manuel Nunes Corracha», de profissão pouco legível, e Maria Gomes, sem profissão, solteiros; assinam o padrinho («O padrinho Joaquim Manuel Nunes Corracha») e o pároco, «porque a madrinha não sabe escrever» (emenda com «digo» sobre «por elles não saberem es[crever]»); selo; margem só «Laura», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (precedente B4). Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "O corpo omite o nome da criança; o nome («Laura») só consta da margem. Não completar o nome pela margem."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00033-m0050-e-01",
+          "imagem": "m0050",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 37,
+          "leitura_parcial": "N.º 37, de m0050 a m0051; rubrica de folha «24 Nunes» em m0051. Criança do sexo feminino, sem nome no corpo; termo de santos óleos de 06/05/1906 («Aos seis dias do mez de Maio do anno de mil novecentos e seis nesta egreja parochial do Soito … puz os Santos Oleos a um individuo do sexo feminino»); batismo particular pelo próprio pároco a 22/04/1906 («baptisado particularmente por mim no dia vinte e dois de Abril do anno supra»); nasceu nesta freguesia a 20/04/1906 (o corpo escreve «e que nasceu n'esta freguezia ás dez horas da noute do anno supra», sem o dia, e acrescenta antes da assinatura «O individuo baptisado nasceu a vinte de Abril. Era ut supra»); «filho legitimo» (sic) de Manuel Gonçalves Ambrósio («Manuel Gonçalves Ambrozio») e de Clara Vaz Lavradora, jornaleiros; naturais, recebidos e paroquianos moradores. Avós paternos Manuel Gonçalves Ambrósio («Ambrozio») e Maria Antunes, maternos Manuel Vaz Lavrador e Isabel Martins Nicolau («Izabel Martins Nicolau»); padrinhos João Garcia Pereira («João Garcia Pereira»), casado, tecelão, e Maria Augusta Garcia, solteira, sem profissão; só o pároco assina, «por elles não saberem escrever»; selo; margem só «Maria dos Prazeres», escrita ao alto. O corpo nunca dá o nome da criança: não completar o nome pela margem (como no n.º 36). Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "O corpo omite o nome da criança; o nome («Maria dos Prazeres») só consta da margem. Não completar o nome pela margem."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 5, corrigidos 0, mantidos 0. Confirmados 68, pendentes 0."
     }
   ]
 }

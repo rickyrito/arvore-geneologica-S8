@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00031/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Mãos: o n.º 1 é de outra mão, assinado pelo vigário Manuel Nunes Garcia; os n.os 2 a 14 são da letra do vigário (que escreve z como r, «dore» é doze, «onre» é onze, e o N maiúsculo semelhante a «et»), os n.os 6, 15 e 16 de outra mão assinada por ele; nos n.os 6 a 16 o batismo ou os santos óleos foram feitos pelo reverendo João Carvalho, com licença do vigário. Do n.º 17 em diante escreve, em primeira pessoa, o novo pároco José da Silva Elvas. Locais: igreja da Misericórdia (com autorização do ordinário) até maio, capela de Santo António de 22 de maio (n.º 32) a 3 de outubro (n.º 58) e igreja paroquial desde 9 de outubro (n.º 59). Nos termos de santos óleos, a data do batismo particular vem do corpo ou da adenda assinada depois do termo; no n.º 54 o assento não a dá e o batismo fica sem data. As rubricas de folha «k Nunes» estão nas imagens ímpares, com k = (m - 1)/2. Os averbamentos marginais posteriores não se usam. Depois da leitura, as divergências com a transcrição do blog (dados/batismos.csv) foram reexaminadas no original; o blog não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -764,14 +764,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 5,
-      "leitura_parcial": "N.º 5, de m0009 a m0010; rubrica de folha «4 Nunes» em m0009. Glória F; bat 17/01/1904 («Aos derasete dias do mez de Janeiro»); nasc 11/01/1904 («ás … horas … do dia onre do mez de Janeiro do já referido anno»); pai Manuel José Martins «Furriel»; mãe Maria Antónia Garcia de Carvalho; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; mat Manuel Garcia de Carvalho e Francisca Gomes; padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriel»; não assinam; selo; margem «Gloria, filha de Manuel José Martins Furriel e Maria Antonia Garcia de Carvalho». Assento do vigário Manuel Nunes Garcia.",
-      "duvidas": [
-        "O pai, Manuel José Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar. É o mesmo casal do pendente N00029 n.º 27.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 5, de m0009 a m0010; rubrica de folha «4 Nunes» em m0009. Glória F; bat 17/01/1904 («Aos derasete dias do mez de Janeiro»); nasc 11/01/1904 («ás … horas … do dia onre do mez de Janeiro do já referido anno»); pai Manuel José Martins «Furriel»; mãe Maria Antónia Garcia de Carvalho; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; mat Manuel Garcia de Carvalho e Francisca Gomes; padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriel»; não assinam; selo; margem «Gloria, filha de Manuel José Martins Furriel e Maria Antonia Garcia de Carvalho». Assento do vigário Manuel Nunes Garcia.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Glória",
+        "sexo": "F"
+      },
+      "pai": "Manuel José Martins Furriel",
+      "mae": "Maria Antónia Garcia de Carvalho",
+      "data_batismo": "17/01/1904",
+      "data_nascimento": "11/01/1904",
+      "evidencia_nascimento": "nasceu no dia 11 de janeiro de 1904",
+      "excerto": "Leitura normalizada: em 17/01/1904, na igreja paroquial do Soito, foi batizada Glória, filha legítima de Manuel José Martins Furriel e Maria Antónia Garcia de Carvalho. Nascimento expresso em 11/01/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 5, de m0009 a m0010. O casal do N00029 n.º 27. Leitura pendente anterior: N.º 5, de m0009 a m0010; rubrica de folha «4 Nunes» em m0009. Glória F; bat 17/01/1904 («Aos derasete dias do mez de Janeiro»); nasc 11/01/1904 («ás … horas … do dia onre do mez de Janeiro do já referido anno»); pai Manuel José Martins «Furriel»; mãe Maria Antónia Garcia de Carvalho; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; mat Manuel Garcia de Carvalho e Francisca Gomes; padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriel»; não assinam; selo; margem «Gloria, filha de Manuel José Martins Furriel e Maria Antonia Garcia de Carvalho». Assento do vigário Manuel Nunes Garcia."
     },
     {
       "id": "S8-N00031-m0010-e-01",
@@ -868,14 +876,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
-      "leitura_parcial": "N.º 10, de m0015 a m0016; rubrica de folha «7 Nunes» em m0015. Maria da Glória F; bat 14/02/1904 («Aos quatorze dias do mes de fevereiro do anno de mil nove centos e quatro»), solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 03/02/1904 («ás quatro horas da manhã do dia tres do referido mes e anno»); pai Manuel António Carrilho; mãe Isabel Martins «Furriela» («Izabel Martins Furriela»); proprietários, naturais, recebidos e moradores; avós pat João Carrilho e Maria Gomes; mat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; padr. José Carrilho, lavrador, e sua mulher Mariana Martins «Furriela» («Marianna»); assina o padrinho («José Carrilho»), a madrinha não; selo; margem «Maria da Gloria, filha de Manuel Antonio Carrilho e de Izabel Martins Furriela». No topo de m0015 acabam as assinaturas das testemunhas do n.º 9 («Manoel Fernandes Ruço», «Antonio Fernandes»). Assento da letra do vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
-      "duvidas": [
-        "A mãe, Isabel Martins, tem o apelido «Furriela» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 10, de m0015 a m0016; rubrica de folha «7 Nunes» em m0015. Maria da Glória F; bat 14/02/1904 («Aos quatorze dias do mes de fevereiro do anno de mil nove centos e quatro»), solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 03/02/1904 («ás quatro horas da manhã do dia tres do referido mes e anno»); pai Manuel António Carrilho; mãe Isabel Martins «Furriela» («Izabel Martins Furriela»); proprietários, naturais, recebidos e moradores; avós pat João Carrilho e Maria Gomes; mat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; padr. José Carrilho, lavrador, e sua mulher Mariana Martins «Furriela» («Marianna»); assina o padrinho («José Carrilho»), a madrinha não; selo; margem «Maria da Gloria, filha de Manuel Antonio Carrilho e de Izabel Martins Furriela». No topo de m0015 acabam as assinaturas das testemunhas do n.º 9 («Manoel Fernandes Ruço», «Antonio Fernandes»). Assento da letra do vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria da Glória",
+        "sexo": "F"
+      },
+      "pai": "Manuel António Carrilho",
+      "mae": "Isabel Martins Furriela",
+      "data_batismo": "14/02/1904",
+      "data_nascimento": "03/02/1904",
+      "evidencia_nascimento": "nasceu às quatro horas da manhã do dia 3 de fevereiro de 1904",
+      "excerto": "Leitura normalizada: em 14/02/1904, na igreja paroquial do Soito, foi batizada Maria da Glória, filha legítima de Manuel António Carrilho e Isabel Martins Furriela. Nascimento expresso em 03/02/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 10, de m0015 a m0016. Batizada pelo reverendo João Carvalho com licença do vigário. O casal do N00029 n.º 34. Leitura pendente anterior: N.º 10, de m0015 a m0016; rubrica de folha «7 Nunes» em m0015. Maria da Glória F; bat 14/02/1904 («Aos quatorze dias do mes de fevereiro do anno de mil nove centos e quatro»), solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 03/02/1904 («ás quatro horas da manhã do dia tres do referido mes e anno»); pai Manuel António Carrilho; mãe Isabel Martins «Furriela» («Izabel Martins Furriela»); proprietários, naturais, recebidos e moradores; avós pat João Carrilho e Maria Gomes; mat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; padr. José Carrilho, lavrador, e sua mulher Mariana Martins «Furriela» («Marianna»); assina o padrinho («José Carrilho»), a madrinha não; selo; margem «Maria da Gloria, filha de Manuel Antonio Carrilho e de Izabel Martins Furriela». No topo de m0015 acabam as assinaturas das testemunhas do n.º 9 («Manoel Fernandes Ruço», «Antonio Fernandes»). Assento da letra do vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário."
     },
     {
       "id": "S8-N00031-m0016-e-01",
@@ -993,14 +1009,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 16,
-      "leitura_parcial": "N.º 16, de m0021 a m0022; rubrica de folha «10 Nunes» em m0021. Isabel Maria F; a mesma mão do n.º 15; bat 28/02/1904, solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 18/02/1904 («ás tres horas da manhã do dia desoito do mez de fevereiro do já referido anno»); pai José Martins «Furriel» («Forriel»); mãe Maria da Conceição Martins Viegas; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» («Forriel») e Maria Gonçalves Ambrósia; mat Manuel Martins Viegas e Isabel Vaz da Furriela («Izabel Vaz da Forriella»); padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriela» («Farriella»); não assinam «por declararem que não sabiam escrever»; selo; margem «Izabel Maria, filha de José Martins Forriel e Maria da Conceição Martins Viegas». Assento de outra mão, assinado pelo vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
-      "duvidas": [
-        "O pai, José Martins, tem o apelido «Furriel» («Forriel», no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 16, de m0021 a m0022; rubrica de folha «10 Nunes» em m0021. Isabel Maria F; a mesma mão do n.º 15; bat 28/02/1904, solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 18/02/1904 («ás tres horas da manhã do dia desoito do mez de fevereiro do já referido anno»); pai José Martins «Furriel» («Forriel»); mãe Maria da Conceição Martins Viegas; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» («Forriel») e Maria Gonçalves Ambrósia; mat Manuel Martins Viegas e Isabel Vaz da Furriela («Izabel Vaz da Forriella»); padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriela» («Farriella»); não assinam «por declararem que não sabiam escrever»; selo; margem «Izabel Maria, filha de José Martins Forriel e Maria da Conceição Martins Viegas». Assento de outra mão, assinado pelo vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel Maria",
+        "sexo": "F"
+      },
+      "pai": "José Martins Furriel",
+      "mae": "Maria da Conceição Martins Viegas",
+      "data_batismo": "28/02/1904",
+      "data_nascimento": "18/02/1904",
+      "evidencia_nascimento": "nasceu às três horas da manhã do dia 18 de fevereiro de 1904",
+      "excerto": "Leitura normalizada: em 28/02/1904, na igreja paroquial do Soito, foi batizada Isabel Maria, filha legítima de José Martins Furriel e Maria da Conceição Martins Viegas. Nascimento expresso em 18/02/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 16, de m0021 a m0022. «Forriel» no corpo e na margem; batizada pelo reverendo João Carvalho com licença do vigário. O casal do N00029 n.º 42. Leitura pendente anterior: N.º 16, de m0021 a m0022; rubrica de folha «10 Nunes» em m0021. Isabel Maria F; a mesma mão do n.º 15; bat 28/02/1904, solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 18/02/1904 («ás tres horas da manhã do dia desoito do mez de fevereiro do já referido anno»); pai José Martins «Furriel» («Forriel»); mãe Maria da Conceição Martins Viegas; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» («Forriel») e Maria Gonçalves Ambrósia; mat Manuel Martins Viegas e Isabel Vaz da Furriela («Izabel Vaz da Forriella»); padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriela» («Farriella»); não assinam «por declararem que não sabiam escrever»; selo; margem «Izabel Maria, filha de José Martins Forriel e Maria da Conceição Martins Viegas». Assento de outra mão, assinado pelo vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário."
     },
     {
       "id": "S8-N00031-m0022-e-01",
@@ -1058,7 +1082,7 @@
       "duvidas": [
         "O nome escrito da mãe, «Maria Antonia Martins», é o da avó paterna; os avós maternos (Lourenço Logrado e Leonor Soares) e os padrinhos são os de Isabel Lourença Lograda, mãe dos filhos deste pai no N00024 n.º 25, no N00026 n.º 28 e no N00029 n.º 19. Engano provável do pároco novo, mas a mãe não se pode fixar sem inventar. A transcrição do blog dá à mãe «Isabel Lourenço Logrado», nome que não está escrito no assento."
       ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: Leonor (1904), filha de Manuel Garcia Fogeiro: a mãe está escrita «Maria Antonia Martins», o nome da avó paterna, com os avós maternos e os padrinhos de Isabel Lourença Lograda; não se fixa a mãe sem inventar. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026)."
     },
     {
       "id": "S8-N00031-m0026-e-01",
@@ -1247,14 +1271,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 28,
-      "leitura_parcial": "N.º 28, de m0035 a m0036; rubrica de folha «17 Nunes» em m0035. Carlos Augusto M; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio do anno de mil novecentos e quatro»), solenemente, na igreja da Misericórdia; nasc 27/04/1904 («ás cinco horas da tarde do dia vinte e sete de Abril do anno supra»); pai Narciso Nunes «Corracha», jornaleiro; mãe Maria Augusta Calada («Callada»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Nunes «Corracha» e Maria Martins Nicolau (o pároco escreveu primeiro «materno de Maria Martins Nicolau», e emendou com «digo»); mat José António Calado («Callado») e Rita Calada João («Ritta Callada João»); padr. Manuel Gregório, casado, pedreiro, e Cândida dos Prazeres, casada, governante de casa; só o pároco assina; selo; margem «Carlos Augusto, filho de Narciso Nunes Corracha e de Maria Augusta Callada». Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "O pai, Narciso Nunes, tem o apelido «Corracha» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 28, de m0035 a m0036; rubrica de folha «17 Nunes» em m0035. Carlos Augusto M; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio do anno de mil novecentos e quatro»), solenemente, na igreja da Misericórdia; nasc 27/04/1904 («ás cinco horas da tarde do dia vinte e sete de Abril do anno supra»); pai Narciso Nunes «Corracha», jornaleiro; mãe Maria Augusta Calada («Callada»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Nunes «Corracha» e Maria Martins Nicolau (o pároco escreveu primeiro «materno de Maria Martins Nicolau», e emendou com «digo»); mat José António Calado («Callado») e Rita Calada João («Ritta Callada João»); padr. Manuel Gregório, casado, pedreiro, e Cândida dos Prazeres, casada, governante de casa; só o pároco assina; selo; margem «Carlos Augusto, filho de Narciso Nunes Corracha e de Maria Augusta Callada». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Carlos Augusto",
+        "sexo": "M"
+      },
+      "pai": "Narciso Nunes Corracha",
+      "mae": "Maria Augusta Calada",
+      "data_batismo": "15/05/1904",
+      "data_nascimento": "27/04/1904",
+      "evidencia_nascimento": "nasceu às cinco horas da tarde do dia vinte e sete de Abril de 1904",
+      "excerto": "Leitura normalizada: em 15/05/1904, na igreja da Misericórdia do Soito, foi batizado Carlos Augusto, filho legítimo de Narciso Nunes Corracha e Maria Augusta Calada. Nascimento expresso em 27/04/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Corracha» no corpo; os filhos de José Nunes e Luísa Alves assinam «Nunes Corracha Alves» com letra clara (N00027 n.º 47) e Narciso Nunes assina «Narciso Nunes Corracha» como padrinho (N00023 n.º 36). Nos batismos já confirmados do mesmo casal o pai é só «José Nunes» ou «Narciso Nunes»: sem fusão automática. n.º 28, de m0035 a m0036. Mão do pároco José da Silva Elvas. A mãe é «Maria Augusta Callada», com avós maternos José António Calado e Rita Calada João; nos outros filhos de Narciso Nunes Corracha é Maria Augusta da Fonseca, filha de José António da Fonseca e Rita João: sem fusão. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 28, de m0035 a m0036; rubrica de folha «17 Nunes» em m0035. Carlos Augusto M; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio do anno de mil novecentos e quatro»), solenemente, na igreja da Misericórdia; nasc 27/04/1904 («ás cinco horas da tarde do dia vinte e sete de Abril do anno supra»); pai Narciso Nunes «Corracha», jornaleiro; mãe Maria Augusta Calada («Callada»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Nunes «Corracha» e Maria Martins Nicolau (o pároco escreveu primeiro «materno de Maria Martins Nicolau», e emendou com «digo»); mat José António Calado («Callado») e Rita Calada João («Ritta Callada João»); padr. Manuel Gregório, casado, pedreiro, e Cândida dos Prazeres, casada, governante de casa; só o pároco assina; selo; margem «Carlos Augusto, filho de Narciso Nunes Corracha e de Maria Augusta Callada». Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00031-m0036-e-01",
@@ -1284,14 +1316,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 30,
-      "leitura_parcial": "N.º 30, de m0037 a m0038; rubrica de folha «18 Nunes» em m0037. Maria de Lourdes F; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio»), solenemente, na igreja da Misericórdia; nasc 29/04/1904 («ás duas horas da manhã do dia vinte e nove de Abril do anno supra»); pai José Garcia de Carvalho, lavrador; mãe Isabel Martins Furriel («Izabel Martins Furriel»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Garcia de Carvalho e Maria Antónia Gomes; mat Manuel Martins Furriel e Maria Gomes da Leonor; padr. João Antunes Lousa («Louza»), solteiro, lavrador, e Maria Augusta Antunes Lousa («Louza»), solteira, governante de casa; assinam o padrinho («João Antunes Louza») e o pároco, a madrinha não sabe escrever; selo; margem «Maria de Lourdes, filha de José Garcia de Carvalho e de Izabel Martins Furriel»; averbamentos posteriores (casamento com José Luís Fernandes Russo, óbito em 1991) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 30, de m0037 a m0038; rubrica de folha «18 Nunes» em m0037. Maria de Lourdes F; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio»), solenemente, na igreja da Misericórdia; nasc 29/04/1904 («ás duas horas da manhã do dia vinte e nove de Abril do anno supra»); pai José Garcia de Carvalho, lavrador; mãe Isabel Martins Furriel («Izabel Martins Furriel»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Garcia de Carvalho e Maria Antónia Gomes; mat Manuel Martins Furriel e Maria Gomes da Leonor; padr. João Antunes Lousa («Louza»), solteiro, lavrador, e Maria Augusta Antunes Lousa («Louza»), solteira, governante de casa; assinam o padrinho («João Antunes Louza») e o pároco, a madrinha não sabe escrever; selo; margem «Maria de Lourdes, filha de José Garcia de Carvalho e de Izabel Martins Furriel»; averbamentos posteriores (casamento com José Luís Fernandes Russo, óbito em 1991) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria de Lourdes",
+        "sexo": "F"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "15/05/1904",
+      "data_nascimento": "29/04/1904",
+      "evidencia_nascimento": "nasceu às duas horas da manhã do dia vinte e nove de Abril de 1904",
+      "excerto": "Leitura normalizada: em 15/05/1904, na igreja da Misericórdia do Soito, foi batizada Maria de Lourdes, filha legítima de José Garcia de Carvalho e Isabel Martins Furriel. Nascimento expresso em 29/04/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 30, de m0037 a m0038. Mão do pároco José da Silva Elvas; «Izabel Martins Furriel» no corpo e na margem. O casal do N00029 n.º 64. Leitura pendente anterior: N.º 30, de m0037 a m0038; rubrica de folha «18 Nunes» em m0037. Maria de Lourdes F; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio»), solenemente, na igreja da Misericórdia; nasc 29/04/1904 («ás duas horas da manhã do dia vinte e nove de Abril do anno supra»); pai José Garcia de Carvalho, lavrador; mãe Isabel Martins Furriel («Izabel Martins Furriel»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Garcia de Carvalho e Maria Antónia Gomes; mat Manuel Martins Furriel e Maria Gomes da Leonor; padr. João Antunes Lousa («Louza»), solteiro, lavrador, e Maria Augusta Antunes Lousa («Louza»), solteira, governante de casa; assinam o padrinho («João Antunes Louza») e o pároco, a madrinha não sabe escrever; selo; margem «Maria de Lourdes, filha de José Garcia de Carvalho e de Izabel Martins Furriel»; averbamentos posteriores (casamento com José Luís Fernandes Russo, óbito em 1991) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00031-m0038-e-01",
@@ -1830,14 +1870,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 55,
-      "leitura_parcial": "N.º 55, de m0068 a m0069; rubrica de folha «34 Nunes» em m0069. José Augusto M («José Augusto»); mão do pároco José da Silva Elvas; bat 22/09/1904 («Aos vinte e dois dias do mez de Setembro»), solenemente, na capela de Santo António; nasc 07/09/1904 («ás dez horas da manhã, do dia sete de Setembro, do anno supra»); pai José Carrilho, negociante; mãe Mariana Martins Furriel («Marianna Martins Furriel»), governante de casa; ambos naturais, recebidos, moradores e paroquianos; avós pat João Carrilho e Maria Gomes; mat Manuel Martins Furriel e Maria Gomes; padr. António Carrilho, casado, proprietário, e Isabel Martins Furriel («Izabel»), casada, governante de casa; só o pároco assina, por eles não saberem escrever; selo; margem «José Augusto filho de José Carrilho e de Marianna Martins Furriel». Assento do pároco José da Silva Elvas, em primeira pessoa.",
-      "duvidas": [
-        "A mãe, Mariana Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 55, de m0068 a m0069; rubrica de folha «34 Nunes» em m0069. José Augusto M («José Augusto»); mão do pároco José da Silva Elvas; bat 22/09/1904 («Aos vinte e dois dias do mez de Setembro»), solenemente, na capela de Santo António; nasc 07/09/1904 («ás dez horas da manhã, do dia sete de Setembro, do anno supra»); pai José Carrilho, negociante; mãe Mariana Martins Furriel («Marianna Martins Furriel»), governante de casa; ambos naturais, recebidos, moradores e paroquianos; avós pat João Carrilho e Maria Gomes; mat Manuel Martins Furriel e Maria Gomes; padr. António Carrilho, casado, proprietário, e Isabel Martins Furriel («Izabel»), casada, governante de casa; só o pároco assina, por eles não saberem escrever; selo; margem «José Augusto filho de José Carrilho e de Marianna Martins Furriel». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José Augusto",
+        "sexo": "M"
+      },
+      "pai": "José Carrilho",
+      "mae": "Mariana Martins Furriel",
+      "data_batismo": "22/09/1904",
+      "data_nascimento": "07/09/1904",
+      "evidencia_nascimento": "nasceu às dez horas da manhã do dia sete de Setembro de 1904",
+      "excerto": "Leitura normalizada: em 22/09/1904, na capela de Santo António do Soito, foi batizado José Augusto, filho legítimo de José Carrilho e Mariana Martins Furriel. Nascimento expresso em 07/09/1904.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 55, de m0068 a m0069. «Marianna Martins Furriel» no corpo e na margem; batismo solene na capela de Santo António. O casal do N00027 n.º 13. Leitura pendente anterior: N.º 55, de m0068 a m0069; rubrica de folha «34 Nunes» em m0069. José Augusto M («José Augusto»); mão do pároco José da Silva Elvas; bat 22/09/1904 («Aos vinte e dois dias do mez de Setembro»), solenemente, na capela de Santo António; nasc 07/09/1904 («ás dez horas da manhã, do dia sete de Setembro, do anno supra»); pai José Carrilho, negociante; mãe Mariana Martins Furriel («Marianna Martins Furriel»), governante de casa; ambos naturais, recebidos, moradores e paroquianos; avós pat João Carrilho e Maria Gomes; mat Manuel Martins Furriel e Maria Gomes; padr. António Carrilho, casado, proprietário, e Isabel Martins Furriel («Izabel»), casada, governante de casa; só o pároco assina, por eles não saberem escrever; selo; margem «José Augusto filho de José Carrilho e de Marianna Martins Furriel». Assento do pároco José da Silva Elvas, em primeira pessoa."
     },
     {
       "id": "S8-N00031-m0069-e-01",
@@ -2355,6 +2403,154 @@
       "metodo": "Leitura integral do livro 00031 (batismos de 1904), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00030 e, do n.º 17 em diante, a letra do novo pároco José da Silva Elvas. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Joze → José, Manoel → Manuel, Luiza → Luísa, Roballo → Robalo, Lugrado → Logrado, Fojeiro/Foijeiro → Fogeiro, Nabaes → Nabais, Thereza → Teresa, Ignez → Inês, Mattos/Mathos → Matos, Anna → Ana, Russo → Ruço, Ritto → Rito, Cezario → Cesário), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos quando o assento as escreve (Roballa, Lograda, Ruça, Fogeira, Carrilha, Mansa Rita, Afonsa, Gandaia, Martinha). Depois da leitura, cruzamento com as 76 linhas de 1904 da transcrição do blog (falta lá o n.º 36; o n.º 27 está fundido nos padrinhos do n.º 26): 24 divergências nos campos essenciais reexaminadas no original, todas mantidas contra o blog (n.os 1, 4, 6, 8, 11, 15, 18, 20, 21, 22, 24, 26, 34, 35, 37, 38, 47, 56, 63, 68, 69, 71, 73 e 78). No pendente n.º 19 o blog dá à mãe «Isabel Lourenço Logrado», que é o que os avós maternos e os outros filhos do casal sugerem, mas o corpo escreve «Maria Antonia Martins» (a margem «Maria Antonia …»): o assento fica pendente, sem se escolher a mãe. Em muitas linhas o blog repete a data do batismo no campo do nascimento, e em algumas troca o ano; os nascimentos expressos no corpo prevalecem. Ficam pendentes os n.os 5, 10, 16, 28, 30 e 55 (apelidos «Furriel»/«Corracha» no nome de um dos pais, decisão conjunta por tomar) e o n.º 19 (mãe incerta). No n.º 43 a mãe fica «Maria da Glória Robalo», como o corpo e a margem escrevem («Roballo»), embora nos assentos anteriores do casal seja «Roballa». Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 71, pendentes 7."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0009",
+        "m0015",
+        "m0021",
+        "m0025",
+        "m0035",
+        "m0037",
+        "m0068"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00031-m0009-e-01",
+        "S8-N00031-m0015-e-01",
+        "S8-N00031-m0021-e-01",
+        "S8-N00031-m0025-e-01",
+        "S8-N00031-m0035-e-01",
+        "S8-N00031-m0037-e-01",
+        "S8-N00031-m0068-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00031-m0009-e-01",
+        "S8-N00031-m0015-e-01",
+        "S8-N00031-m0021-e-01",
+        "S8-N00031-m0025-e-01",
+        "S8-N00031-m0035-e-01",
+        "S8-N00031-m0037-e-01",
+        "S8-N00031-m0068-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00031-m0009-e-01",
+        "S8-N00031-m0015-e-01",
+        "S8-N00031-m0021-e-01",
+        "S8-N00031-m0035-e-01",
+        "S8-N00031-m0037-e-01",
+        "S8-N00031-m0068-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00031-m0009-e-01",
+          "imagem": "m0009",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_parcial": "N.º 5, de m0009 a m0010; rubrica de folha «4 Nunes» em m0009. Glória F; bat 17/01/1904 («Aos derasete dias do mez de Janeiro»); nasc 11/01/1904 («ás … horas … do dia onre do mez de Janeiro do já referido anno»); pai Manuel José Martins «Furriel»; mãe Maria Antónia Garcia de Carvalho; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; mat Manuel Garcia de Carvalho e Francisca Gomes; padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriel»; não assinam; selo; margem «Gloria, filha de Manuel José Martins Furriel e Maria Antonia Garcia de Carvalho». Assento do vigário Manuel Nunes Garcia.",
+          "duvidas": [
+            "O pai, Manuel José Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar. É o mesmo casal do pendente N00029 n.º 27.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0015-e-01",
+          "imagem": "m0015",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_parcial": "N.º 10, de m0015 a m0016; rubrica de folha «7 Nunes» em m0015. Maria da Glória F; bat 14/02/1904 («Aos quatorze dias do mes de fevereiro do anno de mil nove centos e quatro»), solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 03/02/1904 («ás quatro horas da manhã do dia tres do referido mes e anno»); pai Manuel António Carrilho; mãe Isabel Martins «Furriela» («Izabel Martins Furriela»); proprietários, naturais, recebidos e moradores; avós pat João Carrilho e Maria Gomes; mat Manuel Martins «Furriel» e Maria Gonçalves Ambrósia; padr. José Carrilho, lavrador, e sua mulher Mariana Martins «Furriela» («Marianna»); assina o padrinho («José Carrilho»), a madrinha não; selo; margem «Maria da Gloria, filha de Manuel Antonio Carrilho e de Izabel Martins Furriela». No topo de m0015 acabam as assinaturas das testemunhas do n.º 9 («Manoel Fernandes Ruço», «Antonio Fernandes»). Assento da letra do vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
+          "duvidas": [
+            "A mãe, Isabel Martins, tem o apelido «Furriela» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0021-e-01",
+          "imagem": "m0021",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 16,
+          "leitura_parcial": "N.º 16, de m0021 a m0022; rubrica de folha «10 Nunes» em m0021. Isabel Maria F; a mesma mão do n.º 15; bat 28/02/1904, solenemente, pelo reverendo João Carvalho com licença do vigário; nasc 18/02/1904 («ás tres horas da manhã do dia desoito do mez de fevereiro do já referido anno»); pai José Martins «Furriel» («Forriel»); mãe Maria da Conceição Martins Viegas; proprietários, naturais, recebidos e moradores; avós pat Manuel Martins «Furriel» («Forriel») e Maria Gonçalves Ambrósia; mat Manuel Martins Viegas e Isabel Vaz da Furriela («Izabel Vaz da Forriella»); padr. Manuel António Carrilho, lavrador, e sua mulher Isabel Martins «Furriela» («Farriella»); não assinam «por declararem que não sabiam escrever»; selo; margem «Izabel Maria, filha de José Martins Forriel e Maria da Conceição Martins Viegas». Assento de outra mão, assinado pelo vigário Manuel Nunes Garcia; o batismo foi feito pelo reverendo João Carvalho, com licença do vigário.",
+          "duvidas": [
+            "O pai, José Martins, tem o apelido «Furriel» («Forriel», no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0025-e-01",
+          "imagem": "m0025",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 19,
+          "leitura_parcial": "N.º 19, de m0025 a m0026; rubrica de folha «12 Nunes» em m0025. Leonor F; mão do pároco José da Silva Elvas; bat 03/04/1904 («Aos tres dias do mez de Abril»), na igreja da Misericórdia; nasc 17/03/1904 («ás cinco horas da tarde do dia dezesete de Março do anno supra»); pai Manuel Garcia Fogeiro («Foijeiro»), casado, proprietário; mãe ESCRITA «Maria Antonia Martins», governante de casa (corpo ampliado, nítido; margem «Leonor, filha de Manuel Garcia Foijeiro e de Maria Antonia …»); ambos naturais, recebidos e moradores; avós pat José Garcia Fogeiro («Foijeiro») e Maria Antónia Martins; mat Lourenço Logrado e Leonor Soares («Lionor»); padr. José Lourenço Logrado, casado, proprietário, e Luísa Lourença Lograda («Luiza»), casada, governante de casa; só o pároco assina; selo. Averbamento (casamento 1923) não usado. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "O nome escrito da mãe, «Maria Antonia Martins», é o da avó paterna; os avós maternos (Lourenço Logrado e Leonor Soares) e os padrinhos são os de Isabel Lourença Lograda, mãe dos filhos deste pai no N00024 n.º 25, no N00026 n.º 28 e no N00029 n.º 19. Engano provável do pároco novo, mas a mãe não se pode fixar sem inventar. A transcrição do blog dá à mãe «Isabel Lourenço Logrado», nome que não está escrito no assento."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0035-e-01",
+          "imagem": "m0035",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 28,
+          "leitura_parcial": "N.º 28, de m0035 a m0036; rubrica de folha «17 Nunes» em m0035. Carlos Augusto M; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio do anno de mil novecentos e quatro»), solenemente, na igreja da Misericórdia; nasc 27/04/1904 («ás cinco horas da tarde do dia vinte e sete de Abril do anno supra»); pai Narciso Nunes «Corracha», jornaleiro; mãe Maria Augusta Calada («Callada»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Nunes «Corracha» e Maria Martins Nicolau (o pároco escreveu primeiro «materno de Maria Martins Nicolau», e emendou com «digo»); mat José António Calado («Callado») e Rita Calada João («Ritta Callada João»); padr. Manuel Gregório, casado, pedreiro, e Cândida dos Prazeres, casada, governante de casa; só o pároco assina; selo; margem «Carlos Augusto, filho de Narciso Nunes Corracha e de Maria Augusta Callada». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "O pai, Narciso Nunes, tem o apelido «Corracha» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0037-e-01",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 30,
+          "leitura_parcial": "N.º 30, de m0037 a m0038; rubrica de folha «18 Nunes» em m0037. Maria de Lourdes F; mão do pároco José da Silva Elvas; bat 15/05/1904 («Aos quinze dias do mez de Maio»), solenemente, na igreja da Misericórdia; nasc 29/04/1904 («ás duas horas da manhã do dia vinte e nove de Abril do anno supra»); pai José Garcia de Carvalho, lavrador; mãe Isabel Martins Furriel («Izabel Martins Furriel»), governante de casa; naturais, recebidos, paroquianos e moradores; avós pat Manuel Garcia de Carvalho e Maria Antónia Gomes; mat Manuel Martins Furriel e Maria Gomes da Leonor; padr. João Antunes Lousa («Louza»), solteiro, lavrador, e Maria Augusta Antunes Lousa («Louza»), solteira, governante de casa; assinam o padrinho («João Antunes Louza») e o pároco, a madrinha não sabe escrever; selo; margem «Maria de Lourdes, filha de José Garcia de Carvalho e de Izabel Martins Furriel»; averbamentos posteriores (casamento com José Luís Fernandes Russo, óbito em 1991) não usados. Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "A mãe, Isabel Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00031-m0068-e-01",
+          "imagem": "m0068",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 55,
+          "leitura_parcial": "N.º 55, de m0068 a m0069; rubrica de folha «34 Nunes» em m0069. José Augusto M («José Augusto»); mão do pároco José da Silva Elvas; bat 22/09/1904 («Aos vinte e dois dias do mez de Setembro»), solenemente, na capela de Santo António; nasc 07/09/1904 («ás dez horas da manhã, do dia sete de Setembro, do anno supra»); pai José Carrilho, negociante; mãe Mariana Martins Furriel («Marianna Martins Furriel»), governante de casa; ambos naturais, recebidos, moradores e paroquianos; avós pat João Carrilho e Maria Gomes; mat Manuel Martins Furriel e Maria Gomes; padr. António Carrilho, casado, proprietário, e Isabel Martins Furriel («Izabel»), casada, governante de casa; só o pároco assina, por eles não saberem escrever; selo; margem «José Augusto filho de José Carrilho e de Marianna Martins Furriel». Assento do pároco José da Silva Elvas, em primeira pessoa.",
+          "duvidas": [
+            "A mãe, Mariana Martins, tem o apelido «Furriel» (no corpo e na margem): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 6, corrigidos 0, mantidos 1. Confirmados 77, pendentes 1."
     }
   ]
 }

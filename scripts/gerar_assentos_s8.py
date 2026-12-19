@@ -118,7 +118,7 @@ def validar_confirmado(a, livro):
         if campo == 'data_batismo' and a.get('data_santos_oleos'):
             continue  # Lançado no dia dos santos óleos; o batismo em casa pode ser anterior ao livro.
         inicio = datetime.fromisoformat(livro['data_inicial']).date()
-        if campo == 'data_batismo' and suprimento:
+        if campo in ('data_batismo', 'data_santos_oleos') and suprimento:
             inicio = date.min  # Suprimento: assento lançado tarde, por ordem escrita, de um batismo anterior.
         if not (inicio <= dia <= datetime.fromisoformat(livro['data_final']).date()):
             raise ValueError('Data fora do livro: ' + ident)

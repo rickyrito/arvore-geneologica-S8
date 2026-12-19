@@ -103,3 +103,11 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00023.
 - **Verificação Node da leitura** contra o `dados_s8.js` anterior: base e S8 anterior intactos (13 782 pessoas S8 iguais por fonte); +69 assentos, +206 pessoas e +69 núcleos; os 69 confirmados conferidos (nome, sexo, nascimento, batismo e pais); pendentes fora da árvore; reciprocidade e carregamento duplo OK.
 
 Totais dos vinte e oito livros: **6869 entradas, 4749 confirmadas e 2120 pendentes**. Suplemento: **13 988 pessoas e 4663 núcleos**. Aplicação: **36 195 pessoas, 13 916 famílias e 4749 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 15 (Maria dos Anjos, 14/02/1897; Furriel), n.º 44 (Isabel, 18/07/1897; Furriel). Ficam pendentes: n.º 27 (exposto sem pais), n.º 72 (nome próprio do pai partido entre linhas). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **71 confirmadas e 2 pendentes**.

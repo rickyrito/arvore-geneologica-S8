@@ -66,3 +66,11 @@ O escrivão é o vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00010.
 - **Verificação Node da leitura** contra o `dados_s8.js` anterior: base e S8 anterior intactos (11 141 pessoas S8 iguais por fonte); os 71 assentos novos conferidos (nome, sexo, nascimento, batismo e pais); pendentes fora da árvore; reciprocidade e carregamento duplo OK.
 
 Totais dos quinze livros: **5963 entradas, 3863 confirmadas e 2100 pendentes**. Suplemento: **11 352 pessoas e 3777 núcleos**. Aplicação: **33 559 pessoas e 13 030 famílias**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 38 (José Lourenço, 07/09/1884), n.º 41 (Joaquim Manuel, 18/06/1882; suprimento).
+
+Estado depois da revisão: **74 confirmadas e 0 pendentes**.

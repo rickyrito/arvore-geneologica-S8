@@ -205,6 +205,14 @@ class AssentosS8Test(unittest.TestCase):
         self.assertIn('1 BAPM\n2 DATE 15 JAN 1686', ged)
         self.assertIn('1 NOTE Suprimento: Escrevi este assento por mandado do Provisor.', ged)
 
+    def test_suprimento_com_santos_oleos_anteriores_ao_livro(self):
+        self.assentos[0].update(data_batismo='15/01/1686', data_santos_oleos='28/01/1686')
+        with self.assertRaises(ValueError):
+            self.ler()
+        self.assentos[0]['suprimento'] = 'Lancei este assento por ordem do Bispo.'
+        suplemento, _, _ = s8.construir(self.ler())
+        self.assertEqual(suplemento['p'][0][3], '15/01/1686')
+
     def test_suprimento_incoerente_rejeitado(self):
         original = copy.deepcopy(self.assentos[0])
         casos = [dict(original, suprimento=''), dict(original, suprimento=True),

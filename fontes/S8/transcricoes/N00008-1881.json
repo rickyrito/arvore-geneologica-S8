@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00008/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00007: escreve z como r, o F e o P maiúsculos semelhantes a T, o R maiúsculo semelhante a I ou T e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 1010 × 1500); os averbamentos marginais posteriores não se usam.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -402,7 +402,7 @@
       "duvidas": [
         "Suprimento de um batismo de 1864, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
       ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: suprimento de Luísa Lopes Pereira (1864) com o dia do batismo pouco legível: fica pendente (regra dos suprimentos sem dia exato)."
     },
     {
       "id": "S8-N00008-m0004-e-01",
@@ -416,7 +416,7 @@
       "duvidas": [
         "Suprimento de um batismo de 1856, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
       ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas. Reconferido em 19/12/2026: suprimento de Maria Antónia (1856) com o dia e o mês do batismo pouco legíveis («tres» de fevereiro?) e o dia do nascimento incerto: fica pendente."
     },
     {
       "id": "S8-N00008-m0005-e-01",
@@ -424,13 +424,21 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "N.º 4. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 07/01/1881: José («Joze Gonçalves Garrido»), batizado em 24/10/1855 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às duas horas da tarde do dia dezasseis? do mesmo mês. Filho legítimo de José Gonçalves Garrido, jornaleiro, e de Ana Lourença, fiadeira; avós paternos Luís Gonçalves Garrido e Maria Dias?, maternos Manuel Lourenço da Inês e Bárbara Garcia; padrinhos ... Freire?, jornaleiro, e Luísa Gonçalves Garrida, fiadeira.",
-      "duvidas": [
-        "Suprimento de um batismo de 1855, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 4. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 07/01/1881: José («Joze Gonçalves Garrido»), batizado em 24/10/1855 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às duas horas da tarde do dia dezasseis? do mesmo mês. Filho legítimo de José Gonçalves Garrido, jornaleiro, e de Ana Lourença, fiadeira; avós paternos Luís Gonçalves Garrido e Maria Dias?, maternos Manuel Lourenço da Inês e Bárbara Garcia; padrinhos ... Freire?, jornaleiro, e Luísa Gonçalves Garrida, fiadeira.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Gonçalves Garrido",
+      "mae": "Ana Lourença",
+      "data_batismo": "24/10/1855",
+      "suprimento": "Em 07/01/1881, por autorização do vigário-geral do bispado de Pinhel, o vigário lavrou no Soito o assento de José, batizado a 24/10/1855 pelo pároco de então, João António Monteiro.",
+      "excerto": "Leitura normalizada: em 24/10/1855, na igreja paroquial do Soito, foi batizado José, filho legítimo de José Gonçalves Garrido e Ana Lourença. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 4. O dia do nascimento («dezasseis?») não é seguro: fica sem nascimento. Avós paternos Luís Gonçalves Garrido e Maria Dias?, maternos Manuel Lourenço da Inês e Bárbara Garcia. Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 4. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 07/01/1881: José («Joze Gonçalves Garrido»), batizado em 24/10/1855 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às duas horas da tarde do dia dezasseis? do mesmo mês. Filho legítimo de José Gonçalves Garrido, jornaleiro, e de Ana Lourença, fiadeira; avós paternos Luís Gonçalves Garrido e Maria Dias?, maternos Manuel Lourenço da Inês e Bárbara Garcia; padrinhos ... Freire?, jornaleiro, e Luísa Gonçalves Garrida, fiadeira."
     },
     {
       "id": "S8-N00008-m0005-e-02",
@@ -1694,13 +1702,24 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 62,
-      "leitura_parcial": "N.º 62, de m0043 a m0044. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 31/10/1881: Mariana («Marianna Antunes» no título), a quem o reverendo João António Monteiro, pároco daquele tempo, pôs os santos óleos a 09/12/1860, por ter sido batizada particularmente em casa por Ana João a 26/11/1860; nascida às seis horas da manhã de 26/11/1860. Filha legítima de Bernardo Antunes e de Maria Luís, proprietários; avós paternos José Antunes e Quitéria Garcia, maternos António Luís e Maria Fernandes; levada aos santos óleos por Maria Gomes e José de Carvalho, proprietários. O casal Bernardo Antunes e Maria Luís aparece no N00002 e no N00003; coincidência anotada, sem fusão.",
-      "duvidas": [
-        "Suprimento de um batismo de 1860, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 62, de m0043 a m0044. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 31/10/1881: Mariana («Marianna Antunes» no título), a quem o reverendo João António Monteiro, pároco daquele tempo, pôs os santos óleos a 09/12/1860, por ter sido batizada particularmente em casa por Ana João a 26/11/1860; nascida às seis horas da manhã de 26/11/1860. Filha legítima de Bernardo Antunes e de Maria Luís, proprietários; avós paternos José Antunes e Quitéria Garcia, maternos António Luís e Maria Fernandes; levada aos santos óleos por Maria Gomes e José de Carvalho, proprietários. O casal Bernardo Antunes e Maria Luís aparece no N00002 e no N00003; coincidência anotada, sem fusão.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Mariana",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Antunes",
+      "mae": "Maria Luís",
+      "data_batismo": "26/11/1860",
+      "data_santos_oleos": "09/12/1860",
+      "data_nascimento": "26/11/1860",
+      "evidencia_nascimento": "nasceu às seis horas da manhã do dia 26 de novembro de 1860, segundo o suprimento de 1881",
+      "suprimento": "Em 31/10/1881, por autorização do vigário-geral do bispado de Pinhel, o vigário lavrou no Soito o assento de Mariana, batizada em casa por Ana João a 26/11/1860, a quem o pároco de então, João António Monteiro, pôs os santos óleos a 09/12/1860.",
+      "excerto": "Leitura normalizada: Mariana, filha legítima de Bernardo Antunes e Maria Luís, foi batizada em 26/11/1860 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 09/12/1860. Nascimento expresso em 26/11/1860. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 62, de m0043 a m0044; no título «Marianna Antunes». Avós paternos José Antunes e Quitéria Garcia, maternos António Luís e Maria Fernandes. Este suprimento corresponde ao termo de Isabel do N00002 (S8-N00002-m0050-e-01), que está «sem efeito» com uma nota marginal lida «n.º 62 de 1861». Confirmado pela regra dos suprimentos (15/12/2026). A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 62, de m0043 a m0044. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 31/10/1881: Mariana («Marianna Antunes» no título), a quem o reverendo João António Monteiro, pároco daquele tempo, pôs os santos óleos a 09/12/1860, por ter sido batizada particularmente em casa por Ana João a 26/11/1860; nascida às seis horas da manhã de 26/11/1860. Filha legítima de Bernardo Antunes e de Maria Luís, proprietários; avós paternos José Antunes e Quitéria Garcia, maternos António Luís e Maria Fernandes; levada aos santos óleos por Maria Gomes e José de Carvalho, proprietários. O casal Bernardo Antunes e Maria Luís aparece no N00002 e no N00003; coincidência anotada, sem fusão."
     },
     {
       "id": "S8-N00008-m0044-e-01",
@@ -2039,6 +2058,93 @@
       "metodo": "Leitura integral do livro 00008 (batismos de 1881), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00007. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Ambrozio → Ambrósio, Ignes → Inês, Felipe → Filipe, Lianor → Leonor), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 73, pendentes 4."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0003",
+        "m0004",
+        "m0005",
+        "m0043"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00008-m0003-e-02",
+        "S8-N00008-m0004-e-01",
+        "S8-N00008-m0005-e-01",
+        "S8-N00008-m0043-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00008-m0003-e-02",
+        "S8-N00008-m0004-e-01",
+        "S8-N00008-m0005-e-01",
+        "S8-N00008-m0043-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00008-m0005-e-01",
+        "S8-N00008-m0043-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00008-m0003-e-02",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 2,
+          "leitura_parcial": "N.º 2, de m0003 a m0004. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito em Janeiro de 1881: Luísa («Luiza Lopes Pereira»), batizada em Maio de 1864 (dia pouco legível) pelo reverendo José? Monteiro, pároco daquele tempo, nascida às três horas da tarde. Filha legítima de Manuel Lopes Pereira, carpinteiro, e de Maria Martins Nicolau, tecedeira; avós paternos José Lopes Pereira e Francisca Rodrigues, maternos José Martins Nicolau e Margarida Martins Anim?; padrinhos Manuel Lopes Pereira, carpinteiro, que assinou, e Isabel Lopes, tecedeira.",
+          "duvidas": [
+            "Suprimento de um batismo de 1864, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00008-m0004-e-01",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "N.º 3. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 06/01/1881: Maria Antónia, batizada em 1856 (dia e mês pouco legíveis, «tres» de Fevereiro?) pelo reverendo João António Monteiro, nascida às seis horas da manhã de um dia vinte e tal de Janeiro. Filha legítima de Manuel de Oliveira, lavrador, e de Luísa Luís, governante de sua casa; avós paternos Sebastião de Oliveira e Joaquina do Martelo? (como no n.º 33), maternos António Luís e Bárbara Nunes?; padrinhos António Luís, lavrador, e Catarina («Catherina») Luís, governante de sua casa.",
+          "duvidas": [
+            "Suprimento de um batismo de 1856, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00008-m0005-e-01",
+          "imagem": "m0005",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "N.º 4. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 07/01/1881: José («Joze Gonçalves Garrido»), batizado em 24/10/1855 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às duas horas da tarde do dia dezasseis? do mesmo mês. Filho legítimo de José Gonçalves Garrido, jornaleiro, e de Ana Lourença, fiadeira; avós paternos Luís Gonçalves Garrido e Maria Dias?, maternos Manuel Lourenço da Inês e Bárbara Garcia; padrinhos ... Freire?, jornaleiro, e Luísa Gonçalves Garrida, fiadeira.",
+          "duvidas": [
+            "Suprimento de um batismo de 1855, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00008-m0043-e-01",
+          "imagem": "m0043",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 62,
+          "leitura_parcial": "N.º 62, de m0043 a m0044. Suprimento autorizado pelo vigário-geral do bispado de Pinhel e lavrado no Soito a 31/10/1881: Mariana («Marianna Antunes» no título), a quem o reverendo João António Monteiro, pároco daquele tempo, pôs os santos óleos a 09/12/1860, por ter sido batizada particularmente em casa por Ana João a 26/11/1860; nascida às seis horas da manhã de 26/11/1860. Filha legítima de Bernardo Antunes e de Maria Luís, proprietários; avós paternos José Antunes e Quitéria Garcia, maternos António Luís e Maria Fernandes; levada aos santos óleos por Maria Gomes e José de Carvalho, proprietários. O casal Bernardo Antunes e Maria Luís aparece no N00002 e no N00003; coincidência anotada, sem fusão.",
+          "duvidas": [
+            "Suprimento de um batismo de 1860, anterior ao catálogo do livro (1881): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 2. Confirmados 75, pendentes 2."
     }
   ]
 }

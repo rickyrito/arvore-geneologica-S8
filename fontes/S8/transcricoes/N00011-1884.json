@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00011/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00010: escreve z como r, o F e o P maiúsculos semelhantes a T («Fojeiro» é Fogeiro), o C maiúsculo semelhante a G, o S maiúsculo semelhante a L e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 900 × 1500); os averbamentos marginais posteriores não se usam.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1322,13 +1322,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 38,
-      "leitura_parcial": "N.º 38, de m0040 a m0041. Batismo solene a 07/09/1884 de José Lourenço, nascido às dez («des») horas da manhã de 23/08/1884. Pai «Manoel Roballo Sancto» (Manuel Robalo Santo), sapateiro; mãe «Izabel Maria da Torre…», governanta de sua casa; avós paternos José Robalo Santo e Isabel Martinha, maternos Bernardo «da Torre…» e Maria Rosa Gonçalves Felipe; padrinhos Lourenço Gonçalves Garrido e sua mulher Bárbara Gonçalves Felipe, jornaleiros.",
-      "duvidas": [
-        "O último apelido da mãe (e do avô materno) não se lê com segurança: «da Torre» na margem, cortado pela coluna, e «da Torre-/…a» no corpo, partido entre linhas (Torreira? Torreca?). Fica pendente até reconferência."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 38, de m0040 a m0041. Batismo solene a 07/09/1884 de José Lourenço, nascido às dez («des») horas da manhã de 23/08/1884. Pai «Manoel Roballo Sancto» (Manuel Robalo Santo), sapateiro; mãe «Izabel Maria da Torre…», governanta de sua casa; avós paternos José Robalo Santo e Isabel Martinha, maternos Bernardo «da Torre…» e Maria Rosa Gonçalves Felipe; padrinhos Lourenço Gonçalves Garrido e sua mulher Bárbara Gonçalves Felipe, jornaleiros.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José Lourenço",
+        "sexo": "M"
+      },
+      "pai": "Manuel Robalo Santos",
+      "mae": "Isabel Maria da Fonseca",
+      "data_batismo": "07/09/1884",
+      "data_nascimento": "23/08/1884",
+      "evidencia_nascimento": "nasceu às dez horas da manhã do dia 23 de agosto de 1884",
+      "excerto": "Leitura normalizada: em 07/09/1884, na igreja paroquial do Soito, foi batizado José Lourenço, filho legítimo de Manuel Robalo Santos e Isabel Maria da Fonseca. Nascimento expresso em 23/08/1884.",
+      "nota": "Reconferido em 19/12/2026: n.º 38, de m0040 a m0041. O último apelido da mãe e do avô materno lê-se «da Torre…», partido entre linhas e cortado na margem. Manuel Robalo (Santos) e Isabel Maria da Fonseca têm batismos confirmados de 1886 a 1903 (N00013 m0029-e-01, N00025 m0011-e-02, N00027 m0045-e-01), com os mesmos avós maternos Bernardo da Fonseca e Maria Rosa Gonçalves Filipe: fica Fonseca. Pai «Manoel Roballo Sancto», sapateiro, como nos confirmados N00025 m0011-e-02 e N00027 m0045-e-01 (Manuel Robalo Santos); avós paternos José Robalo Santo e Isabel Martinha. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 38, de m0040 a m0041. Batismo solene a 07/09/1884 de José Lourenço, nascido às dez («des») horas da manhã de 23/08/1884. Pai «Manoel Roballo Sancto» (Manuel Robalo Santo), sapateiro; mãe «Izabel Maria da Torre…», governanta de sua casa; avós paternos José Robalo Santo e Isabel Martinha, maternos Bernardo «da Torre…» e Maria Rosa Gonçalves Felipe; padrinhos Lourenço Gonçalves Garrido e sua mulher Bárbara Gonçalves Felipe, jornaleiros."
     },
     {
       "id": "S8-N00011-m0041-e-01",
@@ -1380,13 +1389,24 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 41,
-      "leitura_parcial": "N.º 41, de m0043 a m0045. Suprimento lavrado no Souto em Setembro de 1884 («Aos trere dias»), por ordem de D. Tomás Gomes de Almeida, bispo da Guarda, dada na Guarda a 17 («deracete») de Julho de 1884 (escrita por Carlos da Paixão Torres): Joaquim Manuel Antunes, filho natural de Maria Barreira, natural do Souto, e de pai incógnito; avós maternos João Barreira e Antónia dos Santos; nascido de tarde a 18 («deroito») de Junho de 1882, batizado particularmente nesse dia por Maria Justina e levado aos santos óleos a 04/08/1882 pelo coadjutor Joaquim Fernandes Monteiro.",
-      "duvidas": [
-        "Suprimento de um batismo de 1882, anterior ao catálogo do livro (1884): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 41, de m0043 a m0045. Suprimento lavrado no Souto em Setembro de 1884 («Aos trere dias»), por ordem de D. Tomás Gomes de Almeida, bispo da Guarda, dada na Guarda a 17 («deracete») de Julho de 1884 (escrita por Carlos da Paixão Torres): Joaquim Manuel Antunes, filho natural de Maria Barreira, natural do Souto, e de pai incógnito; avós maternos João Barreira e Antónia dos Santos; nascido de tarde a 18 («deroito») de Junho de 1882, batizado particularmente nesse dia por Maria Justina e levado aos santos óleos a 04/08/1882 pelo coadjutor Joaquim Fernandes Monteiro.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Joaquim Manuel",
+        "sexo": "M"
+      },
+      "pai_incognito": true,
+      "mae": "Maria Barreira",
+      "data_batismo": "18/06/1882",
+      "data_santos_oleos": "04/08/1882",
+      "data_nascimento": "18/06/1882",
+      "evidencia_nascimento": "nasceu de tarde no dia 18 de junho de 1882, segundo o suprimento de 1884",
+      "suprimento": "Em 13/09/1884, por ordem de D. Tomás Gomes de Almeida, bispo da Guarda, dada a 17/07/1884, o vigário lavrou no Souto o assento de Joaquim Manuel Antunes, batizado em casa por Maria Justina a 18/06/1882 e levado aos santos óleos a 04/08/1882 pelo coadjutor Joaquim Fernandes Monteiro.",
+      "excerto": "Leitura normalizada: Joaquim Manuel, filho natural de Maria Barreira, pai incógnito, foi batizado em 18/06/1882 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 04/08/1882. Nascimento expresso em 18/06/1882. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 41, de m0043 a m0045. Joaquim Manuel Antunes, filho natural de Maria Barreira e de pai incógnito; avós maternos João Barreira e Antónia dos Santos. Confirmado pela regra do pai incógnito (06/12/2026). Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 41, de m0043 a m0045. Suprimento lavrado no Souto em Setembro de 1884 («Aos trere dias»), por ordem de D. Tomás Gomes de Almeida, bispo da Guarda, dada na Guarda a 17 («deracete») de Julho de 1884 (escrita por Carlos da Paixão Torres): Joaquim Manuel Antunes, filho natural de Maria Barreira, natural do Souto, e de pai incógnito; avós maternos João Barreira e Antónia dos Santos; nascido de tarde a 18 («deroito») de Junho de 1882, batizado particularmente nesse dia por Maria Justina e levado aos santos óleos a 04/08/1882 pelo coadjutor Joaquim Fernandes Monteiro."
     },
     {
       "id": "S8-N00011-m0045-e-01",
@@ -2123,6 +2143,59 @@
       "metodo": "Leitura integral do livro 00011 (batismos de 1884), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00010. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Lianor → Leonor, Ambrozio → Ambrósio, Russo → Ruço, Roballo → Robalo nos homens, Nepto → Neto), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 72, pendentes 2."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0040",
+        "m0043"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00011-m0040-e-02",
+        "S8-N00011-m0043-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00011-m0040-e-02",
+        "S8-N00011-m0043-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00011-m0040-e-02",
+        "S8-N00011-m0043-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00011-m0040-e-02",
+          "imagem": "m0040",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 38,
+          "leitura_parcial": "N.º 38, de m0040 a m0041. Batismo solene a 07/09/1884 de José Lourenço, nascido às dez («des») horas da manhã de 23/08/1884. Pai «Manoel Roballo Sancto» (Manuel Robalo Santo), sapateiro; mãe «Izabel Maria da Torre…», governanta de sua casa; avós paternos José Robalo Santo e Isabel Martinha, maternos Bernardo «da Torre…» e Maria Rosa Gonçalves Felipe; padrinhos Lourenço Gonçalves Garrido e sua mulher Bárbara Gonçalves Felipe, jornaleiros.",
+          "duvidas": [
+            "O último apelido da mãe (e do avô materno) não se lê com segurança: «da Torre» na margem, cortado pela coluna, e «da Torre-/…a» no corpo, partido entre linhas (Torreira? Torreca?). Fica pendente até reconferência."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00011-m0043-e-01",
+          "imagem": "m0043",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 41,
+          "leitura_parcial": "N.º 41, de m0043 a m0045. Suprimento lavrado no Souto em Setembro de 1884 («Aos trere dias»), por ordem de D. Tomás Gomes de Almeida, bispo da Guarda, dada na Guarda a 17 («deracete») de Julho de 1884 (escrita por Carlos da Paixão Torres): Joaquim Manuel Antunes, filho natural de Maria Barreira, natural do Souto, e de pai incógnito; avós maternos João Barreira e Antónia dos Santos; nascido de tarde a 18 («deroito») de Junho de 1882, batizado particularmente nesse dia por Maria Justina e levado aos santos óleos a 04/08/1882 pelo coadjutor Joaquim Fernandes Monteiro.",
+          "duvidas": [
+            "Suprimento de um batismo de 1882, anterior ao catálogo do livro (1884): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 2, corrigidos 0, mantidos 0. Confirmados 74, pendentes 0."
     }
   ]
 }

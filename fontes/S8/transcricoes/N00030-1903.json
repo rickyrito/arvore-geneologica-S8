@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00030/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00029: escreve z como r («dore» é doze, «trere» é treze, «onre» é onze, «quinre» é quinze, «deraseis» é dezasseis), o F maiúsculo semelhante a T («Tortuna» é Fortuna, «Tojeira» é Fogeira), o M maiúsculo semelhante a «Ch» («Cheirinho» é Meirinho), o A e o N maiúsculos com a mesma forma, semelhante a «et» («etrmenia» é Arménia, «etunes» é Nunes, «etobre» é Nobre), o V maiúsculo semelhante a «Vl» («Vlas» é Vaz), o S maiúsculo semelhante a L e o R semelhante a V («Vitto» é Rito). Todos os batismos e termos de santos óleos são feitos na igreja da Misericórdia, com autorização do ordinário da diocese. As imagens deste livro têm resolução baixa; os averbamentos marginais posteriores não se usam. Depois da leitura, as divergências com a transcrição do blog (dados/batismos.csv) foram reexaminadas no original; o blog não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1838,14 +1838,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 55,
-      "leitura_parcial": "N.º 55, de m0078 a m0081; rubricas de folha «38 Nunes» em m0079 e «39 Nunes» em m0081. Suprimento lavrado a 30/10/1903 («Aos trinta dias do mez d'Outubro do anno de mil novecentos e tres n'esta freguezia do Souto … para suprir a falta do assento de baptismo de Mariana da Purificação Pereira passo a abril-o com o theor da ordem seguinte»). Ordem de D. Manuel Vieira de Matos, Arcebispo-Bispo da Guarda, ao pároco do Souto: Mariana da Purificação Pereira, natural do Souto, expôs que não existia no livro respetivo o assento do seu batismo; o pároco informou ser filha legítima de José Pereira, almocreve («Almocreve»: ofício ou alcunha), e de Ana Nunes, naturais, recebidos e moradores nesta freguesia; avós paternos Domingos Pereira e Maria José Nunes, maternos Manuel Nunes e Ângela? Gonçalves («Anjella»); nasceu «no dia dezanove de Fevereiro de mil oitocentos e oitenta e seis pelas tres horas da manhã» e foi batizada «no dia vinte e sete do mesmo mez e anno pelo Reverendo João António Monteiro, parocho que então era»; padrinhos Manuel Robalo e sua mulher Luísa Carrilha. A ordem manda abrir o assento e pôr a nota de referência na margem do livro respetivo; «Dada na Guarda … aos seis? d'Outubro de mil novecentos e tres», escrita por José João Pires no impedimento do secretário e assinada «Manuel, Arcebispo-Bispo da Guarda»; selo de cem réis; assina o vigário. Na margem «Mariana da Purificação Pereira». Os pais têm os nomes dos avós paternos do n.º 64 (Abílio de Nazaré Pereira será irmão dela): indício, sem fusão. Assento do vigário Manuel Nunes Garcia.",
-      "duvidas": [
-        "Suprimento de 30/10/1903 de um batismo histórico: nascimento a 19/02/1886 e batismo a 27/02/1886, pelo pároco João António Monteiro, fora do intervalo do livro (1903); a data de redação não é data de batismo. Fica pendente e fora da integração automática, como os suprimentos dos N00001 a N00003.",
-        "Leituras por reconferir: o dia da ordem («seis»?), o nome da avó materna («Anjella», Ângela?) e se «Almocreve» é ofício ou alcunha do pai."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 55, de m0078 a m0081; rubricas de folha «38 Nunes» em m0079 e «39 Nunes» em m0081. Suprimento lavrado a 30/10/1903 («Aos trinta dias do mez d'Outubro do anno de mil novecentos e tres n'esta freguezia do Souto … para suprir a falta do assento de baptismo de Mariana da Purificação Pereira passo a abril-o com o theor da ordem seguinte»). Ordem de D. Manuel Vieira de Matos, Arcebispo-Bispo da Guarda, ao pároco do Souto: Mariana da Purificação Pereira, natural do Souto, expôs que não existia no livro respetivo o assento do seu batismo; o pároco informou ser filha legítima de José Pereira, almocreve («Almocreve»: ofício ou alcunha), e de Ana Nunes, naturais, recebidos e moradores nesta freguesia; avós paternos Domingos Pereira e Maria José Nunes, maternos Manuel Nunes e Ângela? Gonçalves («Anjella»); nasceu «no dia dezanove de Fevereiro de mil oitocentos e oitenta e seis pelas tres horas da manhã» e foi batizada «no dia vinte e sete do mesmo mez e anno pelo Reverendo João António Monteiro, parocho que então era»; padrinhos Manuel Robalo e sua mulher Luísa Carrilha. A ordem manda abrir o assento e pôr a nota de referência na margem do livro respetivo; «Dada na Guarda … aos seis? d'Outubro de mil novecentos e tres», escrita por José João Pires no impedimento do secretário e assinada «Manuel, Arcebispo-Bispo da Guarda»; selo de cem réis; assina o vigário. Na margem «Mariana da Purificação Pereira». Os pais têm os nomes dos avós paternos do n.º 64 (Abílio de Nazaré Pereira será irmão dela): indício, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Mariana da Purificação",
+        "sexo": "F"
+      },
+      "pai": "José Pereira",
+      "mae": "Ana Nunes",
+      "data_batismo": "27/02/1886",
+      "data_nascimento": "19/02/1886",
+      "evidencia_nascimento": "nasceu no dia 19 de fevereiro de 1886 pelas três horas da manhã, segundo o suprimento de 1903",
+      "suprimento": "Em 30/10/1903, por ordem de D. Manuel Vieira de Matos, arcebispo-bispo da Guarda, dada em outubro de 1903 (dia pouco seguro), o vigário Manuel Nunes Garcia lavrou no Souto o assento de Mariana da Purificação Pereira, batizada a 27/02/1886 pelo pároco de então, João António Monteiro.",
+      "excerto": "Leitura normalizada: em 27/02/1886, na igreja paroquial do Soito, foi batizada Mariana da Purificação, filha legítima de José Pereira e Ana Nunes. Nascimento expresso em 19/02/1886. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 55, de m0078 a m0081. Mariana da Purificação Pereira; o pai é dito «Almocreve» (ofício ou alcunha, fora do nome). Avós paternos Domingos Pereira e Maria José Nunes, maternos Manuel Nunes e Ângela? Gonçalves; padrinhos Manuel Robalo e Luísa Carrilha. Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 55, de m0078 a m0081; rubricas de folha «38 Nunes» em m0079 e «39 Nunes» em m0081. Suprimento lavrado a 30/10/1903 («Aos trinta dias do mez d'Outubro do anno de mil novecentos e tres n'esta freguezia do Souto … para suprir a falta do assento de baptismo de Mariana da Purificação Pereira passo a abril-o com o theor da ordem seguinte»). Ordem de D. Manuel Vieira de Matos, Arcebispo-Bispo da Guarda, ao pároco do Souto: Mariana da Purificação Pereira, natural do Souto, expôs que não existia no livro respetivo o assento do seu batismo; o pároco informou ser filha legítima de José Pereira, almocreve («Almocreve»: ofício ou alcunha), e de Ana Nunes, naturais, recebidos e moradores nesta freguesia; avós paternos Domingos Pereira e Maria José Nunes, maternos Manuel Nunes e Ângela? Gonçalves («Anjella»); nasceu «no dia dezanove de Fevereiro de mil oitocentos e oitenta e seis pelas tres horas da manhã» e foi batizada «no dia vinte e sete do mesmo mez e anno pelo Reverendo João António Monteiro, parocho que então era»; padrinhos Manuel Robalo e sua mulher Luísa Carrilha. A ordem manda abrir o assento e pôr a nota de referência na margem do livro respetivo; «Dada na Guarda … aos seis? d'Outubro de mil novecentos e tres», escrita por José João Pires no impedimento do secretário e assinada «Manuel, Arcebispo-Bispo da Guarda»; selo de cem réis; assina o vigário. Na margem «Mariana da Purificação Pereira». Os pais têm os nomes dos avós paternos do n.º 64 (Abílio de Nazaré Pereira será irmão dela): indício, sem fusão. Assento do vigário Manuel Nunes Garcia."
     },
     {
       "id": "S8-N00030-m0081-e-01",
@@ -2097,6 +2106,42 @@
       "metodo": "Leitura integral do livro 00030 (batismos de 1903), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00029. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Joze → José, Manoel → Manuel, Luiza → Luísa, Roballo → Robalo nos homens, Lugrado → Logrado, Vlas → Vaz, Fojeiro/Tojeiro → Fogeiro, Nabaes → Nabais, Thereza → Teresa, Lionor → Leonor, Mattos → Matos, Fonceca → Fonseca, Esther → Ester, Russo → Ruço, Sanctos → Santos, d'Oliveira → de Oliveira), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos (Roballa, Lograda, Garrida, Ruça, Fogeira, Martela, Carrilha, Himídia, Mansa Rita). Depois da leitura, cruzamento com as 62 linhas de 1903 da transcrição do blog (faltam lá os n.os 10, 24, 51 e 55): 14 divergências nos campos essenciais reexaminadas no original. Uma leitura corrigida (n.º 4, batismo a 15/02/1903) e treze mantidas contra o blog (n.os 5, 7, 12, 16, 17, 23, 35, 37, 43, 47, 57, 64 e 66). Em 26 linhas (entre elas a do n.º 4) o blog repete a data do batismo no campo do nascimento; os nascimentos expressos no corpo prevalecem. O n.º 55 é um suprimento de 1903 de um batismo de 1886 e fica pendente, como os suprimentos dos N00001 a N00003. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 65, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0078"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00030-m0078-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00030-m0078-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00030-m0078-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00030-m0078-e-01",
+          "imagem": "m0078",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 55,
+          "leitura_parcial": "N.º 55, de m0078 a m0081; rubricas de folha «38 Nunes» em m0079 e «39 Nunes» em m0081. Suprimento lavrado a 30/10/1903 («Aos trinta dias do mez d'Outubro do anno de mil novecentos e tres n'esta freguezia do Souto … para suprir a falta do assento de baptismo de Mariana da Purificação Pereira passo a abril-o com o theor da ordem seguinte»). Ordem de D. Manuel Vieira de Matos, Arcebispo-Bispo da Guarda, ao pároco do Souto: Mariana da Purificação Pereira, natural do Souto, expôs que não existia no livro respetivo o assento do seu batismo; o pároco informou ser filha legítima de José Pereira, almocreve («Almocreve»: ofício ou alcunha), e de Ana Nunes, naturais, recebidos e moradores nesta freguesia; avós paternos Domingos Pereira e Maria José Nunes, maternos Manuel Nunes e Ângela? Gonçalves («Anjella»); nasceu «no dia dezanove de Fevereiro de mil oitocentos e oitenta e seis pelas tres horas da manhã» e foi batizada «no dia vinte e sete do mesmo mez e anno pelo Reverendo João António Monteiro, parocho que então era»; padrinhos Manuel Robalo e sua mulher Luísa Carrilha. A ordem manda abrir o assento e pôr a nota de referência na margem do livro respetivo; «Dada na Guarda … aos seis? d'Outubro de mil novecentos e tres», escrita por José João Pires no impedimento do secretário e assinada «Manuel, Arcebispo-Bispo da Guarda»; selo de cem réis; assina o vigário. Na margem «Mariana da Purificação Pereira». Os pais têm os nomes dos avós paternos do n.º 64 (Abílio de Nazaré Pereira será irmão dela): indício, sem fusão. Assento do vigário Manuel Nunes Garcia.",
+          "duvidas": [
+            "Suprimento de 30/10/1903 de um batismo histórico: nascimento a 19/02/1886 e batismo a 27/02/1886, pelo pároco João António Monteiro, fora do intervalo do livro (1903); a data de redação não é data de batismo. Fica pendente e fora da integração automática, como os suprimentos dos N00001 a N00003.",
+            "Leituras por reconferir: o dia da ordem («seis»?), o nome da avó materna («Anjella», Ângela?) e se «Almocreve» é ofício ou alcunha do pai."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 66, pendentes 0."
     }
   ]
 }

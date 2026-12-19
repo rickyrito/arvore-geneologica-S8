@@ -148,3 +148,11 @@ Não se alteraram os assentos anteriores; ficam para reconferir:
   - no S8 não há falhas de reciprocidade. As 874 assimetrias que a verificação conta vêm da base `dados.js`, como no 00030.
 
 Totais dos trinta e seis livros: **7622 entradas, 5437 confirmadas e 2185 pendentes**. Suplemento: **16 693 pessoas e 5801 núcleos**. Aplicação: **38 900 pessoas, 15 054 famílias e 5437 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 6: n.º 5 (Glória, 17/01/1904; Furriel), n.º 10 (Maria da Glória, 14/02/1904; Furriel), n.º 16 (Isabel Maria, 28/02/1904; Furriel), n.º 28 (Carlos Augusto, 15/05/1904; Corracha), n.º 30 (Maria de Lourdes, 15/05/1904; Furriel), n.º 55 (José Augusto, 22/09/1904; Furriel). Fica pendente: n.º 19 (mãe escrita com o nome da avó paterna). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **77 confirmadas e 1 pendentes**.

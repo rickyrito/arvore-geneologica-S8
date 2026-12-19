@@ -136,3 +136,11 @@ Não se alteraram os assentos anteriores; ficam para reconferir:
   - no S8 não há falhas de reciprocidade. As 874 assimetrias que a verificação conta vêm da base `dados.js`, como no 00029.
 
 Totais dos trinta e cinco livros: **7544 entradas, 5366 confirmadas e 2178 pendentes**. Suplemento: **16 483 pessoas e 5730 núcleos**. Aplicação: **38 690 pessoas, 14 983 famílias e 5366 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovido 1: n.º 55 (Mariana da Purificação, 27/02/1886; suprimento).
+
+Estado depois da revisão: **66 confirmadas e 0 pendentes**.

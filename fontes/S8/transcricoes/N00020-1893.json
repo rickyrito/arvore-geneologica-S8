@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00020/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo dos livros 00004 a 00019: escreve z como r, o F e o P maiúsculos semelhantes a T («Fojeiro» é Fogeiro), o C maiúsculo semelhante a G, o S maiúsculo semelhante a L e o A e o N maiúsculos com a mesma forma, semelhante a «et»; «Antunes» só se lê com o «-ntunes» completo, a forma curta é Nunes. As imagens deste livro têm resolução baixa (cerca de 1000 × 1500); os averbamentos marginais posteriores não se usam.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -2067,13 +2067,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 74,
-      "leitura_parcial": "N.º 74, de m0067. Batismo solene a 25/12/1893 («aos vinte e cinco dias do mez de Dezembro») de Henrique, nascido às sete horas da manhã de 12/12/1893 («do dia doze do dito mez»). Pai António José Pereira («Antonio Jose»); mãe Maria José Viriato … Pompeu («Maria Jose Viriato Sorrió? Pompeu», o apelido do meio pouco legível); proprietários. Avós paternos Bernardo Pereira e Isabel Garcia («Izabel»), maternos José Viriato … Pompeu («Jose Viriato Sorrió? Pompeu») e Maria José Leitão («Jose Leitaõ»); padrinhos Bernardo Pereira, proprietário, e sua mulher Isabel Garcia («Izabel»), os nomes dos avós paternos, que não assinam. Os pais têm os nomes dos padrinhos do n.º 48, onde a madrinha assina «Maria José Viriato … Pompeu». Assento do padre Bernardo Nunes, que batiza e assina «O encarregado Padre Bernardo Nunes» (outra letra; a partir do n.º 62 o vigário não volta a assinar neste livro). É homónimo do arcipreste dos termos de abertura e de encerramento; sem identificar.",
-      "duvidas": [
-        "Apelido do meio da mãe e do avô materno: «Sorrió»/«Sorrid»?, com abreviatura; no N00005 n.º 38 há um José Viriato «Sorriol?» com Maria José Leitão. Confirmar a forma em conjunto antes de criar a pessoa."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 74, de m0067. Batismo solene a 25/12/1893 («aos vinte e cinco dias do mez de Dezembro») de Henrique, nascido às sete horas da manhã de 12/12/1893 («do dia doze do dito mez»). Pai António José Pereira («Antonio Jose»); mãe Maria José Viriato … Pompeu («Maria Jose Viriato Sorrió? Pompeu», o apelido do meio pouco legível); proprietários. Avós paternos Bernardo Pereira e Isabel Garcia («Izabel»), maternos José Viriato … Pompeu («Jose Viriato Sorrió? Pompeu») e Maria José Leitão («Jose Leitaõ»); padrinhos Bernardo Pereira, proprietário, e sua mulher Isabel Garcia («Izabel»), os nomes dos avós paternos, que não assinam. Os pais têm os nomes dos padrinhos do n.º 48, onde a madrinha assina «Maria José Viriato … Pompeu». Assento do padre Bernardo Nunes, que batiza e assina «O encarregado Padre Bernardo Nunes» (outra letra; a partir do n.º 62 o vigário não volta a assinar neste livro). É homónimo do arcipreste dos termos de abertura e de encerramento; sem identificar.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Henrique",
+        "sexo": "M"
+      },
+      "pai": "António José Pereira",
+      "mae": "Maria José Viriato",
+      "data_batismo": "25/12/1893",
+      "data_nascimento": "12/12/1893",
+      "evidencia_nascimento": "nasceu às sete horas da manhã do dia 12 de dezembro de 1893",
+      "excerto": "Leitura normalizada: em 25/12/1893, na igreja paroquial do Soito, foi batizado Henrique, filho legítimo de António José Pereira e Maria José Viriato. Nascimento expresso em 12/12/1893.",
+      "nota": "Reconferido em 19/12/2026: n.º 74. Mãe «Maria José Viriato … Pompeu», com o apelido do meio pouco legível, fora do nome; avós maternos José Viriato … Pompeu e Maria José Leitão. António José Pereira casa a 02/02/1893 com Maria José Viriato, filha de José Viriato e Maria José Leitão (S8-C00035-m0007-e-01). Batismo pelo padre Bernardo Nunes. Leitura pendente anterior: N.º 74, de m0067. Batismo solene a 25/12/1893 («aos vinte e cinco dias do mez de Dezembro») de Henrique, nascido às sete horas da manhã de 12/12/1893 («do dia doze do dito mez»). Pai António José Pereira («Antonio Jose»); mãe Maria José Viriato … Pompeu («Maria Jose Viriato Sorrió? Pompeu», o apelido do meio pouco legível); proprietários. Avós paternos Bernardo Pereira e Isabel Garcia («Izabel»), maternos José Viriato … Pompeu («Jose Viriato Sorrió? Pompeu») e Maria José Leitão («Jose Leitaõ»); padrinhos Bernardo Pereira, proprietário, e sua mulher Isabel Garcia («Izabel»), os nomes dos avós paternos, que não assinam. Os pais têm os nomes dos padrinhos do n.º 48, onde a madrinha assina «Maria José Viriato … Pompeu». Assento do padre Bernardo Nunes, que batiza e assina «O encarregado Padre Bernardo Nunes» (outra letra; a partir do n.º 62 o vigário não volta a assinar neste livro). É homónimo do arcipreste dos termos de abertura e de encerramento; sem identificar."
     },
     {
       "id": "S8-N00020-m0068-e-01",
@@ -2105,6 +2114,41 @@
       "metodo": "Leitura integral do livro 00020 (batismos de 1893), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com as regras de letra do vigário fixadas nos livros 00005 a 00019. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Joze → José, Manoel → Manuel, Russo → Ruço, Roballo → Robalo nos homens, Lugrado → Logrado), com a forma escrita na nota. Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 74, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0067"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00020-m0067-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00020-m0067-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00020-m0067-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00020-m0067-e-01",
+          "imagem": "m0067",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 74,
+          "leitura_parcial": "N.º 74, de m0067. Batismo solene a 25/12/1893 («aos vinte e cinco dias do mez de Dezembro») de Henrique, nascido às sete horas da manhã de 12/12/1893 («do dia doze do dito mez»). Pai António José Pereira («Antonio Jose»); mãe Maria José Viriato … Pompeu («Maria Jose Viriato Sorrió? Pompeu», o apelido do meio pouco legível); proprietários. Avós paternos Bernardo Pereira e Isabel Garcia («Izabel»), maternos José Viriato … Pompeu («Jose Viriato Sorrió? Pompeu») e Maria José Leitão («Jose Leitaõ»); padrinhos Bernardo Pereira, proprietário, e sua mulher Isabel Garcia («Izabel»), os nomes dos avós paternos, que não assinam. Os pais têm os nomes dos padrinhos do n.º 48, onde a madrinha assina «Maria José Viriato … Pompeu». Assento do padre Bernardo Nunes, que batiza e assina «O encarregado Padre Bernardo Nunes» (outra letra; a partir do n.º 62 o vigário não volta a assinar neste livro). É homónimo do arcipreste dos termos de abertura e de encerramento; sem identificar.",
+          "duvidas": [
+            "Apelido do meio da mãe e do avô materno: «Sorrió»/«Sorrid»?, com abreviatura; no N00005 n.º 38 há um José Viriato «Sorriol?» com Maria José Leitão. Confirmar a forma em conjunto antes de criar a pessoa."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 75, pendentes 0."
     }
   ]
 }

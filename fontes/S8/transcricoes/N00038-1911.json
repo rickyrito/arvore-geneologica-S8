@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00038/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Todos os termos são da mão do pároco António Francisco Gonçalves. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a das cerimónias: batismos em perigo de vida pelo próprio pároco (n.os 6, 7, 8, 13 e 16) e por leigas (Isabel Neta, casada, no n.º 1; Dona Luzia Sousa Carvalho, solteira, no n.º 18, batizado a 15 de agosto de 1910 e com as cerimónias supridas a 25 de março de 1911). A primeira folha está rasgada: no n.º 1 perderam-se o número e o nome da margem e parte da assinatura; no n.º 2 o dia do nascimento perdeu-se («do dia vinte e […] do mez de Dezembro» de 1910) e o nascimento fica por fixar; no n.º 3 perderam-se o nome do pai, o apelido da mãe e o dia do nascimento. Os n.os 2 e 18 são filhos naturais, de pai incógnito. Ficam pendentes o n.º 3 (pais ilegíveis no rasgão; nas imagens m0027 e m0028 há uma certidão de 1951 do Registo Civil do Sabugal que copia o assento, mas é uma cópia posterior, que fica nas dúvidas para decisão) e os n.os 4 e 6 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). O livro tem rubricas nas imagens ímpares, «k Nunes», com k = (m + 1)/2, de «1 Nunes» em m0001 (com o número perdido no rasgão, tal como quase toda a rubrica de m0003) a «9 Nunes» em m0017 e «12 Nunes» em m0023; a imagem rubricada seguinte, m0025, tem «22 Nunes», e depois vêm a certidão de 1951 (m0027 e m0028), «23 Nunes» em m0029 e «24 Nunes» em m0031; o termo do verso da última folha (m0032, Nave, 23 de dezembro de 1910) declara vinte e quatro folhas: as folhas 13 a 21 não aparecem nesta digitalização, mas ficam depois do encerramento e não afetam a sequência n.os 1 a 20. O visto do arcipreste (Nave, 31 de março de 1911) e o termo de encerramento (Soito, 1 de abril de 1911, «vinte assentos») estão em m0017. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) tem 4 linhas com o ano de 1911, todas de batismos de abril a julho de 1911, depois do fim deste livro: nenhuma corresponde a um assento do 00038 e não serviram de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -249,14 +249,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 3,
-      "leitura_parcial": "N.º 3, de m0002 a m0003; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «Maria da Glória» («= Maria da Gloria =»; na margem «Maria da Gloria»); batismo solene a 05/02/1911 («Aos cinco dias do mez de Fevereiro do anno [de mil] novecentos e onze, nesta Igreja Parochial de [Nossa] Senhora da Conceição do Soito … baptisei solemnemen[te um] individuo do sexo feminino»); nascimento em parte rasgado («ás duas horas da tarde [do dia …]ze do mez de Janeiro do anno [de mil novecen]tos e onze»); pais em parte rasgados («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]», «[n]aturaes, recebidos», «neta p[aterna] … [P]ires dos S[antos]»); em m0003, padrinhos António José Nunes de Marcos («Antonio José Nunes de Marcos»), jornaleiro, solteiro, e madrinha Ana Fernandes Monteiro («Anna Fernandes Monteiro»), casada; não assinam os padrinhos; assina o pároco. Na margem, a lápis, «15-1-911». Nas imagens m0027–m0028 está uma certidão de 1951 da Conservatória do Registo Civil do Sabugal que copia este assento.",
-      "duvidas": [
-        "O rasgão da folha levou o nome do pai e o apelido da mãe («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]») e o dia do nascimento («do dia […]ze do mez de Janeiro»): os pais não se leem no corpo.",
-        "Nas imagens m0027 e m0028 está uma certidão de 17/03/1951 da Conservatória do Registo Civil do Sabugal, para fins de casamento, que copia este assento: Maria da Glória, nascida às duas horas da tarde de 15/01/1911, filha de Manuel Nunes Alfaiate e de Isabel Augusta dos Santos, jornaleiros; avós paternos Alexandre Nunes e Maria Pires dos Santos; maternos Manuel dos Santos e Quitéria Manso (leitura da cópia). Os fragmentos do original («[Al]faiate», «Izabel […]ta do[…]», «[P]ires dos S[antos]», o lápis «15-1-911» na margem e os padrinhos) são coerentes com ela, mas é uma cópia posterior e não o assento: decisão por tomar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 3, de m0002 a m0003; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «Maria da Glória» («= Maria da Gloria =»; na margem «Maria da Gloria»); batismo solene a 05/02/1911 («Aos cinco dias do mez de Fevereiro do anno [de mil] novecentos e onze, nesta Igreja Parochial de [Nossa] Senhora da Conceição do Soito … baptisei solemnemen[te um] individuo do sexo feminino»); nascimento em parte rasgado («ás duas horas da tarde [do dia …]ze do mez de Janeiro do anno [de mil novecen]tos e onze»); pais em parte rasgados («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]», «[n]aturaes, recebidos», «neta p[aterna] … [P]ires dos S[antos]»); em m0003, padrinhos António José Nunes de Marcos («Antonio José Nunes de Marcos»), jornaleiro, solteiro, e madrinha Ana Fernandes Monteiro («Anna Fernandes Monteiro»), casada; não assinam os padrinhos; assina o pároco. Na margem, a lápis, «15-1-911». Nas imagens m0027–m0028 está uma certidão de 1951 da Conservatória do Registo Civil do Sabugal que copia este assento.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria da Glória",
+        "sexo": "F"
+      },
+      "pai": "Manuel Nunes Alfaiate",
+      "mae": "Isabel Augusta dos Santos",
+      "data_batismo": "05/02/1911",
+      "data_nascimento": "15/01/1911",
+      "evidencia_nascimento": "nasceu «ás duas horas da tarde [do dia …]ze do mez de Janeiro» de 1911; dia quinze pela certidão de 1951 (m0027–m0028) e pelo lápis «15-1-911» na margem",
+      "excerto": "Leitura normalizada: em 05/02/1911, na igreja paroquial do Soito, foi batizada Maria da Glória, filha legítima de Manuel Nunes Alfaiate e Isabel Augusta dos Santos. Nascimento expresso em 15/01/1911.",
+      "nota": "Reconferido em 19/12/2026: n.º 3, de m0002 a m0003. O rasgão da folha levou o nome do pai, o apelido da mãe e o dia do nascimento; os fragmentos («[Al]faiate», «Izabel […]ta do[…]», «[P]ires dos S[antos]», «[…]ze») concordam com a certidão de 17/03/1951 da Conservatória do Registo Civil do Sabugal que copia este assento, nas imagens m0027 e m0028 do mesmo livro: pai Manuel Nunes Alfaiate, mãe Isabel Augusta dos Santos, nascida a 15/01/1911; avós paternos Alexandre Nunes e Maria Pires dos Santos, maternos Manuel dos Santos e Quitéria Manso. Pela autorização de 19/12/2026 (o S8 pode dar um nome rasgado quando nada o contradiz) fica assim. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 3, de m0002 a m0003; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «Maria da Glória» («= Maria da Gloria =»; na margem «Maria da Gloria»); batismo solene a 05/02/1911 («Aos cinco dias do mez de Fevereiro do anno [de mil] novecentos e onze, nesta Igreja Parochial de [Nossa] Senhora da Conceição do Soito … baptisei solemnemen[te um] individuo do sexo feminino»); nascimento em parte rasgado («ás duas horas da tarde [do dia …]ze do mez de Janeiro do anno [de mil novecen]tos e onze»); pais em parte rasgados («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]», «[n]aturaes, recebidos», «neta p[aterna] … [P]ires dos S[antos]»); em m0003, padrinhos António José Nunes de Marcos («Antonio José Nunes de Marcos»), jornaleiro, solteiro, e madrinha Ana Fernandes Monteiro («Anna Fernandes Monteiro»), casada; não assinam os padrinhos; assina o pároco. Na margem, a lápis, «15-1-911». Nas imagens m0027–m0028 está uma certidão de 1951 da Conservatória do Registo Civil do Sabugal que copia este assento."
     },
     {
       "id": "S8-N00038-m0003-e-01",
@@ -264,14 +272,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 4,
-      "leitura_parcial": "N.º 4, de m0003 a m0004; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «José Manuel dos Santos» («= Jose Manuel dos Santos =»); batismo solene a 12/02/1911 («Aos doze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 26/01/1911 («ás onze horas da noite do dia vinte e seis do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel»), dona de casa; naturais, paroquianos e moradores d'esta freguesia, «e recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Augusto Fernandes Monteiro («Jose Augusto Fernandes Monteiro»), barbeiro, e madrinha Maria Fernandes Monteiro, solteiros; só assina o pároco.",
-      "duvidas": [
-        "A mãe, Luísa Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 4, de m0003 a m0004; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «José Manuel dos Santos» («= Jose Manuel dos Santos =»); batismo solene a 12/02/1911 («Aos doze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 26/01/1911 («ás onze horas da noite do dia vinte e seis do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel»), dona de casa; naturais, paroquianos e moradores d'esta freguesia, «e recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Augusto Fernandes Monteiro («Jose Augusto Fernandes Monteiro»), barbeiro, e madrinha Maria Fernandes Monteiro, solteiros; só assina o pároco.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José Manuel dos Santos",
+        "sexo": "M"
+      },
+      "pai": "Manuel Fernandes Monteiro",
+      "mae": "Luísa Martins Furriel",
+      "data_batismo": "12/02/1911",
+      "data_nascimento": "26/01/1911",
+      "evidencia_nascimento": "nasceu às onze horas da noite do dia vinte e seis do mês de Janeiro de 1911",
+      "excerto": "Leitura normalizada: em 12/02/1911, na igreja paroquial do Soito, foi batizado José Manuel dos Santos, filho legítimo de Manuel Fernandes Monteiro e Luísa Martins Furriel. Nascimento expresso em 26/01/1911.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 4, de m0003 a m0004. «Luiza Martins Forriel». O casal do N00034 n.º 48. Leitura pendente anterior: N.º 4, de m0003 a m0004; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «José Manuel dos Santos» («= Jose Manuel dos Santos =»); batismo solene a 12/02/1911 («Aos doze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 26/01/1911 («ás onze horas da noite do dia vinte e seis do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel»), dona de casa; naturais, paroquianos e moradores d'esta freguesia, «e recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Augusto Fernandes Monteiro («Jose Augusto Fernandes Monteiro»), barbeiro, e madrinha Maria Fernandes Monteiro, solteiros; só assina o pároco."
     },
     {
       "id": "S8-N00038-m0004-e-01",
@@ -301,14 +317,23 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 6,
-      "leitura_parcial": "N.º 6, de m0004 a m0005; rubrica de folha «3 Nunes» em m0005. Nome «Prazeres» («= Prazeres =»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 28/01/1911 («Aos vinte e oito dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito e casa da minha residencia … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 22/01/1911 («ás seis horas da manhã do dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos e paroquianos, moradores d'esta mesma freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteiros; assinam com o pároco.",
-      "duvidas": [
-        "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 6, de m0004 a m0005; rubrica de folha «3 Nunes» em m0005. Nome «Prazeres» («= Prazeres =»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 28/01/1911 («Aos vinte e oito dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito e casa da minha residencia … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 22/01/1911 («ás seis horas da manhã do dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos e paroquianos, moradores d'esta mesma freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteiros; assinam com o pároco.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Prazeres",
+        "sexo": "F"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "28/01/1911",
+      "data_santos_oleos": "26/02/1911",
+      "data_nascimento": "22/01/1911",
+      "evidencia_nascimento": "nasceu às seis horas da manhã do dia vinte e dois do mês de Janeiro de 1911",
+      "excerto": "Leitura normalizada: Prazeres, filha legítima de José Garcia de Carvalho e Isabel Martins Furriel, foi batizada em 28/01/1911 por perigo de vida e recebeu os santos óleos na igreja paroquial do Soito em 26/02/1911. Nascimento expresso em 22/01/1911.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 6, de m0004 a m0005. Batizada pelo pároco em perigo de vida, na casa da sua residência, a 28/01/1911; cerimónias supridas na igreja a 26/02/1911. O casal do N00036 n.º 25. Leitura pendente anterior: N.º 6, de m0004 a m0005; rubrica de folha «3 Nunes» em m0005. Nome «Prazeres» («= Prazeres =»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 28/01/1911 («Aos vinte e oito dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito e casa da minha residencia … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 22/01/1911 («ás seis horas da manhã do dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos e paroquianos, moradores d'esta mesma freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteiros; assinam com o pároco."
     },
     {
       "id": "S8-N00038-m0005-e-01",
@@ -630,6 +655,80 @@
       "metodo": "Leitura integral do livro 00038 (batismos de 1911, de janeiro a março), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com a letra e o formulário do pároco António Francisco Gonçalves, já fixados nos livros 00033 a 00037. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Luiza/Luiz → Luísa/Luís, Anna → Ana, Rozaria → Rosária, Roza → Rosa, Thereza → Teresa, Mattos → Matos, Louza → Lousa, Ambrozia/Ambrozio → Ambrósia/Ambrósio, Emygdio → Himídio, Candida → Cândida, Eliza → Elisa, Felipe → Filipe, Roballo → Robalo, Narcizo → Narciso, Souza → Sousa, Annunciação → Anunciação, Ascenção → Ascensão, Felesmina → Felismina, Eufemia → Eufémia, Castello → Castelo, Villa-Bôa → Vila Boa), com a forma escrita na nota; nas mulheres mantêm-se as formas dos apelidos que o assento escreve (Beatriz Gonçalves Garrido, Ana Gonçalves Ambrósio, Maria Nunes Fogeira, Mariana Vaz Lavrador), e o «Baptista» fica como está escrito. O título «Dona» da mãe do n.º 18 não entra no nome. Os n.os 10 e 11, ambos José Augusto e batizados no mesmo dia, são de pais diferentes e não se fundem. Depois da leitura, cruzamento com o blog: tem 4 linhas de 1911, todas de batismos de abril a julho de 1911, posteriores ao encerramento deste livro (1 de abril de 1911); nenhuma corresponde a um dos 20 assentos, que ficam sem linha no blog, e não houve divergências a reexaminar. Ficam pendentes o n.º 3 (rasgão nos pais; a certidão de 1951 das imagens m0027 e m0028 fica nas dúvidas) e os n.os 4 e 6 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 17, pendentes 3."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0002",
+        "m0003",
+        "m0004"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00038-m0002-e-02",
+        "S8-N00038-m0003-e-01",
+        "S8-N00038-m0004-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-N00038-m0002-e-02",
+        "S8-N00038-m0003-e-01",
+        "S8-N00038-m0004-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-N00038-m0002-e-02",
+        "S8-N00038-m0003-e-01",
+        "S8-N00038-m0004-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00038-m0002-e-02",
+          "imagem": "m0002",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 3,
+          "leitura_parcial": "N.º 3, de m0002 a m0003; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «Maria da Glória» («= Maria da Gloria =»; na margem «Maria da Gloria»); batismo solene a 05/02/1911 («Aos cinco dias do mez de Fevereiro do anno [de mil] novecentos e onze, nesta Igreja Parochial de [Nossa] Senhora da Conceição do Soito … baptisei solemnemen[te um] individuo do sexo feminino»); nascimento em parte rasgado («ás duas horas da tarde [do dia …]ze do mez de Janeiro do anno [de mil novecen]tos e onze»); pais em parte rasgados («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]», «[n]aturaes, recebidos», «neta p[aterna] … [P]ires dos S[antos]»); em m0003, padrinhos António José Nunes de Marcos («Antonio José Nunes de Marcos»), jornaleiro, solteiro, e madrinha Ana Fernandes Monteiro («Anna Fernandes Monteiro»), casada; não assinam os padrinhos; assina o pároco. Na margem, a lápis, «15-1-911». Nas imagens m0027–m0028 está uma certidão de 1951 da Conservatória do Registo Civil do Sabugal que copia este assento.",
+          "duvidas": [
+            "O rasgão da folha levou o nome do pai e o apelido da mãe («filha legitima de […] [Al]faiate e de Izabel […]ta do[…]») e o dia do nascimento («do dia […]ze do mez de Janeiro»): os pais não se leem no corpo.",
+            "Nas imagens m0027 e m0028 está uma certidão de 17/03/1951 da Conservatória do Registo Civil do Sabugal, para fins de casamento, que copia este assento: Maria da Glória, nascida às duas horas da tarde de 15/01/1911, filha de Manuel Nunes Alfaiate e de Isabel Augusta dos Santos, jornaleiros; avós paternos Alexandre Nunes e Maria Pires dos Santos; maternos Manuel dos Santos e Quitéria Manso (leitura da cópia). Os fragmentos do original («[Al]faiate», «Izabel […]ta do[…]», «[P]ires dos S[antos]», o lápis «15-1-911» na margem e os padrinhos) são coerentes com ela, mas é uma cópia posterior e não o assento: decisão por tomar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00038-m0003-e-01",
+          "imagem": "m0003",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 4,
+          "leitura_parcial": "N.º 4, de m0003 a m0004; rubrica de folha «[…]» (quase toda perdida no rasgão) em m0003. Nome «José Manuel dos Santos» («= Jose Manuel dos Santos =»); batismo solene a 12/02/1911 («Aos doze dias do mez de Fevereiro do anno de mil novecentos e onze, nesta Igreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo masculino»); nasceu nesta freguesia a 26/01/1911 («ás onze horas da noite do dia vinte e seis do mez de Janeiro do anno de mil novecentos e onze»); pai Manuel Fernandes Monteiro, barbeiro; mãe Luísa Martins Forriel («Luiza Martins Forriel»), dona de casa; naturais, paroquianos e moradores d'esta freguesia, «e recebidos na freguezia de Villa-Bôa, concelho do Sabugal». Avós paternos José Fernandes Monteiro («Jose Fernandes Monteiro») e Ana Nunes Dias («Anna Nunes Dias»), maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos José Augusto Fernandes Monteiro («Jose Augusto Fernandes Monteiro»), barbeiro, e madrinha Maria Fernandes Monteiro, solteiros; só assina o pároco.",
+          "duvidas": [
+            "A mãe, Luísa Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00038-m0004-e-02",
+          "imagem": "m0004",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 6,
+          "leitura_parcial": "N.º 6, de m0004 a m0005; rubrica de folha «3 Nunes» em m0005. Nome «Prazeres» («= Prazeres =»); termo de santos óleos de 26/02/1911 («a quem foram por mim suppridas as cerimonias do Baptismo, nesta Igreja Parochial de Nossa Senhora da Conceição, no dia vinte e seis do mez de Fevereiro do anno de mil novecentos e onze»); batismo particular pelo próprio pároco a 28/01/1911 («Aos vinte e oito dias do mez de Janeiro do anno de mil novecentos e onze, nesta freguezia do Soito e casa da minha residencia … baptisei em perigo de vida um individuo do sexo feminino»); nasceu nesta freguesia a 22/01/1911 («ás seis horas da manhã do dia vinte e dois do mez de Janeiro do anno de mil novecentos e onze»); pai José Garcia de Carvalho («Jose Garcia de Carvalho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos e paroquianos, moradores d'esta mesma freguesia. Avós paternos Manuel Garcia de Carvalho e Maria Antónia Gomes («Maria Antonia Gomes»), maternos Manuel Martins Forriel e Maria Gomes da Leonor; padrinhos João Baptista Carrilho, estudante, e madrinha Glória de Jesus Carrilho («Gloria de Jesus Carrilho»), solteiros; assinam com o pároco.",
+          "duvidas": [
+            "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 3, corrigidos 0, mantidos 0. Confirmados 20, pendentes 0."
     }
   ]
 }

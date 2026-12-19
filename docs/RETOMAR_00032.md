@@ -98,3 +98,11 @@ Os outros 53 termos não têm linha no blog.
   - no S8 não há falhas de reciprocidade. As 874 assimetrias que a verificação conta vêm da base `dados.js`, como no 00031.
 
 Totais dos trinta e sete livros: **7676 entradas, 5487 confirmadas e 2189 pendentes**. Suplemento: **16 843 pessoas e 5851 núcleos**. Aplicação: **39 050 pessoas, 15 104 famílias e 5487 assentos S8**.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_npq_dec.py`.
+
+Promovidos 2: n.º 33 (Ana, 10/09/1905), n.º 49 (José Luís, 30/11/1905; Furriel). Ficam pendentes: n.º 23 (termo sem efeito), n.º 40 (termo sem efeito). Os apelidos «Furriel» seguem os batismos promovidos do N00003 e «Corracha» fica no nome quando o corpo o escreve; a pergunta de conjunto vai para o Carlos.
+
+Estado depois da revisão: **52 confirmadas e 2 pendentes**.

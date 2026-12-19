@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00035/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Todos os termos são da mão do pároco António Francisco Gonçalves. Nos termos de santos óleos, a data de batismo é a do batismo particular e a dos santos óleos a das cerimónias: batismos em perigo de vida pelo próprio pároco (n.os 6, 11, 13, 15, 19, 20, 21, 45 e 60) e por leigos (Maria Gonçalves Antão nos n.os 5, 7, 27, 35 e 59; Maria Leonarda no n.º 29; Isabel Nunes de Marcos no n.º 34; Mariana Soares no n.º 46; Maria Barata no n.º 54). Os n.os 5 e 54 foram batizados em perigo de vida em dezembro de 1907 e o n.º 21 nasceu em dezembro de 1907; todos recebem as cerimónias em 1908. O n.º 27 é filha de mãe solteira, «de pae incognito». Fica pendente o n.º 18 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). As rubricas de folha estão nas imagens ímpares: «Nunes» (folha 1) em m0007 e «k Nunes», com k = (m - 5)/2, até «36 Nunes» em m0077; o termo de encerramento (m0078) confirma trinta e seis folhas. O visto do arcipreste, a seguir ao último assento, é de 18 de abril de 1909. Os averbamentos marginais posteriores não se usam. O blog (dados/batismos.csv) tem 144 linhas com o ano de 1908: 63 correspondem a assentos deste livro (faltam lá os n.os 37 e 39) e as outras 81 não; o blog não tem linhas de 1909, e essas ficam para comparar com o livro 00036. Serviu só, depois da leitura, para achar divergências a reexaminar no original; não serve de fonte.",
-  "revisto_em": "2026-12-10",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -898,14 +898,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 18,
-      "leitura_parcial": "N.º 18, de m0023; rubrica de folha «9 Nunes» em m0023. Nome «Benedita» («Benedicta»); batismo solene a 19/03/1908 («Aos dezanove dias do mez de Março do anno de mil novecentos e oito, nesta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 09/03/1908 («ás tres horas da manhã do dia nove do mez de Março do anno de mil novecentos e oito»); pai Manuel António Carrilho («Manuel Antonio Carrilho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos Manuel Fernandes Monteiro, barbeiro, e madrinha sua mulher Luísa Martins Forriel («Luiza Martins Forriel»), «os quaes todos sei serem os proprios»; só o padrinho assina com o pároco («Manuel Fernandes Monteiro»), «porque a madrinha não sabe escrever»; dois selos da taxa de cinquenta réis cada um no duplicado; na margem «Benedicta». Averbamentos posteriores na margem (casamento de 1930, dissolução por óbito do marido em 1950, óbito de 1990) não usados. Assento do pároco António Francisco Gonçalves.",
-      "duvidas": [
-        "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
-        "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
-      ],
-      "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "leitura_anterior": "N.º 18, de m0023; rubrica de folha «9 Nunes» em m0023. Nome «Benedita» («Benedicta»); batismo solene a 19/03/1908 («Aos dezanove dias do mez de Março do anno de mil novecentos e oito, nesta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 09/03/1908 («ás tres horas da manhã do dia nove do mez de Março do anno de mil novecentos e oito»); pai Manuel António Carrilho («Manuel Antonio Carrilho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos Manuel Fernandes Monteiro, barbeiro, e madrinha sua mulher Luísa Martins Forriel («Luiza Martins Forriel»), «os quaes todos sei serem os proprios»; só o padrinho assina com o pároco («Manuel Fernandes Monteiro»), «porque a madrinha não sabe escrever»; dois selos da taxa de cinquenta réis cada um no duplicado; na margem «Benedicta». Averbamentos posteriores na margem (casamento de 1930, dissolução por óbito do marido em 1950, óbito de 1990) não usados. Assento do pároco António Francisco Gonçalves.",
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Benedita",
+        "sexo": "F"
+      },
+      "pai": "Manuel António Carrilho",
+      "mae": "Isabel Martins Furriel",
+      "data_batismo": "19/03/1908",
+      "data_nascimento": "09/03/1908",
+      "evidencia_nascimento": "nasceu às três horas da manhã do dia nove do mês de Março de 1908",
+      "excerto": "Leitura normalizada: em 19/03/1908, na igreja paroquial do Soito, foi batizada Benedita, filha legítima de Manuel António Carrilho e Isabel Martins Furriel. Nascimento expresso em 09/03/1908.",
+      "nota": "Reconferido em 19/12/2026: apelido «Furriel» da família Martins normalizado como nos batismos promovidos do N00003 (m0060-e-01, m0066-e-02, m0150-e-01), com o F/T deste vigário (Furiel, Farriel, Torriel, Forriel); os casamentos com este apelido ficam pendentes. n.º 18. «Izabel Martins Forriel». O casal do N00033 n.º 17. Leitura pendente anterior: N.º 18, de m0023; rubrica de folha «9 Nunes» em m0023. Nome «Benedita» («Benedicta»); batismo solene a 19/03/1908 («Aos dezanove dias do mez de Março do anno de mil novecentos e oito, nesta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 09/03/1908 («ás tres horas da manhã do dia nove do mez de Março do anno de mil novecentos e oito»); pai Manuel António Carrilho («Manuel Antonio Carrilho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos Manuel Fernandes Monteiro, barbeiro, e madrinha sua mulher Luísa Martins Forriel («Luiza Martins Forriel»), «os quaes todos sei serem os proprios»; só o padrinho assina com o pároco («Manuel Fernandes Monteiro»), «porque a madrinha não sabe escrever»; dois selos da taxa de cinquenta réis cada um no duplicado; na margem «Benedicta». Averbamentos posteriores na margem (casamento de 1930, dissolução por óbito do marido em 1950, óbito de 1990) não usados. Assento do pároco António Francisco Gonçalves."
     },
     {
       "id": "S8-N00035-m0024-e-01",
@@ -1960,6 +1968,42 @@
       "metodo": "Leitura integral do livro 00035 (batismos de 1908), sem leitura anterior: leitura visual da página e de recortes ampliados, sem OCR, com a letra e o formulário do pároco António Francisco Gonçalves, já fixados nos livros 00033 e 00034. Variantes gráficas normalizadas pela forma corrente (Izabel → Isabel, Luiza/Luiz → Luísa/Luís, Anna → Ana, Benedicta → Benedita, Roballo → Robalo, Nabaes → Nabais, Ambrozia/Ambrozio → Ambrósia/Ambrósio, Louza → Lousa, Thereza → Teresa, Ignez → Inês, Mattos → Matos, Russo/Russa → Ruço/Ruça, Emygdio → Himídio, Felipe → Filipe, Martello → Martelo, Balthazar → Baltasar, Ascenção → Ascensão, Ipolito → Hipólito, d'Oliveira → de Oliveira), com a forma escrita na nota; nas mulheres mantêm-se as formas femininas dos apelidos quando o assento as escreve (Roballa, Lograda, Ruça, Carvalha Morgada, Lourença, Ambrósia), e o «Lagrado» do n.º 44 fica como está escrito. O n.º 27 é filha de mãe solteira, «de pae incognito»; os n.os 5 e 54 foram batizados em perigo de vida em dezembro de 1907 e o n.º 21 nasceu em dezembro de 1907, todos com as cerimónias em 1908. Depois da leitura, cruzamento com as 144 linhas que o blog dá com o ano de 1908: só 63 correspondem a este livro (faltam lá os n.os 37 e 39); as outras 81 ficam para comparar com o livro 00036, porque o blog não tem linhas de 1909. 18 divergências nos campos essenciais reexaminadas no original, todas mantidas contra o blog (n.os 3, 4, 5, 6, 9, 21, 23, 27, 32, 33, 35, 36, 40, 44, 53, 55, 64 e 65). Em muitas linhas o blog repete a data do batismo no campo do nascimento (n.os 1, 3, 12, 17, 26, 28, 30, 31, 36, 41, 43, 48, 49, 50, 53, 57 e 58) e nos n.os 13, 45 e 46 não dá a data do batismo; os nascimentos expressos no corpo prevalecem. Nos termos de santos óleos a data de batismo é a do batismo particular, que o blog nem sempre dá. As diferenças só de forma (Russo/Ruça, Robalo/Roballa, Emídio/Himídio, Logrado/Lograda, Carvalho Morgado/Carvalha Morgada, «João Oliveira»/«João de Oliveira») seguem o que o assento escreve, e em vários pais o blog só junta a naturalidade ao nome. Fica pendente o n.º 18 (apelido «Forriel» no nome da mãe, decisão conjunta por tomar). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 64, pendentes 1."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0023"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00035-m0023-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-N00035-m0023-e-01"
+      ],
+      "novos_confirmados": [
+        "S8-N00035-m0023-e-01"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00035-m0023-e-01",
+          "imagem": "m0023",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 18,
+          "leitura_parcial": "N.º 18, de m0023; rubrica de folha «9 Nunes» em m0023. Nome «Benedita» («Benedicta»); batismo solene a 19/03/1908 («Aos dezanove dias do mez de Março do anno de mil novecentos e oito, nesta Egreja Parochial de Nossa Senhora da Conceição do Soito … baptisei solemnemente um individuo do sexo feminino»); nasceu nesta freguesia a 09/03/1908 («ás tres horas da manhã do dia nove do mez de Março do anno de mil novecentos e oito»); pai Manuel António Carrilho («Manuel Antonio Carrilho»); mãe Isabel Martins Forriel («Izabel Martins Forriel»), lavradores; naturais, recebidos, paroquianos e moradores. Avós paternos João Carrilho e Maria Gomes, maternos Manuel Martins Forriel e Maria Gonçalves Ambrósia («Maria Gonçalves Ambrozia»); padrinhos Manuel Fernandes Monteiro, barbeiro, e madrinha sua mulher Luísa Martins Forriel («Luiza Martins Forriel»), «os quaes todos sei serem os proprios»; só o padrinho assina com o pároco («Manuel Fernandes Monteiro»), «porque a madrinha não sabe escrever»; dois selos da taxa de cinquenta réis cada um no duplicado; na margem «Benedicta». Averbamentos posteriores na margem (casamento de 1930, dissolução por óbito do marido em 1950, óbito de 1990) não usados. Assento do pároco António Francisco Gonçalves.",
+          "duvidas": [
+            "A mãe, Isabel Martins Forriel, tem o apelido «Forriel» (variante de «Furriel»): decisão conjunta por tomar.",
+            "Fica pendente pela regra dos apelidos «Furriel»/«Corracha» no nome de um dos pais, que pede decisão conjunta antes de se confirmar."
+          ],
+          "nota_revisao": "10/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 1, corrigidos 0, mantidos 0. Confirmados 65, pendentes 0."
     }
   ]
 }

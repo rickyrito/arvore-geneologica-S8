@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeNascimentos/PT-ADGRD-PRQ-PSBG33-001-00005/registo.json",
   "metodo": "Leitura visual sem OCR, da página inteira e de recortes ampliados com contraste. Página única: lado esquerda por convenção técnica. Ordem conta novos inícios; continuações não duplicadas. Confirmados só com nome, sexo, pais e data de batismo legíveis no corpo, que prevalece sobre a margem; nascimentos apenas quando expressos e coerentes com o batismo; sem inferência de identidades nem fusão de homónimos. Escrivão: vigário Manuel Nunes Garcia, o mesmo do livro 00004: escreve z como r («onre», «dore», «dezacete»), o F e o P maiúsculos semelhantes a T («Telipe» é Felipe, «Tereira» é Pereira, «Fojeiro» é Fogeiro), o R maiúsculo semelhante a I ou T («Inco» é Ruço) e o A e o N maiúsculos com a mesma forma, semelhante a «et». Por isso «Antunes» só se lê com o «-ntunes» completo; a forma curta («et-unes») é Nunes, como na assinatura do próprio vigário no corpo dos assentos.",
-  "revisto_em": "2026-12-08",
+  "revisto_em": "2026-12-19",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -370,14 +370,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 5,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 5. João; nascimento 14/01/1878; batismo 24/01/1878; pai José Garcia de Carvalho; mãe Isabel, apelido por reconferir; m0007.",
-      "leitura_parcial": "N.º 5. João, batizado em 24/01/1878, nascido às seis horas da tarde de 14/01/1878. Filho de José Garcia de Carvalho, pastor, e de Isabel «Varada?» (margem e corpo), fiadeira; avós paternos João Garcia de Carvalho e Margarida Ambrósio, maternos José «Varada?» e Maria Martins Viegas.",
-      "duvidas": [
-        "Apelido da mãe com inicial de leitura dupla (V, F ou T: «Varada?», «Farada?»), repetido no avô materno; a segunda leitura de 05/12/2026 dava «Vazado/Varado»."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "João",
+        "sexo": "M"
+      },
+      "pai": "José Garcia de Carvalho",
+      "mae": "Isabel Parada",
+      "data_batismo": "24/01/1878",
+      "data_nascimento": "14/01/1878",
+      "evidencia_nascimento": "nasceu às seis horas da tarde do dia 14 de janeiro de 1878",
+      "excerto": "Leitura normalizada: em 24/01/1878, na igreja paroquial do Soito, foi batizado João, filho legítimo de José Garcia de Carvalho e Isabel Parada. Nascimento expresso em 14/01/1878.",
+      "nota": "Reconferido em 19/12/2026: n.º 5. O apelido da mãe e do avô materno lê-se «Varada?» com a inicial deste vigário; José Garcia de Carvalho, filho de João Garcia de Carvalho e Margarida Ambrósia, casa em 03/07/1876 com Isabel Parada, filha de José Parada e Maria Martins Viegas (S8-C00018-m0011-e-02): os mesmos avós deste termo. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 5. João, batizado em 24/01/1878, nascido às seis horas da tarde de 14/01/1878. Filho de José Garcia de Carvalho, pastor, e de Isabel «Varada?» (margem e corpo), fiadeira; avós paternos João Garcia de Carvalho e Margarida Ambrósio, maternos José «Varada?» e Maria Martins Viegas."
     },
     {
       "id": "S8-N00005-m0007-e-02",
@@ -475,14 +483,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 10,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 10. Maria Antónia; nascimento 08/03/1878; batismo 17/03/1878; pai Bernardo, apelido por reconferir; mãe Ana Garcia; m0010.",
-      "leitura_parcial": "N.º 10. Maria Antónia, batizada em 17/03/1878, nascida às três horas da manhã de 08/03/1878. Filha de Bernardo «Certoiro?» (corpo e margem), lavrador, e de Ana Garcia, fiadeira; avós paternos Manuel «Certoiro?» e Ana Garcia, maternos José Garcia e Maria Antónia; madrinha Ana «Certoira?».",
-      "duvidas": [
-        "Apelido do pai de leitura insegura («Certoiro?», «Berloiro?», com a inicial deste vigário que confunde C, B e T), igual no avô paterno e na madrinha."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria Antónia",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Perloiro",
+      "mae": "Ana Garcia",
+      "data_batismo": "17/03/1878",
+      "data_nascimento": "08/03/1878",
+      "evidencia_nascimento": "nasceu às três horas da manhã do dia 8 de março de 1878",
+      "excerto": "Leitura normalizada: em 17/03/1878, na igreja paroquial do Soito, foi batizada Maria Antónia, filha legítima de Bernardo Perloiro e Ana Garcia. Nascimento expresso em 08/03/1878.",
+      "nota": "Reconferido em 19/12/2026: n.º 10. O apelido do pai, do avô paterno e da madrinha lê-se «Certoiro?», com o C/B/T deste vigário. Bernardo Perloiro e Ana Garcia são testemunhas em S8-C00019-m0008-e-02, e Manuel Jorge Perloiro e Ana Garcia são avós no N00002 (m0303): fica Perloiro. Avós maternos José Garcia e Maria Antónia. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 10. Maria Antónia, batizada em 17/03/1878, nascida às três horas da manhã de 08/03/1878. Filha de Bernardo «Certoiro?» (corpo e margem), lavrador, e de Ana Garcia, fiadeira; avós paternos Manuel «Certoiro?» e Ana Garcia, maternos José Garcia e Maria Antónia; madrinha Ana «Certoira?»."
     },
     {
       "id": "S8-N00005-m0010-e-02",
@@ -1020,14 +1036,22 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 33,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 33, com 4 sobreposto. Isabel; nascimento 13/07/1878; batismo 21/07/1878; pai Manuel Gonçalves, complemento por reconferir; mãe Quitéria Antunes; m0023.",
-      "leitura_parcial": "N.º 33, com um 4 escrito sobre o segundo algarismo. Isabel, batizada em 21/07/1878, nascida às onze horas da noite de 13/07/1878. Filha natural de Manuel Gonçalves Garrido «Mano?/Manso?», pedreiro, e de Quitéria (A)Nunes; avós paternos João Gonçalves Garrido «Manso?» e Engrácia de Matos, maternos José (A)Nunes e Maria Martins; padrinhos Manuel Rodrigues, jornaleiro, e Justina Antunes, fiadeira. A margem diz só «Manuel Gonçalves».",
-      "duvidas": [
-        "Último apelido do pai partido entre linhas («Ma-no»), de leitura insegura (Mano? Manso?); a segunda leitura dava «Gardiolla»."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Gonçalves Garrido",
+      "mae": "Quitéria Antunes",
+      "data_batismo": "21/07/1878",
+      "data_nascimento": "13/07/1878",
+      "evidencia_nascimento": "nasceu às onze horas da noite do dia 13 de julho de 1878",
+      "excerto": "Leitura normalizada: em 21/07/1878, na igreja paroquial do Soito, foi batizada Isabel, filha natural de Manuel Gonçalves Garrido e Quitéria Antunes. Nascimento expresso em 13/07/1878. Não é declarado casamento dos progenitores.",
+      "nota": "Reconferido em 19/12/2026: n.º 33 (um 4 escrito sobre o segundo algarismo). Filha natural. O último apelido do pai, partido entre linhas («Ma-no», Mano? Manso?), fica fora do nome; a margem só diz «Manuel Gonçalves». A mãe lê-se «(A)Nunes»; Quitéria Antunes em S8-C00047-m0017-e-01. Avós paternos João Gonçalves Garrido e Engrácia de Matos, maternos José Antunes e Maria Martins. A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 33, com um 4 escrito sobre o segundo algarismo. Isabel, batizada em 21/07/1878, nascida às onze horas da noite de 13/07/1878. Filha natural de Manuel Gonçalves Garrido «Mano?/Manso?», pedreiro, e de Quitéria (A)Nunes; avós paternos João Gonçalves Garrido «Manso?» e Engrácia de Matos, maternos José (A)Nunes e Maria Martins; padrinhos Manuel Rodrigues, jornaleiro, e Justina Antunes, fiadeira. A margem diz só «Manuel Gonçalves»."
     },
     {
       "id": "S8-N00005-m0023-e-02",
@@ -1127,14 +1151,20 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 38,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 38. Lucinda; nascimento 20/07/1878; batismo 05/08/1878; pai José Viriato «Soriol?» Campos; mãe Maria José Leitão; m0025–m0026.",
-      "leitura_parcial": "N.º 38, de m0025 a m0026. Lucinda, batizada em 05/08/1878, nascida às nove horas da noite de um dia de Julho de 1878. Filha natural de José Viriato «Sorriol?» «Sampaio?/Campos?», proprietário, natural e morador nesta freguesia, que assinou o termo, e de Maria José Leitão, costureira, natural da Vila do Touro; avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha, natural do Sabugal, e Maria Augusta Leitão, natural da Vila do Touro; padrinhos por procuração.",
-      "duvidas": [
-        "Apelidos do pai de leitura insegura no corpo, na margem e na assinatura («Sorriol? Sampaio?»; a segunda leitura dava «Soriol? Campos»)."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Lucinda",
+        "sexo": "F"
+      },
+      "pai": "José Viriato",
+      "mae": "Maria José Leitão",
+      "data_batismo": "05/08/1878",
+      "excerto": "Leitura normalizada: em 05/08/1878, na igreja paroquial do Soito, foi batizada Lucinda, filha natural de José Viriato e Maria José Leitão. Não é declarado casamento dos progenitores.",
+      "nota": "Reconferido em 19/12/2026: n.º 38, de m0025 a m0026. Filha natural; nasceu de noite num dia de julho de 1878 sem dia legível (fica sem nascimento). Os apelidos do pai a seguir a Viriato («Sorriol?», «Sampaio?/Campos?») ficam fora do nome; o pai assina o termo. Lucinda Viriato casa em 08/10/1894 com Diogo Lopes (S8-C00036-m0021-e-01), e Maria José Viriato, filha de José Viriato e Maria José Leitão, casa em 02/02/1893 (S8-C00035-m0007-e-01). A leitura fica na lista de perguntas ao Carlos, autor do blogue (19/12/2026). Leitura pendente anterior: N.º 38, de m0025 a m0026. Lucinda, batizada em 05/08/1878, nascida às nove horas da noite de um dia de Julho de 1878. Filha natural de José Viriato «Sorriol?» «Sampaio?/Campos?», proprietário, natural e morador nesta freguesia, que assinou o termo, e de Maria José Leitão, costureira, natural da Vila do Touro; avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha, natural do Sabugal, e Maria Augusta Leitão, natural da Vila do Touro; padrinhos por procuração."
     },
     {
       "id": "S8-N00005-m0026-e-01",
@@ -1533,14 +1563,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 56,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 56. Maria Isabel; nascimento 30/10/1878; batismo 05/11/1878; pai Bernardo Nunes, complemento por reconferir; mãe Maria Luísa Gonçalves; m0035.",
-      "leitura_parcial": "N.º 56. Maria Isabel, batizada em 05/11/1878, nascida às quatro horas da tarde de 30/10/1878. Filha de Bernardo (A)Nunes Himídio, jornaleiro, e de Maria Luísa Gonçalves, fiadeira; avós paternos Himídio Nunes (forma curta) e Maria Luís, maternos Manuel Gonçalves e Maria Gomes; padrinhos Manuel Gonçalves, almocreve, e Ana Pires, fiadeira.",
-      "duvidas": [
-        "Apelido do pai entre Antunes e Nunes: o traço parece ter o «-ntunes» da forma longa, mas o avô paterno, Himídio Nunes, e o pai do n.º 57, António Nunes Himídio, têm a forma curta; não se fixa sem inferir."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Maria Isabel",
+        "sexo": "F"
+      },
+      "pai": "Bernardo Nunes Himídio",
+      "mae": "Maria Luísa Gonçalves",
+      "data_batismo": "05/11/1878",
+      "data_nascimento": "30/10/1878",
+      "evidencia_nascimento": "nasceu às quatro horas da tarde do dia 30 de outubro de 1878",
+      "excerto": "Leitura normalizada: em 05/11/1878, na igreja paroquial do Soito, foi batizada Maria Isabel, filha legítima de Bernardo Nunes Himídio e Maria Luísa Gonçalves. Nascimento expresso em 30/10/1878.",
+      "nota": "Reconferido em 19/12/2026: n.º 56. O pai lê-se «(A)Nunes Himídio»; Bernardo Nunes Himídio e Maria Luísa Gonçalves (Garrida) em S8-C00019-m0006-e-01 e em vários batismos; avô paterno Himídio Nunes (avó Maria Luís), maternos Manuel Gonçalves e Maria Gomes. Leitura pendente anterior: N.º 56. Maria Isabel, batizada em 05/11/1878, nascida às quatro horas da tarde de 30/10/1878. Filha de Bernardo (A)Nunes Himídio, jornaleiro, e de Maria Luísa Gonçalves, fiadeira; avós paternos Himídio Nunes (forma curta) e Maria Luís, maternos Manuel Gonçalves e Maria Gomes; padrinhos Manuel Gonçalves, almocreve, e Ana Pires, fiadeira."
     },
     {
       "id": "S8-N00005-m0036-e-01",
@@ -1617,14 +1655,22 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 60,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 60. Isabel; nascimento 21/11/1878; batismo 01/12/1878; pai Manuel Vaz, complemento por reconferir; mãe Isabel Moreira; m0037.",
-      "leitura_parcial": "N.º 60. Isabel, batizada em 01/12/1878, nascida às oito horas da noite de 21/11/1878. Filha de Manuel Vaz «Tortuno?», jornaleiro, e de Isabel Moreira, fiadeira; avós paternos José Vaz «Tortuno?» e Maria Robalo, maternos Manuel Moreira e Maria Vaz; padrinhos José Gomes, almocreve, e Luísa Luís, fiadeira.",
-      "duvidas": [
-        "Último apelido do pai de leitura insegura («Tor-tuno»? «Fortuno»?, com o F deste vigário semelhante a T), igual no avô paterno; a segunda leitura dava «Taltino»."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Isabel",
+        "sexo": "F"
+      },
+      "pai": "Manuel Vaz Fortuno",
+      "mae": "Isabel Moreira",
+      "data_batismo": "01/12/1878",
+      "data_nascimento": "21/11/1878",
+      "evidencia_nascimento": "nasceu às oito horas da noite do dia 21 de novembro de 1878",
+      "excerto": "Leitura normalizada: em 01/12/1878, na igreja paroquial do Soito, foi batizada Isabel, filha legítima de Manuel Vaz Fortuno e Isabel Moreira. Nascimento expresso em 21/11/1878.",
+      "nota": "Reconferido em 19/12/2026: n.º 60. O último apelido do pai e do avô paterno lê-se «Tortuno?», com o F deste vigário semelhante a T; Manuel Vaz Fortuno e Isabel Moreira em S8-C00007-m0023-e-01. Avós paternos José Vaz Fortuno e Maria Robalo, maternos Manuel Moreira e Maria Vaz. Leitura pendente anterior: N.º 60. Isabel, batizada em 01/12/1878, nascida às oito horas da noite de 21/11/1878. Filha de Manuel Vaz «Tortuno?», jornaleiro, e de Isabel Moreira, fiadeira; avós paternos José Vaz «Tortuno?» e Maria Robalo, maternos Manuel Moreira e Maria Vaz; padrinhos José Gomes, almocreve, e Luísa Luís, fiadeira."
     },
     {
       "id": "S8-N00005-m0038-e-01",
@@ -1632,14 +1678,23 @@
       "lado": "esquerda",
       "ordem": 1,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 62,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 62. José; nascimento 11/08/1854; batismo 18/08/1854; pai José Fernandes Cancho; mãe Luísa Antunes de Marcos; m0038.",
-      "leitura_parcial": "N.º 62. Suprimento lançado em 29/12/1878 por ordem do vigário-geral: José, batizado em 18/08/1854 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 11/08/1854. Filho de José Fernandes Sancho, lavrador, e de Luísa Nunes de Marcos, fiadeira; avós paternos Manuel Fernandes Sancho e Isabel Gonçalves Loureira?, maternos António Nunes de Marcos e Maria Fernandes.",
-      "duvidas": [
-        "Suprimento de um batismo de 1854, anterior ao catálogo do livro (1878): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "José",
+        "sexo": "M"
+      },
+      "pai": "José Fernandes Sancho",
+      "mae": "Luísa Nunes de Marcos",
+      "data_batismo": "18/08/1854",
+      "data_nascimento": "11/08/1854",
+      "evidencia_nascimento": "nasceu às três horas da tarde do dia 11 de agosto de 1854, segundo o suprimento de 1878",
+      "suprimento": "Em 29/12/1878, por ordem do vigário-geral, o vigário lançou o assento de José, batizado a 18/08/1854 pelo pároco de então, João António Monteiro.",
+      "excerto": "Leitura normalizada: em 18/08/1854, na igreja paroquial do Soito, foi batizado José, filho legítimo de José Fernandes Sancho e Luísa Nunes de Marcos. Nascimento expresso em 11/08/1854. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 62. Pai lavrador, mãe fiadeira; avós paternos Manuel Fernandes Sancho e Isabel Gonçalves Loureira?, maternos António Nunes de Marcos e Maria Fernandes. Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 62. Suprimento lançado em 29/12/1878 por ordem do vigário-geral: José, batizado em 18/08/1854 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 11/08/1854. Filho de José Fernandes Sancho, lavrador, e de Luísa Nunes de Marcos, fiadeira; avós paternos Manuel Fernandes Sancho e Isabel Gonçalves Loureira?, maternos António Nunes de Marcos e Maria Fernandes."
     },
     {
       "id": "S8-N00005-m0038-e-02",
@@ -1647,14 +1702,23 @@
       "lado": "esquerda",
       "ordem": 2,
       "tipo": "batismo",
-      "estado": "pendente",
+      "estado": "confirmado",
       "numero_original": 63,
       "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 63. Manuel; nascimento 01/08/1854; batismo 06/08/1854; pai José Correia; mãe Luísa Antunes Alfaiata; m0038–m0039.",
-      "leitura_parcial": "N.º 63, de m0038 a m0039. Suprimento lançado por despacho do vigário-geral de 28 de Dezembro de 1878: Manuel, batizado em 06/08/1854 pelo reverendo João António Monteiro, nascido de noite no dia primeiro do dito mês. Filho de José Correia, jornaleiro, e de Luísa (A)Nunes Alfaiata, fiadeira; avós paternos António Correia e Ana André?, maternos Bernardo (A)Nunes Alfaiata? e Bárbara?; fecho datado de 29/12/1878.",
-      "duvidas": [
-        "Suprimento de um batismo de 1854, anterior ao catálogo do livro (1878): não se integra como batismo deste livro."
-      ],
-      "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+      "duvidas": [],
+      "nota_revisao": "19/12/2026: revisão dos pendentes; leitura anterior, com recortes onde foi preciso, sem OCR, comparada com os casamentos e batismos do S8 dos mesmos pais e avós. Promovido.",
+      "crianca": {
+        "nome": "Manuel",
+        "sexo": "M"
+      },
+      "pai": "José Correia",
+      "mae": "Luísa Nunes Alfaiata",
+      "data_batismo": "06/08/1854",
+      "data_nascimento": "01/08/1854",
+      "evidencia_nascimento": "nasceu de noite no dia 1 de agosto de 1854, segundo o suprimento de 1878",
+      "suprimento": "Por despacho do vigário-geral de 28/12/1878, o vigário lançou o assento de Manuel, batizado a 06/08/1854 pelo pároco de então, João António Monteiro; o termo fecha a 29/12/1878.",
+      "excerto": "Leitura normalizada: em 06/08/1854, na igreja paroquial do Soito, foi batizado Manuel, filho legítimo de José Correia e Luísa Nunes Alfaiata. Nascimento expresso em 01/08/1854. Assento lançado por suprimento (ver o campo próprio).",
+      "nota": "Reconferido em 19/12/2026: suprimento com dia exato e ordem escrita, sem termo original no S8 (procura pelos pais no ano): n.º 63, de m0038 a m0039. A mãe lê-se «(A)Nunes Alfaiata»; Manuel Correia, filho de José Correia e de Luísa Nunes Alfaiata, casa em 08/01/1879 (S8-C00021-m0003-e-01). Avós paternos António Correia e Ana André?, maternos Bernardo Nunes Alfaiate? e Bárbara? Confirmado pela regra dos suprimentos (15/12/2026). Leitura pendente anterior: N.º 63, de m0038 a m0039. Suprimento lançado por despacho do vigário-geral de 28 de Dezembro de 1878: Manuel, batizado em 06/08/1854 pelo reverendo João António Monteiro, nascido de noite no dia primeiro do dito mês. Filho de José Correia, jornaleiro, e de Luísa (A)Nunes Alfaiata, fiadeira; avós paternos António Correia e Ana André?, maternos Bernardo (A)Nunes Alfaiata? e Bárbara?; fecho datado de 29/12/1878."
     }
   ],
   "revisoes": [
@@ -1663,6 +1727,174 @@
       "metodo": "Revisão integral do livro 00005 (batismos de 1878, 63 termos, m0005–m0039) a partir da segunda leitura de 05/12/2026 documentada em docs/RETOMAR_00005.md, guardada em leitura_anterior: leitura visual da página e de recortes ampliados, sem OCR, com comparação de letras do vigário. Variantes gráficas normalizadas pela forma corrente (Lianor → Leonor, Ambrozio → Ambrósio, Felipe → Filipe, Ignes → Inês, Izabel → Isabel), com a forma escrita na nota; grafias raras mantidas (Arnado, Himídio). Primeira transcrição estruturada do livro para o gerador.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 55, pendentes 8. A segunda leitura de 05/12/2026 tinha erros em pais e datas, corrigidos aqui: n.º 18 (mãe Isabel, não Raquel Gonçalves), n.º 19 (Ana Fernandes Sancha, não Coelho), n.º 20 (Manuel Fernandes Ruço, não Trigo), n.º 21 (nascimento 09/04, não 11/04), n.º 24 (Isabel Garcia da Nabais, não da Natália), n.º 25 (Maria Luísa, não Maria Helena Viegas), n.º 28 e 30 repetido (Gonçalves Filipe, não Telhe), n.º 29 (José Bernardo Gonçalves, não José Nunes), n.º 30 (nascimento 02/07, não 10/07), n.º 31 (Isabel Ambrósia, não Isabel Fernandes), n.º 36 (da Teresa, não da Serra), n.º 40 (José Lourenço da Inês e Maria Pereira, não da Régua e Maria Teresa), n.º 42 primeiro (Maria Fernandes Ruça, não Meco), n.º 43 (da Inês, não da Régua), n.º 46 (Manuel Martinho, não Martins), n.º 52 (pai José, não João Gonçalves Ambrósio), n.º 55 (Maria Gonçalves Botão, não Barata), n.º 57 (Luísa João, não Luísa Poato) e Antunes/Nunes nos n.os 6, 8, 11, 16, 17, 20 e 35 (Nunes). Pendentes: n.os 5, 10, 33, 38, 56 e 60 (apelidos de leitura insegura) e n.os 62 e 63 (suprimentos de batismos de 1854). Averbamentos marginais posteriores (casamentos, óbitos, cédulas, «Morto») não criam eventos."
+    },
+    {
+      "data": "2026-12-19",
+      "imagens": [
+        "m0007",
+        "m0010",
+        "m0023",
+        "m0025",
+        "m0035",
+        "m0037",
+        "m0038"
+      ],
+      "metodo": "Revisão dos pendentes de 19/12/2026, com autorização do utilizador para promover («podes promover, no entanto tiramos as dúvidas com o ti carlos»): leitura e dúvidas da leitura anterior, com página e recortes ampliados onde foi preciso, sem OCR; cada apelido ou nome duvidoso comparado com os casamentos e batismos do S8 dos mesmos pais e avós. Santos óleos sem o dia do batismo em casa confirmados com a data dos óleos (regra de 06/12/2026); suprimentos com dia exato e despacho escrito confirmados com a data histórica (regra de 15/12/2026). Apelidos «Furriel» da família Martins normalizados como nos batismos promovidos do N00003, e «Corracha» mantido no nome quando o corpo o escreve, apoiado pelas assinaturas dos filhos; uma emenda legível do próprio punho vale quando cabe na ordem do livro; a margem ou outra imagem do livro podem dar um nome em branco ou rasgado no corpo quando nada o contradiz. Ficam pendentes os gémeos, os termos anulados, as datas que não se leem ou que o termo dá em contradição, os suprimentos «por todo o mês» e os nomes sem apoio. As dúvidas ficam na lista de perguntas ao Carlos, autor do blogue.",
+      "assentos_revistos": [
+        "S8-N00005-m0007-e-01",
+        "S8-N00005-m0010-e-01",
+        "S8-N00005-m0023-e-01",
+        "S8-N00005-m0025-e-02",
+        "S8-N00005-m0035-e-02",
+        "S8-N00005-m0037-e-02",
+        "S8-N00005-m0038-e-01",
+        "S8-N00005-m0038-e-02"
+      ],
+      "assentos_alterados": [
+        "S8-N00005-m0007-e-01",
+        "S8-N00005-m0010-e-01",
+        "S8-N00005-m0023-e-01",
+        "S8-N00005-m0025-e-02",
+        "S8-N00005-m0035-e-02",
+        "S8-N00005-m0037-e-02",
+        "S8-N00005-m0038-e-01",
+        "S8-N00005-m0038-e-02"
+      ],
+      "novos_confirmados": [
+        "S8-N00005-m0007-e-01",
+        "S8-N00005-m0010-e-01",
+        "S8-N00005-m0023-e-01",
+        "S8-N00005-m0025-e-02",
+        "S8-N00005-m0035-e-02",
+        "S8-N00005-m0037-e-02",
+        "S8-N00005-m0038-e-01",
+        "S8-N00005-m0038-e-02"
+      ],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-N00005-m0007-e-01",
+          "imagem": "m0007",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 5,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 5. João; nascimento 14/01/1878; batismo 24/01/1878; pai José Garcia de Carvalho; mãe Isabel, apelido por reconferir; m0007.",
+          "leitura_parcial": "N.º 5. João, batizado em 24/01/1878, nascido às seis horas da tarde de 14/01/1878. Filho de José Garcia de Carvalho, pastor, e de Isabel «Varada?» (margem e corpo), fiadeira; avós paternos João Garcia de Carvalho e Margarida Ambrósio, maternos José «Varada?» e Maria Martins Viegas.",
+          "duvidas": [
+            "Apelido da mãe com inicial de leitura dupla (V, F ou T: «Varada?», «Farada?»), repetido no avô materno; a segunda leitura de 05/12/2026 dava «Vazado/Varado»."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0010-e-01",
+          "imagem": "m0010",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 10,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 10. Maria Antónia; nascimento 08/03/1878; batismo 17/03/1878; pai Bernardo, apelido por reconferir; mãe Ana Garcia; m0010.",
+          "leitura_parcial": "N.º 10. Maria Antónia, batizada em 17/03/1878, nascida às três horas da manhã de 08/03/1878. Filha de Bernardo «Certoiro?» (corpo e margem), lavrador, e de Ana Garcia, fiadeira; avós paternos Manuel «Certoiro?» e Ana Garcia, maternos José Garcia e Maria Antónia; madrinha Ana «Certoira?».",
+          "duvidas": [
+            "Apelido do pai de leitura insegura («Certoiro?», «Berloiro?», com a inicial deste vigário que confunde C, B e T), igual no avô paterno e na madrinha."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0023-e-01",
+          "imagem": "m0023",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 33,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 33, com 4 sobreposto. Isabel; nascimento 13/07/1878; batismo 21/07/1878; pai Manuel Gonçalves, complemento por reconferir; mãe Quitéria Antunes; m0023.",
+          "leitura_parcial": "N.º 33, com um 4 escrito sobre o segundo algarismo. Isabel, batizada em 21/07/1878, nascida às onze horas da noite de 13/07/1878. Filha natural de Manuel Gonçalves Garrido «Mano?/Manso?», pedreiro, e de Quitéria (A)Nunes; avós paternos João Gonçalves Garrido «Manso?» e Engrácia de Matos, maternos José (A)Nunes e Maria Martins; padrinhos Manuel Rodrigues, jornaleiro, e Justina Antunes, fiadeira. A margem diz só «Manuel Gonçalves».",
+          "duvidas": [
+            "Último apelido do pai partido entre linhas («Ma-no»), de leitura insegura (Mano? Manso?); a segunda leitura dava «Gardiolla»."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0025-e-02",
+          "imagem": "m0025",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 38,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 38. Lucinda; nascimento 20/07/1878; batismo 05/08/1878; pai José Viriato «Soriol?» Campos; mãe Maria José Leitão; m0025–m0026.",
+          "leitura_parcial": "N.º 38, de m0025 a m0026. Lucinda, batizada em 05/08/1878, nascida às nove horas da noite de um dia de Julho de 1878. Filha natural de José Viriato «Sorriol?» «Sampaio?/Campos?», proprietário, natural e morador nesta freguesia, que assinou o termo, e de Maria José Leitão, costureira, natural da Vila do Touro; avós paternos Domingos Martins Ferrador e Isabel Gonçalves, maternos João Damião da Cunha, natural do Sabugal, e Maria Augusta Leitão, natural da Vila do Touro; padrinhos por procuração.",
+          "duvidas": [
+            "Apelidos do pai de leitura insegura no corpo, na margem e na assinatura («Sorriol? Sampaio?»; a segunda leitura dava «Soriol? Campos»)."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0035-e-02",
+          "imagem": "m0035",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 56,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 56. Maria Isabel; nascimento 30/10/1878; batismo 05/11/1878; pai Bernardo Nunes, complemento por reconferir; mãe Maria Luísa Gonçalves; m0035.",
+          "leitura_parcial": "N.º 56. Maria Isabel, batizada em 05/11/1878, nascida às quatro horas da tarde de 30/10/1878. Filha de Bernardo (A)Nunes Himídio, jornaleiro, e de Maria Luísa Gonçalves, fiadeira; avós paternos Himídio Nunes (forma curta) e Maria Luís, maternos Manuel Gonçalves e Maria Gomes; padrinhos Manuel Gonçalves, almocreve, e Ana Pires, fiadeira.",
+          "duvidas": [
+            "Apelido do pai entre Antunes e Nunes: o traço parece ter o «-ntunes» da forma longa, mas o avô paterno, Himídio Nunes, e o pai do n.º 57, António Nunes Himídio, têm a forma curta; não se fixa sem inferir."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0037-e-02",
+          "imagem": "m0037",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 60,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 60. Isabel; nascimento 21/11/1878; batismo 01/12/1878; pai Manuel Vaz, complemento por reconferir; mãe Isabel Moreira; m0037.",
+          "leitura_parcial": "N.º 60. Isabel, batizada em 01/12/1878, nascida às oito horas da noite de 21/11/1878. Filha de Manuel Vaz «Tortuno?», jornaleiro, e de Isabel Moreira, fiadeira; avós paternos José Vaz «Tortuno?» e Maria Robalo, maternos Manuel Moreira e Maria Vaz; padrinhos José Gomes, almocreve, e Luísa Luís, fiadeira.",
+          "duvidas": [
+            "Último apelido do pai de leitura insegura («Tor-tuno»? «Fortuno»?, com o F deste vigário semelhante a T), igual no avô paterno; a segunda leitura dava «Taltino»."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0038-e-01",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 62,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 62. José; nascimento 11/08/1854; batismo 18/08/1854; pai José Fernandes Cancho; mãe Luísa Antunes de Marcos; m0038.",
+          "leitura_parcial": "N.º 62. Suprimento lançado em 29/12/1878 por ordem do vigário-geral: José, batizado em 18/08/1854 pelo reverendo João António Monteiro, pároco daquele tempo, nascido às três horas da tarde de 11/08/1854. Filho de José Fernandes Sancho, lavrador, e de Luísa Nunes de Marcos, fiadeira; avós paternos Manuel Fernandes Sancho e Isabel Gonçalves Loureira?, maternos António Nunes de Marcos e Maria Fernandes.",
+          "duvidas": [
+            "Suprimento de um batismo de 1854, anterior ao catálogo do livro (1878): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        },
+        {
+          "id": "S8-N00005-m0038-e-02",
+          "imagem": "m0038",
+          "lado": "esquerda",
+          "ordem": 2,
+          "tipo": "batismo",
+          "estado": "pendente",
+          "numero_original": 63,
+          "leitura_anterior": "Segunda leitura de 05/12/2026 (docs/RETOMAR_00005.md, sem transcrição estruturada): N.º 63. Manuel; nascimento 01/08/1854; batismo 06/08/1854; pai José Correia; mãe Luísa Antunes Alfaiata; m0038–m0039.",
+          "leitura_parcial": "N.º 63, de m0038 a m0039. Suprimento lançado por despacho do vigário-geral de 28 de Dezembro de 1878: Manuel, batizado em 06/08/1854 pelo reverendo João António Monteiro, nascido de noite no dia primeiro do dito mês. Filho de José Correia, jornaleiro, e de Luísa (A)Nunes Alfaiata, fiadeira; avós paternos António Correia e Ana André?, maternos Bernardo (A)Nunes Alfaiata? e Bárbara?; fecho datado de 29/12/1878.",
+          "duvidas": [
+            "Suprimento de um batismo de 1854, anterior ao catálogo do livro (1878): não se integra como batismo deste livro."
+          ],
+          "nota_revisao": "08/12/2026: página e recortes ampliados reconferidos visualmente, sem OCR; mantém-se pendente pelas dúvidas indicadas."
+        }
+      ],
+      "observacoes": "Revisão dos pendentes dos batismos anuais (19/12/2026). Promovidos 8, corrigidos 0, mantidos 0. Confirmados 63, pendentes 0."
     }
   ]
 }
