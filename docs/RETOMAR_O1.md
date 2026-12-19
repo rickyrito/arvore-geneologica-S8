@@ -237,3 +237,11 @@ Casos do lote 19:
 - **«coatro» e «outo»:** o cura escreve quatro como «coatro», com o «tr» ligado, que se confunde com «outo» (oito). Os dois casos em que não se distingue (Miguel, julho de 1782, e Bernardo, fevereiro de 1783) ficam pendentes; um Manuel inocente de agosto de 1782, com o dia e os pais mal legíveis, também.
 - **Famílias que se repetem:** Francisco Nunes «o moço» e «o velho» morrem com sete semanas de intervalo; Ana Gonçalves, mulher de Modesto Nunes, e um filho Manuel morrem no mesmo dia (18/12/1782); Domingos Jorge de Guimar morre dois meses depois da filha Bárbara; Manuel Nabais e Catarina Gonçalves «Ambrósia» perdem dois filhos em julho de 1782. Ficam nas notas, sem ligações.
 - **Fim do livro:** o último óbito é de 14/07/1783 (Isabel inocente, m0153 direita); a m0154 tem o termo de encerramento, assinado Manuel Pereira, e a contracapa em branco.
+
+## Revisão dos pendentes (19/12/2026)
+
+Com autorização do utilizador («podes promover, no entanto tiramos as dúvidas com o ti carlos»). Cada pendente foi revisto a partir da leitura e das dúvidas da leitura integral, com a página e recortes ampliados onde foi preciso, sem OCR. Os nomes duvidosos foram comparados com os batismos, casamentos e óbitos do S8 da mesma família. Promove-se quando os nomes e a data se leem e o nome duvidoso tem apoio no S8; quando o corpo e o S8 divergem, vale o corpo, salvo lapso evidente, e a dúvida vai para o Carlos. As datas que não se leem, os duplicados e os nomes sem apoio ficam pendentes. As leituras que dependem de comparação ficam na nota de cada termo e na lista de perguntas ao Carlos (`~/dev/leitura-c1-trabalho/perguntas_carlos.xlsx`). Decisões em `~/dev/leitura-c1-trabalho/rev_o1_dec.py`.
+
+Nenhum dos 19 pendentes promovido: em 16 a data falta ou não se fixa (dia sob borrão ou com duas leituras, «agosto» entre termos de setembro, 31 de setembro, 1779 entre óbitos de 1778, morte em Castela só com o mês), e nos outros três o nome do falecido não se lê ou, num inocente, não é seguro («Chri…vam?»). Os recortes do José Luís de 1760 não tiraram a dúvida do dia. As alternativas ficam na lista de perguntas ao Carlos.
+
+Estado depois da revisão: **732 confirmadas e 19 pendentes**.
