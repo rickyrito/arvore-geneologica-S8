@@ -1138,3 +1138,13 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 - Casamentos de 1692–1705 (m0114–m0131): 13 promovidos e 21 mantidos com nota. A margem ou o S8 completam nomes sob tinta, borrão ou rasgão: Domingos Jorge e Catarina Martins (1693), Sebastião («Sebam») Pires e Domingas Gonçalves (1696), André Caullos e Ana Mendes (1699), Manuel Gonçalves e Maria Segura (1699), todos com filhos batizados no B1; António Fernandes e Clara Pires (1702) e Francisco João e Maria Nunes (1705), com filhos casados no C1. O mês «Iulho» de dois termos de 1699 lê-se pela haste do l. «D.es» é Domingues, como a mãe da noiva por extenso noutro termo. Ficam pendentes os de dia ou mês incertos, os de nome próprio duvidoso («Jos.» ou «D.os»), os noivos só com o nome próprio e os de tinta transpassada densa.
 
 Estado depois da revisão: **386 confirmadas e 581 pendentes**.
+
+## Releitura no exemplar M3 (23/12/2026)
+
+O livro misto M3 (`fontes/S8/RegistosMistos/PT-TT-PRQ-PSBG34-004-M3`, 1692–1705) é o próprio B1, digitalizado outra vez, página a página e muito mais legível: a capa tem «B-1» riscado e «M-3» por cima, e as páginas, os termos e as manchas são os mesmos. Não se transcreve à parte, para não duplicar pessoas: serve para reler o B1. Por isso se releram todos os termos, também os confirmados. Correspondência das imagens: B1 mN = M3 2N−2 (esquerda) e 2N−1 (direita) até à m0026; da m0028 em diante, 2N−4 e 2N−3 (a m0027 repete a m0026). Cada termo alterado guarda a imagem do M3 e a leitura anterior. Decisões em `~/dev/leitura-c1-trabalho/rev_m3_*.txt`, aplicadas por `aplicar_rev_m3.py`.
+
+Letra do vigário António Baeça de Azevedo, vista no M3: «Vas» é Vaz e «Ioaõ» é João, usado como apelido (lidos antes Dias, Luís ou Leão); «Diz» é Dias; «Friz» é Fernandes; «Glz» e «Gliz», Gonçalves; «D.as», Domingas; «Paullos», com o mesmo P de «Paullos Antunes», é Paulos: o «Caullos» de 19/12/2026 estava errado.
+
+- Batismos de 1692–1705 (m0003–m0064): 424 termos relidos; 225 promovidos, 38 corrigidos ou completados e 18 pendentes (gémeos, expostos, e nomes, apelidos ou dias que continuam sem se ler). Os confirmados tinham erros de apelido (Dias por Vaz ou João), de nome próprio (Sebastiana por Sebastião, Domingos por Domingas, Bartolomeu por Francisco) e de dia; a leitura publicada antes fica na nota de cada um.
+
+Estado: **611 confirmadas e 356 pendentes**.
