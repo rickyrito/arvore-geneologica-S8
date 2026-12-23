@@ -198,6 +198,17 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     Coincidências só de nome sem datas comparáveis na base, ou só com datas de outra época, não
     chegam a ser candidatos e são apenas contadas. Aplicar um candidato à árvore exigirá um
     mecanismo explícito, ainda por fazer.
+17. Cruzamento de todo o S8 com a base (23/12/2026). `python3 scripts/cruzar_s8_base.py` compara
+    os assentos confirmados de todos os livros com `dados.js` e escreve
+    `dados/cruzamento_s8_base.csv`; `--check` verifica-o sem o escrever. Também só lista candidatos:
+    não liga nem funde nada. São três passos: `assento` (o mesmo casamento, óbito ou batismo nos
+    dois lados, com a mesma data e nomes compatíveis), `casal` (pais de batismos do S8 ↔ núcleo da
+    base, com a cronologia e os avós nomeados no termo) e `criança` (criança batizada ↔ filho com o
+    mesmo nome próprio num casal aceite). Graus: `mesmo assento` (mesma data, nomes compatíveis e,
+    quando os dois lados dão os pais, pais compatíveis), `provável`, `possível` e `fraco`. Um óbito
+    em que um dos lados só dá o nome próprio nunca passa de `provável`; irmãos homónimos nunca
+    passam de `possível`, salvo quando o segundo nome próprio os distingue. O mesmo assento pode ter
+    mais de uma linha quando a base repete o casal em vários núcleos. A ligação à árvore continua por fazer.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.
