@@ -1183,3 +1183,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 - 1797–1800 (m0096–m0121): 8 dos 20 pendentes promovidos; fim da revisão do B3. A margem e os casamentos do S8 suprem os nomes cobertos pela tinta transpassada quando nada os contradiz (Vitória; Manuel Dias e Maria Carrilha; Rosária Martins), e o «Maria Nunes» do corpo em vez de Maria Dias, mulher de Modesto Nunes, corrige-se pelo S8, com pergunta para o Carlos. Ficam pendentes as folhas m0117–m0121 com a filiação ou a data sob a tinta transpassada, o dia dez/doze, o «Claria» e o apelido do pai ilegível.
 
 Estado depois da revisão: **400 confirmadas e 54 pendentes**.
+
+## Comparação com as transcrições do Carlos (24/12/2026)
+
+Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram comparados com o S8, campo a campo. As diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem original, sem OCR. Corrige-se só o que o original mostra; quando ele confirma o S8, nada muda. Decisões em `~/dev/leitura-c1-trabalho/rev_carlos_dec.py`.
+
+Corrigidos 1: 11/02/1800 (m0119-e-02), pai José Carrilho, não José Carvalho.
+
+Estado depois da revisão: **400 confirmadas e 54 pendentes**.

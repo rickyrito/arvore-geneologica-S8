@@ -3779,3 +3779,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 - Lote 3 (suprimentos e cópias, datas aproximadas, duplicados, termos sem efeito ou inacabados): 1 dos 76 pendentes promovido, o António de 1825, cujo dia do batismo o pároco declarou na margem. Os restantes ficam pelas regras dos suprimentos, das datas aproximadas e dos termos anulados.
 
 Estado depois da revisão: **1662 confirmadas e 193 pendentes**.
+
+## Comparação com as transcrições do Carlos (24/12/2026)
+
+Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram comparados com o S8, campo a campo. As diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem original, sem OCR. Corrige-se só o que o original mostra; quando ele confirma o S8, nada muda. Decisões em `~/dev/leitura-c1-trabalho/rev_carlos_dec.py`.
+
+Corrigidos 1: 08/05/1823 (m0165-d-02), pai José Carrilho, não José Carvalho.
+
+Estado depois da revisão: **1662 confirmadas e 193 pendentes**.

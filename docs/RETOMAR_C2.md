@@ -326,3 +326,11 @@ Por decisão do utilizador («promove os casamentos Furriel como nos batismos»)
 11 dos 13 termos com Furriel promovidos: 10/01/1790, João Martins Furriel com Luísa Nabais; 19/06/1790, Sebastião Gonçalves Ambrósio com Maria Martins; 24/02/1800, Manuel Martins com Maria Gonçalves; 29/06/1800, José Martins com Maria Martins; 05/06/1802, Manuel Nunes com Ana Martins; 16/02/1803, Manuel Nabais com Maria Martins; 07/08/1804, Manuel Martins Furriel com Ana Nabais; 08/08/1804, António Martins com Ana Martins; 07/10/1804, José Gonçalves de Ambrósio com Maria Martins; 13/01/1806, Domingos Martins Furriel com Maria Martins; 22/10/1821, Manuel de Matos com Ana Garcia. Fica pendente o de 20/05/1790, com a data fora da ordem do livro. Fica pendente o de 11/05/1815, com a mãe da noiva só com o nome próprio.
 
 Estado depois da revisão: **267 confirmadas e 52 pendentes**.
+
+## Comparação com as transcrições do Carlos (24/12/2026)
+
+Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram comparados com o S8, campo a campo. As diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem original, sem OCR. Corrige-se só o que o original mostra; quando ele confirma o S8, nada muda. Decisões em `~/dev/leitura-c1-trabalho/rev_carlos_dec.py`.
+
+Corrigidos 10: 21/06/1786 (m0007-e-01), pai da noiva José Nunes, não José Álvares; 17/11/1796 (m0034-d-01), mãe do noivo Helena Fernandes, não Clara Fernandes; 07/01/1797 (m0034-d-02), pai da noiva Manuel Pires, não Manuel Nunes; 27/10/1798 (m0041-e-01), pai do noivo Diogo Martins, não Tomé Martins; 28/04/1799 (m0042-d-01), noivo José Carrilho, não José Carvalho, pai do noivo José Carrilho, não José Carvalho, mãe da noiva Ana Martins, não Joana Martins; 23/06/1800 (m0046-e-01), mãe do noivo Maria Vaz, não Maria Jorge; 16/02/1803 (m0051-e-01), pai da noiva José Martins Furriel, não João Martins; 13/06/1807 (m0064-e-01), noiva Quitéria Carrilha, não Quitéria Carvalha, pai da noiva Miguel Carrilho, não Miguel Carvalho; 24/10/1807 (m0066-d-02), mãe da noiva Luísa Fernandes, não Maria Fernandes; 23/09/1815 (m0091-d-01), mãe da noiva Ana Garcia, não Antónia Garcia.
+
+Estado depois da revisão: **267 confirmadas e 52 pendentes**.

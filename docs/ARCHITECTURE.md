@@ -231,6 +231,13 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     Na página, a ligação aparece em «Assentos», nas duas fichas. `ligacoes_s8.js` guarda o número de
     pessoas da base com que foi gerado: se `dados.js` mudar de tamanho, a página ignora as ligações
     até se correr outra vez o script. Correr depois de `gerar_assentos_s8.py`.
+20. Comparação com as transcrições do blogue (24/12/2026). Os termos que o Carlos também transcreveu
+    (`casamentos.csv`, `batismos.csv` e `obitos.csv`) foram comparados campo a campo com o S8. As
+    diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem
+    original. Corrigiram-se 23 assentos do S8 (B3, B4, C1, C2 e O2), com a leitura anterior na nota e
+    em `revisoes`. A comparação mostrou também que quase todos os casamentos em que a base dá outros
+    pais vêm da junção de homónimos na base, e não de erro do blogue nem do S8. Lista em
+    `docs/RETOMAR_<livro>.md`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` e a de `ligacoes_s8.js` sobem

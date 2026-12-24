@@ -169,8 +169,8 @@ O GitHub Pages exclui `fontes/` através de `_config.yml`; as imagens e transcri
 | ficheiro | registos | conteúdo |
 |---|---:|---|
 | `pessoas_soito.csv` | 2835 | pessoas das genealogias de família, com código, filiação e casamentos |
-| `cruzamento_s8_base.csv` | 8227 | candidatos do cruzamento de todos os assentos confirmados do S8 com a base, com o grau e a evidência a favor e contra; não liga nem funde nada (`scripts/cruzar_s8_base.py`) |
-| `ligacoes_s8_base.csv` | 2835 | correspondências do grau «mesmo assento»: 2825 ligadas à árvore (o mesmo casamento, batismo ou óbito, sem fundir fichas) e 10 por rever, com o motivo; a página lê-as de `ligacoes_s8.js` (`scripts/ligar_s8_base.py`) |
+| `cruzamento_s8_base.csv` | 8228 | candidatos do cruzamento de todos os assentos confirmados do S8 com a base, com o grau e a evidência a favor e contra; não liga nem funde nada (`scripts/cruzar_s8_base.py`) |
+| `ligacoes_s8_base.csv` | 2836 | correspondências do grau «mesmo assento»: 2826 ligadas à árvore (o mesmo casamento, batismo ou óbito, sem fundir fichas) e 10 por rever, com o motivo; a página lê-as de `ligacoes_s8.js` (`scripts/ligar_s8_base.py`) |
 | `casamentos.csv` | 2387 | assentos de casamento 1730-1972: noivos, idades, filiação, viuvez, testemunhas |
 | `batismos.csv` | 3939 | assentos de batismo 1901-1950: datas, pais, quatro avós, padrinhos |
 | `obitos.csv` | 2976 | assentos de óbito: data, idade, estado, cônjuge, filiação |

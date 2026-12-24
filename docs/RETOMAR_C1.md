@@ -328,3 +328,11 @@ Por decisão do utilizador («promove os casamentos Furriel como nos batismos»)
 Promovidos os 6 termos com Furriel: 06/08/1733, Domingos Jorge com Guiomar Lopes; 04/02/1734, Manuel Nunes com Maria Martins de Amaral; 16/12/1743, José Nunes com Maria Afonso; 23/06/1781, António Martins do Furriel com Luísa Robalo; 27/03/1784, Manuel Martins com Isabel Pereira; 04/07/1784, Manuel Nunes com Luzia Martins.
 
 Estado depois da revisão: **342 confirmadas e 63 pendentes**.
+
+## Comparação com as transcrições do Carlos (24/12/2026)
+
+Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram comparados com o S8, campo a campo. As diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem original, sem OCR. Corrige-se só o que o original mostra; quando ele confirma o S8, nada muda. Decisões em `~/dev/leitura-c1-trabalho/rev_carlos_dec.py`.
+
+Corrigidos 10: 19/08/1731 (m0007-d-02), pai da noiva Antão Afonso, não António Afonso; 06/07/1735 (m0019-d-01), pai do noivo Antão Afonso, não António Afonso; 09/02/1739 (m0032-d-01), mãe da noiva Maria Afonso, não Maria Antunes; 10/09/1739 (m0033-d-01), mãe do noivo Domingas Nunes, não Isabel Nunes; 09/06/1747 (m0050-d-02), pai da noiva Domingos Gonçalves, não Domingos Álvares; 30/06/1749 (m0055-d-01), mãe da noiva Ana Nunes, não Ana Nabais; 02/05/1751 (m0059-e-01), pai do noivo Simão de Carvalho, não João de Carvalho; 09/09/1767 (m0106-d-02), mãe da noiva Isabel Nabais, não Josefa Nabais; 21/05/1775 (m0119-e-01), mãe da noiva Maria André, não Maria Álvares; 29/11/1783 (m0144-d-01), pai do noivo Francisco Lourenço, não António Lourenço.
+
+Estado depois da revisão: **342 confirmadas e 63 pendentes**.

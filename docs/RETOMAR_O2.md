@@ -300,3 +300,11 @@ Com autorização do utilizador («podes promover, no entanto tiramos as dúvida
 - 1810–1823 (m0153–m0190): 4 dos 35 pendentes promovidos. Agostinho, casado com Maria Garcia, morre a 17/12/1810 com um apelido que parece Rodrigues; o apelido fica fora, porque o S8 só tem Agostinho Manso casado com Maria Garcia e o mesmo cura já tinha trocado Manso por Rodrigues num batismo de 1797. Quitéria, inocente, morre a 01/08/1811 sem pais no resumo (o corpo dá Domingos Garcia e Maria Gonçalves, a margem José Carvalho e Maria Correia). Maria Pires (09/10/1812) e José Gonçalves («dy», dez, 10/11/1812) ficam sem os nomes dos cônjuges, que se leem mal. Ficam pendentes os dias ambíguos («delaseis digo sete», «Vinte deij», «deij», «dej», «sez», «Seise», «dois»?), os nomes emendados ou sem apoio (Catarina ou Ana Nunes, «Em…lina» Segura, a Teresa? de Caetano, a Nabais de Manuel Martins Logrado, Marta ou Maria, Rosária Rodrigues?), os termos que dependem de outros pendentes, a morte só sabida (Domingos Lourenço, levado pelos franceses), a certidão de Navas Frias, os termos anulados ou por acabar e as datas tapadas por manchas (1817–1823).
 
 Estado depois da revisão: **942 confirmadas e 265 pendentes**.
+
+## Comparação com as transcrições do Carlos (24/12/2026)
+
+Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram comparados com o S8, campo a campo. As diferenças que os outros termos do mesmo casal não resolviam foram vistas de novo na imagem original, sem OCR. Corrige-se só o que o original mostra; quando ele confirma o S8, nada muda. Decisões em `~/dev/leitura-c1-trabalho/rev_carlos_dec.py`.
+
+Corrigidos 1: 31/05/1811 (m0161-d-02), falecido Manuel Gonçalves Gaião, não Manuel Gonçalves.
+
+Estado depois da revisão: **942 confirmadas e 265 pendentes**.
