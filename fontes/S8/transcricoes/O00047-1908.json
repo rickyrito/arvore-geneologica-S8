@@ -2,7 +2,7 @@
   "schema": 1,
   "livro": "fontes/S8/RegistosDeObitos/PT-ADGRD-PRQ-PSBG33-003-00047/registo.json",
   "metodo": "Leitura visual do livro de óbitos PT/ADGRD/PRQ/PSBG33/003/00047 (ficheiros PT-ADGRD-PRQ-PSBG33-003-00047_mNNNN), uma página por imagem, termo a termo, com recortes ampliados; sem OCR. Leitura integral num só lote (m0001–m0044). A m0001 é a capa com um rótulo, fotografada com uma escala de cores; a m0002 é o interior da capa, as m0003 e m0004 são guardas e as m0005 e m0006 são páginas pautadas em branco; a m0007 (folha 1, rubrica Nunes) tem o termo de abertura do arcipreste Bernardo Nunes (Nave, 30/12/1907) e o começo do n.º 1. Os termos vão da m0007 à m0034: 53 óbitos (de 06/01 a 21/12/1908), numerados de 1 a 53, dois por página. Escreve só o pároco António Francisco Gonçalves, que diz que a morte foi na casa dos pais ou na da residência e às vezes dá a rua. A m0034 acaba com o visto do arcipreste Bernardo Nunes (Nave, 18 de abril de 1909); seguem-se páginas pautadas sem termos (m0035 a m0037, das folhas 15 e 16), o encerramento do arcipreste ao fundo da m0038 (Nave, 30/12/1907), que dá dezasseis folhas, duas páginas pautadas em branco (m0039 e m0040), as guardas m0041 e m0042, o interior da capa de trás (m0043) e a capa de trás (m0044). Na margem o número e o nome do falecido; no corpo a hora, a casa, a freguesia do Soito, o concelho do Sabugal, a diocese da Guarda, o nome, a idade, a naturalidade, a filiação, o ofício dos pais e a sepultura no cemitério público; nos adultos também os sacramentos, o estado, o testamento e os filhos. Cada termo fica na imagem onde começa e a ordem conta só os termos que começam nessa imagem. As datas seguem a ordem dos números. Nomes normalizados como no S8 (Russo→Ruço, Roballo→Robalo, Nabaes→Nabais, Ignez→Inês, Josepha→Josefa, Emygdia→Emídia, Felipe→Filipe, Affonso→Afonso, Catharina/Catharino→Catarina/Catarino, Quintella→Quintela, Brizida→Brígida, Louza→Lousa, Luiz/Luiza→Luís/Luísa); a grafia lida fica na nota quando diverge. Quando um apelido não se lê com segurança fica fora, com nota: o do pai nos n.os 12 e 26. A idade escrita por cima com outra tinta (n.º 39) fica fora. Cada óbito confirmado cria só a pessoa falecida (nome, sexo, data do óbito), sem núcleo; pais, cônjuge, idade, casa e filhos ficam no excerto e na nota. As idades e os nomes que não batem com o S8 ficam anotados, sem fusão (n.os 6, 7, 8, 11, 18, 22, 23, 27, 30, 33, 40 e 51). Não há pendentes: todas as crianças têm nome.",
-  "revisto_em": "2026-12-18",
+  "revisto_em": "2026-12-24",
   "imagens_examinadas": [
     "m0001",
     "m0002",
@@ -1204,8 +1204,8 @@
         "sexo": "M"
       },
       "data_obito": "17/12/1908",
-      "excerto": "Leitura normalizada: óbito 17/12/1908; falecido Manuel Vaz da Furriela; de 75 anos, proprietário, viúvo de Ana Jorge Perloiro, natural e morador nesta freguesia, filho legítimo de José Vaz da Furriela e de Luísa Marcela, falecidos, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
-      "nota": "N.º 52. Folha 14. Às três da manhã, na casa da sua residência. O corpo escreve Forriela, Anna e Luiza; o pároco diz que ignora as profissões dos pais. Não se encontrou o batismo nem o casamento. A mulher morreu a 17/05/1905 (O00044 m0020-e-01) e um filho, José Vaz da Furriela, a 09/11/1904 (O00043 m0063-e-02). Parentes citados não criam ligações genealógicas.",
+      "excerto": "Leitura normalizada: óbito 17/12/1908; falecido Manuel Vaz da Furriela; de 75 anos, proprietário, viúvo de Ana Jorge Perloiro, natural e morador nesta freguesia, filho legítimo de José Vaz da Furriela e de Luísa Martela, falecidos, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+      "nota": "N.º 52. Folha 14. Às três da manhã, na casa da sua residência. O corpo escreve Forriela, Anna e «Luiza Martela» (lida antes Marcela); o pároco diz que ignora as profissões dos pais. Casou a 22/02/1862 com Ana Jorge, filho de José Vaz da Furriela e de Luísa Gonçalves (S8-C00004-m0003-e-01); no batismo de 30/03/1864 (S8-N00002-m0274-e-01) a avó é Luísa Gonçalves Martela. Não se encontrou o batismo. A mulher morreu a 17/05/1905 (O00044 m0020-e-01) e um filho, José Vaz da Furriela, a 09/11/1904 (O00043 m0063-e-02). Parentes citados não criam ligações genealógicas.",
       "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
     },
     {
@@ -1233,6 +1233,43 @@
       "metodo": "Leitura visual, termo a termo, com recortes ampliados; sem OCR.",
       "assentos_anteriores": [],
       "observacoes": "Confirmados 53, pendentes 0."
+    },
+    {
+      "data": "2026-12-24",
+      "imagens": [
+        "m0033"
+      ],
+      "metodo": "Comparação de 24/12/2026 entre o S8 e as transcrições do Carlos, autor do blogue Saber Soito. Cada diferença que os outros termos do mesmo casal não resolviam foi vista de novo na imagem original, com recortes ampliados, sem OCR. Corrige-se só o que o original mostra; quando o original confirma o S8, nada muda.",
+      "assentos_revistos": [
+        "S8-O00047-m0033-e-01"
+      ],
+      "assentos_alterados": [
+        "S8-O00047-m0033-e-01"
+      ],
+      "novos_confirmados": [],
+      "corrigidos": [],
+      "despromovidos": [],
+      "assentos_anteriores": [
+        {
+          "id": "S8-O00047-m0033-e-01",
+          "imagem": "m0033",
+          "lado": "esquerda",
+          "ordem": 1,
+          "tipo": "obito",
+          "numero_original": "52",
+          "estado": "confirmado",
+          "duvidas": [],
+          "falecido": {
+            "nome": "Manuel Vaz da Furriela",
+            "sexo": "M"
+          },
+          "data_obito": "17/12/1908",
+          "excerto": "Leitura normalizada: óbito 17/12/1908; falecido Manuel Vaz da Furriela; de 75 anos, proprietário, viúvo de Ana Jorge Perloiro, natural e morador nesta freguesia, filho legítimo de José Vaz da Furriela e de Luísa Marcela, falecidos, naturais desta freguesia; recebeu os sacramentos; não fez testamento e deixou filhos.",
+          "nota": "N.º 52. Folha 14. Às três da manhã, na casa da sua residência. O corpo escreve Forriela, Anna e Luiza; o pároco diz que ignora as profissões dos pais. Não se encontrou o batismo nem o casamento. A mulher morreu a 17/05/1905 (O00044 m0020-e-01) e um filho, José Vaz da Furriela, a 09/11/1904 (O00043 m0063-e-02). Parentes citados não criam ligações genealógicas.",
+          "nota_revisao": "18/12/2026: página e recortes ampliados conferidos visualmente, sem OCR; falecido, sexo e data fixados conforme a nota."
+        }
+      ],
+      "observacoes": "Comparação com as transcrições do Carlos (24/12/2026, segundo lote). Corrigidos 0, notas acertadas 1. Confirmados 53, pendentes 0."
     }
   ]
 }

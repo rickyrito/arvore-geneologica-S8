@@ -333,4 +333,6 @@ Os termos que o Carlos, autor do blogue Saber Soito, também transcreveu foram c
 
 Corrigidos 10: 21/06/1786 (m0007-e-01), pai da noiva José Nunes, não José Álvares; 17/11/1796 (m0034-d-01), mãe do noivo Helena Fernandes, não Clara Fernandes; 07/01/1797 (m0034-d-02), pai da noiva Manuel Pires, não Manuel Nunes; 27/10/1798 (m0041-e-01), pai do noivo Diogo Martins, não Tomé Martins; 28/04/1799 (m0042-d-01), noivo José Carrilho, não José Carvalho, pai do noivo José Carrilho, não José Carvalho, mãe da noiva Ana Martins, não Joana Martins; 23/06/1800 (m0046-e-01), mãe do noivo Maria Vaz, não Maria Jorge; 16/02/1803 (m0051-e-01), pai da noiva José Martins Furriel, não João Martins; 13/06/1807 (m0064-e-01), noiva Quitéria Carrilha, não Quitéria Carvalha, pai da noiva Miguel Carrilho, não Miguel Carvalho; 24/10/1807 (m0066-d-02), mãe da noiva Luísa Fernandes, não Maria Fernandes; 23/09/1815 (m0091-d-01), mãe da noiva Ana Garcia, não Antónia Garcia.
 
+No segundo lote do mesmo dia corrigiu-se mais um: 21/02/1792 (m0021-d-02), pai do noivo Matias Pires, não Mateus Pires, como no batismo de 21/01/1793 (B3 m0070-e-01).
+
 Estado depois da revisão: **267 confirmadas e 52 pendentes**.
