@@ -133,6 +133,8 @@ Regras do cartão:
 - Campo sem valor mostra `—` em `--tinta-fraca`; nunca se esconde o campo.
 - Toda a pessoa referida é um botão clicável que leva à ficha dela; pessoas sem registo próprio
   aparecem como texto em itálico `desconhecido`, em `--tinta-fraca`, sem borda de realce.
+- Em «Assentos», a ligação entre a árvore e o original S8 (`.fontes li.liga`) é uma linha com o texto
+  do acontecimento e o botão da outra ficha, com `gap:8px`.
 - Notas dos assentos aparecem em `--tinta-fraca`, 13.5px, largura máxima 68 caracteres.
 
 ---

@@ -92,7 +92,7 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
    `assentos_s8.ged` e `dados/assentos_s8_revisao.json`. `--check` verifica estes resultados
    sem os escrever. Só assentos `confirmado` entram na árvore e no GEDCOM suplementar;
    leituras `pendente` ficam apenas no relatório de revisão.
-3. A página carrega `dados.js` e depois `dados_s8.js?v=N`, antes do seu próprio script.
+3. A página carrega `dados.js`, depois `dados_s8.js?v=N` e `ligacoes_s8.js?v=N` (ponto 19), antes do seu próprio script.
    O segundo ficheiro acrescenta pessoas e famílias a `window.ARVORE`, ajustando os índices
    relativos pelo tamanho da base. Não altera pessoas, famílias ou índices anteriores.
    `window.ARVORE.assentosS8` guarda os IDs aplicados e impede aplicação dupla.
@@ -208,15 +208,33 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     quando os dois lados dão os pais, pais compatíveis), `provável`, `possível` e `fraco`. Um óbito
     em que um dos lados só dá o nome próprio nunca passa de `provável`; irmãos homónimos nunca
     passam de `possível`, salvo quando o segundo nome próprio os distingue. O mesmo assento pode ter
-    mais de uma linha quando a base repete o casal em vários núcleos. A ligação à árvore continua por fazer.
+    mais de uma linha quando a base repete o casal em vários núcleos. Só o grau `mesmo assento` está
+    ligado à árvore (ponto 19).
 
 18. Livros mistos (24/12/2026). O M1 (1615–1659) e o M2 (1659–1692) têm transcrição própria, com
     batismos, óbitos e casamentos no mesmo ficheiro, separados por `tipo`. O M3 é o mesmo livro do B1,
     noutra digitalização: não tem transcrição, para não contar duas vezes os mesmos assentos, e as
     leituras feitas nele estão no B1, com a imagem do M3 em `nota_revisao` e no excerto.
+19. Ligação do S8 à árvore (24/12/2026). `python3 scripts/ligar_s8_base.py` liga as correspondências
+    do grau `mesmo assento` do ponto 17, e só essas; `--check` verifica sem escrever. Liga
+    acontecimentos, não pessoas: o mesmo casamento, batismo ou óbito nos dois lados. Nada se funde,
+    `dados.js` não muda e o GEDCOM não leva as ligações. A razão é que há fichas da base que juntam
+    pessoas diferentes (a 5968, José Martins, tem casamentos de 1751 a 1881): ligar a pessoa daria
+    essa junção por certa. Escreve `dados/ligacoes_s8_base.csv`, com todas as correspondências do
+    grau, e `ligacoes_s8.js`, só com as ligadas, para a página. Regras:
+    - Fica `por rever`, sem ligação, o óbito em que a idade do termo dista mais de 10 anos do
+      nascimento na base ou não permite nenhum dos casamentos dela, e o batismo que cai numa pessoa
+      da base a que outro batismo do S8 acerta em mais datas. A coluna `observacao` diz o motivo.
+    - Um casamento em que a base dá outros pais a um dos noivos liga-se, porque a data e os dois
+      nomes são os mesmos, mas a ficha avisa.
+    - Se a base repete o assento em várias fichas ou núcleos, liga-se a todos.
+    Na página, a ligação aparece em «Assentos», nas duas fichas. `ligacoes_s8.js` guarda o número de
+    pessoas da base com que foi gerado: se `dados.js` mudar de tamanho, a página ignora as ligações
+    até se correr outra vez o script. Correr depois de `gerar_assentos_s8.py`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
-ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` sobe quando este muda.
+ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` e a de `ligacoes_s8.js` sobem
+quando os ficheiros mudam.
 
 
 ## 4. Contratos de dados
@@ -273,7 +291,7 @@ próprias, para manter a compatibilidade com Gramps e MyHeritage.
 
 Dois destinos, a partir dos mesmos ficheiros:
 
-1. **GitHub Pages** — `index.html` + `dados.js` + `dados_s8.js` na raiz do repositório, ramo `main`.
+1. **GitHub Pages** — `index.html` + `dados.js` + `dados_s8.js` + `ligacoes_s8.js` na raiz do repositório, ramo `main`.
    Público, com `<meta name="robots" content="noindex,nofollow">`.
    O build Jekyll usa `_config.yml` para excluir `fontes/` da publicação: as fotografias
    ficam no Git e são consultadas através das ligações ao arquivo; não são necessárias
