@@ -21,7 +21,7 @@ Lidas todas as imagens, m0001 a m0144: **1230 entradas, 1064 confirmadas e 166 p
 ## Os três livros mistos
 
 - **M1 (1615–1659):** este.
-- **M2 (1659–1692):** continua o M1. As notas finais do M1 remetem para o «livro novo».
+- **M2 (1659–1692):** continua o M1 e está lido ([RETOMAR_M2](RETOMAR_M2.md)). As notas finais do M1 remetem para o «livro novo».
 - **M3 (1692–1705):** é o mesmo livro do B1, digitalizado página a página. Não tem transcrição própria: serviu para reler o B1 em 23/12/2026 ([RETOMAR_B1](RETOMAR_B1.md)).
 
 ## Regras aplicadas

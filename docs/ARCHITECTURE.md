@@ -210,7 +210,7 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     passam de `possível`, salvo quando o segundo nome próprio os distingue. O mesmo assento pode ter
     mais de uma linha quando a base repete o casal em vários núcleos. A ligação à árvore continua por fazer.
 
-18. Livros mistos (23/12/2026). O M1 (1615–1659) tem transcrição própria e o M2 (1659–1692) terá, com
+18. Livros mistos (24/12/2026). O M1 (1615–1659) e o M2 (1659–1692) têm transcrição própria, com
     batismos, óbitos e casamentos no mesmo ficheiro, separados por `tipo`. O M3 é o mesmo livro do B1,
     noutra digitalização: não tem transcrição, para não contar duas vezes os mesmos assentos, e as
     leituras feitas nele estão no B1, com a imagem do M3 em `nota_revisao` e no excerto.
