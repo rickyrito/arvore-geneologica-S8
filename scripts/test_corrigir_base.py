@@ -68,6 +68,20 @@ class CorrigirBase(unittest.TestCase):
         c = corrigir({'acao': 'valor', 'pessoa': 2, 'campo': 'óbito', 'antes': '01/01/1790', 'depois': '01/01/1800'})
         self.assertEqual(c.p[2][cb.OBITO], '01/01/1800')
 
+    def test_casamento_repetido_e_data_errada(self):
+        juntar = {'acao': 'conjuge', 'nucleo': 4, 'pessoa': 3, 'lado': 'mulher'}
+        b = base()
+        b['f'].append([2, -1, '', '', []])
+        b['p'][2][cb.FAMS].append(4)
+        b['p'][3][cb.FAMS].append(4)
+        c = cb.aplicar(b, {'data': '25/12/2026', 'casos': [{'caso': 1, 's8': 'S8-X', 'correcao': 'C.', 'passos': [
+            juntar, {'acao': 'repetido', 'nucleo': 4, 'igual_a': 1},
+            {'acao': 'data_casamento', 'nucleo': 1, 'antes': '01/01/1750', 'depois': '01/01/1751'}]}]})
+        self.assertEqual((c.f[4], c.f[1][cb.MARR]), ([-1, -1, '', '', []], '01/01/1751'))
+        self.assertEqual((c.p[2][cb.FAMS], c.p[3][cb.FAMS]), ([1, 2], [1]))
+        with self.assertRaises(AssertionError):
+            corrigir({'acao': 'repetido', 'nucleo': 2, 'igual_a': 1})
+
     def test_recusa_o_que_nao_bate_com_a_base(self):
         for passo in ({**SEPARAR, 'nucleos': [0]}, {'acao': 'pais', 'pessoa': 2, 'nucleo': 0},
                       {'acao': 'pais', 'pessoa': 2, 'nucleo': 1},
@@ -91,22 +105,34 @@ class BaseReal(unittest.TestCase):
         cls.correcoes = json.loads(cb.CORRECOES.read_text(encoding='utf-8'))
         cls.c = cb.aplicar(copy.deepcopy(cls.antes), cls.correcoes)
 
+    def passos(self, acao):
+        return [x for c in self.correcoes['casos'] for x in c['passos'] if x['acao'] == acao]
+
     def test_so_mudam_as_fichas_dos_casos(self):
         mudadas = {i for i, q in enumerate(self.antes['p']) if q != self.c.p[i]}
         self.assertLessEqual(mudadas, self.c.tocadas)
-        self.assertTrue(all(a[cb.NOME] == b[cb.NOME] for a, b in zip(self.antes['p'], self.c.p)))
+        nomes = {x['pessoa']: (x['antes'], x['depois']) for x in self.passos('valor') if x['campo'] == 'nome'}
+        self.assertEqual(nomes, {i: (a[cb.NOME], b[cb.NOME]) for i, (a, b) in enumerate(zip(self.antes['p'], self.c.p))
+                                 if a[cb.NOME] != b[cb.NOME]})
 
     def test_nenhum_acontecimento_se_perde(self):
         def datas(p):
             return Counter(q[k] for q in p for k in (cb.NASC, cb.BAPT, cb.OBITO) if q[k])
-        valores = [x for c in self.correcoes['casos'] for x in c['passos'] if x['acao'] == 'valor']
+        valores = [x for x in self.passos('valor') if x['campo'] != 'nome']
         self.assertEqual(datas(self.antes['p']) + Counter(x['depois'] for x in valores),
                          datas(self.c.p) + Counter(x['antes'] for x in valores))
-        self.assertEqual([f[2:4] for f in self.antes['f']], [f[2:4] for f in self.c.f[:len(self.antes['f'])]])
+        nucleos = [f[2:4] for f in self.antes['f']]
+        for x in self.passos('data_casamento'):
+            self.assertEqual(nucleos[x['nucleo']][0], x['antes'])
+            nucleos[x['nucleo']][0] = x['depois']
+        for x in self.passos('repetido'):
+            self.assertEqual(nucleos[x['nucleo']][1], '')
+            nucleos[x['nucleo']] = ['', '']
+        self.assertEqual(nucleos, [f[2:4] for f in self.c.f[:len(nucleos)]])
 
     def test_cada_caso_tem_um_so_termo(self):
         casos = self.correcoes['casos']
-        self.assertEqual(len({x.get('s8', x['caso']) for x in casos}), len(casos))
+        self.assertEqual(len({(x.get('s8', x['caso']), x['ficha']) for x in casos}), len(casos))
         self.assertTrue(all('s8' in x or 'blogue' in x for x in casos))
         self.assertEqual([x['caso'] for x in casos], list(range(1, len(casos) + 1)))
 

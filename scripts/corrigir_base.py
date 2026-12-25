@@ -17,7 +17,7 @@ BASE = RAIZ / 'dados/base_blogue.json.gz'
 CORRECOES = RAIZ / 'dados/correcoes_base.json'
 NOME, SEXO, NASC, BAPT, OBITO, COD, FAMC, FAMS, FAMILIA, REFS, FONTES = range(11)
 HUSB, WIFE, MARR, NOTA, CHIL = range(5)
-CAMPOS = {'nascimento': NASC, 'batismo': BAPT, 'óbito': OBITO}
+CAMPOS = {'nome': NOME, 'nascimento': NASC, 'batismo': BAPT, 'óbito': OBITO}
 MESES = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split()
 
 
@@ -112,6 +112,19 @@ class Corretor:
             assert self.p[i][campo] == x['antes'], f"{x['campo']} da ficha {i}"
             self.p[i][campo] = x['depois']
             self.tocadas.add(i)
+        elif acao == 'data_casamento':
+            f = self.f[x['nucleo']]
+            assert f[MARR] == x['antes'], f"data do núcleo {x['nucleo']}"
+            f[MARR] = x['depois']
+            self.tocadas |= {i for i in f[:2] if i >= 0}
+        elif acao == 'repetido':
+            # O lugar fica vazio, sem cônjuges, para os índices seguintes não mudarem.
+            j, f = x['nucleo'], self.f[x['nucleo']]
+            assert f[:2] == self.f[x['igual_a']][:2] and not f[CHIL], f"núcleo {j}: não é igual ao {x['igual_a']}"
+            for i in f[:2]:
+                self.p[i][FAMS].remove(j)
+                self.tocadas.add(i)
+            self.f[j] = [-1, -1, '', '', []]
         elif acao == 'data':
             de, para, campo = x['de'], self.pessoa(x['para']), CAMPOS[x['campo']]
             assert self.p[de][campo] == x['data'] and not self.p[para][campo], f"{x['campo']} da ficha {de}"
