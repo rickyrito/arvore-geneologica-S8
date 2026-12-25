@@ -30,7 +30,8 @@ Não há base de dados, nem API, nem build. O estado vive em ficheiros.
 /dados                CSV gerados: pessoas, casamentos, batismos, óbitos,
                       duplicados, suspeitas, conflitos_registos,
                       acrescentos_aplicados
-                      CSV mantido à mão: acrescentos_carlos
+                      mantidos à mão: acrescentos_carlos.csv, correcoes_base.json
+                      base_blogue.json.gz: a base como saiu do passo 13, antes das correções
 ```
 
 Regra: tudo em `/dados` e `dados.js` é **gerado**. Corrige-se o parser e volta-se a gerar;
@@ -39,6 +40,11 @@ não se edita o resultado.
 Exceção para correções da base existente: `dados/acrescentos_carlos.csv`. É o ficheiro de entrada da informação que
 não vem do blogue — o que o autor da investigação enviou por email e o que se leu em
 assentos fotografados. Escreve-se à mão, cada linha leva a sua fonte, e o passo 12 aplica-o.
+
+Segunda exceção, desde 25/12/2026: `dados/correcoes_base.json`. Os programas dos passos 1 a 8 e 13
+e o `dados_final.json` já não existem, por isso a base não se pode voltar a gerar. Os erros da
+junção de homónimos corrigem-se nesse ficheiro, caso a caso, e o passo 14 aplica-os. `dados.js`
+continua a não se editar à mão.
 
 ---
 
@@ -61,6 +67,7 @@ Ordem fixa. Cada etapa lê ficheiros da anterior e escreve os seus.
 | 11 | `limpar.py` | 10 | `dados_final.json` limpo, `suspeitas.csv` |
 | 12 | `aplicar_acrescentos.py` | 11 + `dados/acrescentos_carlos.csv` | `dados_final.json`, `acrescentos_aplicados.csv` |
 | 13 | `ged_final.py` | 12 | `familia_soito.ged`, `dados.js` |
+| 14 | `corrigir_base.py` | `dados/base_blogue.json.gz` (saída do 13) + `dados/correcoes_base.json` | `dados.js`, `familia_soito.ged` |
 
 O passo 9 liga cada assento à pessoa certa por três regras, e não só pelo nome:
 
@@ -219,7 +226,7 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     do grau `mesmo assento` do ponto 17, e só essas; `--check` verifica sem escrever. Liga
     acontecimentos, não pessoas: o mesmo casamento, batismo ou óbito nos dois lados. Nada se funde,
     `dados.js` não muda e o GEDCOM não leva as ligações. A razão é que há fichas da base que juntam
-    pessoas diferentes (a 5968, José Martins, tem casamentos de 1751 a 1881): ligar a pessoa daria
+    pessoas diferentes (a 5968, José Martins, tem casamentos de 1751 a 1881; ver o ponto 21): ligar a pessoa daria
     essa junção por certa. Escreve `dados/ligacoes_s8_base.csv`, com todas as correspondências do
     grau, e `ligacoes_s8.js`, só com as ligadas, para a página. Regras:
     - Fica `por rever`, sem ligação, o óbito em que a idade do termo dista mais de 10 anos do
@@ -238,6 +245,23 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     em `revisoes`. A comparação mostrou também que quase todos os casamentos em que a base dá outros
     pais vêm da junção de homónimos na base, e não de erro do blogue nem do S8. Lista em
     `docs/RETOMAR_<livro>.md`.
+21. Correção da base (25/12/2026). `python3 scripts/corrigir_base.py` aplica os 42 casos de
+    `dados/correcoes_base.json`: 34 casamentos em que a base dava outros pais a um dos noivos e 8
+    óbitos postos num homónimo. Parte sempre de `dados/base_blogue.json.gz`, por isso corre as vezes
+    que forem precisas; `--check` verifica sem escrever. Regras:
+    - Se a ficha é só daquela pessoa, muda-se a ligação aos pais. Se junta várias, a do caso passa a
+      pessoa própria, com o casamento, os filhos e a fonte. Vão com ela os outros casamentos que os
+      termos mostram ser da mesma pessoa (viúvo da noiva anterior e os mesmos pais).
+    - Os pais são o casal que a base já tem com esses nomes; só se criou casal novo em três casos.
+    - Pessoas e núcleos novos entram no fim, para os índices existentes não mudarem: a base passou de
+      22 207 para 22 239 pessoas e de 9253 para 9256 núcleos.
+    - Cada passo confirma que a base está como o caso a descreve e para se não estiver.
+    - As fichas mudadas levam em «Assentos» a data, o termo e o que se corrigiu.
+    - Dois casos repõem ligações que o passo 11 tinha tirado por causa do erro (núcleos 1435 e 2321);
+      as linhas ficam em `suspeitas.csv`, que é a saída desse passo.
+    Só se corrigiram estes casos: algumas destas fichas ainda juntam outros homónimos (a 5968, José
+    Martins, continua com casamentos de 1751 a 1881). Depois de correr, correr também
+    `gerar_assentos_s8.py`, os dois cruzamentos e `ligar_s8_base.py`, e subir o `?v=N`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` e a de `ligacoes_s8.js` sobem
