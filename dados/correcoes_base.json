@@ -98,6 +98,38 @@
     {"acao": "pessoa", "pessoa": "N26", "nome": "Manuel Vaz Lavrador", "sexo": "", "pais": 2407},
     {"acao": "data", "campo": "nascimento", "de": 5803, "para": "N26", "data": "30/03/1907", "fontes": []},
     {"acao": "data", "campo": "batismo", "de": 5803, "para": "N26", "data": "07/04/1907", "fontes": ["Batismo 1907 — Batismos 1906 a 1910"]},
-    {"acao": "pais", "pessoa": 5802, "nucleo": 2321}]}
+    {"acao": "pais", "pessoa": 5802, "nucleo": 2321}]},
+  {"caso": 43, "s8": "S8-C1-m0059-d-01", "acontecimento": "casamento 06/05/1751", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O de 1751 passa a pessoa própria, filho de Domingos Martins e Isabel Gonçalves.", "observacao": "O termo dá Isabel Marques como noiva e Maria Nunes como primeira mulher, já defunta; no blogue a noiva é Maria Nunes. Fica a do blogue. Pode ser o José Martins casado em 1735 com Maria Mendes (ficha 13997), com os mesmos pais, mas o nome da mulher não é o mesmo: não se juntam.", "passos": [
+    {"acao": "separar", "pessoa": "N27", "nome": "José Martins", "sexo": "", "de": 5968, "nucleos": [5461], "fontes": ["Casamento 06/05/1751 — Casamentos 1750-1754"], "pais": 5267}]},
+  {"caso": 44, "s8": "S8-C2-m0046-d-02", "acontecimento": "casamento 12/07/1800", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O de 1800 passa a pessoa própria, filho de José Martins e Maria Fernandes, de Vila Boa.", "passos": [
+    {"acao": "separar", "pessoa": "N28", "nome": "José Martins", "sexo": "", "de": 5968, "nucleos": [6182], "fontes": ["Casamento 12/07/1800 — Casamentos de 1800 a 1804 (40)"], "pais": 6183}]},
+  {"caso": 45, "s8": "S8-C2-m0061-e-01", "acontecimento": "casamento 23/06/1806", "ficha": 5968, "erro": "O casamento de 1806 não tinha núcleo: os dois noivos estavam juntos com os de 12/07/1800, que têm os mesmos nomes e outros pais.", "correcao": "Os noivos de 1806 passam a pessoas próprias: José Martins, de Aldeia Velha, filho de Francisco Martins e Luísa Martins, e Luísa Gonçalves, filha de Manuel Gonçalves e Isabel Nunes.", "passos": [
+    {"acao": "casal", "nucleo": "F4", "marido": "Francisco Martins", "mulher": "Luísa Martins"},
+    {"acao": "pessoa", "pessoa": "N29", "nome": "José Martins", "sexo": "", "pais": "F4"},
+    {"acao": "pessoa", "pessoa": "N30", "nome": "Luísa Gonçalves", "sexo": "", "pais": 6285, "no_lugar_de": 15699},
+    {"acao": "unir", "nucleo": "F5", "marido": "N29", "mulher": "N30", "data": "23/06/1806"},
+    {"acao": "fontes", "de": 5968, "para": "N29", "fontes": ["Casamento 23/06/1806 — Casamentos de 1805 a 1809 (53)"]},
+    {"acao": "fontes", "de": 15699, "para": "N30", "fontes": ["Casamento 23/06/1806 — Casamentos de 1805 a 1809 (53)"]}]},
+  {"caso": 46, "blogue": "Casamentos de 1810 a 1815 (68)", "acontecimento": "casamento 02/08/1810", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O de 1810 passa a pessoa própria, filho de Manuel Martins de Guimar e Maria Gomes.", "passos": [
+    {"acao": "separar", "pessoa": "N31", "nome": "José Martins", "sexo": "", "de": 5968, "nucleos": [6334], "fontes": ["Casamento 02/08/1810 — Casamentos de 1810 a 1815 (68)"], "pais": 6335}]},
+  {"caso": 47, "blogue": "Casamentos de 1821 a 1824 (31)", "acontecimento": "casamento 12/06/1822", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O de 1822 passa a pessoa própria, filho de Manuel Martins.", "observacao": "O termo S8-C00001-m0009-e-03 está pendente, com o mês e o apelido da mãe mal legíveis; a mãe fica por pôr.", "passos": [
+    {"acao": "casal", "nucleo": "F6", "marido": "Manoel Martins", "mulher": ""},
+    {"acao": "separar", "pessoa": "N32", "nome": "José Martins", "sexo": "", "de": 5968, "nucleos": [6528], "fontes": ["Casamento 12/06/1822 — Casamentos de 1821 a 1824 (31)"], "pais": "F6"}]},
+  {"caso": 48, "s8": "S8-C00001-m0148-e-01", "acontecimento": "casamento 09/08/1858", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O casamento de 1858 passa para José Martins Quintanejo, viúvo de Maria Sagaz.", "observacao": "O batismo S8-N00001-m0025-e-02, de um filho de José Martins e Maria Sagas, dá Domingos Martins e Maria Pires como avós paternos, os pais do noivo de 1858. No casamento de 1853 a mãe é Maria Pereira.", "passos": [
+    {"acao": "casamento", "nucleo": 6939, "de": 5968, "para": 16922, "fontes": ["Casamento 09/08/1858 — Casamentos de 1855 a 1859 (43)"]}]},
+  {"caso": 49, "s8": "S8-C00023-m0008-e-01", "acontecimento": "casamento 14/05/1881", "ficha": 5968, "erro": "A ficha 5968 juntava vários José Martins.", "correcao": "O casamento de 1881 passa para José Martins da Teresa, casado com Isabel Maria Jorge.", "observacao": "Os batismos dos filhos de José Martins da Teresa e Isabel Jorge (S8-N00010-m0035-e-01 e outros) dão os pais dos dois noivos de 1881 como avós. Na ficha 5968 fica o pai de Modesto, batizado em 1904.", "passos": [
+    {"acao": "casamento", "nucleo": 7272, "de": 5968, "para": 5253, "fontes": ["Casamento 14/05/1881 — Casamentos 1880 a 1884"]}]},
+  {"caso": 50, "blogue": "Casamentos 1795-1799", "acontecimento": "casamento 02/07/1796", "ficha": 2098, "erro": "A ficha dava como pais Domingos Dias e Maria Nunes, que são os sogros do irmão.", "correcao": "Filho de Manuel Lourenço e Rosa Luís.", "observacao": "O termo S8-C2-m0033-e-01 dá os mesmos pais, mas está pendente por não se ler o dia.", "passos": [
+    {"acao": "pais", "pessoa": 2098, "nucleo": 5468}]},
+  {"caso": 51, "s8": "S8-C1-m0067-d-01", "acontecimento": "casamento 21/07/1753", "ficha": 3643, "erro": "A ficha dava como pai Manuel Manso.", "correcao": "Filho de Francisco Lourenço e Maria Nabais.", "observacao": "A genealogia dá o casamento em 21/07/1752; o termo e a transcrição do blogue dão 1753. A data fica como estava.", "passos": [
+    {"acao": "pais", "pessoa": 3643, "nucleo": 5271}]},
+  {"caso": 52, "s8": "S8-C00001-m0015-e-01", "acontecimento": "casamento 28/04/1824", "ficha": 4918, "erro": "A ficha dava como pai Luís Fernandes.", "correcao": "Filha de Manuel Martins e Luísa Gonçalves.", "observacao": "O termo tem 27/04/1824.", "passos": [
+    {"acao": "pais", "pessoa": 4918, "nucleo": 6560}]},
+  {"caso": 53, "s8": "S8-C00001-m0129-e-01", "acontecimento": "casamento 04/06/1855", "ficha": 2515, "erro": "A ficha juntava duas Maria Nunes Dias, casadas em 1855 e em 1870.", "correcao": "A de 1855 passa a pessoa própria, filha de José Nunes Dias e Maria Garcia; a de 1870 é filha de José Nunes Dias e Ana Martins.", "observacao": "O casamento de 1870 é o S8-C00012-m0008-e-02. A noiva tinha 25 anos; o batismo S8-B4-m0353-d-01 é de 22/08/1845, filha de José Nunes Dias e Ana Martins da Teresa.", "passos": [
+    {"acao": "separar", "pessoa": "N33", "nome": "Maria Nunes Dias", "sexo": "F", "de": 2515, "nucleos": [6897], "fontes": ["Casamento 04/06/1855 — Casamentos de 1855 a 1859 (43)"], "pais": 6898},
+    {"acao": "pais", "pessoa": 2515, "nucleo": 6737}]},
+  {"caso": 54, "s8": "S8-N00005-m0018-e-02", "acontecimento": "batismo 02/06/1878", "ficha": 111, "erro": "A genealogia dava o nascimento a 28/05/1888 e o batismo a 02/06/1888.", "correcao": "Nasceu a 28/05/1878 e foi batizado a 02/06/1878.", "observacao": "O dia e o mês são os mesmos nos dois lados. No casamento, em 14/10/1905, tinha 27 anos.", "passos": [
+    {"acao": "valor", "pessoa": 111, "campo": "nascimento", "antes": "28/05/1888", "depois": "28/05/1878"},
+    {"acao": "valor", "pessoa": 111, "campo": "batismo", "antes": "02/06/1888", "depois": "02/06/1878"}]}
  ]
 }

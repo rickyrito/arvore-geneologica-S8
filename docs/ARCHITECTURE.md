@@ -226,8 +226,8 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     do grau `mesmo assento` do ponto 17, e só essas; `--check` verifica sem escrever. Liga
     acontecimentos, não pessoas: o mesmo casamento, batismo ou óbito nos dois lados. Nada se funde,
     `dados.js` não muda e o GEDCOM não leva as ligações. A razão é que há fichas da base que juntam
-    pessoas diferentes (a 5968, José Martins, tem casamentos de 1751 a 1881; ver o ponto 21): ligar a pessoa daria
-    essa junção por certa. Escreve `dados/ligacoes_s8_base.csv`, com todas as correspondências do
+    pessoas diferentes (a 5968, José Martins, tinha casamentos de 1751 a 1881; ver o ponto 21):
+    ligar a pessoa daria essa junção por certa. Escreve `dados/ligacoes_s8_base.csv`, com todas as correspondências do
     grau, e `ligacoes_s8.js`, só com as ligadas, para a página. Regras:
     - Fica `por rever`, sem ligação, o óbito em que a idade do termo dista mais de 10 anos do
       nascimento na base ou não permite nenhum dos casamentos dela, e o batismo que cai numa pessoa
@@ -245,22 +245,26 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     em `revisoes`. A comparação mostrou também que quase todos os casamentos em que a base dá outros
     pais vêm da junção de homónimos na base, e não de erro do blogue nem do S8. Lista em
     `docs/RETOMAR_<livro>.md`.
-21. Correção da base (25/12/2026). `python3 scripts/corrigir_base.py` aplica os 42 casos de
-    `dados/correcoes_base.json`: 34 casamentos em que a base dava outros pais a um dos noivos e 8
-    óbitos postos num homónimo. Parte sempre de `dados/base_blogue.json.gz`, por isso corre as vezes
+21. Correção da base (25/12/2026). `python3 scripts/corrigir_base.py` aplica os 54 casos de
+    `dados/correcoes_base.json`: 45 casamentos em que a base dava outros pais a um dos noivos ou o
+    punha na ficha de um homónimo, 8 óbitos postos num homónimo e 1 batismo com o ano errado. Parte sempre de `dados/base_blogue.json.gz`, por isso corre as vezes
     que forem precisas; `--check` verifica sem escrever. Regras:
     - Se a ficha é só daquela pessoa, muda-se a ligação aos pais. Se junta várias, a do caso passa a
       pessoa própria, com o casamento, os filhos e a fonte. Vão com ela os outros casamentos que os
       termos mostram ser da mesma pessoa (viúvo da noiva anterior e os mesmos pais).
-    - Os pais são o casal que a base já tem com esses nomes; só se criou casal novo em três casos.
+    - Os pais são o casal que a base já tem com esses nomes; só se criou casal novo em cinco casos.
     - Pessoas e núcleos novos entram no fim, para os índices existentes não mudarem: a base passou de
-      22 207 para 22 239 pessoas e de 9253 para 9256 núcleos.
+      22 207 para 22 249 pessoas e de 9253 para 9259 núcleos. Casos novos vão para o fim do ficheiro.
     - Cada passo confirma que a base está como o caso a descreve e para se não estiver.
-    - As fichas mudadas levam em «Assentos» a data, o termo e o que se corrigiu.
+    - As fichas mudadas levam em «Assentos» a data, o termo e o que se corrigiu. Em três casos o
+      termo do S8 está pendente ou não foi encontrado: a prova é a transcrição do blogue, no campo
+      `blogue`, e a ficha di-lo.
+    - A ficha 5968 ficou só com o pai de Modesto (batizado em 1904). Os sete casamentos que juntava
+      passaram para cinco pessoas novas e para duas fichas que já existiam (16922 e 5253).
     - Dois casos repõem ligações que o passo 11 tinha tirado por causa do erro (núcleos 1435 e 2321);
       as linhas ficam em `suspeitas.csv`, que é a saída desse passo.
-    Só se corrigiram estes casos: algumas destas fichas ainda juntam outros homónimos (a 5968, José
-    Martins, continua com casamentos de 1751 a 1881). Depois de correr, correr também
+    Só se corrigiram estes casos: a base ainda tem outras fichas que juntam homónimos (por exemplo
+    4915, Gabriel Nunes, 1797, Manuel Antunes, e 6890, Maria Antunes). Depois de correr, correr também
     `gerar_assentos_s8.py`, os dois cruzamentos e `ligar_s8_base.py`, e subir o `?v=N`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma

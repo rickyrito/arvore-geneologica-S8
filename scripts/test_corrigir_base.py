@@ -1,3 +1,4 @@
+from collections import Counter
 import copy
 import json
 from pathlib import Path
@@ -52,6 +53,21 @@ class CorrigirBase(unittest.TestCase):
                       'fontes': ['Óbito C']})
         self.assertEqual((c.p[2][cb.OBITO], c.p[7][cb.OBITO]), ('', '01/01/1790'))
 
+    def test_casamento_que_faltava(self):
+        c = corrigir({'acao': 'casal', 'nucleo': 'F', 'marido': 'Pai Três', 'mulher': ''},
+                     {'acao': 'pessoa', 'pessoa': 'N', 'nome': 'José', 'sexo': '', 'pais': 'F'},
+                     {'acao': 'pessoa', 'pessoa': 'M', 'nome': 'Eva', 'sexo': '', 'pais': 3, 'no_lugar_de': 2},
+                     {'acao': 'unir', 'nucleo': 'G', 'marido': 'N', 'mulher': 'M', 'data': '02/02/1785'},
+                     {'acao': 'fontes', 'de': 2, 'para': 'N', 'fontes': ['Casamento B']})
+        self.assertEqual(c.f[4], [7, -1, '', '', [8]])
+        self.assertEqual(c.f[5], [8, 9, '02/02/1785', '', []])
+        self.assertEqual((c.f[3][cb.CHIL], c.p[2][cb.FAMC]), ([9], 0))
+        self.assertIn('Casamento B', c.p[8][cb.FONTES])
+
+    def test_mudar_um_valor_so_a_partir_do_que_esta(self):
+        c = corrigir({'acao': 'valor', 'pessoa': 2, 'campo': 'óbito', 'antes': '01/01/1790', 'depois': '01/01/1800'})
+        self.assertEqual(c.p[2][cb.OBITO], '01/01/1800')
+
     def test_recusa_o_que_nao_bate_com_a_base(self):
         for passo in ({**SEPARAR, 'nucleos': [0]}, {'acao': 'pais', 'pessoa': 2, 'nucleo': 0},
                       {'acao': 'pais', 'pessoa': 2, 'nucleo': 1},
@@ -82,13 +98,16 @@ class BaseReal(unittest.TestCase):
 
     def test_nenhum_acontecimento_se_perde(self):
         def datas(p):
-            return sorted(q[k] for q in p for k in (cb.NASC, cb.BAPT, cb.OBITO) if q[k])
-        self.assertEqual(datas(self.antes['p']), datas(self.c.p))
+            return Counter(q[k] for q in p for k in (cb.NASC, cb.BAPT, cb.OBITO) if q[k])
+        valores = [x for c in self.correcoes['casos'] for x in c['passos'] if x['acao'] == 'valor']
+        self.assertEqual(datas(self.antes['p']) + Counter(x['depois'] for x in valores),
+                         datas(self.c.p) + Counter(x['antes'] for x in valores))
         self.assertEqual([f[2:4] for f in self.antes['f']], [f[2:4] for f in self.c.f[:len(self.antes['f'])]])
 
     def test_cada_caso_tem_um_so_termo(self):
         casos = self.correcoes['casos']
-        self.assertEqual(len({x['s8'] for x in casos}), len(casos))
+        self.assertEqual(len({x.get('s8', x['caso']) for x in casos}), len(casos))
+        self.assertTrue(all('s8' in x or 'blogue' in x for x in casos))
         self.assertEqual([x['caso'] for x in casos], list(range(1, len(casos) + 1)))
 
 

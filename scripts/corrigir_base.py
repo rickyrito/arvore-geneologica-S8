@@ -43,6 +43,14 @@ class Corretor:
         self.tocadas.add(i)
         return i
 
+    def unir(self, chave, marido, mulher, data=''):
+        self.f.append([marido, mulher, data, '', []])
+        self.nucleos[chave] = j = len(self.f) - 1
+        for i in (marido, mulher):
+            if i >= 0:
+                self.p[i][FAMS].append(j)
+                self.tocadas.add(i)
+
     def mudar_fontes(self, de, para, fontes):
         for fonte in fontes:
             self.p[de][FONTES].remove(fonte)
@@ -74,11 +82,9 @@ class Corretor:
     def passo(self, x):
         acao = x['acao']
         if acao == 'casal':
-            m, w = self.criar(x['marido']), self.criar(x['mulher'])
-            self.f.append([m, w, '', '', []])
-            self.nucleos[x['nucleo']] = j = len(self.f) - 1
-            self.p[m][FAMS].append(j)
-            self.p[w][FAMS].append(j)
+            self.unir(x['nucleo'], self.criar(x['marido']), self.criar(x['mulher']) if x['mulher'] else -1)
+        elif acao == 'unir':
+            self.unir(x['nucleo'], self.pessoa(x['marido']), self.pessoa(x['mulher']), x['data'])
         elif acao == 'separar':
             i = self.criar(x['nome'], x['sexo'], x['pessoa'])
             for j in x['nucleos']:
@@ -86,7 +92,10 @@ class Corretor:
             self.mudar_fontes(x['de'], i, x['fontes'])
             self.dar_pais(i, self.nucleo(x['pais']), x['de'])
         elif acao == 'pessoa':
-            self.dar_pais(self.criar(x['nome'], x['sexo'], x['pessoa']), self.nucleo(x['pais']))
+            self.dar_pais(self.criar(x['nome'], x['sexo'], x['pessoa']), self.nucleo(x['pais']), x.get('no_lugar_de'))
+        elif acao == 'fontes':
+            self.mudar_fontes(x['de'], self.pessoa(x['para']), x['fontes'])
+            self.tocadas |= {x['de'], self.pessoa(x['para'])}
         elif acao == 'pais':
             self.dar_pais(self.pessoa(x['pessoa']), self.nucleo(x['nucleo']))
         elif acao == 'casamento':
@@ -97,6 +106,11 @@ class Corretor:
             i, f, lado = x['pessoa'], self.f[x['nucleo']], HUSB if x['lado'] == 'marido' else WIFE
             assert f[lado] < 0 and x['nucleo'] in self.p[i][FAMS], f"núcleo {x['nucleo']}: lugar ocupado"
             f[lado] = i
+            self.tocadas.add(i)
+        elif acao == 'valor':
+            i, campo = x['pessoa'], CAMPOS[x['campo']]
+            assert self.p[i][campo] == x['antes'], f"{x['campo']} da ficha {i}"
+            self.p[i][campo] = x['depois']
             self.tocadas.add(i)
         elif acao == 'data':
             de, para, campo = x['de'], self.pessoa(x['para']), CAMPOS[x['campo']]
@@ -137,7 +151,8 @@ def aplicar(base, correcoes):
         antes, c.tocadas = c.tocadas, set()
         for passo in caso['passos']:
             c.passo(passo)
-        marca = f"Correção de {correcoes['data']}, segundo o termo {caso['s8']}: {caso['correcao']}"
+        prova = f"o termo {caso['s8']}" if 's8' in caso else f"o Saber Soito («{caso['blogue']}»)"
+        marca = f"Correção de {correcoes['data']}, segundo {prova}: {caso['correcao']}"
         for i in sorted(c.tocadas):
             c.p[i][FONTES].append(marca)
         c.tocadas |= antes
