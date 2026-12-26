@@ -245,31 +245,48 @@ As novas leituras têm uma cadeia aditiva independente, sem alterar os resultado
     em `revisoes`. A comparação mostrou também que quase todos os casamentos em que a base dá outros
     pais vêm da junção de homónimos na base, e não de erro do blogue nem do S8. Lista em
     `docs/RETOMAR_<livro>.md`.
-21. Correção da base (25/12/2026). `python3 scripts/corrigir_base.py` aplica os 65 casos de
-    `dados/correcoes_base.json`: 54 casamentos em que a base dava outros pais a um dos noivos ou o
-    punha na ficha de um homónimo, 9 óbitos postos num homónimo, 1 batismo com o ano errado e 1 nome
-    mal escrito. Parte sempre de `dados/base_blogue.json.gz`, por isso corre as vezes
-    que forem precisas; `--check` verifica sem escrever. Regras:
+21. Correção da base (25 e 26/12/2026). `python3 scripts/corrigir_base.py` aplica os 377 casos de
+    `dados/correcoes_base.json`. Os 65 de 25/12 são 54 casamentos em que a base dava outros pais a um
+    dos noivos ou o punha na ficha de um homónimo, 9 óbitos postos num homónimo, 1 batismo com o ano
+    errado e 1 nome mal escrito. Os 312 de 26/12 vêm da revisão das fichas com datas impossíveis ou
+    muito improváveis para uma só pessoa (ver o fim deste ponto). Parte sempre de
+    `dados/base_blogue.json.gz`, por isso corre as vezes que forem precisas; `--check` verifica sem
+    escrever. Regras:
     - Se a ficha é só daquela pessoa, muda-se a ligação aos pais. Se junta várias, a do caso passa a
       pessoa própria, com o casamento, os filhos e a fonte. Vão com ela os outros casamentos que os
       termos mostram ser da mesma pessoa (viúvo da noiva anterior e os mesmos pais).
-    - Os pais são o casal que a base já tem com esses nomes; só se criou casal novo em sete casos.
+    - Os pais são o casal que a base já tem com esses nomes; só se criou casal novo quando não o havia
+      (39 casais).
     - Pessoas e núcleos novos entram no fim, para os índices existentes não mudarem: a base passou de
-      22 207 para 22 262 pessoas e de 9253 para 9261 núcleos. Casos novos vão para o fim do ficheiro.
+      22 207 para 22 488 pessoas e de 9253 para 9293 núcleos. Casos novos vão para o fim do ficheiro.
     - Cada passo confirma que a base está como o caso a descreve e para se não estiver.
-    - As fichas mudadas levam em «Assentos» a data, o termo e o que se corrigiu. Em seis casos o
-      termo do S8 está pendente ou não foi encontrado: a prova é a transcrição do blogue, no campo
-      `blogue`, e a ficha di-lo.
-    - Um núcleo repetido (1929) fica vazio, sem cônjuges, como já havia dois na base (741 e 1613);
+    - As fichas mudadas levam em «Assentos» a data, o termo e o que se corrigiu. Em 154 casos o
+      termo do S8 está pendente, não foi encontrado ou é posterior a 1911: a prova é a transcrição ou
+      a genealogia do blogue, no campo `blogue`, e a ficha di-lo. A data da correção é a do ficheiro
+      ou, se o caso a tiver, a do campo `data`.
+    - Além de separar e de mudar pais, casamentos e datas, há passos para trocar o casal de um núcleo
+      (`conjuges`), tirar uma pessoa dos filhos de um casal (`tirar_filho`) e juntar um núcleo repetido
+      ao que fica (`repetido`, só com o mesmo casal e a mesma data ou sem data; a nota passa).
+    - Depois de aplicar, o script para se alguma ficha corrigida casar depois de morrer ou antes dos
+      12 anos.
+    - Um núcleo repetido fica vazio, sem cônjuges, como já havia dois na base (741 e 1613);
       apagá-lo mudaria os índices dos seguintes.
     - A ficha 5968 ficou só com o pai de Modesto (batizado em 1904). Os sete casamentos que juntava
       passaram para cinco pessoas novas e para duas fichas que já existiam (16922 e 5253).
     - Dois casos repõem ligações que o passo 11 tinha tirado por causa do erro (núcleos 1435 e 2321);
       as linhas ficam em `suspeitas.csv`, que é a saída desse passo.
-    Só se corrigiram estes casos: a base ainda tem outras fichas que juntam homónimos (por exemplo a
-    104, Manuel Gomes, com casamentos de 1813 a 1920). Uma contagem de 25/12/2026 dá 218 fichas com
-    datas impossíveis ou muito improváveis para uma só pessoa. Depois de correr, correr também
-    `gerar_assentos_s8.py`, os dois cruzamentos e `ligar_s8_base.py`, e subir o `?v=N`.
+    A contagem de 25/12/2026 dava 218 fichas com datas impossíveis ou muito improváveis: casar depois de
+    morrer ou antes dos 12 anos, casamentos com mais de 50 anos entre si, morrer antes de nascer ou com
+    mais de 105 anos, ou ter filhos longe da data do casamento. Corrigiram-se 215. Ficam três:
+    - 2317, Luís Carlos Martins Pereira: o blogue dá-lhe o óbito em 1957 e o casamento em 1988, e nada
+      diz qual está errado;
+    - 3931, José Aires Nunes Meirinho: casou em 1891 e outra vez em 1947; as datas estão certas;
+    - 17038, José Paradas: o filho nasceu por volta de 1854 e os pais casaram em 1859. Vem do email de
+      Carlos e fica como está.
+    A base ainda tem outros erros da extração, que esta contagem não apanha: pessoas com nome de mês ou
+    de terra («Novembro», «Junho») e filhos sem data própria que casam cedo demais para os pais que têm.
+    Depois de correr, correr também `gerar_assentos_s8.py`, os dois cruzamentos e `ligar_s8_base.py`,
+    e subir o `?v=N`.
 
 O filtro «Assentos originais S8» permite consultar este suplemento. As fontes incluem uma
 ligação ao livro no arquivo. A versão `?v=N` de `dados_s8.js` e a de `ligacoes_s8.js` sobem

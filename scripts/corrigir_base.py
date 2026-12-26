@@ -79,6 +79,21 @@ class Corretor:
         self.p[i][FAMC] = j
         self.tocadas.add(i)
 
+    def mudar_conjuges(self, j, antes, depois):
+        """Troca o casal do núcleo; quem o tinha e não fica deixa de o ter entre os casamentos."""
+        f = self.f[j]
+        assert f[:2] == antes, f'núcleo {j}: os cônjuges são {f[:2]}'
+        f[:2] = depois
+        for i, q in enumerate(self.p):
+            if j in q[FAMS] and i not in depois:
+                q[FAMS].remove(j)
+                self.tocadas.add(i)
+        for i in depois:
+            if i >= 0:
+                if j not in self.p[i][FAMS]:
+                    self.p[i][FAMS].append(j)
+                self.tocadas.add(i)
+
     def passo(self, x):
         acao = x['acao']
         if acao == 'casal':
@@ -90,25 +105,36 @@ class Corretor:
             for j in x['nucleos']:
                 self.mudar_casamento(j, x['de'], i)
             self.mudar_fontes(x['de'], i, x['fontes'])
-            self.dar_pais(i, self.nucleo(x['pais']), x['de'])
+            if x['pais'] is not None:
+                self.dar_pais(i, self.nucleo(x['pais']), x['de'])
         elif acao == 'pessoa':
-            self.dar_pais(self.criar(x['nome'], x['sexo'], x['pessoa']), self.nucleo(x['pais']), x.get('no_lugar_de'))
+            i = self.criar(x['nome'], x['sexo'], x['pessoa'])
+            if x['pais'] is not None:
+                self.dar_pais(i, self.nucleo(x['pais']), x.get('no_lugar_de'))
         elif acao == 'fontes':
             self.mudar_fontes(x['de'], self.pessoa(x['para']), x['fontes'])
             self.tocadas |= {x['de'], self.pessoa(x['para'])}
         elif acao == 'pais':
             self.dar_pais(self.pessoa(x['pessoa']), self.nucleo(x['nucleo']))
+        elif acao == 'tirar_filho':
+            i = x['pessoa']
+            self.f[x['nucleo']][CHIL].remove(i)
+            if self.p[i][FAMC] == x['nucleo']:
+                self.p[i][FAMC] = -1
+            self.tocadas.add(i)
         elif acao == 'casamento':
             de, para = x['de'], self.pessoa(x['para'])
             self.mudar_casamento(x['nucleo'], de, para)
             self.mudar_fontes(de, para, x['fontes'])
         elif acao == 'conjuge':
-            i, f, lado = x['pessoa'], self.f[x['nucleo']], HUSB if x['lado'] == 'marido' else WIFE
+            i, f, lado = self.pessoa(x['pessoa']), self.f[x['nucleo']], HUSB if x['lado'] == 'marido' else WIFE
             assert f[lado] < 0 and x['nucleo'] in self.p[i][FAMS], f"núcleo {x['nucleo']}: lugar ocupado"
             f[lado] = i
             self.tocadas.add(i)
+        elif acao == 'conjuges':
+            self.mudar_conjuges(x['nucleo'], *([self.pessoa(i) for i in x[k]] for k in ('antes', 'depois')))
         elif acao == 'valor':
-            i, campo = x['pessoa'], CAMPOS[x['campo']]
+            i, campo = self.pessoa(x['pessoa']), CAMPOS[x['campo']]
             assert self.p[i][campo] == x['antes'], f"{x['campo']} da ficha {i}"
             self.p[i][campo] = x['depois']
             self.tocadas.add(i)
@@ -118,12 +144,16 @@ class Corretor:
             f[MARR] = x['depois']
             self.tocadas |= {i for i in f[:2] if i >= 0}
         elif acao == 'repetido':
-            # O lugar fica vazio, sem cônjuges, para os índices seguintes não mudarem.
-            j, f = x['nucleo'], self.f[x['nucleo']]
-            assert f[:2] == self.f[x['igual_a']][:2] and not f[CHIL], f"núcleo {j}: não é igual ao {x['igual_a']}"
+            # O lugar fica vazio, sem cônjuges, para os índices seguintes não mudarem; a nota passa para o outro.
+            j, f, outro = x['nucleo'], self.f[x['nucleo']], self.f[x['igual_a']]
+            assert set(f[:2]) == set(outro[:2]) and not f[CHIL], f"núcleo {j}: não é igual ao {x['igual_a']}"
+            assert f[MARR] in ('', outro[MARR]), f"núcleo {j}: a data não é a do {x['igual_a']}"
+            if f[NOTA] not in outro[NOTA]:
+                outro[NOTA] = '; '.join(filter(None, (outro[NOTA], f[NOTA])))
             for i in f[:2]:
-                self.p[i][FAMS].remove(j)
-                self.tocadas.add(i)
+                if i >= 0:
+                    self.p[i][FAMS].remove(j)
+                    self.tocadas.add(i)
             self.f[j] = [-1, -1, '', '', []]
         elif acao == 'data':
             de, para, campo = x['de'], self.pessoa(x['para']), CAMPOS[x['campo']]
@@ -150,7 +180,9 @@ def verificar(p, f, pessoas):
         for j in q[FAMS]:
             if i not in f[j][:2]:
                 erros.append(f'{i}: não é cônjuge do núcleo {j}')
-            casou, morreu = ano(f[j][MARR]), ano(q[OBITO])
+            casou, morreu, nasceu = ano(f[j][MARR]), ano(q[OBITO]), ano(q[NASC]) or ano(q[BAPT])
+            if casou and nasceu and casou < nasceu + 12:
+                erros.append(f'{i}: nasce em {nasceu} e casa em {casou}')
             if casou and morreu and casou > morreu:
                 erros.append(f'{i}: casa em {casou} e morre em {morreu}')
         if len(set(q[FAMS])) != len(q[FAMS]):
@@ -165,7 +197,7 @@ def aplicar(base, correcoes):
         for passo in caso['passos']:
             c.passo(passo)
         prova = f"o termo {caso['s8']}" if 's8' in caso else f"o Saber Soito («{caso['blogue']}»)"
-        marca = f"Correção de {correcoes['data']}, segundo {prova}: {caso['correcao']}"
+        marca = f"Correção de {caso.get('data', correcoes['data'])}, segundo {prova}: {caso['correcao']}"
         for i in sorted(c.tocadas):
             c.p[i][FONTES].append(marca)
         c.tocadas |= antes
